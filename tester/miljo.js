@@ -49,7 +49,7 @@ async function supabaseLatsas(ctx, admin = true) {
 async function oppnaApp(b, url, { mobil, sprak = 'sv', admin = true } = {}) {
   const ctx = await b.newContext(mobil ? { ...devices['iPhone 13'] } : { viewport: { width: 1440, height: 900 } });
   await supabaseLatsas(ctx, admin);
-  await ctx.addInitScript(l => { try { localStorage.setItem('of-sprak', l); } catch (e) { } }, sprak);
+  if (sprak) await ctx.addInitScript(l => { try { if (!sessionStorage.getItem('of-test-sprak')) { localStorage.setItem('of-sprak', l); sessionStorage.setItem('of-test-sprak', '1'); } } catch (e) { } }, sprak);
   const pg = await ctx.newPage(); const fel = [];
   pg.on('pageerror', e => fel.push(e.message));
   await pg.goto(url + 'app/app.html?inbjudan=TEST'); await pg.waitForTimeout(1800);

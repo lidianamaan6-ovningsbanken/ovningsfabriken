@@ -28,7 +28,12 @@
 
   /* Väljaren: knappar med data-sprak-open öppnar den, var de än står */
   document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('[data-sprak-open]'); if (b) { e.preventDefault(); open(); } });
-  function set(code) { try { localStorage.setItem(KEY, code); } catch (e) { } const u = new URL(location.href); u.searchParams.delete('lang'); location.replace(u.toString()); }
+  function set(code) {
+    try { localStorage.setItem(KEY, code); } catch (e) { }
+    // Ladda om sidan. location.replace räcker inte: adresser med # (#idag) laddas då inte om.
+    try { const u = new URL(location.href); if (u.searchParams.has('lang')) { u.searchParams.delete('lang'); history.replaceState(history.state, '', u.toString()); } } catch (e) { }
+    location.reload();
+  }
   function open() {
     let w = document.getElementById('of-sprak-val'); if (w) w.remove();
     w = document.createElement('div'); w.id = 'of-sprak-val'; w.setAttribute('translate', 'no');
