@@ -63,7 +63,6 @@ animBlock = function (ex, u, opts) {
     context = '<div class="of-animation-context"><p>Illustrationen visar en variant. Följ övningens instruktion för uppställning och regler.</p>'
       + (state.issues?.length ? '<details><summary>Skillnader i planskissen</summary><ul>'
         + state.issues.map(issue => '<li>' + esc(issue.replaceAll('Texten:', 'Instruktionen:')) + '</li>').join('') + '</ul></details>' : '')
-      + (state.sourceUrl ? '<a href="' + esc(state.sourceUrl) + '" target="_blank" rel="noopener">Öppna originalet hos SvFF</a>' : '')
       + '</div>';
   }
   const label = state.level === 'reviewed' ? 'Genomgången sekvens'

@@ -573,11 +573,11 @@ CATS.push(['fys', 'Fotbollsfys och förberedelse', 'Fotbollsfys från SvFF: för
       type = cat === 'pass' ? 'Passningsövning' : cat === 'fin' ? 'Avslutsövning' : 'Duell (1 mot 1, 2 mot 2)'; }
     const minSf = sf.length ? Math.min(...sf) : 9; const ages = (SVB_AGE[minSf] || 10) + '+';
     const tot = np + gk; const min = tot ? Math.max(1, tot - 2) : 4; const max = tot ? tot + 6 : 24;
-    const pts = labs ? labs.split('|') : (SVB_PTS[stage] || ['Hög aktivitet', 'Kvalitet före antal', 'Följ SvFF:s anvisningar']);
+    const pts = labs ? labs.split('|') : (SVB_PTS[stage] || ['Hög aktivitet', 'Kvalitet före antal', 'Tydlig organisation från start']);
     const id = 'svb' + sid;
     BANK.push({ id, name: t, style: 'svb', src: 'svb', cat, phase, stage, type, ages, level: minSf >= 9 ? 'B' : 'C', min, max, sfx: sf, url: SVB_URL(sid),
-      orig: org || 'Se organisationen hos SvFF.', org: 'Hela upplägget, anvisningar och SvFF:s bild finns i Övningsbanken – tryck på "Öppna hos SvFF".',
-      rules: 'Följ anvisningarna i SvFF:s Övningsbank.' + (labs ? ' Fokus: ' + labs.split('|').join(', ') + '.' : ''), points: pts });
+      orig: org || '', org: '',
+      rules: labs ? 'Fokus: ' + labs.split('|').join(', ') + '.' : '', points: pts });   // inga hänvisningar till SvFF
     const half = Math.max(2, Math.min(8, Math.round((np || 8) / 2)));
     try {
       /* v29: välj mall efter vad organisationen faktiskt beskriver, inte bara övningstypen */
@@ -611,6 +611,7 @@ blockFit = function (b, kind) { if (b && catOf(b) === 'fys') return kind === 'wa
 /* Länk till SvFF i övningsvyn */
 const __detHTML19 = detHTML;
 detHTML = function (ex) {
+  return __detHTML19(ex);   // länken till SvFF:s övningsbank visas inte (inga källor)
   const h = __detHTML19(ex); const b = ex && ex.fromBank ? bankById(ex.basedOn) : null; if (!b || !b.url) return h;
   const box = '<section class="det-sec svb-link"><h3>Hela övningen hos SvFF</h3><p>Anvisningar, progression, frågeexempel och SvFF:s egen bild finns i Övningsbanken.</p><a class="btn primary" href="' + esc(b.url) + '" target="_blank" rel="noopener">Öppna hos SvFF ↗</a></section>';
   const i = h.indexOf('<section class="det-sec">'); return i >= 0 ? h.slice(0, i) + box + h.slice(i) : h + box;

@@ -641,7 +641,7 @@ function roleHTML(ex) {
   if (r) {
     h += '<span class="label">Anfall</span>' + role(r.attack || [], 'att') + '<span class="label">Försvar</span>' + role(r.defence || [], 'def');
     if (!ex.easier && !ex.harder && (r.easier || r.harder)) h += '<div class="ladder">' + (r.easier ? '<div><div class="label">Lättare</div>' + esc(r.easier) + '</div>' : '') + (r.harder ? '<div><div class="label">Svårare</div>' + esc(r.harder) + '</div>' : '') + '</div>';
-  } else h += '<p class="small muted">Vad ska 1:a anfallaren tänka på, och vad gör 2:a försvararen? AI:n skriver det utifrån övningen och SvFF:s roller' + (!ex.easier && !ex.harder ? ', plus en lättare och en svårare variant' : '') + '.</p><button type="button" class="btn" data-a="mkRoles" data-id="' + esc(ex.id) + '"' + (ROLEBUSY ? ' disabled' : '') + '>' + (ROLEBUSY === roleKey(ex) ? BALL.replace('ball-spin', 'ball-spin sm') + ' Skriver …' : IC_SPARK + 'Skapa coachning per roll') + '</button>';
+  } else h += '<p class="small muted">Vad ska 1:a anfallaren tänka på, och vad gör 2:a försvararen? AI:n skriver det utifrån övningen och spelarnas roller' + (!ex.easier && !ex.harder ? ', plus en lättare och en svårare variant' : '') + '.</p><button type="button" class="btn" data-a="mkRoles" data-id="' + esc(ex.id) + '"' + (ROLEBUSY ? ' disabled' : '') + '>' + (ROLEBUSY === roleKey(ex) ? BALL.replace('ball-spin', 'ball-spin sm') + ' Skriver …' : IC_SPARK + 'Skapa coachning per roll') + '</button>';
   return h + '</section>';
 }
 async function mkRoles(ex) {

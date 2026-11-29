@@ -42,7 +42,7 @@ const PHASES = {
 };
 const TYPES = ['Rondo', 'Positionsspel', 'Spelövning med riktning', 'Smålagsspel', 'Överlägsenhet (t.ex. 3 mot 2)', 'Duell (1 mot 1, 2 mot 2)', 'Avslutsövning', 'Matchlikt spel'];
 const AGES = ['6–9 år', '10–12 år', '13–15 år', '16–19 år', 'Senior'];
-const LEVELS = [['UEFA C', 'Grund: en tydlig princip och enkel organisation'], ['UEFA B', 'Fördjupning: roller, grupper och skeden'], ['UEFA A', 'Avancerad: lagprinciper, spelytor, korridorer och typ av fördel']];
+const LEVELS = [['Grund', 'En tydlig princip och enkel organisation'], ['Fördjupning', 'Roller, grupper och skeden'], ['Avancerad', 'Lagprinciper, spelytor, korridorer och typ av fördel']];
 const AREAS = ['Liten yta', 'Kvarts plan', 'Halv plan', 'Hel plan'];
 const phaseKey = name => { for (const k of ['att', 'def', 'tra']) if (PHASES[k].label === name) return k; return 'att'; };
 const allStages = () => ['att', 'def', 'tra'].flatMap(k => PHASES[k].stages.map(s => ({ phase: PHASES[k].label, stage: s })));
@@ -169,7 +169,7 @@ const PERSONAL_COACH = document.querySelector('meta[name="of-personal"]')?.conte
 const workspaceStorageKey = key => IS_OPEN ? (SIGNED_IN_TEAM ? key + '.demo.' + SIGNED_IN_TEAM : key + '.open') : SIGNED_IN_TEAM
   ? key + '.' + SIGNED_IN_TEAM + (PERSONAL_COACH ? '.coach.' + PERSONAL_COACH : '') : key;
 const LS = workspaceStorageKey('ovningsfabriken.v1');
-let ST = { n: 12, gk: 1, phase: 'att', stage: '', type: '', mode: 'single', age: '13–15 år', level: 'UEFA B', minutes: 15, area: 'Halv plan', extra: '', view: 'make', results: [], editOpen: true, rot: 0, savedFilter: 'all', usedT: [], bankFilter: 'all', style: 'sv', bankStyle: 'all', bankAnims: {}, bankAnimBusy: '' };
+let ST = { n: 12, gk: 1, phase: 'att', stage: '', type: '', mode: 'single', age: '13–15 år', level: 'Fördjupning', minutes: 15, area: 'Halv plan', extra: '', view: 'make', results: [], editOpen: true, rot: 0, savedFilter: 'all', usedT: [], bankFilter: 'all', style: 'sv', bankStyle: 'all', bankAnims: {}, bankAnimBusy: '' };
 let SAVED = {};
 let batchCtl = null, progBusy = false, errMsg = '';
 const OPEN = new Set();
@@ -348,9 +348,9 @@ function aiError(e) {
 }
 
 /* ---------- Generering ---------- */
-const LEVEL_RANK = { C: 1, B: 2, A: 3 };
+const LEVEL_RANK = { C: 1, B: 2, A: 3, Grund: 1, 'Fördjupning': 2, Avancerad: 3 };
 function pickTemplate(stage, type, exclude) {
-  const lr = LEVEL_RANK[(ST.level || 'UEFA B').slice(-1)] || 2;
+  const lr = LEVEL_RANK[ST.level] || LEVEL_RANK[String(ST.level || '').slice(-1)] || 2;
   let cands = BANK.filter(b => b.stage === stage && (!type || b.type === type));
   if (!cands.length) cands = BANK.filter(b => b.stage === stage);
   if (!cands.length) return null;
@@ -541,7 +541,7 @@ function render() {
   h += '<section class="stack"><div><span class="label">Steg 2</span><h2>Vilket skede vill du träna?</h2></div>' +
     '<div class="phase-row">' + Object.entries(PHASES).map(([k, v]) => '<button type="button" class="phase-btn ' + v.cls + (ST.phase === k ? ' on' : '') + '" data-a="phase" data-k="' + k + '" aria-pressed="' + (ST.phase === k) + '">' + v.label + '<small>' + (k === 'mix' ? 'alla faser' : v.stages.length + ' skeden') + '</small></button>').join('') + '</div>' +
     (P.stages.length ? '<div class="chips"><button type="button" class="chip' + (!ST.stage ? ' on' : '') + '" data-a="stage" data-v="">Alla skeden</button>' + P.stages.map(s => '<button type="button" class="chip' + (ST.stage === s ? ' on' : '') + '" data-a="stage" data-v="' + esc(s) + '"><span class="dot" style="background:var(--' + P.cls + ')"></span>' + esc(s) + '</button>').join('') + '</div>' : '<p class="small muted">Övningarna växlar mellan anfall, försvar och omställningar.</p>') + '</section>';
-  h += '<section class="stack"><div><span class="label">Inspiration från</span></div><div class="chips">' + Object.entries(STYLES).filter(([k]) => k !== 'of').map(([k, v]) => '<button type="button" class="chip' + (ST.style === k ? ' on' : '') + '" data-a="style" data-k="' + k + '" aria-pressed="' + (ST.style === k) + '">' + esc(v.label) + '</button>').join('') + '</div><p class="small muted">' + esc(STYLE_HINT[ST.style] || '') + '</p></section>';
+  /* ”Inspiration från” länder och förbund visas inte */
   h += '<section class="stack"><div><span class="label">Steg 3</span><h2>Hur vill du ha dem?</h2></div><div class="seg"><button type="button" data-a="mode" data-v="single" class="' + (ST.mode === 'single' ? 'on' : '') + '">Fristående övningar</button><button type="button" data-a="mode" data-v="prog" class="' + (ST.mode === 'prog' ? 'on' : '') + '">Progression i 3 steg</button></div><p class="small muted">' + (ST.mode === 'prog' ? 'Tre övningar som bygger på varandra: färdighet med motstånd, spelövning och spel.' : 'Tre olika övningar åt gången, och så många fler du vill.') + '</p></section>';
   h += '<details class="more"' + (ST.moreOpen ? ' open' : '') + '><summary>Typ, ålder, nivå och tid<span>' + esc([ST.type || 'Alla typer', ST.age, ST.level, ST.minutes + ' min', ST.area].join(' · ')) + '</span></summary><div class="in">' +
     (ST.mode === 'single' ? '<div class="stack" style="gap:8px"><span class="label">Övningstyp</span><div class="chips"><button type="button" class="chip' + (!ST.type ? ' on' : '') + '" data-a="set" data-k="type" data-v="">Blanda typer</button>' + TYPES.map(t => '<button type="button" class="chip' + (ST.type === t ? ' on' : '') + '" data-a="set" data-k="type" data-v="' + esc(t) + '">' + esc(t) + '</button>').join('') + '</div></div>' : '') +
@@ -553,7 +553,7 @@ function render() {
     '</div></details>';
   h += '<button type="button" class="btn primary big" data-a="go"' + (isBusy() ? ' disabled' : '') + '>' + IC_SPARK + (ST.mode === 'prog' ? 'Skapa progression för ' + ST.n + ' spelare' : 'Skapa övningar för ' + ST.n + ' spelare') + '</button>';
   if (ST.results.length) h += '<button type="button" class="btn ghost" data-a="closeEdit">Tillbaka till övningarna (' + ST.results.filter(r => r.name).length + ')</button>';
-  else h += '<div class="card model"><b>Så fungerar det</b><p>Varje övning byggs efter SvFF:s indelning av spelet i faser och skeden, med roller (1:a, 2:a och 3:e anfallare och försvarare), lagprinciper, spelytor och typ av fördel. Svårighetsgraden följer nivåerna i UEFA C, B och A.</p><p>Varje övning visas som en animation där alla spelare och bollen rör sig genom hela aktionen, från start till slut, med bildtexter. Tryck på en spelare för att följa hens löpväg. Den bygger på en beprövad övning från UEFA B- och A-licenserna, engelska FA, FIFA Training Centre eller spanska, tyska och italienska förbund och klubbar, och anpassas till exakt ditt antal spelare med verkliga mått, material och uppställning. Du ser alltid vilken övning den bygger på.</p></div>';
+  else h += '<div class="card model"><b>Så fungerar det</b><p>Varje övning byggs efter SvFF:s indelning av spelet i faser och skeden, med roller (1:a, 2:a och 3:e anfallare och försvarare), lagprinciper, spelytor och typ av fördel. Svårighetsgraden finns i tre nivåer: grund, fördjupning och avancerad.</p><p>Varje övning visas som en animation där alla spelare och bollen rör sig genom hela aktionen, från start till slut, med bildtexter. Tryck på en spelare för att följa hens löpväg. Övningen anpassas till exakt ditt antal spelare med verkliga mått, material och uppställning.</p></div>';
   if (errMsg && !ST.results.length) h += '<div class="err">' + esc(errMsg) + '</div>';
   app.innerHTML = h;
   if (ACT) setTimeout(animDraw, 0);

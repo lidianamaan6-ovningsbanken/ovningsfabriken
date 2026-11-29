@@ -159,7 +159,7 @@ const CLUB_IDEA = {
 };
 const SUP = {
   '7v7': {
-    age: '10–12 år', per: 3, dur: '75–90', durDef: 75, level: 'UEFA C', forms: '2-3-1 och 1-2-1-2', days: [1, 3, 5], n: 12, gk: 1,
+    age: '10–12 år', per: 3, dur: '75–90', durDef: 75, level: 'Grund', forms: '2-3-1 och 1-2-1-2', days: [1, 3, 5], n: 12, gk: 1,
     style: 'Fokus på 1 mot 1 och färdighetsövningar. Våga misslyckas och bryta mönster.',
     team: 'Spelbarhet, spelbredd, speldjup, spelavstånd, positionering, spelvändning, väggspel, djupledsspel, upp- och nedflyttning, försvarssida, understöd och täckning.',
     skills: 'Driva, skjuta, ta emot, väggspel, vända, passa, utmana, bryta, markera, nicka, pressa, tackla.',
@@ -171,7 +171,7 @@ const SUP = {
     prefer: ['Duell (1 mot 1, 2 mot 2)', 'Teknik och samarbete', 'Rondo', 'Passningsövning', 'Överlägsenhet (t.ex. 3 mot 2)', 'Smålagsspel'],
   },
   '9v9': {
-    age: '13–15 år', per: 3.5, dur: '75–90', durDef: 90, level: 'UEFA B', forms: '4-3-1 i försvar och 2-4-2 i anfall', days: [1, 3, 5], n: 16, gk: 2,
+    age: '13–15 år', per: 3.5, dur: '75–90', durDef: 90, level: 'Fördjupning', forms: '4-3-1 i försvar och 2-4-2 i anfall', days: [1, 3, 5], n: 16, gk: 2,
     style: 'Matchlika övningar med tyngdpunkt på spelövningar.',
     team: 'Spelförståelse utifrån de fyra S:en (spelbarhet, spelbredd, speldjup, spelavstånd). Rörelse utan boll, överlappning, centrering, överflyttning och avledande rörelser.',
     skills: 'Driva, skjuta, ta emot, nicka, dribbla, vända, passa, utmana, bryta, markera, pressa, tackla, blockera.',
@@ -183,7 +183,7 @@ const SUP = {
     prefer: ['Spelövning med riktning', 'Smålagsspel', 'Positionsspel', 'Överlägsenhet (t.ex. 3 mot 2)', 'Avslutsövning', 'Rondo'],
   },
   '11v11': {
-    age: '16–19 år', per: 4.5, dur: '75–90', durDef: 90, level: 'UEFA B', forms: '3-5-2, 3-4-3 eller 4-3-3', days: [1, 2, 4, 5], n: 18, gk: 2,
+    age: '16–19 år', per: 4.5, dur: '75–90', durDef: 90, level: 'Fördjupning', forms: '3-5-2, 3-4-3 eller 4-3-3', days: [1, 2, 4, 5], n: 18, gk: 2,
     style: 'Matchlikt och positionsanpassat, med stort fokus på spelövningar. Den taktiska fotbollen tar form.',
     team: 'Förstå begreppen korridorer och spelytor. Speluppbyggnad genom de fem korridorerna med tydliga lösningar och rörelsemönster. Försvar: samla laget i lagdelar och i de tre korridorerna närmast bollen.',
     skills: 'Driva, skjuta, ta emot, nicka, dribbla, vända, passa, utmana, bryta, markera, pressa, tackla, blockera.',
@@ -233,8 +233,8 @@ const clubTeam = () => CLUB_TEAMS.find(t => t.id === ST.team) || null;
 const ofClubName = () => { const c = window.OF_PROFILE?.club; return (c && (c.catalog || c.name)) || clubTeam()?.club || ''; };
 const ofIsJfa = () => { const c = ofClubName(); return ['Järfälla FA', 'Järfälla Football Academy', 'Järfälla FF Akademi', 'Järfälla FF Academy', 'Järfälla FF'].includes(c); };
 const YOUNG_TEAM_DEFAULTS = {
-  '3v3': { level: 'UEFA C', n: 8, gk: 0, durDef: 45, days: [2], prefer: ['Lek', 'Smålagsspel'] },
-  '5v5': { level: 'UEFA C', n: 10, gk: 1, durDef: 60, days: [2, 4], prefer: ['Teknik och samarbete', 'Smålagsspel'] },
+  '3v3': { level: 'Grund', n: 8, gk: 0, durDef: 45, days: [2], prefer: ['Lek', 'Smålagsspel'] },
+  '5v5': { level: 'Grund', n: 10, gk: 1, durDef: 60, days: [2, 4], prefer: ['Teknik och samarbete', 'Smålagsspel'] },
 };
 const supOf = t => t ? SUP[t.sf] || YOUNG_TEAM_DEFAULTS[t.sf] : null;
 const ageGroupOf = t => t.u <= 9 ? '6–9 år' : t.u <= 12 ? '10–12 år' : t.u <= 15 ? '13–15 år' : t.u <= 19 ? '16–19 år' : 'Senior';
@@ -456,7 +456,7 @@ const __exSource17 = exSource;
 exSource = function (ex) {
   const b = ex && ex.fromBank ? bankById(ex.basedOn) : null;
   if (!b) return __exSource17(ex);
-  const l = landOf(b); return l === 'mine' ? 'Din övning' : LAND_NAME[l];
+  const l = landOf(b); return l === 'mine' ? 'Din övning' : '';   // källor visas inte
 };
 STYLES.web.label = 'Inspiration från andra länder'; STYLES.web.short = 'Andra länder';
 function landSelectHTML() {
@@ -473,7 +473,7 @@ function withLand(fn) {
 const __bankBrowse17 = bankBrowseHTML;
 bankBrowseHTML = function () {
   const h = withLand(() => __bankBrowse17());
-  return h.replace(/<label class="src-sel">[\s\S]*?<\/select><\/label>/, landSelectHTML());
+  return h.replace(/<label class="src-sel">[\s\S]*?<\/select><\/label>/, '');   // ingen källväljare
 };
 const __bankList17 = bankListHTML;
 bankListHTML = function () { const q = (ST.bankQ || '').trim(); return q.length < 2 ? __bankList17() : withLand(() => __bankList17()); };
