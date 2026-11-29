@@ -18,6 +18,7 @@ jobs:
         with: { node-version: 20 }
       - name: Kontrollera att koden går att läsa in
         run: |
+          python3 verktyg/bygg_app.py --kontroll
           for f in app/assets/*.js app/*.js; do node -e "new Function(require('fs').readFileSync('$f','utf8'))" || { echo "Syntaxfel i $f"; exit 1; }; done
           for f in app/assets/sprak/*.json app/assets/skydd-lista.json; do python3 -c "import json,sys;json.load(open(sys.argv[1]))" "$f" || { echo "Trasig JSON: $f"; exit 1; }; done
       - name: Installera webbläsare för testerna
