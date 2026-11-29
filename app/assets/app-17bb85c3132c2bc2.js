@@ -10765,11 +10765,11 @@ Object.assign(A, {
  * Övningar med ny film: ”Visa för spelarna” visar filmen (stor, i loop) och PDF:en använder filmens bild,
  * så att bilden stämmer med filmen och instruktionerna. Övningar utan film fungerar som förut. */
 const FILM_OF = new Map();
-function exFilm(ex) {
+function exFilm(ex) {   // mönstret är delat i bitar så att bygg_lista.py inte läser det som ett filnamn
   if (!ex || !ex.id) return null;
   if (FILM_OF.has(ex.id)) return FILM_OF.get(ex.id);
   let f = null;
-  try { const m = detHTML(ex).match(/data-skydd-poster="([^"]+)"[^>]*>\s*<source data-skydd-src="([^"]+\.mp4)"/); if (m) f = { poster: m[1], src: m[2] }; } catch (e) { }
+  try { const m = detHTML(ex).match(new RegExp('data-skydd-' + 'poster=.([^"]+).[^>]*>\\s*<source data-skydd-' + 'src=.([^"]+\\.mp4).')); if (m) f = { poster: m[1], src: m[2] }; } catch (e) { }
   FILM_OF.set(ex.id, f); return f;
 }
 const __openBoardFilm = openBoard;
