@@ -24,27 +24,27 @@
   "app/assets/app-17bb85c3132c2bc2.js"
  ],
  [
-  "UEFA C",
+  "Grund",
   "app/assets/app-17bb85c3132c2bc2.js"
  ],
  [
-  "Grund: en tydlig princip och enkel organisation",
+  "En tydlig princip och enkel organisation",
   "app/assets/app-17bb85c3132c2bc2.js"
  ],
  [
-  "UEFA B",
+  "Fördjupning",
   "app/assets/app-17bb85c3132c2bc2.js"
  ],
  [
-  "Fördjupning: roller, grupper och skeden",
+  "Roller, grupper och skeden",
   "app/assets/app-17bb85c3132c2bc2.js"
  ],
  [
-  "UEFA A",
+  "Avancerad",
   "app/assets/app-17bb85c3132c2bc2.js"
  ],
  [
-  "Avancerad: lagprinciper, spelytor, korridorer och typ av fördel",
+  "Lagprinciper, spelytor, korridorer och typ av fördel",
   "app/assets/app-17bb85c3132c2bc2.js"
  ],
  [
@@ -1084,10 +1084,6 @@
   "app/assets/app-17bb85c3132c2bc2.js"
  ],
  [
-  "Inspiration från",
-  "app/assets/app-17bb85c3132c2bc2.js"
- ],
- [
   "Steg 3",
   "app/assets/app-17bb85c3132c2bc2.js"
  ],
@@ -1192,11 +1188,11 @@
   "app/assets/app-17bb85c3132c2bc2.js"
  ],
  [
-  "Varje övning byggs efter SvFF:s indelning av spelet i faser och skeden, med roller (1:a, 2:a och 3:e anfallare och försvarare), lagprinciper, spelytor och typ av fördel. Svårighetsgraden följer nivåerna i UEFA C, B och A.",
+  "Varje övning byggs efter SvFF:s indelning av spelet i faser och skeden, med roller (1:a, 2:a och 3:e anfallare och försvarare), lagprinciper, spelytor och typ av fördel. Svårighetsgraden finns i tre nivåer: grund, fördjupning och avancerad.",
   "app/assets/app-17bb85c3132c2bc2.js"
  ],
  [
-  "Varje övning visas som en animation där alla spelare och bollen rör sig genom hela aktionen, från start till slut, med bildtexter. Tryck på en spelare för att följa hens löpväg. Den bygger på en beprövad övning från UEFA B- och A-licenserna, engelska FA, FIFA Training Centre eller spanska, tyska och italienska förbund och klubbar, och anpassas till exakt ditt antal spelare med verkliga mått, material och uppställning. Du ser alltid vilken övning den bygger på.",
+  "Varje övning visas som en animation där alla spelare och bollen rör sig genom hela aktionen, från start till slut, med bildtexter. Tryck på en spelare för att följa hens löpväg. Övningen anpassas till exakt ditt antal spelare med verkliga mått, material och uppställning.",
   "app/assets/app-17bb85c3132c2bc2.js"
  ],
  [
@@ -12780,34 +12776,6 @@
   "app/assets/app-17bb85c3132c2bc2.js"
  ],
  [
-  "Källa",
-  "app/assets/app-17bb85c3132c2bc2.js"
- ],
- [
-  "Alla källor",
-  "app/assets/app-17bb85c3132c2bc2.js"
- ],
- [
-  "UEFA, FA, FIFA",
-  "app/assets/app-17bb85c3132c2bc2.js"
- ],
- [
-  "Spanien",
-  "app/assets/app-17bb85c3132c2bc2.js"
- ],
- [
-  "Tyskland",
-  "app/assets/app-17bb85c3132c2bc2.js"
- ],
- [
-  "Italien",
-  "app/assets/app-17bb85c3132c2bc2.js"
- ],
- [
-  "<option value=\"",
-  "app/assets/app-17bb85c3132c2bc2.js"
- ],
- [
   "\" data-a=\"bankCat\" data-k=\"",
   "app/assets/app-17bb85c3132c2bc2.js"
  ],
@@ -12825,18 +12793,6 @@
  ],
  [
   "\" data-a=\"bankFilter\" data-k=\"",
-  "app/assets/app-17bb85c3132c2bc2.js"
- ],
- [
-  "Om källorna",
-  "app/assets/app-17bb85c3132c2bc2.js"
- ],
- [
-  "Övningarna är beskrivna med egna ord utifrån publicerade sessionsplaner och dina egna övningar. Där originalet saknar poängsystem har ett enkelt lagts till. Indelningen i skeden följer SvFF:s Blågula tråden.",
-  "app/assets/app-17bb85c3132c2bc2.js"
- ],
- [
-  "<a href=\"",
   "app/assets/app-17bb85c3132c2bc2.js"
  ],
  [
@@ -13057,10 +13013,6 @@
  ],
  [
   "Futsal · U13+ Pressa och täcka – övningsfilm",
-  "app/assets/app-17bb85c3132c2bc2.js"
- ],
- [
-  "Eget animationsexempel utifrån övningens titel och organisation. Originalets fullständiga anvisningar har inte kunnat verifieras.",
   "app/assets/app-17bb85c3132c2bc2.js"
  ],
  [
@@ -15264,10 +15216,6 @@
   "app/assets/app-17bb85c3132c2bc2.js"
  ],
  [
-  "Animation utifrån SvFF:s anvisningar i Övningsbanken.",
-  "app/assets/app-17bb85c3132c2bc2.js"
- ],
- [
   "Spel mot två mål – övningsfilm",
   "app/assets/app-17bb85c3132c2bc2.js"
  ],
@@ -15637,14 +15585,6 @@
  ],
  [
   "Variera",
-  "app/assets/app-17bb85c3132c2bc2.js"
- ],
- [
-  "Planen finns som PDF hos FIFA Training Centre: <a href=\"",
-  "app/assets/app-17bb85c3132c2bc2.js"
- ],
- [
-  "\" target=\"_blank\" rel=\"noopener\">öppna PDF:en direkt",
   "app/assets/app-17bb85c3132c2bc2.js"
  ],
  [
@@ -16081,6 +16021,10 @@
  ],
  [
   "Behåll övningen",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "<option value=\"",
   "app/assets/app-17bb85c3132c2bc2.js"
  ],
  [
@@ -16608,15 +16552,7 @@
   "app/assets/app-17bb85c3132c2bc2.js"
  ],
  [
-  "Grund",
-  "app/assets/app-17bb85c3132c2bc2.js"
- ],
- [
   "Få motståndare, mycket bollkontakt och en tydlig princip",
-  "app/assets/app-17bb85c3132c2bc2.js"
- ],
- [
-  "Fördjupning",
   "app/assets/app-17bb85c3132c2bc2.js"
  ],
  [
@@ -16648,7 +16584,7 @@
   "app/assets/app-17bb85c3132c2bc2.js"
  ],
  [
-  "Vad ska 1:a anfallaren tänka på, och vad gör 2:a försvararen? AI:n skriver det utifrån övningen och SvFF:s roller",
+  "Vad ska 1:a anfallaren tänka på, och vad gör 2:a försvararen? AI:n skriver det utifrån övningen och spelarnas roller",
   "app/assets/app-17bb85c3132c2bc2.js"
  ],
  [
@@ -19600,6 +19536,10 @@
   "app/assets/app-17bb85c3132c2bc2.js"
  ],
  [
+  "Till Idag",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
   "Sverige",
   "app/assets/app-17bb85c3132c2bc2.js"
  ],
@@ -19617,6 +19557,18 @@
  ],
  [
   "Norge",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Tyskland",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Spanien",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Italien",
   "app/assets/app-17bb85c3132c2bc2.js"
  ],
  [
@@ -21857,6 +21809,10 @@
  ],
  [
   "Fotbollsfys från SvFF: förberedelseträning, koordination, styrka, rörlighet och explosiv träning.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Tydlig organisation från start",
   "app/assets/app-17bb85c3132c2bc2.js"
  ],
  [
@@ -24556,10 +24512,6 @@
   "app/assets/app-17bb85c3132c2bc2.js"
  ],
  [
-  "\" target=\"_blank\" rel=\"noopener\">Öppna originalet hos SvFF",
-  "app/assets/app-17bb85c3132c2bc2.js"
- ],
- [
   "Genomgången sekvens",
   "app/assets/app-17bb85c3132c2bc2.js"
  ],
@@ -25536,6 +25488,10 @@
   "app/assets/app-17bb85c3132c2bc2.js"
  ],
  [
+  "Ritad övning",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
   "Genomgången animation",
   "app/assets/app-17bb85c3132c2bc2.js"
  ],
@@ -25669,10 +25625,6 @@
  ],
  [
   "Alla lärandemål",
-  "app/assets/app-17bb85c3132c2bc2.js"
- ],
- [
-  "Källa (land eller förbund)",
   "app/assets/app-17bb85c3132c2bc2.js"
  ],
  [
@@ -27276,6 +27228,2018 @@
   "app/assets/app-17bb85c3132c2bc2.js"
  ],
  [
+  "fonts/pdf/",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "-Regular.ttf",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "-Bold.ttf",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "-R.ttf",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "-B.ttf",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Texten i filmen är på svenska.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Visa animationen med texter på ditt språk",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "poster=.([^\"]+).[^>]*>\\s*<source data-skydd-",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "src=.([^\"]+\\.mp4).",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "<video class=\"board-film\" controls autoplay muted loop playsinline preload=\"auto\" data-skydd-poster=\"",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "– övningsfilm\"><source data-skydd-src=\"",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "\" type=\"video/mp4\">",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Passningsspel med väggar på kortsidorna",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Västar, bollar, konor, yta 35x15 m (2–4 planer)",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att kunna spela bollen från egen målvakt och framåt i planen behöver man passera motståndarnas lagdelar. X1 och X2 är väggar på kortsidorna. Bollhållaren X3 passar till valfri spelare. Byt plats med spelare på kortsidan efter passning.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Progression: Lägg in 1–2 försvarsspelare som ska återerövra bollen och driva bollen ut från planen/passa tränaren. Byt uppgifter på försvarsspelarna efter 1 min.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Passa bollen efter marken, spänd fot",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Orientera dig innan mottagning och flytta bollen i första tillslaget",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Göra dig spelbar rättvänd/halvt rättvända",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Styr motståndarna utåt",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Höftlyft, Handpromenad, Squats",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Sidledsförflyttningar med rörlighet, Perfect stretch",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Marschera fram, bak och sidleds",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Sidhopp ett ben",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Speluppbyggnad i korridorer – övertal mot kontring",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att kunna spela bollen från egen målvakt och framåt i planen behöver man passera motståndarnas lagdelar. Anfallande lag är övertaliga och ska komma till avslut och göra mål. Max en passning i samma korridor. Försvarande lag har som uppgift att bryta och kontra för att göra mål. De får röra sig fritt över spelytan. Det övertaliga laget ställer om till återerövring vid bollförlust.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Progression: Öka antalet försvarsspelare.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Positionering i alla fem korridorer och spelytor",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Göra oss spelbara rättvända och halvt rättvända",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Skapa numerära överlägen där bollen är för att kunna spela oss ur situationer",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Snabbt i formation och därefter arbeta i ett positionsförsvar (grundprincip)",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Kollektiva försvarsmetoder (centrering, överflyttning, uppflyttning och nedflyttning)",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Behålla laget kompakt – positionera oss i de tre korridorer närmast bollen",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Passningar i tre korridorer",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "5-7 spelare, bollar, konor och västar. Yta 25x12m med tre korridorer innanför.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att vinna spelytor i djupled. Två spelare utanför rektangeln på varje kortsida (Mv placeras på kortsidorna). Uppgiften är att passa bollen från ena kortsidan till den andra. Varje spelare har tre korridorer i sidled att röra sig emellan. Passningarna får inte ske i samma korridor utan måste spelas snett framåt/snett bakåt. Byt plats med spelare på kortsidan efter passning.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Progression: En försvarare kommer till i övningen och har som uppgift att bryta och driva bollen ut ur spelytan i djupled. Laget som förlorat bollen ställer då om till återerövring. Byt uppgift på försvarsspelaren efter 1 min.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Tempo i passningsspelet och använd få tillslag",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Göra dig spelbar rättvänd eller halvt rättvända",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Ta emot bollen med bortre foten",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Styr motståndarna mot yttre korridor",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Bålaktivering – sidoplanka med benrörelser framför/bakom kropp, Plankan med lyft av armar och ben (diagonalt)",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Sidledsförflyttningar med rörlighet (luta fram med häl mot sätet, framåtlutande flygplan och knäkram)",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Stegkombinationer över linje (olika hopp med två fötter)",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Speluppbyggnad från målvakten i fem korridorer – 9 mot 7",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "16 utespelare + 2 Mv. Bollar, konor, västar och mål. Yta en halvplan med fem korridorer (dra in 5 m från sidorna). (Övn 1: 20 min. 4 min jobb/1 min vila x4) (Övn 2: 20 min. 4 min jobb/1 min vila x4)",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att vinna spelytor i djupled. 1) 9 (3-3-3) mot 7 (3-1-3) där anfallande lag ska komma till avslut och göra mål. Speluppbyggnad sker från Mv och max en passning i samma korridor. Försvarande lag ska bryta och kontra för att göra mål. De får röra sig fritt över spelytan och har inga begränsningar. Det övertaliga laget ställer om till återerövring vid bollförlust. 2) 8 mot 8 (3-2-3) och fritt spel. Speluppbyggnad sker från målvakt varje gång bollen är ur spel.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "2 mot 1 – väggspel och överlappning",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "6 spelare, yta 35 x 15 m, bollar och koner.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att ta sig förbi motståndarna. Bollhållaren spelar medspelaren som utmanar försvararen. 2 mot 1 för att passera motståndaren genom väggspel/överlappning. Två anfallare byter plats med anfallare på kortsida. Byt försvarare efter två anfall. Byt plats på försvarare och anfallare efter två min. Väggspel Överlappning",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Varför kan det vara bra att utmana en motståndare?",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Vad ska bollhållaren tänka på?",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Vad ska medspelaren tänka på?",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Framstupa diagonallyft, Utfallssteg, Armhävningar med rotation",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Olika övningar",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Skipping fram, bak och sidleds",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Stegkombinationer över linje",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Först till bollen – duell och avslut",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: Fotbollsaktioner med högre explosivitet. Spelarna står i två led. Tränaren slår en passning mellan leden och spelarna ska försöka komma först till bollen och skjuta i mål. Spelarna startar i olika positioner. Viktigt att spelarna får vila 10ggr arbetstiden.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Jobba på tårna",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Använd armarna för att pendla",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Tryck ifrån i steget",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Reagera snabbt på signal",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "6 mot 5 – hitta den avgörande passningen",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "6 anfallsspelare mot 5 försvarsspelare + Mv. Bollar, västar och koner. Planen delas in i fem korridorer.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att göra mål. DIM spelar igång varje anfall. Anfallsspelarna ska via ett passningsspel KTOGM. Försök att hitta den avgörande passningen i assistytorna och försök att avsluta i Goldzone. Byt uppgifter på spelarna efter tid.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Djupledslöpningar",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Positionering i de fyra korridorer som är närmast bollen samt positionering i Goldzone",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Speldjup bakåt för spelvändningar",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Behålla laget kompakt – positionera oss i de tre korridorerna som är närmast bollen",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Tillåt inget spel mellan backlinje och målvakt",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Ansvara för närmaste spelare inne i straffområdet (markering) – blockera avslut",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Djupledslöpning bakom backlinjen och avslut",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "1 målvakt och resten av spelarna som utespelare. Utespelarna placerar sig enligt skissen. Ett mål, bollar och konor.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: Lära oss att skjuta och göra mål. Passning upp till ”mittfältare/back” som spelar en passning bakom backlinjen (konorna). ”forward/ytter” löper i djupled mellan backlinjen och ska helst avsluta på ett tillslag, men vid dålig passning ta emot bollen och sedan avsluta. Stegring: Övningen startar från andra sidan efter halva tiden. Titta upp innan du får bollen och titta ner på bollen vid tillslagsögonblicket. Lyft blicken igen efter avslutet. Träffa bollen med främre delen av vristen/insidan av foten Släpp markkontakten med stödjefoten efter bollträffen",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Två lag passar i samma yta",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "6-8 spelare, yta 15-20 x 10-15 meter, bollar, koner och västar.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att skapa mer tid till nästa moment. Dela in spelarna i två lag med lika många spelare i varje lag. En boll/lag där varje lag ska passa varandra. Lagen rör sig fritt i ytan och spelar bollen till varandra. Spelarna måste spela med två tillslag – ta emot och passa (för att träna mottagning). Stegring: Efter halva tiden – spelarna passar alltid till en spelare i det andra laget. Titta upp innan mottagningen och titta ner på bollen vid mottagningen. Lyft blicken igen efter mottagningen. Ta emot bollen med insidan av foten Se till att vara följsam i mottagningen, dvs följ bollens rörelse Flytta bollen dit det är bäst för situationen",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Vändningar i kvadrat",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Teknikövning",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "8 spelare, yta stor kvadrat på 12m x 12m + en liten kvadrat i mitten på 1m x 1m. Bollar och koner.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att skydda bollen och ta med bollen bort från motståndare. Spelarna står två och två vid varsin kona. En av spelarna driver bollen in mot mitten, gör en vändning med bollen vid lilla kvadraten och driver sedan tillbaka bollen. Kompisen som väntat tar emot bollen och gör likadant. Spelarna gör vändningarna varannan gång med höger fot och varannan gång med vänster fot. Variation av vändningar: Ge spelarna en ny vändning att träna på efter 1,5-2 min. Exempel på vändningar kan vara med insidan, utsidan, sulan, Cruyff-vändning mm. Intervall: 3 min spel - 1 min Förberedelse-träning",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "För att lura motståndaren kan spelaren droppa axeln något, för att sedan byta riktning/gör sin vändning",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "I riktningsförändringen/vändningen med bollen är det viktigt att öka farten och flytta bollen i en vinkel snett framåt",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Gör en tempoväxling med bollen direkt efter vändningen",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Höftlyft, Handpromenad, Knäböj",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Sidledsförflyttningar med rörlighet,",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Sidhopp ett ben, raka hopp ett ben",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Landning på ett ben, Landning på två ben + löpa iväg",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Passningsdiamanten",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "6-8 spelare/diamant, 15m x 20m. Bollar och koner.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att kunna spela vidare bollen till en lagkamrat. Spelarna står utspridda vid konorna. Där övningen startar behöver det vara minst två spelare. Spelarna passar enligt nummerordningen i skissen. Efter slagen passning springer spelarna dit de passat. Variation: Byt håll så att passningen slås till vänster. Om tid finns kan man även testa någon annan passningskombination med spelarna, ex kort-kort-lång passning. Intervall: 3 min spel - 1 min Förberedelse-träning",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Titta upp innan du får bollen och titta ner på bollen vid tillslagsögonblicket. Lyft blicken igen efter passningen",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Tårna på stödjefoten ska peka i den riktning som du siktar åt",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Tillslaget på bollen kan liknas vid en biljardstöt, kort och snabb rörelse fram, snabbt tillslag",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Titta upp innan mottagningen och titta ner på bollen vid mottagningen",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Ta emot bollen med insidan av foten",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Se till att vara följsam i mottagningen, dvs följ bollens rörelse",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Flytta bollen dit det är bäst för situationen",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Plankan m benlyft, Höftlyft på ett ben, Handpromenad",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Dribbling och fint mot mitten",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "8 spelare, 15m x 15m, bollar och konor.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att kunna passera en motståndare med bollen under kontroll. Spelare A och B driver mot mitten av ytan, utför en dribbling/fint och driver sedan till motsatt sida av ytan. Där gör spelare A/B en vändning och passar sedan bollen till spelare C/D. Efter passningen ställer sig spelare A/B sist i ledet de drivit till. Spelare C/D gör samma sak/upprepar. Byt riktning på övningen så att spelarna får praktisera med både höger och vänster fot. Variation av finter: Ge spelarna en ny fint att träna på efter 1,5-2 min. Exempel på finter kan vara överstegsfint, tvåfotsdribbling, kroppsfint. Intervall: 3 min spel - 1 min Förberedelse-träning",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Tänk på att ju högre fart du har i förhållande till motståndaren, desto lättare att ta sig förbi",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Axeln droppas i den riktningen spelaren vill att motståndaren ska tro att de ska driva bollen. Rörelsen i överkroppen blir avgörande ifall du lurar motståndaren eller inte",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Vinkla bollen lite åt det håll du inte ska dribbla till",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Ta med bollen med den foten som är längst ifrån motståndaren",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Efter genomförd fint – öka tempot och ryck förbi din motståndare",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Plankan, Axel armhävning, Knäböj med armarna i olika vinklar",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "90-90, Perfect stretch, Rocking serien",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "2 och 2 framför varandra – fotarbete över linje med stopp",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "4 mot 4 med jokrar i endzoner",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "10-12 spelare. Rektangulär yta med endzones (se mått i skissen). Bollar, västar och koner.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att förbereda kroppen för träningen och träna på att hjälpa varandra när bollhållaren är under press. Aktivering med boll. Olika övningar för att förbereda oss inför träningen. Spelövning 4 mot 4 med 2 jokrar som är placerade i endzones. Öka/minska antalet spelare om antalet inte stämmer. Båda lagens uppgift är att passa bollen från joker till joker. När man förlorar bollen ska man försöka återerövra den. Det är ok att ta tillbaka bollen från joker. Om joker passar joker, får jokern som tar emot bollen endast använda en touch. Gör dig spelbar rättvänd/halvt rättvänd Orientera dig innan mottagning och flytta bollen i första tillslaget Använd bredsidorna vid passningar och mottagningar Spela på offensiv fot Akut spelbarhet när bollhållaren är under press Passerande spelbarhet när bollhållaren inte är under press",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Smålagsspel på två planer",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Två spelplaner med quickplay-mål. Spelarna delas in i fyra lag (två lag/spelyta). Bollar, västar och koner.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att träna på att hjälpa varandra när bollhållaren är under press. Fritt spel där spelarna ska träna på instruktionspunkterna från övning 1. 4-5 min matcher. Gör dig spelbar rättvänd/halvt rättvänd Orientera dig innan mottagning och flytta bollen i första tillslaget Använd bredsidorna vid passningar och mottagningar Spela på offensiv fot Akut spelbarhet när bollhållaren är under press Passerande spelbarhet när bollhållaren inte är under press",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "1 mot 1 blir 2 mot 1 i hörnen",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "8-12 spelare, yta 12m x 12m (konmål i hörnen), bollar, koner och västar.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: Minska tid och yta för motståndaren. Erövra bollen. Båda lagen ockuperar två hörn på var sin diagonal där främsta spelaren i varje led får röra sig i sidled i respektive konport för att göra sig spelbar. I spelytan pågår en 1 mot 1 duell. Mål görs genom att spela över bollen till diagonala lagkamraten. Övningen börjar när tränaren sätter i gång bollen. Därefter ska spelarna: 1) Utmana och passa bollen diagonalt = mål 2) ”Passa hem” = ej mål Vid mål driver den nya spelaren direkt in i spelet. Vid bollvinst blir man försvarare. Om bollen åker ut lämnar båda spelarna planen. Ny boll spelas in av tränare.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Maxhastighet i pressen fram till motståndaren. Om du inte kan vinna boll, jobba i försvarsställning",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Jobba med presstriggers: Dålig passning, dålig mottagning, boll i luften, passning till felvänd spelare, passning bakåt",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Rondo 4 mot 1 – byt yta",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "8-10 spelare, yta 15m x 15m, konor, bollar, västar",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: Lära oss att bli spelbara och byta yta när vi får bollen. Bollhållande lag har en spelare på varje sida utanför kvadraten, samt en spelare inne i kvadraten som rör sig vertikalt och en spelare inne i kvadraten som rör sig horisontellt. Detta skapar 4v1 i varje ruta. Försvarande lag har en spelare/ruta, man försvarar alltså bara i sin egen ruta. Anfallande lag ska passa bollen tre gånger i en ruta innan de får byta till ny ruta. Försvarande lag ska återerövra bollen och driva ut den i sin ruta. 1p varje gång anfallande lag skiftar ruta. 1p varje gång försvarande lag driver ut i sin ruta.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Gör dig spelbar halvt rättvänd och ta med bollen med bortre fot",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Spela igenom motståndarnas lagdelar, om det inte går spela utanför deras lagdelar",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Uppfyll grundförutsättningarna i anfall (spelbarhet, spelavstånd, speldjup, spelbredd)",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Vid bollvinst – byt yta/hitta ny korridor direkt",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Presstriggers: Dålig passning, dålig mottagning, boll i luften, passning till felvänd spelare, passning bakåt",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Maxlöpning när du sätter press",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Överflyttning, centrering, uppflyttning och nedflyttning",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Matcher på små planer – 2 mot 2 och 3 mot 3",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att kunna passera en motståndare med bollen under kontroll. Flera små planer bredvid varandra där spelarna möts 2 mot 2 eller 3 mot 3 i ett fritt spel med vanliga regler. Går bollen ut lägger man den på linjen där den gick ut och spelar i gång. I de här matcherna är tanken att spelarna ska utmana varandra ofta och försöka dribbla förbi motståndarna och göra mål.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Se tidigare coachingpunkter från träningen gällande 1 mot 1 offensivt och 1 mot 1 defensivt",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Cirkelrondo i mittcirkeln",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Alla spelare, yta: mittcirkeln, bollar, västar",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: Byta yta när vi får bollen och aktivera kroppen. Variant 1: Alla spelare är inne i mittcirkeln. Anfallande spelare håller varandra i händerna och ska passa varandra. Tar försvararna bollen ska de driva ut ur ytan. Två tillslag på anfallsspelarna. Variant 2: Som variant 1, men ett tillslag. Variant 3: Som variant 1, men nu ställer sig anfallsspelarna på mittcirkeln och har således större avstånd till försvarsspelarna. Variant 4: Som variant 3, men ett tillslag.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Var aktiv på tårna och var beredd",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Hoppa och landa 180 + 360 grader, + löpa iväg",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Intervall: 3 min spel - 1 min Förberedelse-träning",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Fyra zoner med jokrar – håll koll på din markering",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att lura bort motståndare, samt lära oss att markera en motståndare. Innan övningen börjar ska spelarna göra upp vem de ska markera under spelet. Båda lagens uppgift är att passa bollen från joker till joker. Pass från joker till joker är inte tillåtet. Försvarsspelare får inte markera joker. Alla försvarsspelare måste vara i zonen närmast bollen. Passningar får inte vara över knähöjd. När bollen gått ur spelytan ska spelarna alltid söka upp spelaren som de ska markera.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Använd kroppsfinter för att lura bort motståndaren",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Använd tempoväxlingar för att lura bort motståndaren",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Rör dig så att motståndaren inte ser bollen och/eller din position",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Rör dig i motsatt håll dit du vill ha bollen och gör din avledande rörelse genom att ta minst två steg",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Rör dig in i en yta som en lagkamrat skapat genom att han löpt ut ur den – rotation",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Placera dig så att du står mellan motståndaren och vårt mål. Justera din position beroende på vart på planen bollen är",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Håll dig nära motståndaren, men inte så kort så att du inte hinner reagera vid en ev djupledslöpning",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Kliv fram framför motståndaren och bryt vid en ev passning",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Driva och stanna bollen på signal",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Fritt antal spelare, 1 boll/spelare, en linje",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att bli tryggare med bollen. Spelarna har varsin boll och ställer sig bakom en linje. På tränarens signal driver de upp till tränaren där de stannar bollen. På tränarens signal driver de sedan tillbaka till den första sidan av ytan osv. Tränaren väljer vilket sätt spelarna driver och stannar bollen på. Intervall: 3 min övning - 1 min förberedelseträning.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Ha bollen nära fötterna när du driver",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Använd både vänster och höger fot",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Titta upp då och då, titta inte bara på bollen",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Ha låg tyngdpunkt och lätt böjda knän",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "2 & 2 – putta, dra, nudda axlar mm",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Perfect stretch, Squat to stand, Vader gungande",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "2 och 2 framför varandra – hopp över linje med stopp",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Rondo 4 mot 2 till 6 mot 4 – bryt ut",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "10 spelare, yta 22-25m x 22-25m (8m x 8m mittenkvadrat), bollar, västar, konor",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att vi som lag ska bli bättre på att behålla bollen. Spelet börjar i mittenkvadraten och där är man 4v2. För varje passning anfallande lag lyckas slå får de 1p. Vid bollvinst ska försvarande lag spela bollen till stora rondon och då blir man 6v4. För varje lyckad passning får laget 1p. Vinner spelarna som är 4st ska de dribbla ut bollen ur stora kvadraten. När bollen gått ur spel startar man in lilla kvadraten igen.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Löpintervaller genom straffområdet",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Alla spelare, yta: ett straffområde",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Spelarna löper diagonalt genom straffområdet i 80-90% av sin maxhastighet. Därefter joggar de lodrätt och gör sig redo för ny löpning diagonalt. Övningen genomförs i 4 min x 2 repetitioner.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "6 mot 6 genom tredjedelar – förhindra speluppbyggnad",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: Genom att samarbeta i lagdelar ökar chansen att vinna bollen. 6 mot 6 + 1 Mv i varje jag. Planen är indelad i tredjedelar. Mv startar spelet. Anfallande lag ska spela bollen från egen Mv och försöka göra mål på andra sidan. Bollen måste passera alla tredjedelar. Försvarande lag får börja pressa när bollen lämnar Mv:s händer. Det gäller då att övriga laget flyttar upp och tar markering på varsin spelare över hela planen. Om försvararna vinner bollen ska de försöka göra mål och laget som tappat bollen ska då återerövra bollen. Varje lag kör 3 speluppbyggnadsförsök innan man byter uppgifter.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Se tidigare coachingpunkter från övning 1 och 2",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Sträva efter att samla alla utespelare i 2 av 3 tredjedelar",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Höga blocket press: när forward pressar söker övriga spelare upp motståndare och markerar (markering över hela planen). Backlinje beredda på längre boll från motståndarna",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "För att locka en motståndare ur sin position/skapa yta bakom kan man driva fram bollen och utmana",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Byt kant/gör en spelvändning om vi inte kan spela framåt",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Bollvinst säker passning – byt yta vid bollvinst",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "1 mot 1 – vändning mot passiv press",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "8-10 spelare, 16m x 16m, 1 boll/två spelare och konor.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att kunna passera en motståndare med bollen under kontroll. Spelare A passar till spelare B som driver bollen antingen till höger eller vänster och utför en vändning mot en passivt pressande A. B vänder bort från A och tar sedan bollen mot en ny yta där B gör en ny vändning innan B driver bollen till utgångspositionen i mitten av ytan. Försvarsspelaren är följsam även vid andra vändningen, utan att han tar bollen. Variation av vändningar: Ge spelarna en ny vändning att träna på efter ca 3 min. Intervall: 3 min spel - 1 min Förberedelse-träning",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Efter genomförd vändning – öka tempot och ryck förbi din motståndare",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Skorpionen – framåt/bakåt, Baksida lår med händer bakom lår",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "In och ut, Korsa över linje",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Joker till joker – spelbarhet",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "8-10 spelare. Rektangulär yta 25m x 15m i mitten och endzones (3m). Bollar, västar och koner.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att kunna spela bollen från Mv och framåt i plan förbi motståndare för att komma till avslut och göra mål. Spelövning med 2 jokrar som är placerade i endzones. Öka/minska antalet spelare om antalet inte stämmer enligt skissen. Båda lagens uppgift är att passa bollen från joker till joker. När man förlorar bollen ska man försöka återerövra den. Det är ok att ta tillbaka bollen från joker. Om joker passar joker, får jokern som tar emot bollen endast använda en touch.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Förbered kroppen, ställ fötterna rätt och bli halvt rättvänd",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Orientera dig innan du får passningen",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Ta emot bollen bort från pressande spelare, oftast med bortre fot",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Använd få tillslag och håll inte i bollen för länge",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Spela till din lagkamrat tidigt för att han ska få mer tid på sig",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Spelbarhetsprinciperna",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Var aktiv på tårna och var i rörelse",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Snabbhet runt konor",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: Höja explosiviteten i fotbollsaktioner. Spelarna ska i denna övning röra sig framåt genom att sprina runt konerna enligt skissen. Varje diagonal löpning gör spelarna så snabbt de kan, på kortsidorna joggar spelaren långsamt. När spelaren har tagit sig till den sista konen skall de jogga tillbaka till utgångspositionen för ytterligare löp genom banan osv. Upprepa övningen 3-6 ggr/spelare.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Utför alla rörelser med maximal hastighet",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "1 mot 1 felvänd mot två mål",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att kunna passera en motståndare med bollen under kontroll. Spelare A slår en passning till spelare B, som har försvarande spelare C i ryggen. Efter mottagningen ska bollhållande spelare B försöka vända bort spelare C och göra mål i ett av de två målen. Om försvarade spelare erövrar bollen ska de driva över linjen på motsatt sida. Rotation sker genom att spelarna ”flyttar ett steg uppåt”, spelaren som varit försvarsspelare ska ställa sig sist i ledet nere.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "När du är felvänd, lura motståndaren genom att använda kroppsfinter. Axeln droppas i den riktningen spelaren vill att motståndaren ska tro att de ska vända till",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Var aktiv på tårna och håll motståndaren felvänd",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Så fort motståndaren vänder upp, bryt bollen",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Jobba med presstriggers: Dålig passning, dålig mottagning, boll i luften, passning till felvänd spelare",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att kunna passera en motståndare med bollen under kontroll. Tre lag där alla är mot alla. Spelare A startar och driver bollen. Spelare B och C startar från sidan samtidigt som A. Viktigt att alla spelare startar samtidigt! A ska ta sig förbi och göra mål genom att driva bollen över linjen rakt över. B och C ska försvara och ta bollen och göra mål i små-målet som de kom ifrån. Spelet fortgår till dess att bollen är i mål eller ute.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Axeln droppas i den riktningen spelaren vill att motståndaren ska tro att de ska driva bollen",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "4 mot 4 med fyra mål",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Spel 4 mot 4 där vardera lag har två mål att försvara och två mål att anfalla mot. Fritt spel med 45-60 sekundersintervaller.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Från målvakt till målvakt genom tre zoner",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "12-14 spelare, yta 30x15m (tre zoner á 10x15m), konor, bollar, västar",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att kunna spela bollen från Mv och framåt i plan förbi motståndare för att komma till avslut och göra mål. 2 lag med lika många i varje. 1 Mv på varje kortsida som är med båda lagen. Uppgiften är att spela bollen från Mv till Mv. Minst en spelare måste ha bollen under kontroll i varje 1/3 innan passning till Mv. Byt Mv då och då.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Efter spelvändning – erövra yta och driv fram bollen",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Kommunicera med lagkamraterna",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Passa till rättvända och halvt rättvända spelare",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Målvakt till målvakt genom tredjedelar – 2-3-1",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att kunna spela bollen från egen målvakt och framåt i planen behöver man passera motståndarnas lagdelar. Anfallsspelarna ska passa från Mv till Mv och bollen måste passera alla tredjedelar. Poäng om anfallande lag lyckas utan att försvarande lag nuddar bollen. Anfallande lag spelar 2-3-1 och startar alltid så man har en lagdel i varje tredjedel. När Mv startat spelet får anfallande lag röra sig fritt i alla tredjedelar. 4 försvarsspelare startar bakom retreatlinjen. Alla försvarare får pressa i central tredjedel. 2 försvarare får gå in och pressa när Mv startar spelet och de 2 andra får pressa i sista tredjedelen. Om försvararna vinner bollen ska de försöka göra mål i valfritt mål.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Driva och vända i par",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Fritt antal spelare, 1 boll/2 spelare, en linje",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att bli tryggare med bollen. Två spelare står mittemot varandra och har en boll/par. Spelaren med boll driver upp bollen mot den andra spelaren, gör en 180graders vändning tillbaka till sin startposition och passar sedan bollen till den andra spelaren. Den andra spelaren upprepar i sin tur samma sak. Tränaren väljer på vilket sätt spelarna driver och vilka vändningar spelarna gör. Intervall: 3 min övning - 1 min förberedelseträning.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Rörelser som djur",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Driva, utmana och passa genom tre zoner",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "8-12 spelare, yta 21x12m (3 ytor 7x12), bollar, västar, konor",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: Genom samarbete när bollen närmar sig motståndarnas mål ökar chanserna för att göra mål. 3 zoner med en anfallare i varje. 2 spelare med en boll tar sig in i zonen och spelar sig framåt genom zonerna tillsammans med spelarna i respektive zon. Anfallsspelarna som startar i varje zon ska inte ta sig in i nästa zon, utan de stannar kvar i zonen. Byt zonspelarna efter en stund. Progression: 3 försvarare som försvarar i varsin zon. Om försvararna bryter ska de spela bollen framåt och hela vägen ner till övningens startposition. De kan då fylla på med löpningar till zonerna framför sig. Efter bollförlust kan bollen återerövras. Byt uppgifter efter viss tid. Intervall: 3 min spel - 1 min koordination och rörlighet. + byte av zonspelare",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Bollhållaren kan använda individuella alternativ som driva och utmana eller kollektiva alternativ som passning, väggspel och överlappning för att ta sig framåt",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Medspelarna kan ta löpningar i och mot straffområdet som ger bollhållaren alternativ",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Pressa bollhållaren åt ena kanten och försök styra honom utåt",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Bålaktivering – sidoplanka med benrörelser framför/bakom kropp, Plankan med lyft av armbar och ben (diagonalt)",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Hopp med duell 2 och 2",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Anfall på halvplan – försvararna kontrar över mittlinjen",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Ca 9–12 spelare, yta halvplan (7 mot 7 plan), bollar, 2 färger västar, 1 mål",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: Genom samarbete när bollen närmar sig motståndarnas mål ökar chanserna för att göra mål. Övningen startar från mittcirkeln och genomförs på en planhalva. Anfallande lag ska komma till avslut på målet där det finns en målvakt. Försvarande lag ska återerövra bollen och försöka driva förbi mittlinjen. Anfallande lag spelar 1-3-1 och förvarande lag spelar 2-1. Progression: Lägg till fler försvarar, ex yttermittfältare för att stoppa inläggen.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Ta djupledslöpningar in i Guldzonen och assistytorna – försök skapa numerära överlägen",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "I sista tredjedelen ska vi positionera oss i de två korridorerna som är närmast boll",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Ta avslut i Guldzonen och slå passningar in i Guldzonen via assistytorna",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Få tillslag i Guldzonen – använd helst ett tillslag i den ytan",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Försvara Guldzonen med många spelare och orientera er för att fånga upp motståndarna",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "I sista tredjedelen ska vi positionera oss i de två korridorerna som är närmast bollen",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Täck skott genom att springa mot avslutande spelare",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Stoppa motståndarnas inlägg i assistytorna genom att snabbt ta oss dit",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "7 mot 7 med låsta tredjedelar",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: Genom samarbete när bollen närmar sig motståndarnas mål ökar chanserna för att göra mål. 2 lag med 7 i varje. Mv i lag 1 startar spelet. Lag 2 har två utespelare i varje tredjedel och spelarna får inte röra sig över tredjedelarna (spelarna i första tredjedelen startar bakom retreatlinjen när Mv har boll för att gå in i sin yta när bollen är i spel). Om lag 2 vinner bollen ska de försöka göra mål på Lag 1. Lag 1 får röra sig fritt i alla tredjedelar och ska ta sig in i sista tredjedelen för att komma till avslut och göra mål. Byt roller efter viss tid. Progression 1: Försvararna får komma på försvarssida och vinna boll när bollen passerat deras tredjedel.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Inspark och speluppbyggnad – målvakt och två backar",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att kunna spela bollen från egen målvakt och framåt i planen. Övningen startar genom en inspark från Mv. Mv + 2 backar ska försöka spela in bollen i konmålen eller driva bollen över 24m-linjen. Motståndarnas forwards startar på valfri plats bakom 15m-linjen. De ska försöka vinna tillbaka bollen och gå på avslut. Vilande spelare går in i spelet varje gång bollen är i mål eller gått ur ytan. Variera med olika typer av inspark: ex starta på olika platser i straffområdet, start från Mv, start från utespelare, start från utespelare/målvakt där de sedan driver bollen mm Progression 1: Lägg till en Imf i anfallande lag och en i försvarande lag. Backarna kan nu söka Imf som i sin tur ska driva förbi 24m-linjen. Progression 2: Alla utespelare börjar bakom 24-linjen. En av motståndarna, ringar i skissen, startar med ett skott. Missat skott leder till inspark, räddat skott leder till fritt spel. Progression 3: Alla utespelare börjar bakom 24-linjen. En av anfallsspelarna, X i skissen, slår en bakåtpassning till Mv – leder till fritt spel.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Backens kroppsvinkel – så öppen framåt som möjligt",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Offensiv fot – passningar måste riktas mot bortre stödben",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Backens mottagning – hota framåt, få motståndarna att tro att du ska framåt",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Backarna ska försöka jobba i straffområdets bredd",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Bortre back måste lita på andra backen när han har boll och inte flytta inåt för att göra sig spelbar (spelavstånd, täcker Mv, dålig vinkel vid spelvändning)",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Flytta över mot bollsida/ centrera när bollen är centralt",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Pressa utåt",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Speluppbyggnad mot hög press – 2-3-2-1",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "12-18 spelare, yta en planhalva (dra in sidorna 4-5m), konor, bollar, västar, mål",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att kunna spela bollen från egen målvakt och framåt i planen behöver man passera motståndarnas lagdelar. Ett anfallande lag i numerärt överläge spelar mot ett försvarande lag. Anfallande lag spelar med formationen 2-3-2-1. Försvarande lag spelar med olika formationer (3-3-2, 2-4-2, 3-4-1, 3-2-3 mm). Övningen startar hos det anfallande lagets målvakt och deras uppgift är att göra mål i konmålen. Det försvarande lagets uppgift är att erövra bollen, kontra och göra mål. Försvarande lag ska spela med hög och intensiv press – maximala aktioner. Variera med olika typer av inspark: ex starta på olika platser i straffområdet, start från Mv, start från utespelare, start från utespelare/målvakt där de sedan driver bollen, start från utespelare som spelar Mv och spelar direkt till Imf, söka spelyta 2 tidigt mm Progression 1: Ändra försvarande lags formation till någon av de ovanstående.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Se tidigare instruktionspunkter",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Spela igenom motståndarna om vi kan, spela runt eller över motståndarna om vi måste",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Förbereda kroppen, ställ fötterna rätt och bli halvt rättvänd",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Ha mod och försök bryta dig förbi motståndarnas lagdelar när du tar emot boll eller genom att driva boll",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Speluppbyggnad 9 mot 9 – max två passningar per korridor",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "12-18 spelare, yta en planhalva, konor, bollar, västar, mål",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att kunna spela bollen från egen målvakt och framåt i planen behöver man passera motståndarnas lagdelar. Spelövning 9 mot 9. Anfallande lag ska via speluppbyggnad komma till avslut och göra mål. Försvarande lag ska förhindra motståndarnas speluppbyggnad och ta tillbaka bollen. Anfallande lag får max slå 2 passningar i samma korridor. Speluppbyggnad sker från målvakt varje gång bollen är ur spel.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Uppfyll grundförutsättningarna i anfallsspel (de 4 S:en)",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Prioritera att spela rättvända eller halvt rättvända spelare",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Spelbara spelare i alla spelytor – flera nivåer i djupled",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Spelbara i alla fem korridorer",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Flytta upp laget när bollen spelas framåt",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Närmast bollhållare sätter press – övriga markerar motståndare",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Befolka tre korridorer och avståndsmarkera de bortre motståndarna",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Inspark och speluppbyggnad med innermittfältare",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att kunna spela bollen från egen målvakt och framåt i planen. Övningen startar genom en inspark från Mv. Mv + 2 backar och 1 Imf ska försöka spela in bollen i konmålen eller driva bollen över 24m-linjen. Motståndarnas forwards + Imf startar på valfri plats bakom 15m-linjen. De ska försöka vinna tillbaka bollen och gå på avslut. Vilande spelare går in i spelet varje gång bollen är i mål eller gått ur ytan. Variera med olika typer av inspark: ex starta på olika platser i straffområdet, start från Mv, start från utespelare, start från utespelare/målvakt där de sedan driver bollen mm Progression 1: Lägg till en till Imf i båda lagen + 1 Fw i anfallande lag. Anfallande lag gör nu mål genom att hitta Fw i endzonen. Progression 2: Alla utespelare börjar bakom 24-linjen. En av motståndarna, ringar i skissen, startar med ett skott. Missat skott leder till inspark, räddat skott leder till fritt spel. Progression 3: Alla utespelare börjar bakom 24-linjen. En av anfallsspelarna, X i skissen, slår en bakåtpassning till Mv – leder till fritt spel.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Passningskvadrat",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att kunna ta emot bollen på ett bra sätt och passa vidare till rätt adress. Passningskvadrat, flera olika för att minska köbildning. Spelarna står utspridda vid konorna. Där övningen startar behöver det vara minst två spelare. Bollhållaren passar bollen till spelaren vid nästa kona hela tiden. Efter slagen passning springer spelarna dit de passat. Variationer: Byt håll så att passningen slås från andra hållet. Spela på ett tillslag hela tiden. Olika passningskombinationer, ex kort-kort-lång passning, väggspel mm. Utöka ytan: Efter halva tiden, utöka ytan till 14m x 14m. Gör samma variationer som innan eller hitta på nya. Intervall: 3 min spel - 1 min Förberedelse-träning",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Rondo – passningar genom mittkvadraten",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att spela igenom motståndarnas lagdelar. Anfallande lag ställer sig utanför kvadraten och får röra sig fritt till vilken linje de vill. Försvarande lag ska försvara den centrala kvadraten i mitten. Anfallande lag ska försöka spela igenom kvadraten i mitten (passerande passningar), så många gånger som de hinner på en viss tid. Försvarande lag ska förhindra spel igenom och återerövra bollen. Vid bollvinst = driva ut ytan. Dela in spelarna i ex tre grupper som jobbar ihop. Det laget som lyckades stoppa flest passerande passningar har vunnit.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Erbjud akut spelbarhet – orientera dig för att kunna vända spelet",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Spela igenom motståndarna så ofta som möjligt – hitta passerande passningar genom deras lagdelar!",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Trefärgsrondo",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att skydda bollen från motståndarna och ställa om snabbt vid bollförlust. Spelarna delas in i tre lag med lika många spelare i varje lag. Två av lagen är alltid i possession och de tredje ska återerövra bollen. Spelet startar ex i 6v3 där anfallande lag ska behålla bollen så länge som möjligt. Försvarande lag ska ta tillbaka bollen och vid bollvinst blir det lag som tappade bollen nytt försvarande lag så fort som möjligt. Spelet fortgår hela tiden utan några stopp för att träna på omställningarna från anfallsspel till försvarsspel och tvärtom.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Noll sekunders omställningstid – ta tillbaka bollen direkt vid bollförlust",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Spelare närmast bollen sätter press och övriga täcker passningsvägar/markerar",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Speluppbyggnad mot hög press – 9 mot 9",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "18 spelare, yta 9 mot 9plan, bollar, västar, 2 mål",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att kunna spela bollen från egen målvakt och framåt i planen behöver man passera motståndarnas lagdelar. Fritt spel med 9 mot 9 regler. Anfallande lag ska via speluppbyggnad komma till avslut och göra mål. Försvarande lag ska förhindra motståndarnas speluppbyggnad och ta tillbaka bollen. Försvarande lag ska spela med hög och intensiv press – maximala aktioner. Träna på fasta situationer varje gång bollen gått ur spel.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att kunna förflytta bollen dit du vill så effektivt som möjligt. Tre spelare i mitten varav två har bollar. 1 spelare utanför varje sida av ytan. Bollarna spelas ut från ytan till valfri spelare och ska sedan spelas in igen. Spelarna följer bollen efter passning och byter på så vis platser. Det finns alltid minst en fri spelare i mitten och det gäller att passa först när en spelare i mitten är redo. Intervall: 3 min spel - 1 min Förberedelse-träning",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Orientera dig och använd första tillslaget för att förflytta dig i den riktning du vill passa",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Orientera dig och passa när medspelare är redo",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Förflytta bollen tills medspelare är redo om du inte kan passa direkt, individuellt eller via väggspel med spelare som är på väg ur kvadraten",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Armhävningar med kompis, Situps med kompis, Plankan med kompis, Knäböj med kompis",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "”Klassiska” övningar på plats för dynamisk rörlighet – underkropp",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Snabba fötter över linje",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Landning – på två ben, Landning på ett ben",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Rondo med fyra lag – försvarsspel",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "12-16 spelare, stora ytan 12-14m x 12-14m (små kvadraterna 6-7m/kvadrat) bollar, konor, västar",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att kunna återerövra bollen snabbt. Fyra lag, ett lag/kvadrat. Varje lag har varsin boll, innebär att det är fyra bollar i spel hela tiden. På tränarens signal ska en spelare från varje grupp springa in i ett annat lags kvadrat och återerövra bollen i en 3v1 (enligt skissen). Spelaren jagar till dess att han återerövrat bollen och drivit ut ur ytan, eller på tid. Om en spelare vunnit tillbaka bollen ska han sedan tillbaka till sin ruta för att hjälpa sina lagkamrater för att skapa 4v1. Upprepa och kör fler omgångar men med ny spelare som springer in i motståndarnas yta.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Pressa med maximal hastighet",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Rondo – pressa två och två",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att kunna återerövra bollen snabbt. Anfallande lag har sex spelare inne i ytan och försvarande lag har två spelare inne i ytan och fyra som vilar utanför. Anfallande lag får max ha två spelare innanför varje liten kvadrat samtidigt. Vilket innebär att de snabbt måste byta yta för att undvika 2v2 situationer. Anfallande lag får en poäng varje gång de når fem passningar inom laget, men förlorar en poäng om försvarande lag återerövrar bollen. Vid bollvinst ska försvarande lag driva bollen ut ur ytan. De två försvarsspelarna ska pressa i 30 sek, därefter kommer två nya spelare utifrån in och pressar. Kör på tid och räkna vilka som fick mest poäng. Byt uppgifter så andra laget blir försvarsspelare och vice versa.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Förhindra spel igenom till mittfält och forward",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: Genom samarbete när bollen närmar sig eget mål ökar chanserna för att ta bollen och förhindra mål. 3 ytor där försvarare befinner sig i central yta. Bollhållande lag ska försöka spela bollen förbi den centrala ytan till Fw som befinner sig bakom. Alla spelare stannar i sina ytor, men en försvarare åt gången får pressa i anfallande lags yta. Om försvararna bryter spelas bollen tillbaka till anfallarna. Anfallarna måste använda minst 2 tillslag. Byt uppgifter efter viss tid.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Progression: Om bollen spelas förbi försvarslinjen ska Fw göra mål i konmålet men måste använda minst 4 tillslag innan avslut. Försvararna ska då komma på försvarssida och bryta. Intervall: 3 min spel - 1 min Förberedelse-träning",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Stå snedställda för att kunna jobba framåt och bakåt samt vrida på huvudet för att veta var Fw är",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Snabbt upp i press och ner i täckning",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Kom på försvarssida om överspelad",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Var aktiv på tårna",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Gör dig spelbar hela tiden",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Fw försöker bli spelbar i vinklar mellan och bakom försvararna",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Armhävningar med kompis, Utfall med kompis, Plankan med kompis",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Skydda spel igenom lagdelarna",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "10-18 spelare, yta 18x24m (dubbla straffområden 9v9), bollar, konor, västar.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: Genom att samarbeta i lagdelar ökar chanserna att vinna bollen. 2 lag med lika många i varje. 2 Mv på båda kortsidorna är alltid med anfallande lag. Spelytan är uppdelad i 2 ytor. Det försvarande laget har lika många spelare i varje yta. Anfallarna får röra sig fritt över spelytorna men startar med lika många spelare i varje yta. Mv startar spelet och ger sedan speldjup bakåt. Anfallarna ska sedan spela från Mv till Mv men måste göra minst 3 passningar i varje yta innan de spelar motsatt Mv. Försvararnas uppgift är att vinna bollen och spela till Mv. Intervall: 3 min spel - 1 min Förberedelse-träning",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Håll laget kompakt genom överflyttning, centrering, uppflyttning och nedflyttning",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Spelbarhet, passa till rättvända och halt rättvända spelare",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Kommunicera med lagdelen framför i försvarsspelet",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Olika höjd på pressen – 9 mot 9",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: Genom att samarbeta i lagdelar ökar chanserna att vinna bollen. 2 lag med lika många i varje. Mv börjar med bollen. Anfallande lag ska försöka spela upp bollen på offensiv planhalva. Försvarande lag samlas i lagdelar minst 9 m från straffområdet. När Mv startar spelet ska försvarande lag genom högt försvarsspel försöka ta bollen, kontra och komma till avslut och göra mål. Progression – mittplanspress: Försvarande lag startar pressen i den centrala tredjedelen. Anfallande lag ska försöka spela in bollen i den sista tredjedelen. Progression - lågt försvarsspel: Försvarande lag startar pressen först på egen planhalva. Anfallande lag ska ta sig in i straffområdet och göra mål.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "HÖGT FÖRSVAR (MOTSTÅNDARNAS PLANHALVA)",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Markeringsförsvar – boll – motståndare – medspelare",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Pressriktning alltid utåt",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Följ med din motståndare om du blir överspelad i din man-man och hamna på försvarssida",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Backlinjen beredda på längre boll och mittfältarna faller om långa bollar slås för vinna andra bollar",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "LÅGT FÖRSVAR (VÅR PLANHALVA)",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Två planhalvor – försvara med backlinjen",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "12-18 spelare, yta 32-36x50-55m (planhalva 9v9), bollar, västar, konor, mål.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: Genom samarbete när bollen närmar sig eget mål ökar chanserna för att ta bollen och förhindra mål. 2 lag med lika många i varje. Planen är delad på mitten. Backlinje och Mv får bara vara på egen planhalva och forwards får bara vara på offensiv planhalva. I övrigt fritt spel. Progression - fritt spel: Backlinjespelare får delta i spelet på offensiv planhalva.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Markeringsförsvar i eget straffområde",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Press (för att förhindra inlägg/skott)",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Försvara goldzone med många spelare",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Täck ytan mellan stolparna med backar och Mv. Täck ytan runt straffpunkten med Imf",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Orientering i straffområdet – titta boll och titta spelare",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Rensning/få iväg bollen",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Utmana och sök instick och djupledslöpningar",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Ta löpningar med tajming och fart mot straffområdet",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Komma på försvarssidan – tre zoner",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "8-12 spelare, yta 30x15m (3 ytor 10x15), bollar, västar, konor",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: Genom att samarbeta när bollen närmar sig eget mål ökar chanserna för att ta bollen och förhindra mål. 3 zoner med 1 försvarare och 1 anfallare i varje. 2 spelare med en boll tar sig in i första ytan och anfaller 3 mot 1. Om anfallarna tagit sig in i nästa yta får både anfallare och försvarare ta sig in i nästa yta. Anfallarna ska försöka ta sig igenom alla 3 ytor. När försvarare blivit passerade gäller det att komma på försvarssida i nästa yta för att jämna ut det numerära underläget. Om försvararna vinner bollen ska de spela upp bollen och driva över linjen där övningen startade. Laget som tappat bollen kan återerövra bollen. Byt uppgifter efter viss tid. Intervall: 3 min spel - 1 min förberedelseträning.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Kom på försvarssida efter att ha blivit passerad",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Ta djupledslöpningar in i nästa zon (Guldzonen och assistytorna) – försök skapa numerära överlägen",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Höftlyft på ett ben, Enbensknäböj, Shoulder taps",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "2 och 2 – nudda varandras axlar",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Hoppa på två ben och landa på två,",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Försvara inlägg med jokrar på kanterna",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "12-18 spelare, yta dubbla straffområden 9 mot 9, bollar, västar, konor, mål.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: Genom samarbete när bollen närmar sig eget mål ökar chanserna för att ta bollen och förhindra mål. Inläggsspel. Två lag med lika många i varje. En joker som är med bollhållande lag på respektive långsida. Uppgiften för bollhållande lag är att göra mål. Uppgiften för försvarande lag är att förhindra mål och erövra bollen. Fritt spel i ytan. Lagen kan gå direkt på avslut eller spela bollen till joker som inte får pressas. Jokrarna får använda max 2 tillslag. Byt jokrar efter viss tid.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Press och täckning med joker",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "5-9 spelare, yta 15-20m x 30-40m, bollar, konor, västar.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att kunna erövra bollen och förhindra mål. I ytan spelar 2 lag med lika många i varje. En joker med boll bakom ytan startar övningen genom att passa till anfallande lag. Det anfallande laget kan sedan använda jokern för tillbakaspel. Jokern får då använda max 3 tillslag. Anfallsspelarnas uppgift är att bli spelbara och driva bollen över motsatt kortlinje. Försvarsspelarnas uppgift är att bryta och passa bollen till jokern. Byt uppgifter efter ett tag. Intervall: 3 min spel - 1 min Förberedelse-träning",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Närmaste spelare pressar bollhållaren",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Övriga spelare täcker genom att placera sig sidoställd bakom den pressande spelaren så att passningar inte kan spelas mellan",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Få tillslag och högt tempo",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "1 mot 1 mot två småmål",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "10-12 spelare, spelplan 15m x 15m, 2 små mål vid varje kortsida, bollar och koner.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: Höja explosiviteten i fotbollsaktioner. X1 driver bollen mot O1 och ska göra mål i något av de små målen. X1 kan driva, ändra riktning och skjuta när han passerat mittlinjen. Efter avslut eller om O1 erövrar bollen blir X1 försvarsspelere mot O2, och O1 vilar. Variera spelarnas startposition: Ligg på rygg, ligg på mage, sitt på ändan, jogga på plats",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att kunna passera en motståndare med bollen under kontroll. Övningen börjar med passning från båda spelarna med bollen nederst i bild på skissen. Passningarna slås samtidigt och diagonalt till spelarna på andra sidan. Efter att man slagit sin passning blir man försvarsspelare och då skapas två stycken 1 1 mot 1 situationer. De nya bollhållarna ska försöka göra mål på motsatt sida och försvarsspelarna ska vinna tillbaka och kontra. När den ena bollhållaren förlorar bollen så får han hjälpa den andra kompisen, då skapas en 2 mot 2 situation. Spelet fortgår till dess att båda bollarna är i mål eller utanför planen. Byt led till motsatt sida när dem kört.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "1 mot 1 i korridor – driv över linjen",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "8-12 spelare, yta 5m x 12m (flera ytor bredvid varandra), bollar, koner och västar.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: Minska tid och yta för motståndaren. Erövra bollen. 1 mot 1 startas med att försvararen passar i gång bollen (spelarna till vänster i skissen). Efter passning sätter försvarsspelaren press på anfallsspelaren. Anfallsspelaren gör mål genom att driva förbi linjen där övningen startades. Om försvarsspelaren vinner bollen kontrar han och gör mål över linjen på bortre sida. Tillåt endast en kontring. Spelarna byter led efter att de kört. Byt motståndare regelbundet, t ex genom att byta spelare från ena 1 mo1 1 banan till en annan. Intervall: 3 min spel - 1 min Förberedelse-träning",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "8-12 spelare, yta 30 x 15 m, bollar, koner och västar.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: Minska tid och yta för motståndaren. Erövra bollen. X1 passar till X2. O1 och O2 ska genom press och täckning hindra lag X från att driva bollen över lag O:s mållinje. Om lag O vinner bollen ska de kontra och driva bollen över lag X:s mållinje. TIllått en kontring. Spelarna byter led efter varje försök. Intervall: 2 min spel - 1 min Förberedelse-träning",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Försvarsspelaren närmast bollen sätter alltid press",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Starta pressen när du ser att bollen lämnar anfallsspelarens fot",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Den andra försvarsspelaren markerar andra anfallsspelaren",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Höftlyft, Utfallssteg (framåt, bakåt och åt sidan) och armhävningar med sidolyft",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Benpendlingar (framåt, bakåt och sidan)",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Tre zoner – spela från första till sista zonen",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "9-15 spelare, yta 30x15m (tre zoner á 10x15m), konor, bollar, västar",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att kunna spela bollen från Mv och framåt i plan förbi motståndare för att komma till avslut och göra mål. 3 lag lag med lika många spelare i varje och där varje lag placerar sig i varsin zon. Uppgiften är att spela bollen från den första till den sista tredjedelen. 1-2 försvarare får gå in och pressa när spelet startar och de 2 andra försvarar den centrala tredjedelen och pressar åt andra hållet. Vid bollvinst ska försvarare nå tränaren eller driva bollen över linjen i zonen de vann bollen. Byt uppgifter efter viss tid. Progression - spel i laget: Bollen måste passera central tredjedel. Anfallarna från båda zonerna får bli spelbara i mitten. Det är även tillåtet att driva in boll i mittzonen.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Snabbhetsbana med riktningsförändringar",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: Fotbollsaktioner med högre explosivitet. Snabbhetsbana med fotarbete, riktningsförändring och reaktionssnabbhet. Spelarna börjar övningen med att springa till konan vid sidan, göra en riktningsförändring och sedan in i konbanan för att jobba med snabba fötter. Efter konbanan ropar tränaren höger eller vänster (kan även vara konfärg) och spelaren ska snabbt reagera och springa till rätt kona.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Försvara inlägg 7 mot 7 med jokrar",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Ca 14 spelare, dubbla straffområden (7 mot 7 plan), bollar, 2 färger västar, 2 mål",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: Genom att samarbeta när bollen närmar sig eget mål ökar chanserna för att ta bollen och förhindra mål. Två lag med lika många spelare i varje. Två jokrar som är med bollhållande lag på respektive långsida. Uppgiften för bollhållande lag är att göra mål. Uppgiften för försvarande lag är att förhindra mål och erövra bollen. Fritt spel i ytan. Lagen kan gå direkt på avslut eller spela bollen till joker som inte får pressas. Jokrarna får använda max 2 tillslag. Byt jokrar efter viss tid.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Täck ytorna mellan stolparna med backlinje och Mv. Täck centrala ytor framför backlinjen med Imf",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "7 mot 5 – försvara i tredjedelar",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: Genom att samarbeta när bollen närmar sig eget mål ökar chanserna för att ta bollen och förhindra mål. Spel 7 mot 5. Uppgiften för anfallande lag är att göra mål. Försvarande lag ska förhindra detta. Försvararna startar med 2 spelare + Mv i (egen) första tredjedel och 2 spelare i central tredjedel där de försvarar för fullt. När anfallarna tar sig till (sin) sista tredjedel ska försvararna i den central tredjedelen komma på försvarssida och skydda målet. Vid bollvinst sker kontring och återerövring. Progression: Försvarande lag försvarar i formationen 2-3-1 med en lagdel i varje tredjedel. Om anfallande lag tar sig in i sista tredjedel får försvararna komma ner varsin tredjedel (Mf till egen första tredjedel och Fw till central tredjedel).",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Komma till avslut i tre zoner",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: Genom samarbete när bollen närmar sig motståndarnas mål ökar chanserna för att göra mål.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Variera insticken. Tex utmana motståndare, passa med utsidan, slå bollen med skruv, chippa över motståndare",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Variera djupledslöpningarna. T ex parallellt med backlinjen, bakom ryggen på motståndare, framför motståndare",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Ta nya löpningar om du blivit offside",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Värdera: gå ut för att bryta djupledspassning eller stå kvar",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Anfall i överläge mot backlinje och målvakt",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: Genom samarbete när bollen närmar sig motståndarnas mål ökar chanserna för att göra mål. Anfall i numerärt överläge mot Mv, backlinje och 1 Mf. Övningen startar med boll till Mv som startar spelet till anfallande lag. Anfallarna spelar fritt och har som uppgift att göra mål. Försvararna skyddar ytan framför straffområdeshöjd och får gå ner nedanför straffområdet först när bollen spelas in bakom straffområdeslinjen. Om försvararna vinner bollen ska de passa till tränare på mittlinjen. Laget som tappat boll kan återerövra tills bollen nått tränaren.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Progression: Försvararna rör sig fritt över hela ytan. Öka antal försvarsspelare.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Inlöp av Fw, en Ymf och en Omf",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Positionera oss i de tre korridorerna närmast bollen",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Balans (def/off)",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Slå sista passningen in i goldzone via assistytorna",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Ta avslut i goldzone – avsluta helst på ett tillslag",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Returer",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Inläggsspel – anfall i överläge från mittfältet",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: Genom samarbete när bollen närmar sig motståndarnas mål ökar chanserna för att göra mål. Anfall i numerärt överläge mot Mv och backlinje. Övningen startar genom att tränaren spelar igång den till någon av Omf. Den Omf ska snabbt spela ut den till den ena Ymf. Backlinjen står i tre led och turas om att försvara. Försvararna skyddar ytan framför straffområdeshöjd och får gå ner nedanför straffområdet först när bollen spelas in bakom straffområdeslinjen. Om försvararna vinner bollen ska de rensa till tränare på mittlinjen. Laget som tappat boll kan återerövra tills bollen nått tränaren. Byt sida för igångsättning efter halva tiden och kör igång där det står ett B på skissen.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "1. Tidiga inlägg",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Lågt och hårt inlägg längs marken mot första stolpen eller högt inlägg mot andra stolpen",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "2. Inlägg långt ner i planen",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Högt inlägg mot andra stolpen",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Kontring – spela bollen framåt",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: Genom att snabbt bli spelbara när laget vinner bollen ökar lagets chanser att kontra för att komma till avslut. Starta övningen där det är flest spelare i led. Bollhållaren och medspelaren ska via spelarna i mitten passa framåt till andra sidan. Spelarna ska via ett snabbt passningsspel ta sig till andra sidan och växla med paret rakt över. Spelarna ska använda olika kombinationer för att ta sig framåt – men tänk på att det är kontring och det bör ske med snabbt tempo. Övningen vänder när man passat över bollen. Byte i mitten efter ett par minuter. Intervall: 3 min spel - 1 min Förberedelse-träning",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Passa bollen till en fri yta framför löpande spelare",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Ska du driva bollen, gör du det i maximal hastighet",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Bli snabbt spelbara båda framåt och bakåt när laget vinner bollen",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Djupledslöpningar i maxfart (kom framför bollhållaren)",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Snabb uppflyttning av laget",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Härma olika djur",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Squat to stand, Flygplanet, Gungande vader",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "10-14 spelare, yta 50-55x30-35m (7 mot 7 plan), bollar, 2 färger västar, 2 mål",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: Genom att snabbt bli spelbara när laget vinner bollen ökar lagets chanser att kontra för att komma till avslut. 2 lag med lika många i varje. Spel i den centrala tredjedelen. Det ena laget börjar alltid med boll och har som uppgift att behålla bollen så länge som möjligt och återerövra vid bollförlust. Övningen startar från Mv som sedan är spelbar bakåt i lagets första 1/3. Det andra laget har som uppgift att erövra bollen och kontra genom att bli spelbara framåt och bakåt. De får lämna den centrala 1/3 för att pressa Mv och efter bollvinst - då de ska bli spelbara både i första och sista 1/3.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Progression: Laget som tappat bollen får fortsätta att försvara när anfallarna spelar bollen framåt till sin sista 1/3. De får inte försvara i anfallande lags första 1/3.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Spelbara i spelyta 2 och 3 genom löpningar framåt",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Pressa bollhållaren direkt efter bollförlust",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Vinn yta efter bollvinst",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "9-12 spelare, yta 20m x 15m, bollar, västar, konor",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: Genom att snabbt bli spelbara när laget vinner bollen ökar lagets chanser att kontra för att komma till avslut. 2 lag med lika många i varje. Försvarande lag har en spelare bakom varje kortsida och är därmed i numerärt underläge i ytan. Anfallande lag försöker att hålla bollen inom laget. När försvarande lag vinner bollen ska de så snabbt som möjligt spela bollen till en av spelarna bakom kortsidorna och göra mål genom att driva genom något av konmålen. Spelaren på kortsidan får inte göra mål själv utan måste spela en medspelare. Anfallande lag får bara försvara innanför ytan efter bollförlust. Byt spelare på kortsidan efter viss tid och försvarande lag efter 3 minuter.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Progression: Anfallande lag får försvara hela vägen efter bollförlust. Intervall: 3 min spel - 1 min Förberedelse-träning",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Kontring från central tredjedel – 9 mot 9",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "12-18 spelare, yta 65-72x50-55m (9 mot 9 plan), 2 mål, bollar, västar, konor",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: Genom att snabbt bli spelbara när laget vinner bollen ökar lagets chanser att kontra för att komma till avslut. 2 lag med lika många i varje. Det försvarande laget har en Fw i central 1/3 och ska erövra bollen och kontra. Resten av spelarna är i bollhållande lags offensiva 1/3. Anfallande lag får avsluta efter 7 passningar inom laget. Försvarande lag ska bryta och kontra genom att passa till Fw och fylla på med löpningar framåt. Fw måste passa minst en gång och hela laget måste flytta upp till central 1/3 innan avslut. Mittlinjen är offsidelinje. Mv i anfallande lag startar övningen.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Progression: En back kommer till i central 1/3. Denne blir aktiv först efter att forwarden har använt ett tillslag. Då får även övriga spelare i laget som tappat bollen komma in i central 1/3 och försvara.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Driva i åtta mellan konor",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "8-10 spelare, 16m x 16m (kvadrat i mitten 2m x 2m), 1 boll/två spelare och konor.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att bli tryggare med bollen. Spelarna driver två varv genom konorna i åttans formation. Nästa spelare startar när de får bollen osv. Viktigt att de kommunicerar när de lämnar över bollen. Eftersom väntande spelare befinner sig i närheten av varandra kan de genomföra uppgifter tillsammans. Ex hålla bollen i luften medan de väntar. Väntande spelare i mitten kan även göra individuella aktiveringsövningar, hålla bollen i luften, jobba med bollkontroll mm. Intervall: 3 min spel - 1 min förberedelseträning.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Följ John genom konbanan – snabbhet",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: Höja explosiviteten i fotbollsaktioner. Spelarna kör övningen 2 och 2 där den ena spelaren startar och den andra ska följa efter. Spelarna ska springa bredvid konorna enligt skissen. När spelare 1 har tagit sig igenom konbanan ska han öka farten och välja ett av konmålen att springa igenom (löpväg A eller B i skissen). Om första spelare 1 väljer att springa enligt löpväg A ska spelare 2 försöka kulla honom innan han når målet. Efter en stund gör spelare 2 tvärtom, dvs väljer spelare 1 att springa enligt löpväg A ska spelare 2 försöka hinna före i det andra konmålet. Upprepa övningen 4-6 ggr.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Sicksacksnabbhet",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: Höja explosiviteten i fotbollsaktioner. Spelarna ska i denna övning röra sig framåt genom att springa zick-zick mellan konerna. När spelaren har tagit sig igenom banan ska de öka farten mot och förbi en av konorna längst ner i skissen. Spelaren joggar sedan tillbaka till utgångspositionen för ytterligare löp genom banan osv. Upprepa övningen 4-6 ggr.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Markering – spel mellan målzoner",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att lura bort motståndare, samt lära oss att markera en motståndare. Innan övningen börjar ska spelarna göra upp vem de ska markera under spelet. Båda lagens uppgift är att passa bollen från ena målzonen till den andra (M i skissen). Försvarande lag får inte gå in i offsidezonen (O i skissen) innan passning kommit in i zonen. Spelaren som gör mål startar igång bollen i målzonen, då får inte försvarare ta bollen förrän han passat igång den. När bollen gått ur spelytan ska spelarna alltid söka upp den andra spelaren som de ska markera.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Anfall mot ett mål i 2-3-1",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att lura bort motståndare, samt lära oss att markera en motståndare. Anfallande lags uppgift är att göra mål på det stora målet och försvarande lag ska återerövra bollen och driva över linjen där övning startar. Båda lagen spelar så likt 2-3-1 som det går. Övningen börjar med en 2v1-situation i igångsättningszonen (I i skissen). Alla anfallsspelare kan följa med i alla zoner. Försvarsspelarna får endast ha en spelare i I-zonen och får inte gå in i M-zonen innan passning kommit in i zonen.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Se tidigare coachingpunkter kring avledande rörelser och markering",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Skydda bollen i par",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: Skydda bollen från motståndare. Spelarna går ihop två och två. Den ena spelaren skyddar bollen. Den andra ska försöka återerövra den och driva igenom konmål. Förlorar bollhållaren bollen ska han återerövra den. 30 sek/spelare, sedan byter man roller. Intervall: 2 min spel - 1 min Förberedelse-träning",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Kontrollera bollen med bortre fot",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Placera kroppen mellan bollen och motståndaren",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Ha en fot på bollen och peta den åt sidan hela tiden för att försvåra för motståndaren att ta den",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Om du ska vända upp med bollen, använd armarna för att skydda dig från motståndaren",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Tre zoner – avslut på ett tillslag",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att lura bort motståndare, samt lära oss att markera en motståndare. Innan övningen börjar ska spelarna göra upp vem de ska markera under spelet. Båda lagens uppgift är att göra mål på varandra. I avslutszonerna (A i skissen) har spelarna endast ett tillslag för att passa eller skjuta. I spelzonen (S i skissen) har spelarna fritt antal tillslag. Vid bollvinst ska man spela tillbaka till sin Mv igen. När boll gått ur spelytan ska spelarna söka upp spelaren som de ska markera.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Speluppbyggnad från målvakt till forward",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att kunna spela bollen från egen målvakt och framåt i planen behöver man passera motståndarnas lagdelar. Koner/pinnar agerar motståndare och visar spelytorna. 2 lag spelar sin boll från Mv till Mv och måste passera alla spelytor. När bollen når motsatt Mv börjar övningen om. Laget startar med en ny boll från samma Mv som tidigare. Variera hur bollen spelas till Mv. Offside tillämpas. Progression – försvarare: Försvarare i tre lagdelar försvarar varsin zon. 2 spelare per lagdel. Vid brytning sker omställning till kontring och återerövring. Lagen ska spela bollen i luften till Mv som fångar. Det övertaliga laget måste spela passningen till Mv från SY3. Det undertaliga laget får spela till Mv från valfri plats. Intervall: 3 min spel - 1 min Förberedelse-träning",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Få tillslag och högt tempo i passningsspelet",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Speluppbyggnad i överläge – över mittlinjen",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att kunna spela bollen från egen målvakt och framåt i planen behöver man passera motståndarnas lagdelar. Ett anfallande lag i numerärt överläge spelar mot ett försvarande lag. Det anfallande lagets uppgift är att ta sig över mittlinjen med bollen under kontroll. De kan driva bollen över mittlinjen eller passa till djupledslöpande spelare. Mittlinjen fungerar som offsidelinje. Övningen startar hos det anfallande lagets målvakt. Det försvarande lagets uppgift är att erövra bollen, kontra och göra mål.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Deltagarna har en väst som svans och har till uppgift att behålla svansen. En deltagare har till uppgift att ta de andra elevernas västar. Den som blir av med sin väst blir jagare. Fortsätt tills alla blivit av med sin svans.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Parfotboll",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Fritt spel med 9 mot 9 regler. Spelarna går ihop två och två. De ska hålla varandra i händerna medan de spelar. De får inte släppa varandras händer för då blir det frispark till andra laget.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Vem är rädd för vargen",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Vargarna ställer sig i mitten av planen och resten av spelarna ställer sig på ena sidan av planen. När vargarna ropar “vem är rädd för vargen?!” försöker eleverna springa över till andra sidan av planen utan att bli fasttagen av vargarna. Den som är sist kvar vinner.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Gul och blå – reaktionslek",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Spelarna står två och två mittemot varandra. Bakom ena spelaren finns en gul kona och bakom den andra spelaren finns en blå kona. När ledaren säger gul gäller det för spelaren som är närmast den gula konan att springa förbi konan innan den andra spelaren hinner nudda spelaren på ryggen.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Progression: När ledaren säger gul ska istället den blåa spelaren springa till sin kona.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Rondo 4 mot 1 med bollen i luften",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att kunna kontrollera bollar som är i luften. Anfallande lag försöker hålla bollen inom laget. Försvarsspelaren/försvarsspelarna försöker vinna tillbaka bollen. Om försvarsspelarna vinner bollen ska de driva bollen ut ur ytan med bollen under kontroll innan anfallsspelarna återerövrar den. Bollen måste spelas i luften hela tiden. Bollen får studsa (en eller flera gånger) men den får aldrig börja rulla längs marken eller bli liggande. Spelarna får jonglera bollen (ta flera touch) innan de passar bollen vidare. Intervall: 3 min spel - 1 min Förberedelse-träning",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Ha en bra fotbollsposition med kroppen (lätt böjda knän, tyngdpunkten på främre del av fötterna)",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Var beredd på att förflytta kroppen",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Var avspänd i kroppen",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Var följsam i mottagningen och titta på bollen",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Använd stora delar av foten/kroppen vid nedtagning",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Höftlyft, Handpromenad, Framstupa diagonallyft",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Tre zoner med höga passningar",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "9-15 spelare, 8-12m x 8-12m x 8-12m, bollar och konor.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att kunna kontrollera bollar som är i luften. ”Vanlig” trezoners där spelarna enbart får spela bollen över mittzonen för att nå andra endzonen. Pressande lag får först löpa in i endzonen efter att bollen har passerat linjen/början på endzonen. Om ett lag tappar bollen får de börja jaga. Lagen får poäng varje gång de lyckas slå en passning genom luften till andra endzonen. Progression: Lagen får passa bollen genom mittzonen längs marken men de får 1 poäng för det och 3 poäng om de passar bollen genom luften över mittzonen.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Luftrumsspel",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "8-14 spelare, 40m x 25m, bollar, konor och mål.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att kunna kontrollera bollar som är i luften. Spel med mål och Mv där två lag möter varandra. Lägg till jokrar för att förenkla för anfallande lag. Olika varianter och regler: Mål får endast göras efter att bollen varit i luften innan sista tillslaget in i mål. Spelarna måste slå sina passningar i luften, antingen från marken eller genom att man flippar upp bollen till sig själv och slå en volleypassning. Spelarna måste ta emot bollen i luften. Bollen får studsa/nudda marken efter nedtagning. Efter nedtagning får spelaren välja att passa bollen vidare i luften eller dribbla med bollen. Spel utan mål och Mv. Spelet kan även genomföras utan mål med samma regler som ovanstående men där kortlinjerna fungerar som endzones. Endzonelinjen fungerar som offsidelinje och mål görs genom att man tar emot en boll i luften förbi endzone.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Passningar med passiva försvarare",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "8-10 spelare, yta 20x15 m, konor, bollar, västar",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: Lära oss att bli spelbara. 2-3 bollar i spel som ska passas mellan spelarna. 2 spelare är passiva försvars-spelare och ska täcka bort anfallsspelarna utan boll. Intervall: 2 min spel - 1 min Förberedelse-träning + byte av försvarsspelare",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Gör dig spelbar",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Tvåzonsrondo – spelvändning",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "6 spelare, yta 7x12m (två zoner á 7x12m), konor, bollar, västar",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: Sök lediga spelytor på kanterna. Det här är en riktningsbestämd tvåzons rondo där spelarna tränar på speluppbyggnad och att erövra ytor. Spelarna innanför konmålen får endast röra sig innanför konmålen. Kantspelarna får röra sig längs respektive linje och även flytta sig mellan de olika zonerna. Försvarsspelarna får bara röra sig i sin ruta. Spelaren med boll i skissen startar alltid övningen och ska tillsammans med kantspelarna försöka nå målspelaren i andra kvadraten, genom att driva eller passa bollen. Om de når målspelaren på andra sidan stannar övningen och börjar om från början. Om försvarsspelarna bryter bollen får de röra sig fritt, kontra och göra mål. Anfallsspelarna får då lämna sina positioner för att återerövra bollen. Intervall: 2 min spel - 1 min Förberedelse-träning",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Rörelser som olika djur",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Spel i positioner – speluppbyggnad",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "8-10 spelare, yta 40 x 25m, konor, bollar, västar",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att kunna spela bollen från Mv och framåt i plan förbi motståndare för att komma till avslut och göra mål. Spelövning där spelarna ska spela i positioner. Vid ojämnt antal spelare, spela med joker. Tränaren sätter igång bollen varje gång till det laget som ska ha bollen. Anfallande lag ska via speluppbyggnad göra mål på något av målen. Försvarande lag ska förhindra deras speluppbyggnad och om de lyckas ska de göra mål på konmålen på andra sidan.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Spel i positioner – start från målvakten",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att kunna spela bollen från Mv och framåt i plan förbi motståndare för att komma till avslut och göra mål. Spelövning där spelarna ska spela i positioner. Vid ojämnt antal spelare, spela med joker. Start från målvakt varje gång bollen går ur spel eller det blir mål. Anfallande lag ska via speluppbyggnad göra mål på det andra laget och försvarande lag ska förhindra deras speluppbyggnad och göra mål vid bollvinst. Yttermittfältare är jokrar i den här övningen och är alltid med bollhållande lag.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Spelvändning via kantspelarna",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "2 målvakter, 10-12 utespelare, yta med 2 mål, bollar, koner och västar.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: Sök lediga spelytor på kanterna. Spel 4-6 mot 4-6 med målvakter. Lagen har 2 fasta kantspelare i korridorerna. Korridorspelarna får inte pressas av motståndarna. Lagen får bara göra mål efter spelvändning – båda korridorspelarna har haft bollen.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Progression: Spel utan fasta korridorspelare, men kravet om spelvändning gäller.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Tre lag – två mot ett, återerövring",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att direkt kunna ta tillbaka bollen efter bollförlust och för att förhindra att motståndarna kontrar. 3 lag med lika många i varje. 2 lag spelar mot 1 och försöker hålla bollen inom laget innanför ytan. När det undertaliga laget vinner bollen ska de behålla bollen så länge de kan. Det gäller för det övertaliga laget att ta tillbaka bollen så snabbt som möjligt. Räkna det undertaliga lagets antal passningar. Byt försvarande lag efter 1 minut.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Progression: Det undertaliga laget ska driva bollen genom konmål som står bakom kortsidorna efter bollvinst. Det övertaliga laget får lämna spelytan och komma på försvarssida när bollen lämnar ytan. Intervall: 3 min spel - 1 min Förberedelse-träning",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Intensiv press – maximala aktioner",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Kom på försvarssida om ni blir passerade",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Grundförutsättningar i anfallsspel",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Knä mot bröst, Plankan vanlig + sidan, Utfallssteg tre vinklar",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Väderkvarnen, Gungande sätet liggandes, Perfect stretch",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Två och två nudda axlar, Två och två följa kompisens rörelser",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Återerövring i central tredjedel",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att direkt kunna ta tillbaka bollen efter bollförlust och för att förhindra att motståndarna kontrar. Spel i den centrala 1/3. Lagen har varsin Mv i varsitt mål. Lag 1 börjar som anfallande lag och lag 2 som försvarande lag. Lag 1 ska behålla bollen inom laget och återerövra den innan lag 2 hinner lämna den centrala 1/3 efter bollförlust. Lag 2 ska försöka vinna bollen och sedan slå 5 passningar inom laget. Efter 5 passningar får de lämna central 1/3 och göra mål åt ena hållet. Övningen startar alltid från Mv i lag 1.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Progression: Lag 1 får fortsätta att försvara även efter att lag 2 lämnat central 1/3. Lag 2 får kontra direkt efter bollvinst.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Närmast bollhållaren sätter press – övriga markerar motståndare (snabbt täcker bollhållarens passningsalternativ)",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Pressa för att vinna tillbaka bollen och förhindra att motståndarna kontrar",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Återerövring i överläge – fem passningar",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att direkt kunna ta tillbaka bollen efter bollförlust och för att förhindra att motståndarna kontrar. 2 lag i varsin yta. 1 lag har boll och slår 5 passningar inom laget och ska sedan spela till en motståndare i mittzonen. Laget ska sedan så fort som möjligt ta tillbaka bollen från spelaren i mittzonen och passa till laget på andra sidan. Då vänder övningen.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Progression: En försvarsspelare i varje yta som försöker bryta och spela till försvararen i mitten. Vid brytning ska laget som tappat bollen återerövra. Efter 5 passningar ska bollen fortfarande spelas till försvararen i mitten och återerövras. När försvarare får bollen blir alla försvarare aktiva och försöker behålla bollen så länge de kan i mittzonen. Intervall: 3 min spel - 1 min Förberedelse-träning",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Täck snabbt bollhållarens passningsalternativ",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Spela bollen snabbt till fri yta",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Återerövring i sista tredjedelen",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Syfte: För att direkt kunna ta tillbaka bollen efter bollförlust och för att förhindra att motståndarna kontrar. Lag 1 börjar i anfall och lag 2 i försvar. Lika många i varje lag men lag 2 har även en Mv. Formation enligt lagets spelsystem. Alla spelare i sista 1/3. Övningen startar från Mv som spelar till lag 1 som ska behålla bollen inom laget. Vid brytning ska lag 1 återerövra bollen och har sedan 7 sekunder på sig att komma till avslut. Efter bollvinst ska lag 2 ha minst 5 passningar inom laget och ska sedan spela bollen ur tredjedelen genom att driva eller passa till djupledslöpande spelare.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Progression: Flytta övningen till central 1/3. Lag 1 kontrar nu till sista 1/3 för avslut. Mv får bryta djupledspassningar. Lag 2 ska spela in bollen till sin sista 1/3.",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "<figure class=\"sam-fig",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "\"><img data-skydd-src=\"",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "Bild av övningen",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "<section class=\"det-sec",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
+  "<img class=\"sam-thumb\" data-skydd-src=\"",
+  "app/assets/app-17bb85c3132c2bc2.js"
+ ],
+ [
   "Egen licens",
   "app/assets/grind.js"
  ],
@@ -28800,11 +30764,95 @@
   "app/assets/utvecklare.js"
  ],
  [
+  "Logga in som admin för att se tränarnas fel.",
+  "app/assets/utvecklare.js"
+ ],
+ [
+  "fel från",
+  "app/assets/utvecklare.js"
+ ],
+ [
+  "Inga fel hos tränarna de senaste 7 dagarna",
+  "app/assets/utvecklare.js"
+ ],
+ [
+  "Antal",
+  "app/assets/utvecklare.js"
+ ],
+ [
+  "Senast",
+  "app/assets/utvecklare.js"
+ ],
+ [
+  "Var",
+  "app/assets/utvecklare.js"
+ ],
+ [
+  "Uppdatera",
+  "app/assets/utvecklare.js"
+ ],
+ [
+  "Rensa fel äldre än 90 dagar",
+  "app/assets/utvecklare.js"
+ ],
+ [
+  "Felen skickas automatiskt från tränarnas appar (bara felmeddelande, vy och appversion – inga pass eller namn). Fel äldre än 90 dagar rensas varje söndag.",
+  "app/assets/utvecklare.js"
+ ],
+ [
+  "Logga in som admin för att se och ladda ner säkerhetskopior.",
+  "app/assets/utvecklare.js"
+ ],
+ [
+  "Automatisk kopia varje natt",
+  "app/assets/utvecklare.js"
+ ],
+ [
+  "Ingen än – första tas i natt kl. 03.17",
+  "app/assets/utvecklare.js"
+ ],
+ [
+  "Senast nedladdad",
+  "app/assets/utvecklare.js"
+ ],
+ [
+  "Ladda ner en kopia och spara den utanför Supabase, till exempel i din molnlagring. Gör det minst en gång i månaden.",
+  "app/assets/utvecklare.js"
+ ],
+ [
+  "<button class=\"btn primary\" data-dev=\"backup\"",
+  "app/assets/utvecklare.js"
+ ],
+ [
+  "Skapar kopia …",
+  "app/assets/utvecklare.js"
+ ],
+ [
+  "Ladda ner säkerhetskopia",
+  "app/assets/utvecklare.js"
+ ],
+ [
+  "Kopian innehåller klubbar, licenser, tränarkonton (e-post), tränarnas pass och matcher, inbjudningar och övningsbanken. Den innehåller personuppgifter – förvara den säkert. De 14 senaste nattkopiorna sparas i databasen och skyddar mot misstag. Gratisplanen i Supabase har inga egna säkerhetskopior.",
+  "app/assets/utvecklare.js"
+ ],
+ [
   "Licenser",
   "app/assets/utvecklare.js"
  ],
  [
   "Admin",
+  "app/assets/utvecklare.js"
+ ],
+ [
+  "Felbevakning",
+  "app/assets/utvecklare.js"
+ ],
+ [
+  "Alla tränare",
+  "app/assets/utvecklare.js"
+ ],
+ [
+  "Säkerhetskopia",
   "app/assets/utvecklare.js"
  ],
  [
@@ -28916,7 +30964,23 @@
   "app/assets/utvecklare.js"
  ],
  [
+  "Kör databasändringen 0014_drift.sql för att slå på felbevakning och säkerhetskopior.",
+  "app/assets/utvecklare.js"
+ ],
+ [
+  "Säkerhetskopian är nedladdad (",
+  "app/assets/utvecklare.js"
+ ],
+ [
+  "Kopian kunde inte skapas:",
+  "app/assets/utvecklare.js"
+ ],
+ [
   "Logga in först för att se välkomsten.",
+  "app/assets/utvecklare.js"
+ ],
+ [
+  "gamla fel borttagna",
   "app/assets/utvecklare.js"
  ],
  [
@@ -29144,7 +31208,7 @@
   "index.html"
  ],
  [
-  ". Bygg passet på några minuter, planera säsongen efter spelarutbildningsplanen och följ upp matcherna. Med 1 450 övningar att välja bland.",
+  ". Bygg passet på några minuter, planera säsongen efter spelarutbildningsplanen och följ upp matcherna. Med över 1 500 övningar att välja bland.",
   "index.html"
  ],
  [
@@ -29152,7 +31216,7 @@
   "index.html"
  ],
  [
-  "1 450 övningar",
+  "Över 1 500 övningar",
   "index.html"
  ],
  [
@@ -29216,7 +31280,7 @@
   "index.html"
  ],
  [
-  "1 450 övningar, sorterade och sökbara.",
+  "Över 1 500 övningar, sorterade och sökbara.",
   "index.html"
  ],
  [
@@ -29404,7 +31468,7 @@
   "index.html"
  ],
  [
-  "1 450 övningar med bild och filter",
+  "Över 1 500 övningar med bild och filter",
   "index.html"
  ],
  [
@@ -29464,7 +31528,7 @@
   "index.html"
  ],
  [
-  "Alla 1 450 övningar finns i appen.",
+  "Över 1 500 övningar finns i appen.",
   "index.html"
  ],
  [
@@ -29756,7 +31820,7 @@
   "index.html"
  ],
  [
-  "Skärmbild: övningsbanken med sökning, filter och 1 450 övningar",
+  "Skärmbild: övningsbanken med sökning, filter och över 1 500 övningar",
   "index.html"
  ],
  [
