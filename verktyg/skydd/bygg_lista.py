@@ -6,7 +6,7 @@ ROOT = os.path.join(os.path.dirname(__file__), '..', '..', 'app')
 js_name = 'app-17bb85c3132c2bc2.js'
 src = open(os.path.join(ROOT, 'assets', js_name), encoding='utf-8').read()
 first, rest = src.split('\n', 1)
-names = set(re.findall(r'data-skydd-(?:poster|src|href)="([^"\'+]+)"', src))
+names = set(re.findall(r'data-skydd-(?:poster|src|href)="([^"\'+]+)"', src)) | set(re.findall(r"skyddBild\('([^']+)'\)", src))   # skyddBild('namn.jpg') = bild i låst lagring
 posters = json.loads(first[first.index('{'):first.rindex('}') + 1])
 names |= {v.split('/', 1)[1].split('?')[0] for v in posters.values()}
 html = open(os.path.join(ROOT, 'app.html'), encoding='utf-8').read()
