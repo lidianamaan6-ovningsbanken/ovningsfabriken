@@ -1,0 +1,28 @@
+# Automatiska tester – körs vid varje push till main och ny-design.
+# Går igenom appen som en ny tränare på mobil och dator (inbjudan, navigering, övningar med film, PDF,
+# språkval, Utvecklare) mot ett låtsas-Supabase, så den riktiga databasen rörs aldrig.
+# Blir testet rött får du ett mejl från GitHub, och felet syns under fliken Actions.
+name: Tester
+on:
+  push:
+    branches: [main, ny-design]
+  pull_request:
+  workflow_dispatch:
+jobs:
+  tester:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Kontrollera att koden går att läsa in
+        run: |
+          for f in app/assets/*.js app/*.js; do node -e "new Function(require('fs').readFileSync('$f','utf8'))" || { echo "Syntaxfel i $f"; exit 1; }; done
+          for f in app/assets/sprak/*.json app/assets/skydd-lista.json; do python3 -c "import json,sys;json.load(open(sys.argv[1]))" "$f" || { echo "Trasig JSON: $f"; exit 1; }; done
+      - name: Installera webbläsare för testerna
+        run: |
+          npm install --no-save --no-package-lock playwright@1.63.0
+          npx playwright install --with-deps chromium
+      - name: Kör testerna (mobil och dator)
+        run: node tester/kor.js

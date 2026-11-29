@@ -14,6 +14,9 @@
   const nf = new Intl.NumberFormat('sv-SE');
   const KIND = { sess: 'Pass', match: 'Matcher', mxteam: 'Matchlag', mxform: 'Uppställningar', saved: 'Favoriter', settings: 'Inställningar' };
   let lager = null, lagerErr = '', upp = null;
+  let drift = null, driftErr = '', backupBusy = false;   // felbevakning och säkerhetskopior (admin)
+  const ago = t => { if (!t) return 'aldrig'; const m = Math.round((Date.now() - new Date(t)) / 6e4); return m < 60 ? m + ' min sedan' : m < 1440 ? Math.round(m / 60) + ' tim sedan' : Math.round(m / 1440) + ' dagar sedan'; };
+  const kb = b => b > 1e6 ? (b / 1e6).toFixed(1).replace('.', ',') + ' MB' : Math.round((b || 0) / 1e3) + ' kB';
   let ping = null, cloud = null, cloudErr = '', searchQ = '', adminClubs = null, adminErr = '', newLink = '', newLinkSolo = false;
   const inviteURL = t => location.origin + location.pathname.replace(/[^/]*$/, '') + 'app.html?inbjudan=' + t;
   const inMonth = () => { const d = new Date(); d.setMonth(d.getMonth() + 1); return d.toISOString().slice(0, 10); };
@@ -115,8 +118,31 @@
       : '<p class="of-muted-note">' + esc(lagerErr || 'Kontrollerar lagringen …') + '</p>')
       : '<p class="of-muted-note">Logga in som admin för att ladda upp filer till den låsta lagringen.</p>');
 
+    const adminOk = isAdmin && st.user;
+    const E = Object.assign({ total: 0, users: 0, today: 0, groups: [] }, drift?.errors || {}), B = drift?.backup || {};
+    if (!Array.isArray(E.groups)) E.groups = [];
+    const felbev = !adminOk ? '<p class="of-muted-note">Logga in som admin för att se tränarnas fel.</p>'
+      : !drift ? '<p class="of-muted-note">' + esc(driftErr || 'Hämtar …') + '</p>'
+      : '<p class="of-dev-big">' + (E.total ? nf.format(E.total) + ' fel från ' + E.users + ' ' + (E.users === 1 ? 'tränare' : 'tränare') + ' de senaste 7 dagarna' + (E.today ? ' · ' + E.today + ' senaste dygnet' : '') : 'Inga fel hos tränarna de senaste 7 dagarna') + '</p>'
+        + (E.groups.length ? '<table class="of-dev-table"><thead><tr><th>Fel</th><th>Antal</th><th>Tränare</th><th>Senast</th><th>Var</th></tr></thead><tbody>'
+          + E.groups.map(x => '<tr><td><b>' + esc(String(x.message).slice(0, 140)) + '</b>' + (x.source ? '<br><small>' + esc(String(x.source).slice(0, 90)) + '</small>' : '') + '</td><td>' + x.n + '</td><td>' + x.users + '</td><td>' + esc(ago(x.last)) + '</td><td><small>' + esc([(x.views || []).join(', '), (x.versions || []).slice(-2).join(', ')].filter(Boolean).join(' · ')) + '</small></td></tr>').join('')
+          + '</tbody></table>' : '')
+        + '<div class="of-dev-actions"><button class="btn" data-dev="drift">Uppdatera</button><button class="of-text-action" data-dev="rensafel">Rensa fel äldre än 90 dagar</button></div>'
+        + '<p class="of-muted-note">Felen skickas automatiskt från tränarnas appar (bara felmeddelande, vy och appversion – inga pass eller namn). Fel äldre än 90 dagar rensas varje söndag.</p>';
+    const oldDl = !B?.last_download || (Date.now() - new Date(B.last_download)) > 30 * 864e5;
+    const backup = !adminOk ? '<p class="of-muted-note">Logga in som admin för att se och ladda ner säkerhetskopior.</p>'
+      : !drift ? '<p class="of-muted-note">' + esc(driftErr || 'Hämtar …') + '</p>'
+      : rows([
+        ['Automatisk kopia varje natt', B.last_night ? ago(B.last_night) + ' · ' + B.nights + ' sparade' + (B.size ? ' · ' + kb(B.size) : '') : 'Ingen än – första tas i natt kl. 03.17'],
+        ['Senast nedladdad', B.last_download ? ago(B.last_download) : 'aldrig']
+      ]) + (oldDl ? '<p class="of-dev-warn">Ladda ner en kopia och spara den utanför Supabase, till exempel i din molnlagring. Gör det minst en gång i månaden.</p>' : '')
+        + '<div class="of-dev-actions"><button class="btn primary" data-dev="backup"' + (backupBusy ? ' disabled' : '') + '>' + (backupBusy ? 'Skapar kopia …' : 'Ladda ner säkerhetskopia') + '</button></div>'
+        + '<p class="of-muted-note">Kopian innehåller klubbar, licenser, tränarkonton (e-post), tränarnas pass och matcher, inbjudningar och övningsbanken. Den innehåller personuppgifter – förvara den säkert. De 14 senaste nattkopiorna sparas i databasen och skyddar mot misstag. Gratisplanen i Supabase har inga egna säkerhetskopior.</p>';
+
     return top + '<div class="of-home2 of-dev">' + '<div class="of-dev-grid">'
       + card('Licenser', 'Admin', lic, true)
+      + card('Felbevakning', 'Alla tränare', felbev, true)
+      + card('Säkerhetskopia', 'Databasen', backup)
       + card('Skyddad lagring', 'Övningar och filmer', skydd, true)
       + card('Molnet', 'Supabase', moln) + card('Versioner', 'Bygget', version)
       + card('Lokal data', 'Den här enheten', lokal) + card('Tema', 'Utseende', tema)
@@ -177,9 +203,25 @@
       if (window.OF_ACCESS?.admin) {
         try { adminClubs = await M().rpc('admin_clubs'); adminErr = ''; } catch (e) { adminErr = e.message; }
         try { await checkLager(); } catch (e) { lagerErr = e.message; }
+        await loadDrift();
       }
     }
     rerender();
+  }
+  async function loadDrift() {
+    try { const [errors, backup] = await Promise.all([M().rpc('admin_errors', { n_days: 7 }), M().rpc('admin_backup_status')]); drift = { errors, backup }; driftErr = ''; }
+    catch (e) { drift = null; driftErr = /admin_errors|admin_backup_status|function/i.test(e.message || '') ? 'Kör databasändringen 0014_drift.sql för att slå på felbevakning och säkerhetskopior.' : (e.message || String(e)); }
+  }
+  async function downloadBackup() {
+    backupBusy = true; rerender();
+    try {
+      const d = await M().rpc('admin_backup');
+      const blob = new Blob([JSON.stringify(d)], { type: 'application/json' });
+      const fn = 'ovningsfabriken-sakerhetskopia-' + new Date().toISOString().slice(0, 10) + '.json';
+      const u = URL.createObjectURL(blob); const a = document.createElement('a'); a.href = u; a.download = fn; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 5000);
+      (g('toast') || alert)('Säkerhetskopian är nedladdad (' + kb(blob.size) + ')');
+    } catch (e) { (g('toast') || alert)('Kopian kunde inte skapas: ' + (e.message || e)); }
+    backupBusy = false; await loadDrift(); rerender();
   }
   function rerender() {
     if (typeof g('render') !== 'function') {
@@ -234,6 +276,9 @@
       if (vb) { const u = window.OF_MOLN?.state.user; if (!u) { alert('Logga in först för att se välkomsten.'); return; } if (vb.dataset.dev === 'valkomst-ny') try { localStorage.removeItem('of-valkommen.' + u.id); } catch (err) { } window.OF_GRIND?.welcome(); return; }
       const b = e.target.closest('[data-dev]'); if (!b) return;
       const a = b.dataset.dev; const T = g('toast') || alert;
+      if (a === 'backup') { if (!backupBusy) downloadBackup(); return; }
+      if (a === 'drift') { drift = null; rerender(); await loadDrift(); rerender(); return; }
+      if (a === 'rensafel') { try { const n = await M().rpc('admin_clean_errors'); T(n + ' gamla fel borttagna'); } catch (err) { T(err.message); } await loadDrift(); rerender(); return; }
       if (a === 'upload') { if (lager && !lager.missing) { await checkLager().catch(e => lagerErr = e.message); rerender(); } else upload(); return; }
       if (a === 'copy') { try { await navigator.clipboard.writeText(b.dataset.url); T('Länken är kopierad'); } catch (err) { prompt('Kopiera länken:', b.dataset.url); } }
       if (a === 'ownerlink') { newLinkSolo = false; try { newLink = inviteURL(await M().rpc('admin_owner_link', { cid: b.dataset.id })); } catch (err) { adminErr = err.message; } rerender(); }
