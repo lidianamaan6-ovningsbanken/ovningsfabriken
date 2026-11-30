@@ -11236,7 +11236,7 @@ function seSkrivVecka(k) {
 }
 function sePdfVecka(k) {
   const v = seVeckaAv(k); if (!v.list.length) return;
-  return runPdf('Vecka ' + v.w + ' – ' + v.list.length + ' pass', async P => {
+  return runPdf('Vecka ' + v.w + ' - ' + v.list.length + ' pass', async P => {
     P.text('Vecka ' + v.w, { size: 22, bold: true, lh: 2 });
     P.text(v.list[0].focus.split(' · ')[0], { size: 12, color: PDF_MUTED }); P.y += 3;
     v.list.forEach(s => { const d = new Date(s.date + 'T12:00'); P.section(seDagNamn(d) + ' ' + seDatum(d) + ' · ' + sessTotal(s) + ' min · ' + (s.lp && s.lp.step || ''), '', s.blocks.map(b => kindName(b.kind) + ' ' + b.min + ' min: ' + b.ex.name)); });
