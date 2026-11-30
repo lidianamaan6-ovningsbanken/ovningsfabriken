@@ -16,7 +16,7 @@ function spelformHTML() {
     (sfOf(cur) ? '<p class="sf-info"><b>' + esc(sfOf(cur)[1]) + '</b> · plan ' + esc(sfOf(cur)[3]) + ' · ' + esc(sfOf(cur)[4]) + '</p>' : '') + '</div>';
 }
 const __contextText = contextText;
-contextText = function () { const s = sfOf(ST.spelform); return __contextText() + (s ? '\nSpelform enligt SvFF: ' + s[1] + ' (' + s[2] + '), matchplan ' + s[3] + ', ' + s[4] + '. Anpassa ytor efter detta.' : ''); };
+contextText = function () { const s = sfOf(lagSf()); return __contextText() + (s ? '\nSpelform enligt SvFF: ' + s[1] + ' (' + s[2] + '), matchplan ' + s[3] + ', ' + s[4] + '. Anpassa ytor efter detta.' : ''); };
 
 /* ---------- Pass: lagring ---------- */
 const LS_S = workspaceStorageKey('ovningsfabriken.sess');
@@ -144,7 +144,7 @@ async function buildSession(q, opt) {
   let done = false;
   if (sample) {
     const list = BANK.filter(b => typeof passOk !== 'function' || passOk(b)).map(b => b.id + '|' + b.name + '|' + catName(catOf(b)) + '|' + b.stage + '|' + b.type + '|' + b.min + '–' + b.max + '|' + b.ages + '|' + b.level).join('\n');
-    const prompt = HEAD + MODEL_REF + ideaText() + reflPromptText() + '\n\nTRÄNARENS BEHOV: "' + q + '"' + (opt.context ? '\nBAKGRUND: ' + opt.context : '') + '\nAntal spelare: ' + n + ' (varav ' + ST.gk + ' målvakt' + (ST.gk === 1 ? '' : 'er') + '). Ålder: ' + ST.age + '. Nivå: ' + ST.level + '. Passets längd: ' + dur + ' minuter.' + (sfOf(ST.spelform) ? ' Spelform: ' + sfOf(ST.spelform)[1] + ', plan ' + sfOf(ST.spelform)[3] + '.' : '') +
+    const prompt = HEAD + MODEL_REF + ideaText() + reflPromptText() + '\n\nTRÄNARENS BEHOV: "' + q + '"' + (opt.context ? '\nBAKGRUND: ' + opt.context : '') + '\nAntal spelare: ' + n + ' (varav ' + ST.gk + ' målvakt' + (ST.gk === 1 ? '' : 'er') + '). Ålder: ' + ST.age + '. Nivå: ' + ST.level + '. Passets längd: ' + dur + ' minuter.' + (sfOf(lagSf()) ? ' Spelform: ' + sfOf(lagSf())[1] + ', plan ' + sfOf(lagSf())[3] + '.' : '') +
       '\n\nÖVNINGSBANK (id|namn|kategori|skede|typ|antal spelare|ålder|nivå):\n' + list +
       '\n\nUPPDRAG: Bygg ETT komplett träningspass ur banken som löser behovet. Struktur: uppvärmning (10–15 min: bara lek, passningsövning, rondo eller Knäkontroll kk1 – aldrig avslut, smålagsspel eller spelövning) → 1–2 huvudövningar som bygger på varandra (från enklare till mer matchlik) → avslutande spel (15–25 min) där temat uppstår. Summan av minuterna ska bli exakt ' + dur + '. Föredra övningar som passar antalet spelare och åldern. Använd bara id som finns i listan. Skriv för varje block en konkret anpassning till just den här gruppen i "adapt": yta i meter, hur många per lag eller grupp och en regel eller ett poängsystem som tvingar fram temat. ' + sharp(n) +
       '\n\nSvara endast med JSON: {"name":"kort namn på passet","focus":"en mening om passets mål","coach":"det viktigaste att coacha idag, högst 20 ord","blocks":[{"kind":"warm|main|game","id":"b01","minutes":15,"why":"högst 15 ord","adapt":"t.ex. 2 rutor 12 × 12 m, 4 mot 2, max två touch – högst 25 ord"}]}';
@@ -565,7 +565,7 @@ function runClose() { clearInterval(RUNT); if (ACT && ACT.u.startsWith('run-')) 
 function sessDocHTML(s, standalone) {
   const kit = sessKit(s); const d = s.date;
   const kitTxt = [kit.a && kit.a + ' västar lag 1', kit.b && kit.b + ' västar lag 2', kit.j && kit.j + ' jokervästar', kit.gk && kit.gk + ' målvakter', kit.cones && kit.cones + ' koner', kit.goals && kit.goals + ' mål', kit.balls && kit.balls + ' bollar'].filter(Boolean).join(' · ');
-  let h = '<div class="pd"><header class="pd-h"><div><h1>' + esc(s.name) + '</h1><p>' + esc(d) + ' · ' + sessTotal(s) + ' min · ' + (s.players || ST.n) + ' spelare' + (sfOf(ST.spelform) ? ' · ' + esc(sfOf(ST.spelform)[1]) : '') + '</p>' + (s.focus ? '<p class="pd-f">' + esc(s.focus) + '</p>' : '') + '</div><div class="pd-kit"><b>Material</b><br>' + esc(kitTxt) + '</div></header>';
+  let h = '<div class="pd"><header class="pd-h"><div><h1>' + esc(s.name) + '</h1><p>' + esc(d) + ' · ' + sessTotal(s) + ' min · ' + (s.players || ST.n) + ' spelare' + (sfOf(lagSf()) ? ' · ' + esc(sfOf(lagSf())[1]) : '') + '</p>' + (s.focus ? '<p class="pd-f">' + esc(s.focus) + '</p>' : '') + '</div><div class="pd-kit"><b>Material</b><br>' + esc(kitTxt) + '</div></header>';
   let t = 0;
   s.blocks.forEach((b, i) => {
     const ex = b.ex; const st = t; t += Number(b.min) || 0;

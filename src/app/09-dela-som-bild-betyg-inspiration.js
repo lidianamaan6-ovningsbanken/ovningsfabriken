@@ -24,7 +24,7 @@ async function sessPNG(s) {
   const imgs = await Promise.all(s.blocks.map(b => loadSvgImg(svgForImg(b.ex, IW * 2))));
   const kit = sessKit(s);
   const kitTxt = [kit.a && kit.a + ' västar lag 1', kit.b && kit.b + ' västar lag 2', kit.j && kit.j + ' jokervästar', kit.cones && kit.cones + ' koner', kit.goals && kit.goals + ' mål', kit.balls && kit.balls + ' bollar'].filter(Boolean).join(' · ');
-  const meta = [fmtDate(s.date), sessTotal(s) + ' min', (s.players || ST.n) + ' spelare', sfOf(ST.spelform) ? sfOf(ST.spelform)[1] : ''].filter(Boolean).join(' · ');
+  const meta = [fmtDate(s.date), sessTotal(s) + ' min', (s.players || ST.n) + ' spelare', sfOf(lagSf()) ? sfOf(lagSf())[1] : ''].filter(Boolean).join(' · ');
   const c = document.createElement('canvas'); const x = c.getContext('2d');
   // Mät höjder
   x.font = '800 50px ' + IMG_FONT; const titleL = wrapLines(x, s.name || 'Träningspass', IMG_W - IMG_PAD * 2);
@@ -197,17 +197,28 @@ const SUP = {
 };
 const JFA_NAME = 'Järfälla FA';
 const JFA_TEAMS = [
-  ['p2010', 'U16 – P2010', 'Pojkar', 2010, 16, '11v11', 'u16-p2010'],
+  ['f2012', 'U14 – F2012', 'Flickor', 2012, 14, '11v11', ''],
+  ['f2013', 'U13 – F2013', 'Flickor', 2013, 13, '11v11', ''],
+  ['f2014', 'U12 – F2014', 'Flickor', 2014, 12, '11v11', ''],
   ['p2011', 'U15 – P2011', 'Pojkar', 2011, 15, '11v11', 'u15_-_p2011'],
   ['p2012', 'U14 – P2012', 'Pojkar', 2012, 14, '11v11', 'u14-p2012'],
   ['p2013a', 'U13 – P2013A', 'Pojkar', 2013, 13, '11v11', 'u13a-p2013a'],
   ['p2013u', 'U13 – P2013U', 'Pojkar', 2013, 13, '11v11', 'u13---p2013u-88743'],
-  ['f2013', 'U13 – F2013', 'Flickor', 2013, 13, '9v9', 'u13---f2013-85199'],
-  ['p2014', 'U12 – P2014', 'Pojkar', 2014, 12, '7v7', 'u12_-_p2014'],
-  ['p2015u', 'U11 – P2015U', 'Pojkar', 2015, 11, '7v7', 'p2015u'],
-  ['p2015f', 'U11 – P2015F', 'Pojkar', 2015, 11, '7v7', 'p2015_future'],
-  ['p2016', 'U10 – P2016', 'Pojkar', 2016, 10, '7v7', 'u10_-_p2016'],
-].map(([id, name, g, y, u, sf, slug]) => ({ id, name, g, y, u, sf, club: JFA_NAME, url: 'https://www.jarfallafa.se/groups/' + slug }));
+  ['p2014a', 'U12 – P2014A', 'Pojkar', 2014, 12, '9v9', 'u12_-_p2014'],
+  ['p2014u', 'U12 – P2014U', 'Pojkar', 2014, 12, '9v9', ''],
+  ['p2015a', 'U11 – P2015A', 'Pojkar', 2015, 11, '9v9', ''],
+  ['p2015u', 'U11 – P2015U', 'Pojkar', 2015, 11, '9v9', 'p2015u'],
+  ['p2016u1', 'U10 – P2016U1', 'Pojkar', 2016, 10, '7v7', 'u10_-_p2016'],
+  ['p2016u2', 'U10 – P2016U2', 'Pojkar', 2016, 10, '7v7', ''],
+  ['p2017u1', 'U9 – P2017U1', 'Pojkar', 2017, 9, '7v7', ''],
+  ['p2017u2', 'U9 – P2017U2', 'Pojkar', 2017, 9, '7v7', ''],
+  ['p2018u1', 'U8 – P2018U1', 'Pojkar', 2018, 8, '7v7', ''],
+  ['p2018u2', 'U8 – P2018U2', 'Pojkar', 2018, 8, '7v7', ''],
+  ['p2018u3', 'U8 – P2018U3', 'Pojkar', 2018, 8, '7v7', ''],
+  ['p2019', 'U7 – P2019', 'Pojkar', 2019, 7, '7v7', ''],
+].map(([id, name, g, y, u, sf, slug]) => ({ id, name, g, y, u, sf, club: JFA_NAME, url: slug ? 'https://www.jarfallafa.se/groups/' + slug : 'https://www.jarfallafa.se' }));
+/* Lag som bytt id när JFA:s laglista uppdaterades (dec 2026) – tränare som valt det gamla laget flyttas till det nya */
+const JFA_ALIAS = { p2014: 'p2014a', p2015f: 'p2015a', p2016: 'p2016u1' };
 const STOCKHOLM_TEAMS = (globalThis.OF_STOCKHOLM_P2009 || []).map(t => ({
   ...t, g: 'Pojkar', y: 2009, u: Math.max(16, new Date().getFullYear() - 2009), sf: '11v11',
 }));
@@ -223,7 +234,7 @@ const workspaceVisibleTeams = () => {
   /* G7: inloggad klubb ser bara sina egna lag */
   const pc = window.OF_PROFILE?.club; const myClub = pc && (pc.catalog || pc.name);
   /* Tränare ser bara sina egna lag; ansvariga och admin ser klubbens alla lag */
-  const acc = (window.OF_ACCESS?.clubs || []).find(c => c.id === pc?.id); const mine = acc && acc.role !== 'owner' && !window.OF_ACCESS?.admin && Array.isArray(acc.teams) && acc.teams.length ? acc.teams : null;
+  const acc = (window.OF_ACCESS?.clubs || []).find(c => c.id === pc?.id); const mine = acc && acc.role !== 'owner' && !window.OF_ACCESS?.admin && Array.isArray(acc.teams) && acc.teams.length ? acc.teams.map(id => JFA_ALIAS[id] || id) : null;
   if (!signedIn) return SIGNED_IN_TEAM ? [] : myClub ? CLUB_TEAMS.filter(t => t.club === myClub && (!mine || mine.includes(t.id))) : CLUB_TEAMS;
   return HAS_CLUB_LICENSE ? CLUB_TEAMS.filter(t => t.club === signedIn.club) : [signedIn];
 };

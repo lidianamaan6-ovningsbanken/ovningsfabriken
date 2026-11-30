@@ -559,3 +559,6 @@ function render() {
   if (ACT) setTimeout(animDraw, 0);
 }
 var bankHTML; /* äldre version borttagen, den aktuella definieras längre ner */
+
+/* Spelformen som gäller: lagets spelform när ett lag är valt, annars det tränaren valt själv */
+function lagSf() { try { const t = clubTeam(); if (t && t.sf) return t.sf; } catch (e) { } return ST.spelform; }

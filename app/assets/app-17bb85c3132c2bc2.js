@@ -562,6 +562,9 @@ function render() {
   if (ACT) setTimeout(animDraw, 0);
 }
 var bankHTML; /* äldre version borttagen, den aktuella definieras längre ner */
+
+/* Spelformen som gäller: lagets spelform när ett lag är valt, annars det tränaren valt själv */
+function lagSf() { try { const t = clubTeam(); if (t && t.sf) return t.sf; } catch (e) { } return ST.spelform; }
 /* ============ Animationer: hela aktionen från start till slut ============ */
 const FRAME_SEC = 1.15;
 const ID_RE = /^[abgj]\d{1,2}$/;
@@ -5155,7 +5158,7 @@ function spelformHTML() {
     (sfOf(cur) ? '<p class="sf-info"><b>' + esc(sfOf(cur)[1]) + '</b> · plan ' + esc(sfOf(cur)[3]) + ' · ' + esc(sfOf(cur)[4]) + '</p>' : '') + '</div>';
 }
 const __contextText = contextText;
-contextText = function () { const s = sfOf(ST.spelform); return __contextText() + (s ? '\nSpelform enligt SvFF: ' + s[1] + ' (' + s[2] + '), matchplan ' + s[3] + ', ' + s[4] + '. Anpassa ytor efter detta.' : ''); };
+contextText = function () { const s = sfOf(lagSf()); return __contextText() + (s ? '\nSpelform enligt SvFF: ' + s[1] + ' (' + s[2] + '), matchplan ' + s[3] + ', ' + s[4] + '. Anpassa ytor efter detta.' : ''); };
 
 /* ---------- Pass: lagring ---------- */
 const LS_S = workspaceStorageKey('ovningsfabriken.sess');
@@ -5283,7 +5286,7 @@ async function buildSession(q, opt) {
   let done = false;
   if (sample) {
     const list = BANK.filter(b => typeof passOk !== 'function' || passOk(b)).map(b => b.id + '|' + b.name + '|' + catName(catOf(b)) + '|' + b.stage + '|' + b.type + '|' + b.min + '–' + b.max + '|' + b.ages + '|' + b.level).join('\n');
-    const prompt = HEAD + MODEL_REF + ideaText() + reflPromptText() + '\n\nTRÄNARENS BEHOV: "' + q + '"' + (opt.context ? '\nBAKGRUND: ' + opt.context : '') + '\nAntal spelare: ' + n + ' (varav ' + ST.gk + ' målvakt' + (ST.gk === 1 ? '' : 'er') + '). Ålder: ' + ST.age + '. Nivå: ' + ST.level + '. Passets längd: ' + dur + ' minuter.' + (sfOf(ST.spelform) ? ' Spelform: ' + sfOf(ST.spelform)[1] + ', plan ' + sfOf(ST.spelform)[3] + '.' : '') +
+    const prompt = HEAD + MODEL_REF + ideaText() + reflPromptText() + '\n\nTRÄNARENS BEHOV: "' + q + '"' + (opt.context ? '\nBAKGRUND: ' + opt.context : '') + '\nAntal spelare: ' + n + ' (varav ' + ST.gk + ' målvakt' + (ST.gk === 1 ? '' : 'er') + '). Ålder: ' + ST.age + '. Nivå: ' + ST.level + '. Passets längd: ' + dur + ' minuter.' + (sfOf(lagSf()) ? ' Spelform: ' + sfOf(lagSf())[1] + ', plan ' + sfOf(lagSf())[3] + '.' : '') +
       '\n\nÖVNINGSBANK (id|namn|kategori|skede|typ|antal spelare|ålder|nivå):\n' + list +
       '\n\nUPPDRAG: Bygg ETT komplett träningspass ur banken som löser behovet. Struktur: uppvärmning (10–15 min: bara lek, passningsövning, rondo eller Knäkontroll kk1 – aldrig avslut, smålagsspel eller spelövning) → 1–2 huvudövningar som bygger på varandra (från enklare till mer matchlik) → avslutande spel (15–25 min) där temat uppstår. Summan av minuterna ska bli exakt ' + dur + '. Föredra övningar som passar antalet spelare och åldern. Använd bara id som finns i listan. Skriv för varje block en konkret anpassning till just den här gruppen i "adapt": yta i meter, hur många per lag eller grupp och en regel eller ett poängsystem som tvingar fram temat. ' + sharp(n) +
       '\n\nSvara endast med JSON: {"name":"kort namn på passet","focus":"en mening om passets mål","coach":"det viktigaste att coacha idag, högst 20 ord","blocks":[{"kind":"warm|main|game","id":"b01","minutes":15,"why":"högst 15 ord","adapt":"t.ex. 2 rutor 12 × 12 m, 4 mot 2, max två touch – högst 25 ord"}]}';
@@ -5704,7 +5707,7 @@ function runClose() { clearInterval(RUNT); if (ACT && ACT.u.startsWith('run-')) 
 function sessDocHTML(s, standalone) {
   const kit = sessKit(s); const d = s.date;
   const kitTxt = [kit.a && kit.a + ' västar lag 1', kit.b && kit.b + ' västar lag 2', kit.j && kit.j + ' jokervästar', kit.gk && kit.gk + ' målvakter', kit.cones && kit.cones + ' koner', kit.goals && kit.goals + ' mål', kit.balls && kit.balls + ' bollar'].filter(Boolean).join(' · ');
-  let h = '<div class="pd"><header class="pd-h"><div><h1>' + esc(s.name) + '</h1><p>' + esc(d) + ' · ' + sessTotal(s) + ' min · ' + (s.players || ST.n) + ' spelare' + (sfOf(ST.spelform) ? ' · ' + esc(sfOf(ST.spelform)[1]) : '') + '</p>' + (s.focus ? '<p class="pd-f">' + esc(s.focus) + '</p>' : '') + '</div><div class="pd-kit"><b>Material</b><br>' + esc(kitTxt) + '</div></header>';
+  let h = '<div class="pd"><header class="pd-h"><div><h1>' + esc(s.name) + '</h1><p>' + esc(d) + ' · ' + sessTotal(s) + ' min · ' + (s.players || ST.n) + ' spelare' + (sfOf(lagSf()) ? ' · ' + esc(sfOf(lagSf())[1]) : '') + '</p>' + (s.focus ? '<p class="pd-f">' + esc(s.focus) + '</p>' : '') + '</div><div class="pd-kit"><b>Material</b><br>' + esc(kitTxt) + '</div></header>';
   let t = 0;
   s.blocks.forEach((b, i) => {
     const ex = b.ex; const st = t; t += Number(b.min) || 0;
@@ -6954,7 +6957,7 @@ async function sessPNG(s) {
   const imgs = await Promise.all(s.blocks.map(b => loadSvgImg(svgForImg(b.ex, IW * 2))));
   const kit = sessKit(s);
   const kitTxt = [kit.a && kit.a + ' västar lag 1', kit.b && kit.b + ' västar lag 2', kit.j && kit.j + ' jokervästar', kit.cones && kit.cones + ' koner', kit.goals && kit.goals + ' mål', kit.balls && kit.balls + ' bollar'].filter(Boolean).join(' · ');
-  const meta = [fmtDate(s.date), sessTotal(s) + ' min', (s.players || ST.n) + ' spelare', sfOf(ST.spelform) ? sfOf(ST.spelform)[1] : ''].filter(Boolean).join(' · ');
+  const meta = [fmtDate(s.date), sessTotal(s) + ' min', (s.players || ST.n) + ' spelare', sfOf(lagSf()) ? sfOf(lagSf())[1] : ''].filter(Boolean).join(' · ');
   const c = document.createElement('canvas'); const x = c.getContext('2d');
   // Mät höjder
   x.font = '800 50px ' + IMG_FONT; const titleL = wrapLines(x, s.name || 'Träningspass', IMG_W - IMG_PAD * 2);
@@ -7127,17 +7130,28 @@ const SUP = {
 };
 const JFA_NAME = 'Järfälla FA';
 const JFA_TEAMS = [
-  ['p2010', 'U16 – P2010', 'Pojkar', 2010, 16, '11v11', 'u16-p2010'],
+  ['f2012', 'U14 – F2012', 'Flickor', 2012, 14, '11v11', ''],
+  ['f2013', 'U13 – F2013', 'Flickor', 2013, 13, '11v11', ''],
+  ['f2014', 'U12 – F2014', 'Flickor', 2014, 12, '11v11', ''],
   ['p2011', 'U15 – P2011', 'Pojkar', 2011, 15, '11v11', 'u15_-_p2011'],
   ['p2012', 'U14 – P2012', 'Pojkar', 2012, 14, '11v11', 'u14-p2012'],
   ['p2013a', 'U13 – P2013A', 'Pojkar', 2013, 13, '11v11', 'u13a-p2013a'],
   ['p2013u', 'U13 – P2013U', 'Pojkar', 2013, 13, '11v11', 'u13---p2013u-88743'],
-  ['f2013', 'U13 – F2013', 'Flickor', 2013, 13, '9v9', 'u13---f2013-85199'],
-  ['p2014', 'U12 – P2014', 'Pojkar', 2014, 12, '7v7', 'u12_-_p2014'],
-  ['p2015u', 'U11 – P2015U', 'Pojkar', 2015, 11, '7v7', 'p2015u'],
-  ['p2015f', 'U11 – P2015F', 'Pojkar', 2015, 11, '7v7', 'p2015_future'],
-  ['p2016', 'U10 – P2016', 'Pojkar', 2016, 10, '7v7', 'u10_-_p2016'],
-].map(([id, name, g, y, u, sf, slug]) => ({ id, name, g, y, u, sf, club: JFA_NAME, url: 'https://www.jarfallafa.se/groups/' + slug }));
+  ['p2014a', 'U12 – P2014A', 'Pojkar', 2014, 12, '9v9', 'u12_-_p2014'],
+  ['p2014u', 'U12 – P2014U', 'Pojkar', 2014, 12, '9v9', ''],
+  ['p2015a', 'U11 – P2015A', 'Pojkar', 2015, 11, '9v9', ''],
+  ['p2015u', 'U11 – P2015U', 'Pojkar', 2015, 11, '9v9', 'p2015u'],
+  ['p2016u1', 'U10 – P2016U1', 'Pojkar', 2016, 10, '7v7', 'u10_-_p2016'],
+  ['p2016u2', 'U10 – P2016U2', 'Pojkar', 2016, 10, '7v7', ''],
+  ['p2017u1', 'U9 – P2017U1', 'Pojkar', 2017, 9, '7v7', ''],
+  ['p2017u2', 'U9 – P2017U2', 'Pojkar', 2017, 9, '7v7', ''],
+  ['p2018u1', 'U8 – P2018U1', 'Pojkar', 2018, 8, '7v7', ''],
+  ['p2018u2', 'U8 – P2018U2', 'Pojkar', 2018, 8, '7v7', ''],
+  ['p2018u3', 'U8 – P2018U3', 'Pojkar', 2018, 8, '7v7', ''],
+  ['p2019', 'U7 – P2019', 'Pojkar', 2019, 7, '7v7', ''],
+].map(([id, name, g, y, u, sf, slug]) => ({ id, name, g, y, u, sf, club: JFA_NAME, url: slug ? 'https://www.jarfallafa.se/groups/' + slug : 'https://www.jarfallafa.se' }));
+/* Lag som bytt id när JFA:s laglista uppdaterades (dec 2026) – tränare som valt det gamla laget flyttas till det nya */
+const JFA_ALIAS = { p2014: 'p2014a', p2015f: 'p2015a', p2016: 'p2016u1' };
 const STOCKHOLM_TEAMS = (globalThis.OF_STOCKHOLM_P2009 || []).map(t => ({
   ...t, g: 'Pojkar', y: 2009, u: Math.max(16, new Date().getFullYear() - 2009), sf: '11v11',
 }));
@@ -7153,7 +7167,7 @@ const workspaceVisibleTeams = () => {
   /* G7: inloggad klubb ser bara sina egna lag */
   const pc = window.OF_PROFILE?.club; const myClub = pc && (pc.catalog || pc.name);
   /* Tränare ser bara sina egna lag; ansvariga och admin ser klubbens alla lag */
-  const acc = (window.OF_ACCESS?.clubs || []).find(c => c.id === pc?.id); const mine = acc && acc.role !== 'owner' && !window.OF_ACCESS?.admin && Array.isArray(acc.teams) && acc.teams.length ? acc.teams : null;
+  const acc = (window.OF_ACCESS?.clubs || []).find(c => c.id === pc?.id); const mine = acc && acc.role !== 'owner' && !window.OF_ACCESS?.admin && Array.isArray(acc.teams) && acc.teams.length ? acc.teams.map(id => JFA_ALIAS[id] || id) : null;
   if (!signedIn) return SIGNED_IN_TEAM ? [] : myClub ? CLUB_TEAMS.filter(t => t.club === myClub && (!mine || mine.includes(t.id))) : CLUB_TEAMS;
   return HAS_CLUB_LICENSE ? CLUB_TEAMS.filter(t => t.club === signedIn.club) : [signedIn];
 };
@@ -7505,7 +7519,7 @@ async function pdfSessBody(P, s, kort) {
   {
     const doc = P.doc; const kit = sessKit(s);
     P.text(s.name || 'Träningspass', { size: 20, bold: true, lh: 2 });
-    P.text([fmtDate(s.date), sessTotal(s) + ' min', (s.players || ST.n) + ' spelare', sfOf(ST.spelform) ? sfOf(ST.spelform)[1] : ''].filter(Boolean).join(' · '), { size: 10.5, color: PDF_MUTED }); P.y += 2;
+    P.text([fmtDate(s.date), sessTotal(s) + ' min', (s.players || ST.n) + ' spelare', sfOf(lagSf()) ? sfOf(lagSf())[1] : ''].filter(Boolean).join(' · '), { size: 10.5, color: PDF_MUTED }); P.y += 2;
     if (s.focus) P.section('Fokus', s.focus);
     const kitTxt = [kit.a && kit.a + ' västar lag 1', kit.b && kit.b + ' västar lag 2', kit.j && kit.j + ' jokervästar', kit.cones && kit.cones + ' koner', kit.goals && kit.goals + ' mål', kit.balls && kit.balls + ' bollar'].filter(Boolean).join(', ');
     if (kitTxt) P.section('Material', kitTxt);
@@ -11285,4 +11299,17 @@ document.addEventListener('change', e => {
     '.se-andra{margin-top:14px}.se-andra>summary{cursor:pointer;padding:4px 0}.se-andra .se-kort{box-shadow:none;border:0;padding:8px 0 0}'
   ].join('');
   document.head.appendChild(css);
+})();
+/* ===== JFA:s laglista (december 2026) =====
+ * 19 lag med spelform från klubben. När appen startar:
+ *  – tränare som valt ett lag som bytt id (P2014 → P2014A, P2015F → P2015A, P2016 → P2016U1) flyttas till det nya laget
+ *  – lagets spelform, antal spelare, passlängd och träningsdagar sätts om ifall lagets spelform har ändrats
+ * Övningsbanken, passbyggaren, säsongen, utskrifter och PDF:er läser sedan spelformen från laget. */
+(function () {
+  let ändrat = false;
+  if (ST.team && JFA_ALIAS[ST.team]) { ST.team = JFA_ALIAS[ST.team]; ändrat = true; }
+  const t = clubTeam();
+  if (t && (ändrat || (ST.jfaLag !== 1 && ST.spelform !== t.sf))) { applyTeam(t); ändrat = true; }
+  if (ST.jfaLag !== 1) { ST.jfaLag = 1; ändrat = true; }
+  if (ändrat) { try { persist(); } catch (e) { } }
 })();

@@ -94,7 +94,7 @@ async function pdfSessBody(P, s, kort) {
   {
     const doc = P.doc; const kit = sessKit(s);
     P.text(s.name || 'Träningspass', { size: 20, bold: true, lh: 2 });
-    P.text([fmtDate(s.date), sessTotal(s) + ' min', (s.players || ST.n) + ' spelare', sfOf(ST.spelform) ? sfOf(ST.spelform)[1] : ''].filter(Boolean).join(' · '), { size: 10.5, color: PDF_MUTED }); P.y += 2;
+    P.text([fmtDate(s.date), sessTotal(s) + ' min', (s.players || ST.n) + ' spelare', sfOf(lagSf()) ? sfOf(lagSf())[1] : ''].filter(Boolean).join(' · '), { size: 10.5, color: PDF_MUTED }); P.y += 2;
     if (s.focus) P.section('Fokus', s.focus);
     const kitTxt = [kit.a && kit.a + ' västar lag 1', kit.b && kit.b + ' västar lag 2', kit.j && kit.j + ' jokervästar', kit.cones && kit.cones + ' koner', kit.goals && kit.goals + ' mål', kit.balls && kit.balls + ' bollar'].filter(Boolean).join(', ');
     if (kitTxt) P.section('Material', kitTxt);
