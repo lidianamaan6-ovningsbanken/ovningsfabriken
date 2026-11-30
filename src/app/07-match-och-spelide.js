@@ -404,7 +404,7 @@ const SST = [['str', 'Styrka'], ['weak', 'Svaghet'], ['dang', 'Farlig'], ['unk',
 const SP_FOR = { horn: { weak: ['fs1', 'fs3', 'fs2'], str: ['fs4'] }, fris: { weak: ['fs5'], str: ['fs6'] }, inka: { weak: ['fs7'], str: ['fs8'] } };
 let MOPEN = null, MSUB = {};
 function newMatch() {
-  const sf = ST.spelform || '7v7'; const fs = formsOf(sf); const f = fs[0];
+  const sf = lagSf() || '7v7'; const fs = formsOf(sf); const f = fs[0];
   const fd = mkFormObj(f, sf, 'def'), fa = mkFormObj(f, sf, 'att'); fd.example = fa.example = true;
   return { id: 'match-' + uid(), teamId: '', oppName: '', date: addDays(todayStr(), 7), time: '', home: 'hemma', surface: 'gräs', sf, fd, fa, same: true, style: {}, items: {}, danger: [], plan: null, planOk: false, week: [], live: null, after: null, createdAt: Date.now() };
 }

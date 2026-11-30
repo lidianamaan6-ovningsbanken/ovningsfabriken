@@ -1,6 +1,6 @@
 /* ============ v12: mobilvänlighet, liknande övningar, visuell matchplan, skarpare AI ============ */
 function sharp(n, sf) {
-  const s = sfOf(sf || ST.spelform);
+  const s = sfOf(sf || lagSf());
   return 'KRAV PÅ SVARET: Var konkret och användbar direkt på planen. Ange mått i meter, hur många per lag eller grupp, antal touch, tider och poängregler. Anpassa till ' + (n || ST.n) + ' spelare och åldern ' + (s ? s[2] + ' (' + s[1] + ', matchplan ' + s[3] + ')' : ST.age) + '. Skriv inga allmänna råd ("var aggressiva", "kommunicera mer") utan att säga exakt vem som gör vad, var och när.';
 }
 function cleanArrows(a) {

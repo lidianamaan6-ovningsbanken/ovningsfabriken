@@ -163,7 +163,7 @@
     const club = b?.name || 'Övningsfabriken';
     const name = (user.user_metadata?.name || '').trim();
     const solo = isSolo(c);
-    const team = solo ? ((c.own_teams || [])[0]?.name || '') : (() => { const t = [...(window.OF_SIGN_IN?.teams || []), ...(g('CLUB_TEAMS') || [])].find(x => x.id === (c?.teams || [])[0]); return t ? t.name : ''; })();
+    const team = solo ? ((c.own_teams || [])[0]?.name || '') : (() => { const t = [...(window.OF_SIGN_IN?.teams || []), ...(g('CLUB_TEAMS') || [])].find(x => x.id === ((g('JFA_ALIAS') || {})[(c?.teams || [])[0]] || (c?.teams || [])[0])); return t ? t.name : ''; })();
     const date = new Date().toLocaleDateString('sv-SE', { weekday: 'long', day: 'numeric', month: 'long' });
     const thought = THOUGHTS[((dayNo() % THOUGHTS.length) + THOUGHTS.length) % THOUGHTS.length];
     const crest = b?.crest ? '<div class="of-valk-crest"><img src="' + esc(b.crest) + '" alt="' + esc(club) + '"></div>' : '<img class="of-valk-of" src="assets/ovningsfabriken-logo-light.svg" alt="Övningsfabriken">';
@@ -507,7 +507,7 @@
     injectOwnTeams();
     const c = primary() || (window.OF_ACCESS?.clubs || [])[0]; const user = M()?.state.user;
     window.OF_PROFILE = { name: user?.user_metadata?.name || '', club: c || null, crest: crestFor(c) };
-    const teams = c?.teams || [];
+    const AL = g('JFA_ALIAS') || {}; const teams = (c?.teams || []).map(id => AL[id] || id);   // lag som bytt id i klubbens laglista
     const want = forceTeam || (teams.length && !teams.includes(ST.team) ? teams[0] : null); forceTeam = null;
     if (want) {
       const t = (g('CLUB_TEAMS') || []).find(x => x.id === want);

@@ -6328,7 +6328,7 @@ const SST = [['str', 'Styrka'], ['weak', 'Svaghet'], ['dang', 'Farlig'], ['unk',
 const SP_FOR = { horn: { weak: ['fs1', 'fs3', 'fs2'], str: ['fs4'] }, fris: { weak: ['fs5'], str: ['fs6'] }, inka: { weak: ['fs7'], str: ['fs8'] } };
 let MOPEN = null, MSUB = {};
 function newMatch() {
-  const sf = ST.spelform || '7v7'; const fs = formsOf(sf); const f = fs[0];
+  const sf = lagSf() || '7v7'; const fs = formsOf(sf); const f = fs[0];
   const fd = mkFormObj(f, sf, 'def'), fa = mkFormObj(f, sf, 'att'); fd.example = fa.example = true;
   return { id: 'match-' + uid(), teamId: '', oppName: '', date: addDays(todayStr(), 7), time: '', home: 'hemma', surface: 'gräs', sf, fd, fa, same: true, style: {}, items: {}, danger: [], plan: null, planOk: false, week: [], live: null, after: null, createdAt: Date.now() };
 }
@@ -6817,7 +6817,7 @@ initDb = async function () { await __initDb11(); syncMx(); };
 
 /* ============ v12: mobilvänlighet, liknande övningar, visuell matchplan, skarpare AI ============ */
 function sharp(n, sf) {
-  const s = sfOf(sf || ST.spelform);
+  const s = sfOf(sf || lagSf());
   return 'KRAV PÅ SVARET: Var konkret och användbar direkt på planen. Ange mått i meter, hur många per lag eller grupp, antal touch, tider och poängregler. Anpassa till ' + (n || ST.n) + ' spelare och åldern ' + (s ? s[2] + ' (' + s[1] + ', matchplan ' + s[3] + ')' : ST.age) + '. Skriv inga allmänna råd ("var aggressiva", "kommunicera mer") utan att säga exakt vem som gör vad, var och när.';
 }
 function cleanArrows(a) {
