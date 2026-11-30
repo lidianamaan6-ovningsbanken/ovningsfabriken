@@ -23,6 +23,8 @@ module.exports = {
     ok('samma kärnövning hela veckan', r.karna === 1, r.karna);
     ok('dagarna trappas upp', /Lär in.*Öka kraven.*Tävla/.test(r.ordning), r.ordning);
     ok('säsongen visas vecka för vecka med klickbara dagar', r.rader === 12 && r.dagknappar === 4, r);
+    const pr = await pg.evaluate(() => { const h = seVeckaPrintHTML(seVeckorISasong()[0]); const d = document.createElement('div'); d.innerHTML = h; return { sidor: d.querySelectorAll('.se-pb').length, dagar: d.querySelectorAll('.se-pr-t').length, ovn: d.querySelectorAll('.pd-b').length, upptrappning: /Lär in/.test(h) && /Tävla/.test(h) }; });
+    ok('utskriften: översikt, en sida per dag med upptrappning, varje övning en gång', pr.dagar === 4 && pr.ovn === 4 && pr.upptrappning && pr.sidor === 7, pr);
     await pg.locator('.se-vecka .se-dag').first().click(); await pg.waitForTimeout(800);
     ok('klick på en dag öppnar passet', await pg.evaluate(() => ST.view === 'plan' && !!ST.curSess || !!document.querySelector('.sess-editor, [data-a=printSess]')));
   }

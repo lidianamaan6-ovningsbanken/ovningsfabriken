@@ -11200,10 +11200,37 @@ seasonHTML = function () {
 };
 /* Skriv ut och PDF för en vecka */
 const seVeckaAv = k => (seVeckorISasong().find(v => v.k === k) || { list: [] });
+/* Utskrift av en vecka – samma upplägg som PDF:en: översikt, en sida per dag med dagens upptrappning, varje övning en gång */
+function seVeckaPrintHTML(v) {
+  const dag = s => new Date(s.date + 'T12:00'); const steg = s => s.lp && s.lp.step || (s.focus || '').split(': ').pop();
+  const tema = (v.list[0].focus || '').split(' · ')[0];
+  let h = '<div class="se-pb pd"><header class="pd-h"><div><h1>Vecka ' + v.w + '</h1><p class="pd-f">' + esc(tema) + '</p><p>' + v.list.length + ' pass · ' + esc(v.list[0].focus.split(' · ')[1] || '') + '</p></div></header>'
+    + v.list.map(s => '<section class="se-pr-dag"><h2>' + seDagNamn(dag(s)) + ' ' + seDatum(dag(s)) + ' · ' + sessTotal(s) + ' min · ' + esc(steg(s)) + '</h2><ol>' + s.blocks.map(b => '<li><b>' + esc(kindName(b.kind)) + ' ' + b.min + ' min:</b> ' + esc(b.ex.name) + '</li>').join('') + '</ol></section>').join('')
+    + '<p class="pd-v">Samma övningar hela veckan – svårare för varje dag: lär in → öka kraven → tävla och spela. Övningarna med bild finns efter dagarna.</p></div>';
+  v.list.forEach(s => {
+    const head = (sessDocHTML(s, false).match(/<header class="pd-h">[\s\S]*?<\/header>/) || [''])[0];
+    let t = 0;
+    h += '<div class="se-pb pd">' + head + '<table class="se-pr-t"><thead><tr><th>Tid</th><th>Övning</th><th>Så gör ni idag</th></tr></thead><tbody>' + s.blocks.map(b => { const st = t; t += Number(b.min) || 0;
+      return '<tr><td>' + st + '–' + t + '<br><small>' + b.min + ' min</small></td><td><b>' + esc(kindName(b.kind)) + '</b><br>' + esc(b.ex.name) + '</td><td>' + esc(b.note || '') + '</td></tr>'; }).join('') + '</tbody></table>'
+      + (s.coach ? '<p class="pd-c"><b>Coacha idag:</b> ' + esc(s.coach) + '</p>' : '') + '</div>';
+  });
+  const ovn = new Map(); v.list.forEach(s => s.blocks.forEach(b => { const k = b.ex.basedOn || b.ex.id; if (!ovn.has(k)) ovn.set(k, { s, b, dagar: [] }); ovn.get(k).dagar.push(SE_DAGAR.find(x => x[0] === dag(s).getDay())[1].toLowerCase()); }));
+  const L = [...ovn.values()];
+  for (let i = 0; i < L.length; i += 2) {   // två övningar per sida
+    h += '<div class="se-pb pd"><h1 class="se-pr-h">Veckans övningar</h1>' + L.slice(i, i + 2).map(({ s, b, dagar }) => {
+      const sec = (sessDocHTML(Object.assign({}, s, { blocks: [Object.assign({}, b, { note: '' })], coach: '' }), false).match(/<section class="pd-b">[\s\S]*<\/section>/) || [''])[0];
+      return sec.replace(/<div class="pd-k">[\s\S]*?<\/div>/, '<div class="pd-k">' + esc(kindName(b.kind)) + ' <span>· används ' + dagar.join(', ') + '</span></div>');
+    }).join('') + '</div>';
+  }
+  return h + '<footer class="pd-foot">Övningsfabriken.</footer>';
+}
 function seSkrivVecka(k) {
   const v = seVeckaAv(k); if (!v.list.length) return;
   const root = $('#print-root');
-  root.innerHTML = '<style>' + PD_CSS + '.se-pb{page-break-after:always;break-after:page}.se-pb:last-child{page-break-after:auto;break-after:auto}</style>' + v.list.map(s => '<div class="se-pb">' + sessDocHTML(s, false) + '</div>').join('');
+  root.innerHTML = '<style>' + PD_CSS + '.se-pb{page-break-after:always;break-after:page}.se-pb:last-of-type{page-break-after:auto;break-after:auto}'
+    + '.se-pr-dag{border-bottom:1px solid #ccc;padding:6px 0;break-inside:avoid}.se-pr-dag h2{color:#1F6143}.se-pr-dag ol{margin:2px 0;padding-left:18px}'
+    + '.se-pr-t{width:100%;border-collapse:collapse;margin-top:6px}.se-pr-t th{text-align:left;font-size:11px;text-transform:uppercase;color:#555;border-bottom:2px solid #C2410C;padding:4px}'
+    + '.se-pr-t td{vertical-align:top;padding:8px 4px;border-bottom:1px solid #ccc}.se-pr-t td:first-child{white-space:nowrap;width:60px}.se-pr-t td:nth-child(2){width:30%}.se-pr-h{font-size:18px;margin:0 0 6px}</style>' + seVeckaPrintHTML(v);
   document.body.classList.add('printing');
   setTimeout(() => { try { window.print(); } catch (e) { toast('Utskrift stöds inte här – använd PDF i stället'); } setTimeout(() => document.body.classList.remove('printing'), 800); }, 80);
 }
