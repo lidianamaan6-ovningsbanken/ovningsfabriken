@@ -131,7 +131,37 @@ openBoard = function (ex) {
 };
 /* PDF: bilden i stället för ritningen */
 const __exImgData0Sam = exImgData0;
-exImgData0 = async function (ex) { const img = samBild(ex); if (img) { const d = await filmPosterData(img); if (d) return d; } return __exImgData0Sam(ex); };
+exImgData0 = async function (ex) {
+  const img = samBild(ex);
+  if (img) {
+    const d = await filmPosterData(img); if (d) return d;
+    try { const im = new Image(); im.src = 'assets/' + img; await im.decode(); const c = document.createElement('canvas'); c.width = 1400; c.height = Math.round(1400 * BH / BW); const x = c.getContext('2d'); x.fillStyle = '#0d1a14'; x.fillRect(0, 0, c.width, c.height); const k = Math.min(c.width / im.naturalWidth, c.height / im.naturalHeight); x.drawImage(im, (c.width - im.naturalWidth * k) / 2, (c.height - im.naturalHeight * k) / 2, im.naturalWidth * k, im.naturalHeight * k); return c.toDataURL('image/jpeg', 0.9); } catch (e) { }
+  }
+  return __exImgData0Sam(ex);
+};
 /* Korten i övningsbanken: ”Ritad övning” med bilden */
 const __animStateSam = exerciseAnimationState;
 exerciseAnimationState = function (ex) { return samBild(ex) ? { level: 'bild' } : __animStateSam.apply(this, arguments); };
+
+/* Övningar utan ritad bild i dokumenten: animation med appens mallar (samma som övriga egna övningar) */
+(function () {
+  const A = [
+    ['sam04', 'ssg', { na: 9, nb: 7, gk: true, goals: 'big', st: [_L(20, 3, 20, 61), _L(40, 3, 40, 61), _L(60, 3, 60, 61), _L(80, 3, 80, 61)], caps: ['9 mot 7 på halvplan, fem korridorer', 'Speluppbyggnad från målvakten', 'Max en passning i samma korridor', 'Kom till avslut och gör mål', 'Försvararna bryter och kontrar'] }],
+    ['sam54', 'duel', { to: 'two', caps: ['1 mot 1 mot två småmål', 'X1 driver mot O1', 'Avslut efter mittlinjen', 'Sedan blir X1 försvarare mot nästa', 'Byt startpositioner'] }],
+    ['sam58', 'ssg', { na: 6, nb: 2, goals: 'none', st: [_L(33, 3, 33, 61), _L(67, 3, 67, 61)], caps: ['Tre lag i varsin zon', 'Spela från första till sista zonen', '1–2 försvarare får gå in och pressa', 'Bollvinst – byt roller'] }],
+    ['sam59', 'relay', { goal: false, caps: ['Spring till sidokonan', 'Riktningsförändring', 'Snabba fötter i konbanan', 'Tränaren ropar höger eller vänster', 'Spurta ut'] }],
+    ['sam78', 'lek', { n: 10, chasers: 1, chLabel: 'J', caps: ['Alla har en väst som svans', 'En jagare tar svansar', 'Den som tappar sin svans blir jagare', 'Fortsätt tills alla svansar är tagna'] }],
+    ['sam79', 'ssg', { na: 6, nb: 6, gk: true, goals: 'big', caps: ['Spela två och två', 'Håll varandra i handen', 'Släpper ni – frispark till motståndarna', 'Fritt spel mot mål'] }],
+    ['sam80', 'lek', { n: 12, chasers: 2, chLabel: 'V', caps: ['Vargarna i mitten', '”Vem är rädd för vargen?!”', 'Spring över till andra sidan', 'Tagen – bli varg', 'Sist kvar vinner'] }]
+  ];
+  A.forEach(([id, tpl, o]) => { try { if (bankById(id) && TPL[tpl]) TPL[tpl](id, o); } catch (e) { } });
+})();
+/* Bilder som inte laddats upp till den låsta lagringen än: visa dem från webbplatsen så länge de finns där */
+(function () {
+  const fix = () => document.querySelectorAll('img[data-skydd-src^="sam-ovning-"]').forEach(i => {
+    if (i.getAttribute('src') || i.dataset.samVantar) return;
+    i.dataset.samVantar = '1';
+    setTimeout(() => { if (!i.getAttribute('src')) i.src = 'assets/' + i.getAttribute('data-skydd-src'); }, 2500);
+  });
+  new MutationObserver(() => { clearTimeout(fix.t); fix.t = setTimeout(fix, 100); }).observe(document.body, { childList: true, subtree: true });
+})();
