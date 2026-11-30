@@ -574,7 +574,7 @@ function sessDocHTML(s, standalone) {
       ((ex.coachingPoints || []).length ? '<ul>' + ex.coachingPoints.slice(0, 4).map(c => '<li>' + esc(c) + '</li>').join('') + '</ul>' : '') +
       ((ex.easier || ex.harder) ? '<p class="pd-v">' + (ex.easier ? '<b>Lättare:</b> ' + esc(ex.easier) + ' ' : '') + (ex.harder ? '<b>Svårare:</b> ' + esc(ex.harder) : '') + '</p>' : '') + '</div></section>';
   });
-  h += (s.coach ? '<p class="pd-c"><b>Coacha idag:</b> ' + esc(s.coach) + '</p>' : '') + '<footer class="pd-foot">Övningsfabriken · Övningar från banken är egna tolkningar av publicerat material.</footer></div>';
+  h += (s.coach ? '<p class="pd-c"><b>Coacha idag:</b> ' + esc(s.coach) + '</p>' : '') + '<footer class="pd-foot">Övningsfabriken.</footer></div>';
   if (!standalone) return h;
   return '<!doctype html><html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>' + esc(s.name) + '</title><style>' + PD_CSS + 'body{margin:0;padding:16px;font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:#fff;color:#111}.pbtn{position:fixed;right:12px;bottom:12px;padding:14px 20px;border-radius:999px;border:0;background:#C2410C;color:#fff;font-weight:700;font-size:16px}@media print{.pbtn{display:none}body{padding:0}}</style></head><body>' + h + '<button class="pbtn" onclick="print()">Skriv ut</button></body></html>';
 }

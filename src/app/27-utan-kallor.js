@@ -21,3 +21,11 @@
   };
   try { BANK.forEach(tvätta); } catch (e) { }
 })();
+
+/* Klubb- och tränarnamn i titlar byts mot beskrivande namn */
+(function () {
+  const NAMN = { t26: 'Passningsuppvärmning med dockor', t37: 'Avslutsövning med fyra spelare', t38: 'Avslutsövning mellan dockorna', t39: 'Avslutsövning från kanterna', t43: 'Avslut – dubbel variant',
+    t59: 'Mittzon och anfall i ändzonerna', t60: 'Fyra lag och fyra mål', ok23: 'Passningsmönster mellan fyra koner', db03: 'Tre lag – spel med bandare', db07: 'Sju mot sju med kanter',
+    mk03: 'Passningar blir poäng', gh03: 'Passningscirkeln' };
+  try { BANK.forEach(b => { if (NAMN[b.id]) b.name = NAMN[b.id]; }); } catch (e) { }
+})();

@@ -88,8 +88,10 @@ async function runPdf(name, build) {
   finally { PDF_BUSY = false; }
 }
 function pdfExs(list, name) { return runPdf(name, async P => { await Promise.all(list.map(exImgData)); for (let i = 0; i < list.length; i++) { if (i) P.newPage(); await pdfExercise(P, list[i]); } }); }
-function pdfSess(s) {
-  return runPdf((s.name || 'Träningspass') + ' ' + (s.date || ''), async P => {
+function pdfSess(s) { return runPdf((s.name || 'Träningspass') + ' ' + (s.date || ''), P => pdfSessBody(P, s)); }
+/* Ett pass i en PDF – används både för ett pass och för en hel vecka (flera pass i samma fil) */
+async function pdfSessBody(P, s, kort) {
+  {
     const doc = P.doc; const kit = sessKit(s);
     P.text(s.name || 'Träningspass', { size: 20, bold: true, lh: 2 });
     P.text([fmtDate(s.date), sessTotal(s) + ' min', (s.players || ST.n) + ' spelare', sfOf(ST.spelform) ? sfOf(ST.spelform)[1] : ''].filter(Boolean).join(' · '), { size: 10.5, color: PDF_MUTED }); P.y += 2;
@@ -100,8 +102,9 @@ function pdfSess(s) {
     let t = 0;
     s.blocks.forEach((b, i) => { const st = t; t += Number(b.min) || 0; P.need(10); doc.setFillColor(i % 2 ? 255 : 244, i % 2 ? 255 : 246, i % 2 ? 255 : 244); doc.rect(14, P.y, 182, 9, 'F'); doc.setFont('helvetica', 'bold'); doc.setFontSize(10); doc.setTextColor(...PDF_INK); doc.text(String(i + 1), 18, P.y + 6); doc.setFont('helvetica', 'normal'); doc.text(pT(kindName(b.kind)), 25, P.y + 6); doc.text(st + '-' + t + ' min', 62, P.y + 6); doc.setFont('helvetica', 'bold'); doc.text(doc.splitTextToSize(pT(b.ex.name), 108)[0], 88, P.y + 6); P.y += 9; });
     P.y += 3; if (s.coach) P.section('Coacha idag', s.coach);
+    if (kort) { s.blocks.forEach(b => { if (b.note) P.section(kindName(b.kind) + ' · ' + b.ex.name, b.note); }); return; }   // veckans PDF: övningarna visas en gång efter dagarna
     t = 0;
     await Promise.all(s.blocks.map(b => b.ex && exImgData(b.ex)));
     for (let i = 0; i < s.blocks.length; i++) { const b = s.blocks[i]; const st = t; t += Number(b.min) || 0; P.newPage(); await pdfExercise(P, b.ex, (i + 1) + '. ' + kindName(b.kind) + ' · ' + b.min + ' min (' + st + '-' + t + ')' + (b.note ? '   ' + b.note.slice(0, 90) : '')); }
-  });
+  }
 }
