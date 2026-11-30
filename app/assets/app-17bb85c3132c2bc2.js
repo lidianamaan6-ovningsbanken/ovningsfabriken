@@ -11004,3 +11004,15 @@ exerciseAnimationState = function (ex) { return samBild(ex) ? { level: 'bild' } 
   });
   new MutationObserver(() => { clearTimeout(fix.t); fix.t = setTimeout(fix, 100); }).observe(document.body, { childList: true, subtree: true });
 })();
+
+/* Spelform: övningar som i texten är gjorda för en viss spelform (”9 mot 9-plan”, ”7 mot 7 plan”) kopplas till den.
+ * Övriga (teknik, rondos, lekar, smålagsspel) passar flera spelformer och bedöms som förut efter ålder, nivå och typ. */
+const SAM_SF = { sam17: [3, 5], sam34: [7], sam35: [7], sam38: [9], sam43: [9], sam48: [9], sam49: [9], sam50: [9], sam52: [9], sam60: [7], sam61: [7], sam63: [9], sam64: [9], sam66: [7], sam68: [9], sam91: [7], sam93: [9] };
+Object.entries(SAM_SF).forEach(([id, sf]) => { const b = bankById(id); if (b) b.sfx = sf; });
+/* En uttalad spelform går före uppskattningen: rätt spelform lyfts fram, fel spelform visas inte för laget */
+const __profScoreSF = profScore;
+profScore = function (b, p) {
+  let sc = __profScoreSF(b, p);
+  if (b && p && p.sf && Array.isArray(b.sfx) && b.sfx.length) sc += b.sfx.includes(parseInt(p.sf, 10)) ? 2 : -50;
+  return sc;
+};
