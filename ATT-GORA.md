@@ -96,3 +96,47 @@ Klarna/Swish/kort/faktura, ingenting raderas när licensen går ut (bara skrivsk
 - [ ] Provperiod (t.ex. 30 dagar) som startas utan att prata med Sam
 - [ ] Betalning med Stripe (kort, Klarna) och Swish; faktura för klubbar (Stripe står redan på listan ovan)
 - [ ] Bestäm vad som händer när licensen går ut – föreslag: inget raderas, pass och säsong blir läsbara men inte redigerbara
+
+#### Fotbollstaktiks priser (avläst 1 december 2026, fotbollstaktik.se/priser)
+Taktiktavlan, övningsbanken och passbyggaren är gratis för alltid. Betalning: Klarna, Swish, kort; föreningar kan betala mot faktura
+eller delbetala via Klarna. Prova premium i 30 dagar för 1 kr – gäller egen profil eller ett lag, en gång per lag.
+
+**Flik ”Tränare & lag”** (årsbetalning ger 2 månader gratis)
+
+| Nivå | Pris | Innehåll |
+|---|---|---|
+| Gratis | 0 kr | Taktiktavla, övningsbank och passbyggare · 10 nya pass och 10 nya taktiker per månad · matchaffisch · kalender och delning med spelare |
+| Enskild tränare | 29 kr/mån | Obegränsat med pass och taktiker · spelarutveckling (fokusmål, samtalslogg) · sponsrade matchaffischer · kallelser kopplade till kalendern |
+| Lag Bas (mest vald) | 49 kr/mån | Allt i Enskild tränare · upp till 4 ledare · gemensam bank för pass, taktiker och kallelser · delad spelarutveckling och gemensam inkorg |
+| Lag Plus | 99 kr/mån | Allt i Lag Bas · upp till 8 ledare (tränare, fys, målvakt, lagledare) |
+
+**Flik ”Förening”** – engångskostnad för ett år, ingen automatisk förnyelse
+
+| Paket | Pris | Per lag | Lag | Ingår |
+|---|---|---|---|---|
+| Förening Start | 1 990 kr/år | ≈ 199 kr per lag och år | Upp till 10 lag | Lag Plus i varje lag – 8 ledare per lag |
+| Förening Bas (mest vald) | 2 990 kr/år | ≈ 149 kr per lag och år | Upp till 20 lag | Lag Plus i varje lag – 8 ledare per lag |
+| Förening Plus | 4 990 kr/år | ≈ 99 kr per lag och år | Upp till 50 lag | Lag Plus i varje lag – 8 ledare per lag |
+| Storförening | 9 990 kr/år | ≈ 49 kr per lag och år | Upp till 200 lag | Lag Plus i varje lag – 8 ledare per lag |
+
+**Jämförelsetabell** (kopierad; ✓ = ingår, – = ingår inte)
+
+| Jämför | Gratis | Enskild tränare | Lag Bas | Lag Plus |
+|---|---|---|---|---|
+| Taktiktavla, övningsbank och passbyggare | ✓ | ✓ | ✓ | ✓ |
+| Nya pass per månad | 10 | Obegränsat | Obegränsat | Obegränsat |
+| Nya taktiker per månad | 10 | Obegränsat | Obegränsat | Obegränsat |
+| Matchaffisch med laguppställning | ✓ | ✓ | ✓ | ✓ |
+| Dela pass med spelare och svara på frågor | ✓ | ✓ | ✓ | ✓ |
+| Egna sponsorer och utvald matchsponsor på affischen | – | ✓ | ✓ | ✓ |
+| Kallelser kopplade till kalendern | – | ✓ | ✓ | ✓ |
+| Spelarutveckling enligt SvFF:s fyra dimensioner | – | ✓ | ✓ | ✓ |
+| Ledare med egna behörigheter | 1 tränare | 1 tränare | Upp till 4 | Upp till 8 |
+| Gemensam lagbank och inkorg | – | – | ✓ | ✓ |
+
+**Om licensen går ut** (deras regler)
+- Ingenting raderas – pass, taktiker, kalender och sponsorer ligger kvar.
+- Lagets ägare kan alltid redigera. Övriga ledare får läsbehörighet tills licensen förnyas.
+- Går laget ner från Lag Plus till Lag Bas behåller ägaren och de tre först inbjudna ledarna full behörighet.
+- Gratiskontot sparar upp till 10 nya pass och 10 nya taktiker per månad. Allt redan sparat går att fortsätta använda.
+- Utan konto kan man prova allt, men det sparas bara i webbläsaren.
