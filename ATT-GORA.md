@@ -78,3 +78,21 @@ Vår egen variant (inte en kopia):
 - [ ] Sam: ladda upp de 87 bilderna via Utvecklare, ta sedan bort sam-ovning-*.jpg från app/assets
 - [ ] Sam: kontrollera inloggningsadresserna i Supabase för ovningsfabriken.se
 - [ ] Sam: skicka adresserna till de nya JFA-lagens lagsidor
+
+### Villkor och personuppgiftsbiträdesavtal (inspiration: fotbollstaktik.se/villkor)
+Behövs innan klubbar låter tränare lägga in spelare, särskilt barn.
+- [ ] Användarvillkor: parter, tjänsten, konto och säkerhet, användarens ansvar, att tränarens material tillhör tränaren/klubben och att appen, koden, övningsbanken och filmerna tillhör Övningsfabriken, priser, ansvarsbegränsning, ändringar (30 dagars varsel) och uppsägning, svensk lag
+- [ ] Personuppgiftsbiträdesavtal: klubben är personuppgiftsansvarig för spelare/ledare/målsmän, Övningsfabriken är biträde; ändamål, kategorier av uppgifter, säkerhetsåtgärder (Supabase i Stockholm, krypterad överföring, behörighet per klubb och lag i databasen), underbiträden (Supabase, GitHub Pages, ev. e-post och betalning), incidenter (besked till klubben så den kan anmäla till IMY inom 72 timmar), bistånd vid rättighetsbegäranden, lagring och radering, granskning
+- [ ] Uppdatera integritetssidan så att den hänger ihop med villkoren (står redan på listan ovan)
+- [ ] Länk till villkoren i appens meny och sidfoten, och godkännande när en klubb skapar konto
+- [ ] Låt en jurist läsa igenom innan lansering
+
+### Prissida med provperiod (inspiration: fotbollstaktik.se/priser)
+De har: gratisnivå för alltid (taktiktavla, övningsbank, passbyggare, 10 pass/taktiker per månad), Enskild tränare 29 kr/mån,
+Lag Bas 49 kr/mån (4 ledare), Lag Plus 99 kr/mån (8 ledare), föreningspaket per år, 30 dagar för 1 kr, årsbetalning = 2 månader gratis,
+Klarna/Swish/kort/faktura, ingenting raderas när licensen går ut (bara skrivskyddat).
+- [ ] Bestäm våra nivåer – vi har redan klubblicenser med platser (förslag: enskild tränare, lag, klubb)
+- [ ] Prissida på ovningsfabriken.se med jämförelsetabell och vad som ingår (läroplan, spelform, säsong, filmer, språk)
+- [ ] Provperiod (t.ex. 30 dagar) som startas utan att prata med Sam
+- [ ] Betalning med Stripe (kort, Klarna) och Swish; faktura för klubbar (Stripe står redan på listan ovan)
+- [ ] Bestäm vad som händer när licensen går ut – föreslag: inget raderas, pass och säsong blir läsbara men inte redigerbara
