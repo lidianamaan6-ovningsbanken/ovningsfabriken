@@ -64,6 +64,13 @@ Vår egen variant (inte en kopia):
 - [ ] Hoppas över för den som stängt av rörelser i telefonen (prefers-reduced-motion)
 - [ ] Gör 2–3 korta förslag som Sam får se innan något läggs in
 
+### Feedback och videolänkar (2 december 2026)
+- [x] Fliken ”Ge feedback” på alla sidor: meddelande, typ, skärmbild (ta bild av appen eller välj egen) och ritning på bilden
+- [x] Feedbacken läses under Utvecklare → Feedback (skärmbild, tränare, lag, sida; markera klar; svara via mejl)
+- [ ] Sam: kör supabase/migrations/0015_feedback.sql i Supabase (SQL Editor) – tills dess sparas feedbacken på tränarens enhet och skickas automatiskt efteråt
+- [x] Matchanalys: klistra in länk – YouTube och Vimeo bäddas in, Veo öppnas bredvid (Veo tillåter inte inbäddning), observationer med matchtid
+- [ ] Mejlnotis till Sam när ny feedback kommer (kräver Resend)
+
 ### Förslag på vad vi bygger härnäst
 - [x] Dagens pass på Idag (från säsongen: dagens steg, öppna, skriv ut, visa för spelarna som bläddrar genom passet)
 - [x] Närvaro på träningen – passet anpassas efter hur många som kommer (fanns som ”Spelarantal”, heter nu ”Närvaro idag”)

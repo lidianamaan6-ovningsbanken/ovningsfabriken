@@ -14,7 +14,8 @@
   const nf = new Intl.NumberFormat('sv-SE');
   const KIND = { sess: 'Pass', match: 'Matcher', mxteam: 'Matchlag', mxform: 'Uppställningar', saved: 'Favoriter', settings: 'Inställningar' };
   let lager = null, lagerErr = '', upp = null;
-  let drift = null, driftErr = '', backupBusy = false;   // felbevakning och säkerhetskopior (admin)
+  let drift = null, driftErr = '', backupBusy = false;
+  let fb = null, fbErr = '', fbImg = {}, fbVisa = 'oppna';   // feedback från tränarna (admin)   // felbevakning och säkerhetskopior (admin)
   const ago = t => { if (!t) return 'aldrig'; const m = Math.round((Date.now() - new Date(t)) / 6e4); return m < 60 ? m + ' min sedan' : m < 1440 ? Math.round(m / 60) + ' tim sedan' : Math.round(m / 1440) + ' dagar sedan'; };
   const kb = b => b > 1e6 ? (b / 1e6).toFixed(1).replace('.', ',') + ' MB' : Math.round((b || 0) / 1e3) + ' kB';
   let ping = null, cloud = null, cloudErr = '', searchQ = '', adminClubs = null, adminErr = '', newLink = '', newLinkSolo = false;
@@ -139,7 +140,23 @@
         + '<div class="of-dev-actions"><button class="btn primary" data-dev="backup"' + (backupBusy ? ' disabled' : '') + '>' + (backupBusy ? 'Skapar kopia …' : 'Ladda ner säkerhetskopia') + '</button></div>'
         + '<p class="of-muted-note">Kopian innehåller klubbar, licenser, tränarkonton (e-post), tränarnas pass och matcher, inbjudningar och övningsbanken. Den innehåller personuppgifter – förvara den säkert. De 14 senaste nattkopiorna sparas i databasen och skyddar mot misstag. Gratisplanen i Supabase har inga egna säkerhetskopior.</p>';
 
+    const FBK = { fel: 'Fel', forslag: 'Förslag', annat: 'Annat' }, FBS = { ny: 'Ny', pagar: 'Pågår', klar: 'Klar' };
+    const fbRows = (fb?.rows || []).filter(r => fbVisa === 'alla' || r.status !== 'klar');
+    const feedback = !adminOk ? '<p class="of-muted-note">Logga in som admin för att läsa tränarnas feedback.</p>'
+      : !fb ? '<p class="of-muted-note">' + esc(fbErr || 'Hämtar …') + '</p>'
+      : '<p class="of-dev-big">' + (fb.nya ? fb.nya + ' ' + (fb.nya === 1 ? 'nytt meddelande' : 'nya meddelanden') : 'Inga nya meddelanden') + '</p>'
+        + '<div class="of-dev-actions"><button class="btn" data-dev="fb">Uppdatera</button><button class="of-text-action" data-dev="fbvisa">' + (fbVisa === 'alla' ? 'Dölj klara' : 'Visa även klara') + '</button></div>'
+        + (fbRows.length ? '<ul class="of-fb-list">' + fbRows.map(r => '<li class="of-fb-item is-' + esc(r.status) + '"><div class="of-fb-top"><span class="of-fb-kind k-' + esc(r.kind) + '">' + (FBK[r.kind] || r.kind) + '</span>'
+          + '<b>' + esc(r.email || 'Okänd tränare') + '</b><small>' + esc([r.team, ago(r.at)].filter(Boolean).join(' · ')) + '</small><span class="of-fb-stat">' + (FBS[r.status] || r.status) + '</span></div>'
+          + '<p class="of-fb-msg">' + esc(r.message || '').replace(/\n/g, '<br>') + '</p>'
+          + '<small class="of-fb-meta">Sida: ' + esc(r.view || '–') + ' · Version: ' + esc(r.app_version || '–') + ' · ' + esc(String(r.device || '').slice(-60)) + '</small>'
+          + (r.has_image ? (fbImg[r.id] ? '<a href="' + fbImg[r.id] + '" target="_blank" rel="noopener" class="of-fb-img"><img src="' + fbImg[r.id] + '" alt="Skärmbild från tränaren"></a>' : '<button class="btn sm" data-dev="fbimg" data-id="' + r.id + '">Visa skärmbild</button>') : '')
+          + '<div class="of-fb-act">' + (r.status !== 'pagar' ? '<button class="of-text-action" data-dev="fbstat" data-id="' + r.id + '" data-st="pagar">Pågår</button>' : '')
+          + (r.status !== 'klar' ? '<button class="of-text-action" data-dev="fbstat" data-id="' + r.id + '" data-st="klar">Markera som klar</button>' : '<button class="of-text-action" data-dev="fbstat" data-id="' + r.id + '" data-st="ny">Öppna igen</button>')
+          + (r.email ? '<a class="of-text-action" href="mailto:' + esc(r.email) + '?subject=' + encodeURIComponent('Din feedback om Övningsfabriken') + '">Svara via mejl</a>' : '') + '</div></li>').join('') + '</ul>'
+          : '<p class="of-muted-note">Här visas det tränarna skickar via fliken Ge feedback.</p>');
     return top + '<div class="of-home2 of-dev">' + '<div class="of-dev-grid">'
+      + card('Feedback', 'Från tränarna', feedback, true)
       + card('Licenser', 'Admin', lic, true)
       + card('Felbevakning', 'Alla tränare', felbev, true)
       + card('Säkerhetskopia', 'Databasen', backup)
@@ -203,7 +220,7 @@
       if (window.OF_ACCESS?.admin) {
         try { adminClubs = await M().rpc('admin_clubs'); adminErr = ''; } catch (e) { adminErr = e.message; }
         try { await checkLager(); } catch (e) { lagerErr = e.message; }
-        await loadDrift();
+        await loadDrift(); loadFb().then(rerender);
       }
     }
     rerender();
@@ -211,6 +228,10 @@
   async function loadDrift() {
     try { const [errors, backup] = await Promise.all([M().rpc('admin_errors', { n_days: 7 }), M().rpc('admin_backup_status')]); drift = { errors, backup }; driftErr = ''; }
     catch (e) { drift = null; driftErr = /admin_errors|admin_backup_status|function/i.test(e.message || '') ? 'Kör databasändringen 0014_drift.sql för att slå på felbevakning och säkerhetskopior.' : (e.message || String(e)); }
+  }
+  async function loadFb() {
+    try { fb = await Promise.race([M().rpc('admin_feedback', { n_days: 180 }), new Promise((_, no) => setTimeout(() => no(new Error('Feedbacken svarar inte just nu – tryck Uppdatera')), 10000))]); fbErr = ''; }
+    catch (e) { fb = null; fbErr = /admin_feedback|function/i.test(e.message || '') ? 'Kör databasändringen 0015_feedback.sql för att ta emot feedback.' : (e.message || String(e)); }
   }
   async function downloadBackup() {
     backupBusy = true; rerender();
@@ -277,6 +298,10 @@
       const b = e.target.closest('[data-dev]'); if (!b) return;
       const a = b.dataset.dev; const T = g('toast') || alert;
       if (a === 'backup') { if (!backupBusy) downloadBackup(); return; }
+      if (a === 'fb') { fb = null; rerender(); await loadFb(); rerender(); return; }
+      if (a === 'fbvisa') { fbVisa = fbVisa === 'alla' ? 'oppna' : 'alla'; rerender(); return; }
+      if (a === 'fbimg') { try { fbImg[b.dataset.id] = await M().rpc('admin_feedback_image', { fid: Number(b.dataset.id) }); } catch (err) { T(err.message); } rerender(); return; }
+      if (a === 'fbstat') { try { await M().rpc('admin_feedback_status', { fid: Number(b.dataset.id), st: b.dataset.st }); } catch (err) { T(err.message); } await loadFb(); rerender(); return; }
       if (a === 'drift') { drift = null; rerender(); await loadDrift(); rerender(); return; }
       if (a === 'rensafel') { try { const n = await M().rpc('admin_clean_errors'); T(n + ' gamla fel borttagna'); } catch (err) { T(err.message); } await loadDrift(); rerender(); return; }
       if (a === 'upload') { if (lager && !lager.missing) { await checkLager().catch(e => lagerErr = e.message); rerender(); } else upload(); return; }
