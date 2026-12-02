@@ -384,7 +384,7 @@ body { background:var(--bg); }
 .of-hero-stats strong::first-letter { text-transform:uppercase; }
 @media (min-width:1050px) { .of-hero2 .of-home-wordmark { display:none; } }
 .of-home-grid { display:grid; gap:16px; align-items:start; }
-.of-home-main,.of-home-side { display:grid; gap:16px; min-width:0; }
+.of-home-main,.of-home-side { display:grid; grid-template-columns:minmax(0,1fr); gap:16px; min-width:0; }
 @media (min-width:900px) { .of-home-grid { grid-template-columns:minmax(0,1.65fr) minmax(300px,1fr); } }
 .of-panel-head { display:flex; align-items:baseline; justify-content:space-between; gap:8px 14px; flex-wrap:wrap; margin-bottom:14px; }
 .of-panel-head h2 { font-size:20px; letter-spacing:-.035em; }

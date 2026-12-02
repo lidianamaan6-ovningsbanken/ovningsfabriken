@@ -11337,3 +11337,175 @@ profScore = function (b, p) {
 };
 const __lpProfLag = lpProf;
 lpProf = function (age) { const p = __lpProfLag(age); const t = clubTeam(); if (t && t.sf && age === lpAge()) { p.sf = t.sf; p.prefer = (SF_PROF[t.sf] || {}).prefer || p.prefer; } return p; };
+/* ===== Nya övningar december 2026 =====
+ * sam94–sam99: sex övningar ur Sams träningsdokument (Google Drive) som inte kom med i första omgången.
+ * egn01–egn03: tre egna övningar som fyller luckor i banken (underlapp i halvrummet, uppbyggnad via 6:an och 9:an,
+ * försvara den centrala zonen). Skrivna från grunden med egen organisation, regler och coachpunkter. */
+const NYA_OVN = [
+  {
+    id: 'sam94', name: 'Passning i kvadrat – spelaren i mitten vänder spelet', phase: 'Anfall', stage: 'Speluppbyggnad', cat: 'pass', type: 'Passningsövning',
+    ages: '10+', level: 'C', min: 4, max: 16, minutes: 15,
+    orig: '4 utespelare per kvadrat (10 x 10 m), bollar och konor. Målvakterna tränar för sig innanför straffområdet. 4 x 2 min jobb, 1,5 min aktivering emellan.',
+    org: 'Syfte: Bli spelbar rättvänd och flytta bollen i första tillslaget. Tre spelare står utanför kvadraten och en spelare i mitten. Bollen spelas in till spelaren i mitten, som tar emot och passar vidare till en annan sida. Den som passat flyttar sig direkt till den lediga sidan av kvadraten. Byt spelare i mitten efter varje omgång.',
+    rules: 'Pausaktivering: höftlyft, utfallssteg, handpromenad och knäböj.',
+    points: ['Gör dig spelbar rättvänd eller halvt rättvänd', 'Orientera dig innan bollen kommer', 'Ta emot med bortre foten och flytta bollen i första tillslaget', 'Den som passat flyttar sig direkt till ledig sida'],
+    easier: 'Mittspelaren får två tillslag och passningen går alltid till sidan mittemot.',
+    harder: 'Ett tillslag i mitten, eller en passiv försvarare som skuggar mittspelaren.',
+  },
+  {
+    id: 'sam95', name: 'Fritt spel 7 mot 7 – markering över hela planen', phase: 'Försvar', stage: 'Förhindra speluppbyggnad', cat: 'press', type: 'Matchlikt spel',
+    ages: '10+', level: 'B', min: 12, max: 16, minutes: 20, sfx: [7],
+    orig: '7 mot 7-plan, två mål med målvakter, västar och bollar. Spelets alla regler gäller: inkast, hörnor och inspark.',
+    org: 'Syfte: Genom att samarbeta i lagdelar ökar chansen att vinna bollen. Fritt spel 7 mot 7 med vanliga regler. Vid varje stopp påminner tränaren om att markering gäller över hela planen.',
+    rules: 'När forwarden pressar söker övriga spelare upp en motståndare och markerar. Backlinjen är beredd på en längre boll. Laget med boll försöker locka ut en motståndare genom att driva och utmana, och byter kant när det inte går att spela framåt.',
+    points: ['Samla alla utespelare i två av tre tredjedelar', 'Hög press: när forwarden pressar markerar resten', 'Håll laget kompakt i de tre korridorerna närmast bollen', 'Vid bollvinst: säker passning och byt yta', 'Med boll: driv och utmana för att skapa yta bakom', 'Skapa numerärt överläge där bollen är'],
+    easier: 'Tränaren stoppar spelet oftare och visar var markeringen ska vara.',
+    harder: 'Laget som vinner bollen på motståndarnas planhalva får dubbla mål.',
+  },
+  {
+    id: 'sam96', name: 'Fritt spel 7 mot 7 – guldzonen och assistytorna', phase: 'Anfall', stage: 'Komma till avslut och göra mål', cat: 'spel', type: 'Matchlikt spel',
+    ages: '10+', level: 'B', min: 12, max: 16, minutes: 25, sfx: [7],
+    orig: '7 mot 7-plan, två mål med målvakter, västar och bollar. Markera guldzonen (centralt framför mål) och assistytorna (vid sidan av straffområdet).',
+    org: 'Syfte: Genom samarbete när bollen närmar sig motståndarnas mål ökar chansen att göra mål. Fritt spel 7 mot 7. Kommer lagen sällan till straffområdena släpper tränaren in bollen på halva planen med båda lagen på den planhalvan.',
+    rules: 'Anfall: djupledslöpningar in i guldzonen och assistytorna, avslut eller passning in i guldzonen. Försvar: många spelare i guldzonen, täck skott och kliv snabbt ut i assistytorna för att stoppa inlägg.',
+    points: ['Löp i djupled in i guldzonen och assistytorna', 'Positionera dig i de två korridorerna närmast bollen', 'Avsluta helst på ett tillslag i guldzonen', 'Försvara guldzonen med många spelare', 'Spring mot skytten och täck skottet', 'Stoppa inlägg genom att snabbt ta dig ut till assistytan'],
+    easier: 'Mål efter passning från assistytan räknas dubbelt.',
+    harder: 'Begränsa till tre tillslag per spelare på motståndarnas planhalva.',
+  },
+  {
+    id: 'sam97', name: 'Fasta situationer – genomgång och träning på plan', phase: 'Anfall', stage: 'Komma till avslut och göra mål', cat: 'fast', type: 'Fast situation', style: 'of',
+    ages: '10+', level: 'C', min: 10, max: 22, minutes: 40,
+    orig: 'Hela laget, en planhalva med mål, bollar och västar. Dela in planhalvan i stationer: frisparkar, hörnor och inkast.',
+    org: 'Syfte: Tydliggöra hur laget agerar på fasta situationer, både när vi har bollen och när vi försvarar. Börja med en kort genomgång på plan där alla går till sina positioner. Dela sedan upp laget i stationer och träna varje fast situation tills alla vet sin uppgift.',
+    rules: 'Anfall: frisparkar mot mål, kantfrisparkar, hörnor (två varianter) och inkast. Försvar: frisparkar mot mål och hörnor. Avsluta med att spela där varje boll som går ur spel blir en fast situation.',
+    points: ['Alla ska veta sin position och sin uppgift', 'Starta löpningen när bollen slås, inte innan', 'Någon ska alltid stå kvar för returen och mot kontringen', 'I försvar: ansvara för din yta eller din spelare tills bollen är rensad'],
+    easier: 'Gå igenom en anfallsvariant och en försvarsvariant per träning.',
+    harder: 'Spel där tränaren ropar vilken variant som gäller precis innan bollen slås.',
+  },
+  {
+    id: 'sam98', name: 'Alla bär alla', phase: 'Förberedelse', stage: '', cat: 'lek', type: 'Lek med boll',
+    ages: '7+', level: 'C', min: 10, max: 30, minutes: 10,
+    orig: 'Lag med minst fem spelare. En kona per lag cirka 10 meter framför startlinjen.',
+    org: 'Syfte: Samarbete och styrka i lekform. Fyra spelare bär den femte, rundar konen framför laget och tar sig tillbaka till start. Den som bärs ligger med magen uppåt och spänner kroppen så att den blir lätt att bära. Byt så att alla blir burna. Stafetten är slut när alla i laget har burits.',
+    rules: 'Den som bärs får aldrig tappas – säkerheten går före farten. Byt bärare varje varv.',
+    points: ['Bär med raka ryggar och böj i benen', 'Den som bärs spänner hela kroppen', 'Prata med varandra – räkna till tre innan ni lyfter', 'Gå hellre säkert än snabbt'],
+    easier: 'Kortare sträcka, eller bär två och två en boll mellan er.',
+    harder: 'Längre sträcka eller slalom mellan konor.',
+  },
+  {
+    id: 'sam99', name: '2 mot 1 i flöde – väggspel eller överlappning', phase: 'Anfall', stage: 'Komma till avslut och göra mål', cat: 'duel', type: 'Överlägsenhet (t.ex. 3 mot 2)',
+    ages: '10+', level: 'B', min: 6, max: 12, minutes: 25,
+    orig: '6–12 spelare, yta 30 x 15 m, bollar och koner. 3 min spel, 1 min aktivering.',
+    org: 'Syfte: Ta sig förbi en motståndare i överläge. Bollhållaren spelar till medspelaren, som utmanar försvararen. Paret passerar med väggspel eller överlappning. När de når andra sidan startar två nya anfallare direkt åt andra hållet. Byt försvarare efter två anfall och byt roller efter tre minuter.',
+    rules: 'Pausaktivering: framstupa diagonallyft, utfallssteg, armhävningar med rotation, stegkombinationer och hoppa-landa-löp.',
+    points: ['Varför är det bra att utmana försvararen?', 'Hur skapar bollhållaren yta åt medspelaren?', 'Hur ska kroppen stå vid ett väggspel?', 'Hur kan du dölja vart passningen ska?', 'Hur vet medspelaren när passningen kommer?'],
+    easier: 'Försvararen får bara gå, inte springa.',
+    harder: 'En andra försvarare startar bakifrån när bollen passerat mittlinjen.',
+  },
+  {
+    id: 'egn01', name: 'Underlapp i halvrummet', phase: 'Anfall', stage: 'Komma till avslut och göra mål', cat: 'fin', type: 'Överlägsenhet (t.ex. 3 mot 2)',
+    ages: '12+', level: 'B', min: 6, max: 14, minutes: 20, sfx: [9, 11],
+    orig: 'Ett mål med målvakt, yta från mittlinjen till mål på en kant. Markera halvrummet (korridoren mellan kant och mitt) med koner. Bollar och västar.',
+    org: 'Syfte: Ta sig in bakom backlinjen i halvrummet. Kantspelaren står brett med bollen. Mittfältaren eller ytterbacken startar bakom och löper på insidan av kantspelaren, in i halvrummet. En ytterback och en mittback försvarar. Kantspelaren väljer: spela in till löparen i halvrummet, eller använda att försvararen följer med och gå själv mot kortlinjen. En forward attackerar straffområdet.',
+    rules: 'Anfallet måste avslutas inom 10 sekunder. Mål efter passning från halvrummet ger 2 poäng. Försvararna kontrar mot två små mål vid mittlinjen om de vinner bollen.',
+    points: ['Kantspelaren står brett och drar ut ytterbacken', 'Löparen startar när kantspelaren har bollen under kontroll', 'Löp på insidan, i halvrummet, inte bakom kantspelaren', 'Passningen ska framför löparen, så den kan ta emot i fart', 'Forwarden attackerar främre stolpen eller straffpunkten', 'Följer försvararen med löparen: gå själv'],
+    easier: 'Bara en försvarare, ytterbacken.',
+    harder: 'Lägg till en försvarande mittfältare som får följa löparen.',
+  },
+  {
+    id: 'egn02', name: 'Uppbyggnad via sexan och nian – skuggspel', phase: 'Anfall', stage: 'Speluppbyggnad', cat: 'pass', type: 'Passningsövning',
+    ages: '12+', level: 'C', min: 7, max: 12, minutes: 15, sfx: [9, 11],
+    orig: 'Halvplan, målvakt, två mittbackar, en defensiv mittfältare (6:a), en eller två innermittfältare och en forward (9:a). Koner som markerar motståndare. Ett mål.',
+    org: 'Syfte: Ett tydligt mönster för att spela sig förbi första pressen genom mitten. Målvakten spelar till en mittback. Sexan vänder sig så att den kan ta emot rättvänd, öppnar kroppen och tar emot. Samtidigt kommer nian ner mot bollen. Sexan spelar till nian, som lägger tillbaka till en innermittfältare som löper framåt. Avsluta med passning i djupled eller avslut. Kör mönstret från båda sidor.',
+    rules: 'Ingen motståndare i första steget, konerna visar var motståndarna står. Steg 2: en passiv försvarare på sexan. Steg 3: två försvarare som får pressa.',
+    points: ['Sexan scannar innan bollen kommer – titta över axeln', 'Öppna kroppen så att du kan spela framåt', 'Nian kommer ner i rätt ögonblick, när sexan har bollen på väg', 'Nian lägger tillbaka på ett tillslag', 'Innermittfältaren startar löpningen när nian tar emot', 'Passningarna efter marken och i rätt tempo'],
+    easier: 'Sexan får två tillslag och nian får vända när det är fritt.',
+    harder: 'Två försvarare som får pressa fullt från start.',
+  },
+  {
+    id: 'egn03', name: 'Försvara den centrala zonen', phase: 'Försvar', stage: 'Förhindra speluppbyggnad', cat: 'press', type: 'Spelövning med riktning',
+    ages: '11+', level: 'B', min: 10, max: 18, minutes: 25,
+    orig: 'Två tredjedelar av en plan, två mål med målvakter. Markera en central zon (ungefär straffområdets bredd) från mittlinjen och 20 meter in på försvarande lags planhalva.',
+    org: 'Syfte: Stänga mitten och tvinga motståndarna ut mot kanterna. Spel med lika många i varje lag. När det anfallande laget spelar en passning genom den centrala zonen och någon tar emot rättvänd där får de en poäng. Försvarande lag får en poäng när de vinner bollen och spelar framåt inom åtta sekunder.',
+    rules: 'Mål räknas som vanligt. Ett mål efter att bollen har gått genom den centrala zonen ger 2 mål. Försvarande lag vill tvinga spelet utåt och vinna bollen vid kanten.',
+    points: ['Håll avståndet tätt mellan lagdelarna, ingen yta mellan linjerna', 'Den närmaste pressar så att bollen inte kan spelas inåt', 'Mittfältarna täcker passningsvägarna in i zonen', 'Flytta över som ett lag när bollen går ut till kanten', 'Vid bollvinst: spela framåt direkt'],
+    easier: 'Den centrala zonen är smalare och försvarande lag får en extra spelare.',
+    harder: 'Anfallande lag får en joker som bara spelar i den centrala zonen.',
+  },
+];
+NYA_OVN.forEach(e => { if (!BANK.some(b => b.id === e.id)) BANK.push(e); });
+/* ===== Idag: dagens pass från säsongen =====
+ * Kortet för dagens träning visar var i säsongen passet ligger (tema, vecka, dag och dagens steg i upptrappningen)
+ * och har knapparna Skriv ut och Visa för spelarna. ”Visa för spelarna” bläddrar genom passets övningar i helskärm.
+ * ”Spelarantal” heter nu ”Närvaro idag”: tränaren anger hur många som kom och passet anpassas. */
+function idagSteg(s) {
+  if (!s || !s.seAuto) return null;
+  const st = seSteg((s.seDag || 1) - 1, s.seDagar || 1);
+  const tema = String(s.name || '').split(' – ').slice(1).join(' – ');
+  return { st, tema, rad: 'Vecka ' + (s.seVecka || 1) + ' av ' + (s.seVeckor || 1) + ' i temat · dag ' + (s.seDag || 1) + ' av ' + (s.seDagar || 1) };
+}
+const __wtpIdag = workspaceTodayPasses;
+workspaceTodayPasses = function (passes) {
+  let h = __wtpIdag.apply(this, arguments);
+  h = h.split('>Spelarantal</button>').join('>Närvaro idag</button>');
+  passes.forEach(s => {
+    const id = esc(s.id);
+    const run = h.indexOf('data-a="workspaceRun" data-id="' + id + '"'); if (run < 0) return;
+    /* Extra knappar efter ”Närvaro idag” */
+    const att = h.indexOf('</button>', h.indexOf('data-a="workspaceAttendance" data-id="' + id + '"', run));
+    if (att > 0) {
+      const extra = '<button type="button" class="of-pass-link" data-a="idagSkriv" data-id="' + id + '">Skriv ut</button>'
+        + '<button type="button" class="of-pass-link" data-a="idagVisa" data-id="' + id + '">Visa för spelarna</button>';
+      h = h.slice(0, att + 9) + extra + h.slice(att + 9);
+    }
+    /* Var i säsongen passet ligger */
+    const i = idagSteg(s); if (!i) return;
+    const art = h.lastIndexOf('<article', run); const p = h.indexOf('</p>', art); if (art < 0 || p < 0 || p > run) return;
+    const info = '<div class="idag-se"><span class="idag-se-steg idag-se-' + i.st.k + '">' + esc(i.st.t) + '</span>'
+      + '<span class="idag-se-rad">' + esc(i.rad) + '</span><span class="idag-se-d">' + esc(i.st.d) + '</span></div>';
+    h = h.slice(0, p + 4) + info + h.slice(p + 4);
+  });
+  return h;
+};
+/* Visa för spelarna: hela passet, en övning i taget */
+let IDAG_VISA = null;
+function idagVisaRita() {
+  const v = IDAG_VISA; const s = v && SESS[v.sid]; if (!s || !s.blocks.length) return;
+  const bl = s.blocks[v.i]; if (!bl || !bl.ex) return;
+  openBoard(bl.ex);
+  const inn = document.querySelector('#board-root .board-in'); if (!inn) return;
+  const n = s.blocks.length;
+  const nav = document.createElement('div'); nav.className = 'idag-visa-nav';
+  nav.innerHTML = '<button type="button" class="btn" data-a="idagVisaSteg" data-d="-1"' + (v.i === 0 ? ' disabled' : '') + '>‹ Förra</button>'
+    + '<span class="idag-visa-pos"><b>' + (v.i + 1) + ' av ' + n + '</b> · ' + esc(kindName(bl.kind)) + ' · ' + esc(String(bl.min || '')) + ' min</span>'
+    + '<button type="button" class="btn primary" data-a="idagVisaSteg" data-d="1"' + (v.i === n - 1 ? ' disabled' : '') + '>Nästa ›</button>';
+  inn.insertBefore(nav, inn.children[1] || null);
+}
+Object.assign(A, {
+  idagSkriv: el => { const s = SESS[el.dataset.id]; if (s && !s.removed) printSess(s); },
+  idagVisa: el => { const s = SESS[el.dataset.id]; if (!s || s.removed || !s.blocks.length) return; IDAG_VISA = { sid: s.id, i: 0 }; idagVisaRita(); },
+  idagVisaSteg: el => {
+    const v = IDAG_VISA; const s = v && SESS[v.sid]; if (!s) return;
+    v.i = Math.max(0, Math.min(s.blocks.length - 1, v.i + Number(el.dataset.d || 0)));
+    idagVisaRita(); document.querySelector('#board-root [data-a=idagVisaSteg][data-d="' + el.dataset.d + '"]:not([disabled])')?.focus();
+  },
+});
+/* Piltangenter bläddrar när passet visas för spelarna */
+document.addEventListener('keydown', e => {
+  if (!IDAG_VISA || !document.querySelector('#board-root .idag-visa-nav')) return;
+  if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); A.idagVisaSteg({ dataset: { d: e.key === 'ArrowRight' ? '1' : '-1' } }); }
+});
+(function () {
+  const css = document.createElement('style');
+  css.textContent = '.idag-se{display:grid;gap:4px;margin:10px 0 4px}'
+    + '.idag-se-steg{justify-self:start;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:#e9f3c9;color:#183d2c}'
+    + '.idag-se-steg.idag-se-mitt{background:#f6e3b4}'
+    + '.idag-se-steg.idag-se-match{background:#f4c7b4;color:#5a1d0a}'
+    + '.idag-se-rad{font-size:14px;opacity:.9}.idag-se-d{font-size:13px;opacity:.75}'
+    + '.idag-visa-nav{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:6px 0 10px}'
+    + '.idag-visa-nav .btn{min-height:48px;min-width:96px;background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.35)}'
+    + '.idag-visa-nav .btn.primary{background:#e9f3c9;color:#183d2c;border-color:#e9f3c9}.idag-visa-nav .btn:disabled{opacity:.3}'
+    + '.idag-visa-pos{text-align:center;font-size:15px}'
+    + '@media (max-width:420px){.idag-visa-pos{font-size:13px}.idag-visa-nav .btn{min-width:80px}}';
+  document.head.appendChild(css);
+})();

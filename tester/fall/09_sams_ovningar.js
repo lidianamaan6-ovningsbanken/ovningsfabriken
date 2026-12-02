@@ -2,7 +2,7 @@
 module.exports = {
   namn: 'Sams ritade övningar',
   kor: async ({ pg, ok }) => {
-    const n = await pg.evaluate(() => BANK.filter(b => /^sam\d+$/.test(b.id)).length);
+    const n = await pg.evaluate(() => SAM_OVN.length);
     ok('93 nya övningar i banken', n === 93, n);
     const sf = await pg.evaluate(() => ({ fel7i9: BANK.filter(b => b.sfx && !b.sfx.includes(9) && profOk(b, SF_PROF['9v9'])).length, ratt9: BANK.filter(b => b.id === 'sam38' && profOk(b, SF_PROF['9v9'])).length, fel9i7: BANK.filter(b => b.id === 'sam38' && profOk(b, SF_PROF['7v7'])).length }));
     ok('spelformen styr: 9 mot 9-övning visas för 9 mot 9, inte för 7 mot 7', sf.ratt9 === 1 && sf.fel9i7 === 0 && sf.fel7i9 === 0, sf);
