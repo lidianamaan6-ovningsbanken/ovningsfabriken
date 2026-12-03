@@ -58,12 +58,12 @@ function piSkiss(r) {
 function piDetHTML(ex) {
   const b = ex.fromBank || /^bank-/.test(ex.id) ? bankById(ex.basedOn || String(ex.id).replace(/^bank-/, '')) : null; if (!b) return '';
   const r = passarIdag(b);
-  const media = (typeof OF_EXERCISE_FILM_IDS !== 'undefined' && OF_EXERCISE_FILM_IDS.has(b.id)) ? 'Filmen' : 'Animationen';
+  const media = (typeof OF_EXERCISE_FILM_IDS !== 'undefined' && OF_EXERCISE_FILM_IDS.has(b.id)) ? 'Filmen' : getAnim(ex) ? 'Animationen' : '';
   let h = '<section class="det-sec pi-det"><div class="spread"><h3>Dagens uppställning</h3>' + piBadge(r) + '</div>';
   if (r.status === 'inte') h += '<p class="small">' + esc(r.why || 'Övningen går inte att köra med ' + r.n + ' spelare.') + '</p><p class="tiny muted">Ändra antal spelare under Mer, eller välj en annan övning.</p>';
   else {
     h += '<p class="small"><b>' + piRad(r) + '</b></p>';
-    if (r.anpassad && r.bas) h += '<p class="small pi-anp">Grundövningen är <b>' + esc(r.bas) + '</b>. Med ' + r.n + ' spelare blir det <b>' + esc(r.grupper) + '</b>. ' + media + ' visar grundövningen.</p>';
+    if (r.anpassad && r.bas) h += '<p class="small pi-anp">Grundövningen är <b>' + esc(r.bas) + '</b>. Med ' + r.n + ' spelare blir det <b>' + esc(r.grupper) + '</b>.' + (media ? ' ' + media + ' visar grundövningen.' : '') + '</p>';
     h += piSkiss(r);
     h += '<p class="tiny muted">Samma uppställning följer med när du lägger övningen i ett pass.</p>';
   }
