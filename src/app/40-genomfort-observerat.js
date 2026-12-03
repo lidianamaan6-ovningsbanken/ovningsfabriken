@@ -128,7 +128,7 @@ devHTML = function () {
   let h = __devHTMLGj.apply(this, arguments);
   h = h.replace('Så fylls Utveckling på', 'Så fylls Träningshistoriken på').replace(/ minuter i huvudövningar och spel/, ' genomförda minuter i huvudövningar och spel');
   const R = ST.devRange || '8'; const to = todayStr(); const from = R === 'all' ? '0000' : addDays(to, -7 * Number(R));
-  const L = sessList().filter(s => s.date && s.date >= from && s.date <= to && s.blocks && s.blocks.length);
+  const L = sessList().filter(s => s.date && s.date >= from && s.date <= to && !s.installt && s.blocks && s.blocks.length);   /* inställda pass är inte planerade */
   const plan = L.reduce((a, s) => a + s.blocks.reduce((x, b) => x + (b.kind === 'warm' ? 0 : Number(b.min) || 0), 0), 0);
   const gj = L.reduce((a, s) => a + s.blocks.reduce((x, b) => x + (b.kind === 'warm' ? 0 : gjortMin(s, b) || 0), 0), 0);
   const obs = []; L.slice().sort((a, b) => b.date.localeCompare(a.date)).forEach(s => s.blocks.forEach(b => { if (b.obs) obs.push({ s, b }); }));

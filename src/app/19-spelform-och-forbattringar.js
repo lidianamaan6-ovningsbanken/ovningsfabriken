@@ -135,7 +135,7 @@ function workspaceToday() {
   const today = todayStr();
   const passes = sessList();
   const matches = matchList();
-  const upcomingPasses = passes.filter(s => s.date && s.date >= today && !s.completedAt
+  const upcomingPasses = passes.filter(s => s.date && s.date >= today && !s.completedAt && !s.installt
     && (!team || !s.teamId || s.teamId === team.id) && s.blocks.length)
     .sort((a, b) => a.date.localeCompare(b.date) || (a.time || '99:99').localeCompare(b.time || '99:99'));
   const todaysPasses = upcomingPasses.filter(s => s.date === today);

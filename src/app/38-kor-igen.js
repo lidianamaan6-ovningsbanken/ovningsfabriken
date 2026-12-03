@@ -4,7 +4,7 @@
  * Det nya passet visar vad som är behållet och vad som är bytt, och hur blocken gick förra gången. */
 function igenSenaste() {
   const today = todayStr(); let team = null; try { team = clubTeam(); } catch (e) { }
-  return sessList().filter(s => s.date && s.date < today && s.blocks && s.blocks.length && (!team || !s.teamId || s.teamId === team.id))
+  return sessList().filter(s => s.date && s.date < today && !s.installt && s.blocks && s.blocks.length && (!team || !s.teamId || s.teamId === team.id))
     .sort((a, b) => b.date.localeCompare(a.date))[0] || null;
 }
 function igenSkapa(s, datum) {
