@@ -628,8 +628,10 @@ function progression(stage, k, n) {
 }
 function stepFor(i, k) { if (k === 1) return STEP_TXT[2]; const r = i / (k - 1); return r < .25 ? STEP_TXT[0] : r < .6 ? STEP_TXT[1] : r < .95 ? STEP_TXT[2] : STEP_TXT[3]; }
 var seasonHTML; /* äldre version borttagen, den aktuella definieras längre ner */
-function weekRange(p) { const out = []; let w = p.from; for (let i = 0; i < 26; i++) { out.push(w); if (w === p.to) break; w = (w % 52) + 1; } return out; }
-document.addEventListener('change', e => { const k = e.target.dataset && e.target.dataset.pf; if (!k) return; ST.perForm = Object.assign({ from: isoWeek(new Date()), to: ((isoWeek(new Date()) + 1) % 52) + 1, stage: 'Speluppbyggnad' }, ST.perForm || {}); ST.perForm[k] = Number(e.target.value); persist(); });
+/* Antal ISO-veckor i året vi planerar i (2026 har 53). Veckonummer i planen räknas runt efter den sista veckan. */
+function ofV() { const d = new Date(); const w = isoWeek(d); let y = d.getFullYear(); if (d.getMonth() === 0 && w >= 52) y--; if (d.getMonth() === 11 && w === 1) y++; return isoWeek(new Date(y, 11, 28)); }
+function weekRange(p) { const out = []; let w = p.from; for (let i = 0; i < 26; i++) { out.push(w); if (w === p.to) break; w = (w % ofV()) + 1; } return out; }
+document.addEventListener('change', e => { const k = e.target.dataset && e.target.dataset.pf; if (!k) return; ST.perForm = Object.assign({ from: isoWeek(new Date()), to: ((isoWeek(new Date()) + 1) % ofV()) + 1, stage: 'Speluppbyggnad' }, ST.perForm || {}); ST.perForm[k] = Number(e.target.value); persist(); });
 
 /* ---------- Coachning per roll och variationer (i detaljvyn) ---------- */
 const roleKey = ex => ex.basedOn || ex.id;
@@ -766,8 +768,8 @@ Object.assign(A, {
     const ctx = 'Förra passet "' + s.name + '" (' + s.date + '): ' + s.blocks.map(b => kindName(b.kind) + ': ' + b.ex.name).join('; ') + '. Tränarens reflektion: ' + (s.reflection || 'ingen') + '.';
     buildSession((s.focus || s.name) + (s.reflection ? ' – fortsätt utifrån reflektionen' : ''), { context: ctx, name: 'Nästa pass: ' + (s.focus || s.name).slice(0, 50), onBusy: () => openSess(s.id, true) });
   },
-  pfStage: el => { ST.perForm = Object.assign({ from: isoWeek(new Date()), to: ((isoWeek(new Date()) + 1) % 52) + 1 }, ST.perForm || {}, { stage: el.dataset.v }); persist(); render(); },
-  addPeriod: () => { const F = Object.assign({ from: isoWeek(new Date()), to: ((isoWeek(new Date()) + 1) % 52) + 1, stage: 'Speluppbyggnad' }, ST.perForm || {}); ST.season = ST.season || { periods: [] }; ST.season.periods.push({ id: 'per-' + uid(), from: F.from, to: F.to, stage: F.stage }); saveSeason(); render(); toast('Perioden är tillagd'); },
+  pfStage: el => { ST.perForm = Object.assign({ from: isoWeek(new Date()), to: ((isoWeek(new Date()) + 1) % ofV()) + 1 }, ST.perForm || {}, { stage: el.dataset.v }); persist(); render(); },
+  addPeriod: () => { const F = Object.assign({ from: isoWeek(new Date()), to: ((isoWeek(new Date()) + 1) % ofV()) + 1, stage: 'Speluppbyggnad' }, ST.perForm || {}); ST.season = ST.season || { periods: [] }; ST.season.periods.push({ id: 'per-' + uid(), from: F.from, to: F.to, stage: F.stage }); saveSeason(); render(); toast('Perioden är tillagd'); },
   delPeriod: el => { ST.season.periods = ST.season.periods.filter(p => p.id !== el.dataset.id); saveSeason(); render(); },
   weekPass: async el => {
     const p = ST.season.periods.find(x => x.id === el.dataset.pid); const w = Number(el.dataset.w), i = Number(el.dataset.i); const ws = weekRange(p); const st = stepFor(i, ws.length);

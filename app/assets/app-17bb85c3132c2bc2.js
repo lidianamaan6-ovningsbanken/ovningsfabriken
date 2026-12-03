@@ -5770,8 +5770,10 @@ function progression(stage, k, n) {
 }
 function stepFor(i, k) { if (k === 1) return STEP_TXT[2]; const r = i / (k - 1); return r < .25 ? STEP_TXT[0] : r < .6 ? STEP_TXT[1] : r < .95 ? STEP_TXT[2] : STEP_TXT[3]; }
 var seasonHTML; /* äldre version borttagen, den aktuella definieras längre ner */
-function weekRange(p) { const out = []; let w = p.from; for (let i = 0; i < 26; i++) { out.push(w); if (w === p.to) break; w = (w % 52) + 1; } return out; }
-document.addEventListener('change', e => { const k = e.target.dataset && e.target.dataset.pf; if (!k) return; ST.perForm = Object.assign({ from: isoWeek(new Date()), to: ((isoWeek(new Date()) + 1) % 52) + 1, stage: 'Speluppbyggnad' }, ST.perForm || {}); ST.perForm[k] = Number(e.target.value); persist(); });
+/* Antal ISO-veckor i året vi planerar i (2026 har 53). Veckonummer i planen räknas runt efter den sista veckan. */
+function ofV() { const d = new Date(); const w = isoWeek(d); let y = d.getFullYear(); if (d.getMonth() === 0 && w >= 52) y--; if (d.getMonth() === 11 && w === 1) y++; return isoWeek(new Date(y, 11, 28)); }
+function weekRange(p) { const out = []; let w = p.from; for (let i = 0; i < 26; i++) { out.push(w); if (w === p.to) break; w = (w % ofV()) + 1; } return out; }
+document.addEventListener('change', e => { const k = e.target.dataset && e.target.dataset.pf; if (!k) return; ST.perForm = Object.assign({ from: isoWeek(new Date()), to: ((isoWeek(new Date()) + 1) % ofV()) + 1, stage: 'Speluppbyggnad' }, ST.perForm || {}); ST.perForm[k] = Number(e.target.value); persist(); });
 
 /* ---------- Coachning per roll och variationer (i detaljvyn) ---------- */
 const roleKey = ex => ex.basedOn || ex.id;
@@ -5908,8 +5910,8 @@ Object.assign(A, {
     const ctx = 'Förra passet "' + s.name + '" (' + s.date + '): ' + s.blocks.map(b => kindName(b.kind) + ': ' + b.ex.name).join('; ') + '. Tränarens reflektion: ' + (s.reflection || 'ingen') + '.';
     buildSession((s.focus || s.name) + (s.reflection ? ' – fortsätt utifrån reflektionen' : ''), { context: ctx, name: 'Nästa pass: ' + (s.focus || s.name).slice(0, 50), onBusy: () => openSess(s.id, true) });
   },
-  pfStage: el => { ST.perForm = Object.assign({ from: isoWeek(new Date()), to: ((isoWeek(new Date()) + 1) % 52) + 1 }, ST.perForm || {}, { stage: el.dataset.v }); persist(); render(); },
-  addPeriod: () => { const F = Object.assign({ from: isoWeek(new Date()), to: ((isoWeek(new Date()) + 1) % 52) + 1, stage: 'Speluppbyggnad' }, ST.perForm || {}); ST.season = ST.season || { periods: [] }; ST.season.periods.push({ id: 'per-' + uid(), from: F.from, to: F.to, stage: F.stage }); saveSeason(); render(); toast('Perioden är tillagd'); },
+  pfStage: el => { ST.perForm = Object.assign({ from: isoWeek(new Date()), to: ((isoWeek(new Date()) + 1) % ofV()) + 1 }, ST.perForm || {}, { stage: el.dataset.v }); persist(); render(); },
+  addPeriod: () => { const F = Object.assign({ from: isoWeek(new Date()), to: ((isoWeek(new Date()) + 1) % ofV()) + 1, stage: 'Speluppbyggnad' }, ST.perForm || {}); ST.season = ST.season || { periods: [] }; ST.season.periods.push({ id: 'per-' + uid(), from: F.from, to: F.to, stage: F.stage }); saveSeason(); render(); toast('Perioden är tillagd'); },
   delPeriod: el => { ST.season.periods = ST.season.periods.filter(p => p.id !== el.dataset.id); saveSeason(); render(); },
   weekPass: async el => {
     const p = ST.season.periods.find(x => x.id === el.dataset.pid); const w = Number(el.dataset.w), i = Number(el.dataset.i); const ws = weekRange(p); const st = stepFor(i, ws.length);
@@ -7750,7 +7752,7 @@ function lpMakeSeason() {
   const taken = new Set(se.periods.flatMap(weekRange));
   let w = isoWeek(new Date()); const nP = Math.ceil(weeks / len); let made = 0, guard = 0;
   while (made < nP && guard < 60) {
-    guard++; const ws = []; for (let i = 0; i < len; i++) { ws.push(w); w = (w % 52) + 1; }
+    guard++; const ws = []; for (let i = 0; i < len; i++) { ws.push(w); w = (w % ofV()) + 1; }
     if (ws.some(x => taken.has(x))) continue;
     const t = th[made % th.length];
     se.periods.push({ id: 'per-' + uid(), from: ws[0], to: ws[ws.length - 1], stage: t.stage, lp: { age, fard: t.fard, spel: t.spel } });
@@ -7854,17 +7856,17 @@ function lpSeasonCard() {
 }
 seasonHTML = function () {
   const se = ST.season || (ST.season = { periods: [] }); const w0 = isoWeek(new Date());
-  const weeks = Array.from({ length: 20 }, (_, i) => ((w0 - 1 + i) % 52) + 1);
+  const weeks = Array.from({ length: 20 }, (_, i) => ((w0 - 1 + i) % ofV()) + 1);
   const perOf = w => se.periods.find(p => weekRange(p).includes(w));
   let h = ofIsJfa() ? lpSeasonCard() : '';
   /* G24: kalendern visar lika många veckor som planen (minst 12), med årtal och vanliga lov */
-  const ahead = p => ((p.to - w0 + 52) % 52) + 1; const span = Math.min(52, Math.max(12, ...se.periods.map(ahead)));
-  const y0 = new Date().getFullYear(); const cal = Array.from({ length: span }, (_, i) => { const w = ((w0 - 1 + i) % 52) + 1; return { w, y: y0 + (w0 - 1 + i >= 52 ? 1 : 0), first: i === 0 || w === 1 }; });
-  const lov = w => w === 44 ? 'Höstlov' : (w === 52 || w === 1) ? 'Jullov' : w === 9 ? 'Sportlov (Stockholm)' : (w >= 26 && w <= 32) ? 'Sommaruppehåll' : '';
+  const ahead = p => ((p.to - w0 + ofV()) % ofV()) + 1; const span = Math.min(ofV(), Math.max(12, ...se.periods.map(ahead)));
+  const y0 = new Date().getFullYear(); const cal = Array.from({ length: span }, (_, i) => { const w = ((w0 - 1 + i) % ofV()) + 1; return { w, y: y0 + (w0 - 1 + i >= ofV() ? 1 : 0), first: i === 0 || w === 1 }; });
+  const lov = w => w === 44 ? 'Höstlov' : (w >= 52 || w === 1) ? 'Jullov' : w === 9 ? 'Sportlov (Stockholm)' : (w >= 26 && w <= 32) ? 'Sommaruppehåll' : '';
   h += '<p class="small muted wk-legend">' + span + ' veckor framåt' + (se.periods.length ? ' – så långt planen räcker' : '') + '. <span class="wk-lov-key"></span> = vanligt lov eller uppehåll (kontrollera er kommun).</p>';
   h += '<div class="weeks" role="list">' + cal.map(({ w, y, first }) => { const p = perOf(w); const k = p ? phaseKey(stagePhase(p.stage)) : ''; const l = lov(w); return (first ? '<span class="wk-year">' + y + '</span>' : '') + '<span role="listitem" class="wk' + (p ? ' on ' + k : '') + (w === w0 ? ' now' : '') + (l ? ' lov' : '') + '" title="Vecka ' + w + ' ' + y + (l ? ' · ' + l : '') + (p ? ': ' + esc(p.lp ? lpThemeName(p.lp) : p.stage) : '') + '"><b class="num">' + w + '</b></span>'; }).join('') + '</div>';
-  const F = Object.assign({ from: w0, to: ((w0 + 1) % 52) + 1, stage: 'Speluppbyggnad' }, ST.perForm || {});
-  if (!se.periods.length) h += '<div class="card empty"><h3 style="color:var(--ink)">Ingen säsongsplan än</h3><p>Lägg till en period, till exempel <i>Speluppbyggnad v. ' + w0 + '–' + (((w0 + 2) % 52) + 1) + '</i>. Då får du förslag på pass vecka för vecka.</p><button type="button" class="btn primary" data-a="perFormOpen">+ Lägg till en period</button></div>';
+  const F = Object.assign({ from: w0, to: ((w0 + 1) % ofV()) + 1, stage: 'Speluppbyggnad' }, ST.perForm || {});
+  if (!se.periods.length) h += '<div class="card empty"><h3 style="color:var(--ink)">Ingen säsongsplan än</h3><p>Lägg till en period, till exempel <i>Speluppbyggnad v. ' + w0 + '–' + (((w0 + 2) % ofV()) + 1) + '</i>. Då får du förslag på pass vecka för vecka.</p><button type="button" class="btn primary" data-a="perFormOpen">+ Lägg till en period</button></div>';
   h += '<details class="card per-form"' + (ST.perFormOpen ? ' open' : '') + '><summary><b>+ Egen period (bara skede)</b></summary><div class="stack" style="gap:10px;padding-top:10px">' +
     '<div class="row"><label class="meta-i"><span class="label">Från vecka</span><select data-pf="from">' + weeks.map(w => '<option' + (w === F.from ? ' selected' : '') + '>' + w + '</option>').join('') + '</select></label><label class="meta-i"><span class="label">Till vecka</span><select data-pf="to">' + weeks.map(w => '<option' + (w === F.to ? ' selected' : '') + '>' + w + '</option>').join('') + '</select></label></div>' +
     '<span class="label">Tema</span>' + ['att', 'def', 'tra'].map(k => '<div class="chips">' + PHASES[k].stages.map(st => '<button type="button" class="chip' + (F.stage === st ? ' on' : '') + '" data-a="pfStage" data-v="' + esc(st) + '"><span class="dot" style="background:var(--' + PHASES[k].cls + ')"></span>' + esc(st) + '</button>').join('') + '</div>').join('') +
@@ -12514,5 +12516,185 @@ planTabHTML = function () { return __planTabGj.apply(this, arguments).replace(/(
     + '.obs-fokus{margin:10px 0;padding:10px 14px;background:#eef6ff;border:1px solid #9cbfe6;border-radius:12px;color:#14263a}.obs-fokus p{margin:0 0 2px}'
     + '.obs-forra{padding:10px 14px;margin:10px 0}.obs-forra p{margin:0 0 6px}.obs-forra ul,.gj-obs{list-style:none;padding:0;margin:0;display:grid;gap:8px}'
     + '.obs-forra li{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}.gj-obs li{display:grid;gap:2px;font-size:14px}';
+  document.head.appendChild(css);
+})();
+/* ===== Planering: säsongen räknar rätt på sin egen plan =====
+ * 8 veckor med 3 veckor per tema blir 3 + 3 + 2 – inte tre hela teman (9 veckor).
+ * Tränaren ser förslaget (3 + 3 + 2) och vad som händer med befintliga pass innan något sparas, och kan ångra.
+ * Genomförda och passerade säsongspass behålls alltid – de är träningshistorik.
+ * Skapas planen om och en vecka byter tema visas vilka befintliga pass som bygger på det gamla temat. */
+const lpStartV = () => { const w0 = isoWeek(new Date()); return ((w0 - 1 + (ST.lpStart || 0)) % ofV()) + 1; };
+function lpForslag() {
+  const age = lpAge(); const th = lpThemes(age); const weeks = ST.lpWeeks || 16, len = ST.lpLen || 2;
+  const own = ((ST.season || {}).periods || []).filter(p => !p.lp);
+  const taken = new Set(own.flatMap(weekRange));
+  const chunks = []; let cur = []; let w = lpStartV(); let free = 0, guard = 0;
+  while (free < weeks && guard++ < 104) {
+    if (taken.has(w)) { if (cur.length) { chunks.push(cur); cur = []; } }
+    else { cur.push(w); free++; if (cur.length === len) { chunks.push(cur); cur = []; } }
+    w = (w % ofV()) + 1;
+  }
+  if (cur.length) chunks.push(cur);
+  return { age, weeks, len, th, perioder: chunks.map((ws, k) => ({ ws, t: th.length ? th[k % th.length] : null })).filter(x => x.t) };
+}
+lpMakeSeason = function () {
+  const F = lpForslag(); if (!F.th.length) return 0;
+  const se = ST.season || (ST.season = { periods: [] });
+  se.periods = se.periods.filter(p => !p.lp);
+  F.perioder.forEach(({ ws, t }) => se.periods.push({ id: 'per-' + uid(), from: ws[0], to: ws[ws.length - 1], stage: t.stage, lp: { age: F.age, fard: t.fard, spel: t.spel } }));
+  saveSeason(); return F.perioder.length;
+};
+/* Pass som bygger på ett annat tema än det som nu gäller för deras vecka */
+function lpPaverkade(F) {
+  const ny = new Map(); F.perioder.forEach(({ ws, t }) => ws.forEach(w => ny.set(w, t)));
+  return sessList().filter(s => s.lp && s.week && !s.completedAt && s.date >= todayStr()).map(s => {
+    const t = ny.get(s.week); if (!t) return null;
+    if (t.fard === s.lp.fard && t.spel === s.lp.spel) return null;
+    return { s, fran: lpThemeName(s.lp), till: lpThemeName(t) };
+  }).filter(Boolean);
+}
+/* Säsongskortet (det som visas under Säsong): förslaget i klartext och vad som påverkas, innan något sparas */
+function seForslag() {
+  const o = seOpt(); const { weeks } = seWeeks(o); const L = []; for (let i = 0; i < weeks.length; i += o.len) L.push(weeks.slice(i, i + o.len));
+  return { o, weeks, L };
+}
+/* Säsongspass som redan är körda eller passerade behålls – de är träningshistorik */
+const seBevaras = s => s.seAuto && (s.completedAt || (s.date && s.date < todayStr()) || (s.blocks || []).some(b => b.gjort));
+function sePaverkas() { const A0 = sessList().filter(s => s.seAuto); return { behalls: A0.filter(seBevaras), ersatts: A0.filter(s => !seBevaras(s)) }; }
+const __seKortHTMLV = seKortHTML;
+seKortHTML = function () {
+  const h = __seKortHTMLV.apply(this, arguments);
+  const { o, weeks, L } = seForslag(); if (!weeks.length) return h;
+  const kort = L.some(g => g.length < o.len);
+  let f = '<p class="se-forslag small"><b>Förslag: ' + L.length + ' teman, ' + L.map(g => g.length).join(' + ') + ' = ' + weeks.length + ' veckor</b> (v.' + weeks[0].w + '–v.' + weeks[weeks.length - 1].w + ')'
+    + (kort ? '. Sista temat blir kortare så att planen blir exakt ' + weeks.length + ' veckor.' : '') + '</p>';
+  const P = sePaverkas();
+  if (P.behalls.length || P.ersatts.length) f += '<div class="se-paverkas small" role="note"><b>Det här händer med passen du redan har:</b><ul>'
+    + (P.behalls.length ? '<li>' + P.behalls.length + ' genomförda eller passerade pass behålls som de är – din träningshistorik ändras inte.</li>' : '')
+    + (P.ersatts.length ? '<li>' + P.ersatts.length + ' kommande pass från förra planen ersätts. Du kan ångra direkt efteråt.</li>' : '') + '</ul></div>';
+  return h.replace(/(<p class="se-sum">)/, f + '$1');
+};
+let SE_ANGRA = null;
+const __seMakeV = seMake;
+seMake = function () {
+  const P = sePaverkas();
+  if (P.ersatts.length && !confirm(P.ersatts.length + ' kommande pass från förra säsongsplanen ersätts av den nya planen.'
+    + (P.behalls.length ? '\n' + P.behalls.length + ' genomförda eller passerade pass behålls.' : '') + '\n\nPass du har skapat själv påverkas inte. Du kan ångra direkt efteråt.')) return;
+  const fore = { sess: P.ersatts.map(s => clone(s)), season: clone(ST.season || { periods: [] }), ids: new Set(sessList().map(s => s.id)) };
+  /* de bevarade passen göms för den gamla funktionen så att de inte tas bort */
+  P.behalls.forEach(s => { s.seAuto = false; s.seBevarad = true; });
+  const c = window.confirm; window.confirm = () => true;
+  let r; try { r = __seMakeV.apply(this, arguments); } finally { window.confirm = c; P.behalls.forEach(s => { s.seAuto = true; SESS[s.id] = Object.assign(s, { updatedAt: Date.now() }); }); persistSess(); }
+  const nya = sessList().filter(s => !fore.ids.has(s.id)).map(s => s.id);
+  if (nya.length) {
+    SE_ANGRA = Object.assign(fore, { nya });
+    const t = $('#toast-root'); t.innerHTML = '<div class="toast se-angra-t">' + nya.length + ' pass skapade' + (P.behalls.length ? ' · ' + P.behalls.length + ' äldre behölls' : '') + ' <button type="button" class="link-b" data-a="seAngra">Ångra</button></div>';
+    clearTimeout(toast.t); toast.t = setTimeout(() => { t.innerHTML = ''; }, 9000);
+  }
+  return r;
+};
+Object.assign(A, {
+  seAngra: () => {
+    const u = SE_ANGRA; if (!u) return; SE_ANGRA = null;
+    u.nya.forEach(id => { SESS[id] = { id, removed: true, updatedAt: Date.now() }; });
+    u.sess.forEach(s => { SESS[s.id] = Object.assign(s, { updatedAt: Date.now() }); });
+    ST.season = u.season; saveSeason(); persistSess(); persist(); render(); toast('Säsongsplanen är återställd');
+  },
+  lpSeason: () => {
+    const F = lpForslag(); const P = lpPaverkade(F);
+    if (P.length && !confirm('Planen ändrar tema för pass du redan har:\n\n' + P.slice(0, 6).map(x => '• ' + x.s.name + ' (v.' + x.s.week + '): ' + x.fran + ' → ' + x.till).join('\n')
+      + '\n\nOK = skapa planen. Passen behålls och märks med att veckans tema har ändrats, så att du kan behålla eller bygga om dem.\nAvbryt = ändra ingenting.')) return;
+    const n = lpMakeSeason();
+    P.forEach(x => { x.s.temaAndrat = { fran: x.fran, till: x.till, at: Date.now() }; saveSess(x.s); });
+    render(); toast(n ? n + ' teman, ' + F.perioder.map(p => p.ws.length).join(' + ') + ' veckor' + (P.length ? ' · ' + P.length + ' pass märkta med nytt tema' : '') : 'Hittade inga lediga veckor');
+  },
+  temaBehall: () => { const s = curSess(); if (!s) return; delete s.temaAndrat; saveSess(s); openSess(s.id, true); },
+});
+/* Passvyn: säg till när veckans tema har ändrats efter att passet byggdes */
+const __sessHTMLTema = sessHTML;
+sessHTML = function (s) {
+  let h = __sessHTMLTema.apply(this, arguments); if (!s || !s.temaAndrat) return h;
+  const box = '<div class="tema-andrat card" role="status"><p><b>Vecka ' + esc(String(s.week)) + ' har bytt tema:</b> ' + esc(s.temaAndrat.fran) + ' → ' + esc(s.temaAndrat.till) + '. Passet bygger på det gamla temat.</p>'
+    + '<div class="row"><button type="button" class="btn sm" data-a="temaBehall">Behåll passet som det är</button><span class="tiny muted">Vill du anpassa: bygg ett nytt pass från veckan under Säsong.</span></div></div>';
+  const i = h.indexOf('<div class="of-section-head"><h2>Passets upplägg'); return i >= 0 ? h.slice(0, i) + box + h.slice(i) : h;
+};
+(function () {
+  const css = document.createElement('style');
+  css.textContent = '.se-forslag{margin:8px 0}.se-paverkas{margin:8px 0;padding:8px 12px;border-radius:12px;background:#fff6e5}.se-paverkas ul{margin:4px 0 0;padding-left:18px}.se-angra-t{pointer-events:auto}.se-angra-t .link-b{color:inherit;text-decoration:underline;font-weight:700;margin-left:8px}'
+    + '.tema-andrat{padding:10px 14px;margin:12px 0;background:#fff6e5;border-color:#e7b85c}.tema-andrat p{margin:0 0 6px}';
+  document.head.appendChild(css);
+})();
+/* ===== Pass från veckans tema hamnar på rätt dag =====
+ * Tidigare fick ett pass byggt från vecka 4 dagens datum och saknade övningen som stod bredvid knappen.
+ * Nu öppnas ett utkast för rätt vecka: tränaren väljer träningsdag (förvald från lagets träningsdagar),
+ * och veckans övning tas med om tränaren vill. Knappen heter ”Bygg pass från veckans tema”;
+ * övningen bredvid heter ”Veckans övning” och öppnar övningen. */
+let WP_UTKAST = null;   /* { date, exId } medan passet byggs */
+/* Måndagen i ISO-vecka w, i planens närhet (veckor strax bakåt räknas bakåt, övriga framåt) */
+function veckaMandag(w) {
+  const d = new Date(); const w0 = isoWeek(d); const V = ofV();
+  let diff = (w - w0 + V) % V; if (diff > V - 8) diff -= V;
+  const m = new Date(d.getFullYear(), d.getMonth(), d.getDate() - ((d.getDay() + 6) % 7) + diff * 7, 12);
+  return m;
+}
+const lagDagar = () => { const o = ST.seDays || {}; return Array.isArray(o.dagar) ? o.dagar : []; };
+function wpDialog(el) {
+  const p = ((ST.season || {}).periods || []).find(x => x.id === el.dataset.pid); if (!p) return;
+  const w = Number(el.dataset.w), i = Number(el.dataset.i);
+  const mon = veckaMandag(w); const idag = todayStr(); const dag = [];
+  for (let k = 0; k < 7; k++) { const d = new Date(mon); d.setDate(mon.getDate() + k); dag.push(d); }
+  const L = lagDagar(); const ok = d => seYmd(d) >= idag;
+  const forval = dag.find(d => L.includes(d.getDay()) && ok(d)) || dag.find(ok) || dag[0];
+  const prog = p.lp ? lpProgression(p, weekRange(p).length, ST.n) : progression(p.stage, weekRange(p).length, ST.n);
+  const ov = prog[i];
+  WP_UTKAST = { pid: p.id, w, i, date: seYmd(forval), exId: ov ? ov.id : '' , med: !!ov };
+  const r = $('#m2-root'); if (!r) return;
+  r.innerHTML = '<div class="modal-wrap" role="dialog" aria-modal="true" aria-labelledby="wp-h"><div class="modal wp">'
+    + '<h2 id="wp-h">Bygg pass från veckans tema</h2><p class="small muted">Vecka ' + w + ' · ' + esc(p.lp ? lpThemeName(p.lp) : p.stage) + '</p>'
+    + '<span class="label">Träningsdag</span><div class="wp-dagar" role="group" aria-label="Välj träningsdag">'
+    + dag.map(d => '<button type="button" class="chip' + (seYmd(d) === WP_UTKAST.date ? ' on' : '') + (L.includes(d.getDay()) ? ' lag' : '') + '" data-a="wpDag" data-d="' + seYmd(d) + '"' + (ok(d) ? '' : ' disabled') + ' aria-pressed="' + (seYmd(d) === WP_UTKAST.date) + '">' + seDagNamn(d).slice(0, 3) + ' ' + d.getDate() + '/' + (d.getMonth() + 1) + '</button>').join('') + '</div>'
+    + '<p class="tiny muted">' + (L.length ? 'Markerade dagar är lagets träningsdagar (' + SE_DAGAR.filter(x => L.includes(x[0])).map(x => x[1].toLowerCase()).join(', ') + '). Ändra dem under Säsong → träningsdagar.' : 'Tips: ange lagets träningsdagar under Säsong så föreslås rätt dag direkt.') + '</p>'
+    + (ov ? '<label class="wp-ov"><input type="checkbox" data-wp-med ' + (WP_UTKAST.med ? 'checked' : '') + '> Ta med veckans övning: <b>' + esc(ov.name) + '</b></label>' : '')
+    + '<div class="up-btns"><button type="button" class="btn primary" data-a="wpBygg">Bygg passet</button><button type="button" class="btn ghost" data-a="wpStang">Avbryt</button></div></div></div>';
+  r.querySelector('[data-wp-med]')?.addEventListener('change', e => { if (WP_UTKAST) WP_UTKAST.med = e.target.checked; });
+}
+const __weekPassWP = A.weekPass;
+const __buildSessionWP = buildSession;
+buildSession = async function () {
+  const u = WP_UTKAST; const s = await __buildSessionWP.apply(this, arguments);
+  if (!s || !u || !u.bygger) return s;
+  s.date = u.date;
+  if (u.med && u.exId && !s.blocks.some(b => b.ex && (b.ex.basedOn === u.exId || b.ex.id === 'bank-' + u.exId))) {
+    const b = bankById(u.exId); const blk = s.blocks.find(x => x.kind === 'main') || s.blocks.find(x => x.kind !== 'warm');
+    if (b && blk) { blk.ex = snapEx(bankToEx(b)); blk.note = 'Veckans övning'; delete blk.kpSwap; }
+    kpEnsure(s);
+  }
+  saveSess(s); if (SOPEN === s.id) openSess(s.id, true);
+  return s;
+};
+Object.assign(A, {
+  weekPass: el => wpDialog(el),
+  wpDag: el => { if (!WP_UTKAST) return; WP_UTKAST.date = el.dataset.d; $('#m2-root').querySelectorAll('[data-a=wpDag]').forEach(b => { const on = b.dataset.d === WP_UTKAST.date; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); }); },
+  wpStang: () => { WP_UTKAST = null; closeM2(); },
+  wpBygg: async () => {
+    const u = WP_UTKAST; if (!u) return; u.bygger = true; closeM2();
+    const knapp = document.createElement('button'); knapp.dataset.pid = u.pid; knapp.dataset.w = u.w; knapp.dataset.i = u.i;
+    try { await __weekPassWP(knapp); } finally { WP_UTKAST = null; }
+    const s = sessList().find(x => x.week === u.w && x.periodId === u.pid);
+    if (s && s.date !== u.date) { s.date = u.date; saveSess(s); }
+    if (s) toast('Passet ligger ' + fmtDate(s.date).replace(/\.$/, '') + ' (v.' + u.w + ')');
+  },
+});
+/* Knapptexterna i säsongen */
+const __seasonHTMLWP = seasonHTML;
+seasonHTML = function () {
+  return __seasonHTMLWP.apply(this, arguments)
+    .replace(/(data-a="weekPass"[^>]*>)Skapa pass</g, '$1Bygg pass från veckans tema<')
+    .replace(/<br><button type="button" class="link-b" data-a="open"/g, '<br><span class="tiny muted">Veckans övning: </span><button type="button" class="link-b" data-a="open"');
+};
+(function () {
+  const css = document.createElement('style');
+  css.textContent = '.wp-dagar{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}.wp-dagar .chip.lag{border-color:#1f7a4d;font-weight:700}.wp-dagar .chip:disabled{opacity:.4}'
+    + '.wp-ov{display:flex;gap:8px;align-items:flex-start;margin:10px 0;font-size:15px}.wp-ov input{margin-top:4px}';
   document.head.appendChild(css);
 })();

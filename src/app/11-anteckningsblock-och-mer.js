@@ -215,7 +215,7 @@ function lpMakeSeason() {
   const taken = new Set(se.periods.flatMap(weekRange));
   let w = isoWeek(new Date()); const nP = Math.ceil(weeks / len); let made = 0, guard = 0;
   while (made < nP && guard < 60) {
-    guard++; const ws = []; for (let i = 0; i < len; i++) { ws.push(w); w = (w % 52) + 1; }
+    guard++; const ws = []; for (let i = 0; i < len; i++) { ws.push(w); w = (w % ofV()) + 1; }
     if (ws.some(x => taken.has(x))) continue;
     const t = th[made % th.length];
     se.periods.push({ id: 'per-' + uid(), from: ws[0], to: ws[ws.length - 1], stage: t.stage, lp: { age, fard: t.fard, spel: t.spel } });
@@ -319,17 +319,17 @@ function lpSeasonCard() {
 }
 seasonHTML = function () {
   const se = ST.season || (ST.season = { periods: [] }); const w0 = isoWeek(new Date());
-  const weeks = Array.from({ length: 20 }, (_, i) => ((w0 - 1 + i) % 52) + 1);
+  const weeks = Array.from({ length: 20 }, (_, i) => ((w0 - 1 + i) % ofV()) + 1);
   const perOf = w => se.periods.find(p => weekRange(p).includes(w));
   let h = ofIsJfa() ? lpSeasonCard() : '';
   /* G24: kalendern visar lika många veckor som planen (minst 12), med årtal och vanliga lov */
-  const ahead = p => ((p.to - w0 + 52) % 52) + 1; const span = Math.min(52, Math.max(12, ...se.periods.map(ahead)));
-  const y0 = new Date().getFullYear(); const cal = Array.from({ length: span }, (_, i) => { const w = ((w0 - 1 + i) % 52) + 1; return { w, y: y0 + (w0 - 1 + i >= 52 ? 1 : 0), first: i === 0 || w === 1 }; });
-  const lov = w => w === 44 ? 'Höstlov' : (w === 52 || w === 1) ? 'Jullov' : w === 9 ? 'Sportlov (Stockholm)' : (w >= 26 && w <= 32) ? 'Sommaruppehåll' : '';
+  const ahead = p => ((p.to - w0 + ofV()) % ofV()) + 1; const span = Math.min(ofV(), Math.max(12, ...se.periods.map(ahead)));
+  const y0 = new Date().getFullYear(); const cal = Array.from({ length: span }, (_, i) => { const w = ((w0 - 1 + i) % ofV()) + 1; return { w, y: y0 + (w0 - 1 + i >= ofV() ? 1 : 0), first: i === 0 || w === 1 }; });
+  const lov = w => w === 44 ? 'Höstlov' : (w >= 52 || w === 1) ? 'Jullov' : w === 9 ? 'Sportlov (Stockholm)' : (w >= 26 && w <= 32) ? 'Sommaruppehåll' : '';
   h += '<p class="small muted wk-legend">' + span + ' veckor framåt' + (se.periods.length ? ' – så långt planen räcker' : '') + '. <span class="wk-lov-key"></span> = vanligt lov eller uppehåll (kontrollera er kommun).</p>';
   h += '<div class="weeks" role="list">' + cal.map(({ w, y, first }) => { const p = perOf(w); const k = p ? phaseKey(stagePhase(p.stage)) : ''; const l = lov(w); return (first ? '<span class="wk-year">' + y + '</span>' : '') + '<span role="listitem" class="wk' + (p ? ' on ' + k : '') + (w === w0 ? ' now' : '') + (l ? ' lov' : '') + '" title="Vecka ' + w + ' ' + y + (l ? ' · ' + l : '') + (p ? ': ' + esc(p.lp ? lpThemeName(p.lp) : p.stage) : '') + '"><b class="num">' + w + '</b></span>'; }).join('') + '</div>';
-  const F = Object.assign({ from: w0, to: ((w0 + 1) % 52) + 1, stage: 'Speluppbyggnad' }, ST.perForm || {});
-  if (!se.periods.length) h += '<div class="card empty"><h3 style="color:var(--ink)">Ingen säsongsplan än</h3><p>Lägg till en period, till exempel <i>Speluppbyggnad v. ' + w0 + '–' + (((w0 + 2) % 52) + 1) + '</i>. Då får du förslag på pass vecka för vecka.</p><button type="button" class="btn primary" data-a="perFormOpen">+ Lägg till en period</button></div>';
+  const F = Object.assign({ from: w0, to: ((w0 + 1) % ofV()) + 1, stage: 'Speluppbyggnad' }, ST.perForm || {});
+  if (!se.periods.length) h += '<div class="card empty"><h3 style="color:var(--ink)">Ingen säsongsplan än</h3><p>Lägg till en period, till exempel <i>Speluppbyggnad v. ' + w0 + '–' + (((w0 + 2) % ofV()) + 1) + '</i>. Då får du förslag på pass vecka för vecka.</p><button type="button" class="btn primary" data-a="perFormOpen">+ Lägg till en period</button></div>';
   h += '<details class="card per-form"' + (ST.perFormOpen ? ' open' : '') + '><summary><b>+ Egen period (bara skede)</b></summary><div class="stack" style="gap:10px;padding-top:10px">' +
     '<div class="row"><label class="meta-i"><span class="label">Från vecka</span><select data-pf="from">' + weeks.map(w => '<option' + (w === F.from ? ' selected' : '') + '>' + w + '</option>').join('') + '</select></label><label class="meta-i"><span class="label">Till vecka</span><select data-pf="to">' + weeks.map(w => '<option' + (w === F.to ? ' selected' : '') + '>' + w + '</option>').join('') + '</select></label></div>' +
     '<span class="label">Tema</span>' + ['att', 'def', 'tra'].map(k => '<div class="chips">' + PHASES[k].stages.map(st => '<button type="button" class="chip' + (F.stage === st ? ' on' : '') + '" data-a="pfStage" data-v="' + esc(st) + '"><span class="dot" style="background:var(--' + PHASES[k].cls + ')"></span>' + esc(st) + '</button>').join('') + '</div>').join('') +
