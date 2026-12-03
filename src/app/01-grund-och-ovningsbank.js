@@ -14,7 +14,7 @@
      data/users/<id>/c/... Ägaren sparar i saved, sessions, plans och mx*.
    - Lagbanken (v27): samlingen team/, läsbar för alla med länken.
    - Utveckling (v28): matchbetyg per skede (m.own) → utvecklingspass (s.devFrom/devStage)
-     → Pass › Utveckling visar minuter per skede, luckor och om passen gav effekt.
+     → Planering › Träningshistorik visar genomförda minuter per skede, luckor och observationer.
    - Match för ungdom (v32): youthMatch(m) ger Före · Matchdag · Efter. m.live.pp = minuter per position,
      m.live.start = startelva, ST.roster = lagets trupp. seasonPlay() summerar säsongen.
    - Animationskontroll (v29): animCheck(b) jämför varje animation med texten; animReport()

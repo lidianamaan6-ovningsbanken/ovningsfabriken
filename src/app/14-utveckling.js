@@ -103,10 +103,10 @@ function devHTML() {
   DEV_STAGES.forEach(x => { const d = lastTrained(x.stage); const gap = d ? days(d, to) : null; if (sessList().length >= 3 && (gap === null || gap >= 28)) ins.push(['warn', '<b>' + esc(x.stage) + '</b> ' + (d ? 'har inte tränats sedan ' + esc(fmtDate(d)) + ' (' + Math.round(gap / 7) + ' veckor).' : 'har inte tränats alls.'), '']); });
   /* effekt: skede som var dåligt, fick utvecklingspass och sedan betygsattes igen */
   om.forEach((a, i) => DEV_STAGES.forEach(x => {
-    const st = x.stage; if (!a.own[st] || a.own[st] === 'up') return; const ds = devSessFor(a, st); if (!ds.length) return;
+    const st = x.stage; if (!a.own[st] || a.own[st] === 'up') return; const ds = devSessFor(a, st).filter(s => s.completedAt || (s.blocks || []).some(b => b.gjort && !b.gjort.hoppad)); if (!ds.length) return;
     const b = om.slice(i + 1).find(y => y.own[st]); if (!b) return;
     const better = rateNum(b.own[st]) > rateNum(a.own[st]), worse = rateNum(b.own[st]) < rateNum(a.own[st]);
-    ins.push([better ? 'good' : worse ? 'bad' : 'info', '<b>' + esc(st) + '</b>: ' + RATE_IC[a.own[st]] + ' mot ' + esc(a.oppName || '–') + ' → ' + ds.length + ' utvecklingspass → ' + RATE_IC[b.own[st]] + ' mot ' + esc(b.oppName || '–') + (better ? '. Det gav effekt.' : worse ? '. Prova en annan typ av övning.' : '. Oförändrat – fortsätt eller byt vinkel.'), '']);
+    ins.push([better ? 'good' : worse ? 'bad' : 'info', '<b>' + esc(st) + '</b>: ' + RATE_IC[a.own[st]] + ' mot ' + esc(a.oppName || '–') + ' → ' + ds.length + ' genomförda pass → ' + RATE_IC[b.own[st]] + ' mot ' + esc(b.oppName || '–') + (better ? '. Betyget blev bättre – en ledtråd, inte ett bevis på att träningen gjorde skillnaden.' : worse ? '. Betyget blev sämre – titta på dina observationer innan du byter övning.' : '. Oförändrat betyg – fortsätt eller byt vinkel.'), '']);
   }));
   h += '<section class="card dev-ins"><h3>Att tänka på</h3>' + (ins.length ? ins.slice(0, 8).map(([k, t, b]) => '<div class="ins ' + k + '"><i></i><p class="grow">' + t + '</p>' + b + '</div>').join('') : '<p class="small muted">' + (om.length ? 'Inget som sticker ut just nu. Fortsätt betygsätta efter matcherna.' : 'När du har betygsatt vårt eget spel efter en match (Match → öppna matchen → Vårt eget spel) visas här vad ni behöver träna och om det gav effekt.') + '</p>') + '</section>';
   /* minuter per skede */
