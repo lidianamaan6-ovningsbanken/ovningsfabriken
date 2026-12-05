@@ -15,6 +15,7 @@ Projekt: `fwgvfmkdmrpmgririxpt`, region Stockholm (eu-north-1).
 | `clubs`, `licenses` | Klubbar och deras licens (antal platser, giltig till) | Medlemmar läser sin klubb. Bara admin skapar och ändrar (via Utvecklare-fliken). |
 | `club_members` | Vilka tränare som hör till klubben (ansvarig eller tränare) | Kollegor ser varandra. Ändras bara via funktionerna nedan. |
 | `club_invites` | Inbjudningslänkar | Bara klubbens ansvariga (och admin) ser dem. |
+| `shared_matches` | Matcher som delats med lagets ledare (0016): en ledare loggar Matchdagen, övriga följer | Ledare i samma klubb och lag läser. Skrivs bara via funktionerna `share_match`, `claim_match`, `push_match`, `release_match`, `unshare_match`. |
 | `app_admins` | Vem som är admin | Läses bara av en själv. Läggs till med SQL, se nedan. |
 | `leads` | Förfrågningar från kontaktformuläret | Besökare får bara skicka in. Läses i Supabase under Table Editor → leads. |
 
