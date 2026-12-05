@@ -69,8 +69,9 @@ detHTML = function (ex) {
   let h = __detHTMLKv.apply(this, arguments);
   const b = bankById(ex.basedOn || String(ex.id).replace(/^bank-/, '')); if (!b) return h;
   const K = kvKoll(b); const R = passarIdag(b);
-  const sec = '<section class="det-sec kv-det"><div class="spread"><h3>Kvalitetskontroll</h3>' + (K.kontrollerad ? '<span class="pi pi-direkt">Kontrollerad</span>' : '<span class="pi kv-insp">Inspiration</span>') + '</div>'
-    + (K.kontrollerad ? '<p class="small">Granskad ' + KV_DATUM + ': roller och antal stämmer, uppställningen går att bygga, ' + (R.anpassad && R.bas ? 'bilden visar grundövningen (' + esc(R.bas) + ')' : 'bilden visar samma uppställning') + ' och coachpunkterna går att säga på planen.</p>'
+  const sec = '<section class="det-sec kv-det"><div class="spread"><h3>Kvalitetskontroll</h3>' + (K.kontrollerad ? '<span class="pi pi-direkt">Kontrollerad grundövning</span>' : '<span class="pi kv-insp">Inspiration</span>') + '</div>'
+    + (K.kontrollerad ? '<p class="small"><b>Grundövningen granskad</b> ' + KV_DATUM + ': roller och antal stämmer, uppställningen går att bygga, ' + (R.anpassad && R.bas ? 'bilden visar grundövningen (' + esc(R.bas) + ')' : 'bilden visar samma uppställning') + ' och coachpunkterna går att säga på planen.</p>'
+      + (R.status === 'inte' ? '<p class="small"><b>Dagens variant:</b> går inte att köra med ' + R.n + ' spelare. ' + esc(R.why || '') + '</p>' : R.anpassad ? '<p class="small"><b>Dagens variant inte granskad:</b> ' + esc(R.grupper) + ' är räknat automatiskt för ' + R.n + ' spelare. Läs igenom den innan ni kör.</p>' : '<p class="small"><b>Dagens variant:</b> samma som grundövningen.</p>')
       : '<p class="small">Föreslås inte automatiskt till ett körklart pass.</p>' + (K.fel.length ? '<ul class="small kv-fel">' + K.fel.map(f => '<li>' + esc(f) + '</li>').join('') + '</ul>' : '<p class="small muted">Klarar den automatiska kontrollen men är inte granskad än.</p>'))
     + (K.varn.length ? '<p class="tiny muted">' + K.varn.map(esc).join(' · ') + '</p>' : '') + '</section>';
   const i = h.indexOf('<button type="button" class="btn ghost sm ar-fel"'); return i >= 0 ? h.slice(0, i) + sec + h.slice(i) : h + sec;
@@ -80,7 +81,7 @@ workspaceBankCards = function () {
   let h = __bankCardsKv.apply(this, arguments);
   /* märk kontrollerade kort */
   return h.replace(/(<article class="of-exercise[^"]*">[\s\S]*?data-id="bank-([^"]+)"[\s\S]*?<span class="pi pi-)/g, (m, pre, id) => {
-    const b = bankById(id); return b && kvKontrollerad(b) ? m.replace('<span class="pi pi-', '<span class="pi kv-ok">✓ Kontrollerad</span><span class="pi pi-') : m;
+    const b = bankById(id); return b && kvKontrollerad(b) ? m.replace('<span class="pi pi-', '<span class="pi kv-ok">✓ Granskad grundövning</span><span class="pi pi-') : m;
   });
 };
 /* Kontrollerade först bland lika bra träffar */

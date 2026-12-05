@@ -34,7 +34,7 @@ function passarIdag(b, n, gk) {
 const PI_TXT = { direkt: 'Passar direkt', anpassning: 'Passar med anpassning', inte: 'Passar inte' };
 const piRad = r => r.status === 'inte' ? esc(r.why || 'Går inte att köra med ' + r.n + ' spelare')
   : r.n + ' spelare · ' + esc(r.grupper) + ' · ' + esc(r.yta) + ' · ' + esc(r.mv);
-const piBadge = r => '<span class="pi pi-' + r.status + '">' + PI_TXT[r.status] + '</span>';
+const piBadge = r => r.status !== 'inte' && r.granskad === false ? '<span class="pi pi-ogr">Går att ställa upp · ej granskad</span>' : '<span class="pi pi-' + r.status + '">' + PI_TXT[r.status] + '</span>';
 
 /* ---------- Skiss av dagens uppställning ---------- */
 function piSkiss(r) {
@@ -86,7 +86,7 @@ workspaceBankCards = function () {
   const q = (ST.bankQ || '').trim();
   const profile = ST.workspaceBankAllAges ? null : (teamProfile() || bankProf());
   const category = ST.bankCat || 'all'; const stage = ST.workspaceBankStage || ''; const miljo = piMiljo();
-  const memoKey = ['pi', q, category, stage, ST.workspaceBankFit ? 1 : 0, ST.n, piGk(), miljo, ST.lpF || '', profile ? [profile.u, profile.sf, profile.label] : '-', BANK.length].join('|');
+  const memoKey = ['pi', q, category, stage, ST.workspaceBankFit ? 1 : 0, ST.bankInsp ? 1 : 0, ST.n, piGk(), miljo, ST.lpF || '', profile ? [profile.u, profile.sf, profile.label] : '-', BANK.length].join('|');
   let matches = WS_BANK_MEMO.key === memoKey ? WS_BANK_MEMO.list : null;
   if (!matches) {
     let pool = BANK.filter(b => (category === 'all' || catOf(b) === category)
@@ -94,7 +94,7 @@ workspaceBankCards = function () {
       && (!profile || q || profOk(b, profile))
       && (miljo === 'alla' || (miljo === 'futsal') === piFutsal(b))
       && (!ST.lpF || [...lpTags(b).fard, ...lpTags(b).spel].includes(ST.lpF)));
-    if (ST.workspaceBankFit) pool = pool.filter(b => passarIdag(b).status !== 'inte');
+    if (ST.workspaceBankFit) pool = pool.filter(b => ST.bankInsp ? passarIdag(b).status !== 'inte' : llStrikt(b));
     const rang = b => { const s = passarIdag(b).status; return s === 'direkt' ? 2 : s === 'anpassning' ? 1 : 0; };
     if (q) matches = searchBank(q, pool, pool.length);
     else {
@@ -127,7 +127,7 @@ workspaceBankCards = function () {
   const forut = '<div class="pi-forut"><span>Idag:</span>'
     + '<span class="chip pi-st"><button type="button" data-a="n" data-d="-1" aria-label="En spelare färre">−</button><b>' + ST.n + ' spelare</b><button type="button" data-a="n" data-d="1" aria-label="En spelare fler">+</button></span>'
     + '<span class="chip pi-st"><button type="button" data-a="piGkD" data-d="-1" aria-label="En målvakt färre">−</button><b>' + piGk() + ' MV</b><button type="button" data-a="piGkD" data-d="1" aria-label="En målvakt fler">+</button></span>'
-    + miljoSeg + '<label class="pi-fit"><input type="checkbox" data-bank-field="fit"' + (ST.workspaceBankFit ? ' checked' : '') + '> Visa bara det som passar idag</label></div>';
+    + miljoSeg + '<label class="pi-fit"><input type="checkbox" data-bank-field="fit"' + (ST.workspaceBankFit ? ' checked' : '') + '> Visa bara det som passar idag</label>' + (ST.workspaceBankFit ? '<label class="pi-fit pi-insp"><input type="checkbox" data-bank-field="insp"' + (ST.bankInsp ? ' checked' : '') + '> Visa även övningar som kräver egen anpassning</label>' : '') + '</div>';
   return forut + ageNote + '<p class="of-bank-count" role="status">' + matches.length + (matches.length === 1 ? ' övning' : ' övningar') + (q ? ' för ”' + esc(q) + '” <button type="button" class="of-text-action" data-a="workspaceBankClearQ">Rensa sökningen</button>' : profile ? ' av ' + BANK.length.toLocaleString('sv-SE') : '') + '</p>'
     + (matches.length ? '<div class="of-bank-grid">' + cards.join('') + '</div>'
       : '<div class="of-card"><h2>Inga övningar matchar</h2><p>' + (ST.workspaceBankFit ? 'Ingen övning med de här valen går att köra med ' + ST.n + ' spelare och ' + piGk() + ' målvakter.' : 'Prova ett annat sökord eller välj färre filter.') + '</p>'

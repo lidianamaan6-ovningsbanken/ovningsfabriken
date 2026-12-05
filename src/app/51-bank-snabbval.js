@@ -55,17 +55,19 @@ function svTreHTML(matches, q) {
   if (!q) return '';
   const V = svTreVal(matches, q);
   if (V.every(v => !v.b)) return '<section class="sv-tre sv-tom" aria-labelledby="sv-h"><h2 id="sv-h">Tre bra val</h2><p class="small">Inga kontrollerade övningar för ”' + esc(q) + '” går att köra idag med ' + ST.n + ' spelare och ' + piGk() + ' MV. Träffarna nedan är inspiration – läs igenom dem innan ni kör.</p></section>';
-  return '<section class="sv-tre" aria-labelledby="sv-h"><h2 id="sv-h">Tre bra val som skiljer sig åt</h2><p class="tiny muted">Kontrollerade övningar för ”' + esc(q) + '” som går att köra idag med ' + ST.n + ' spelare och ' + piGk() + ' MV' + (piMiljo() === 'futsal' ? '' : ', utan futsal') + '.</p><div class="sv-grid">'
+  const antal = V.filter(v => v.b).length; const saknas = V.filter(v => !v.b);
+  const rub = antal === 3 ? 'Tre bra val som skiljer sig åt' : antal === 2 ? 'Två bra val' : 'Ett bra val';
+  return '<section class="sv-tre" aria-labelledby="sv-h"><h2 id="sv-h">' + rub + '</h2><p class="tiny muted">Kontrollerade övningar för ”' + esc(q) + '” som går att köra idag med ' + ST.n + ' spelare och ' + piGk() + ' MV' + (piMiljo() === 'futsal' ? '' : ', utan futsal') + '.</p><div class="sv-grid">'
     + V.map(v => {
       const head = '<span class="sv-plats">' + v.p.t + '</span><span class="tiny muted">' + v.p.d + '</span>';
-      if (!v.b) return '<article class="sv-val sv-saknas">' + head + '<p class="small">' + esc(v.saknas) + '</p></article>';
+      if (!v.b) return '';
       const ex = bankToEx(v.b); const id = esc(ex.id); const r = v.r;
       return '<article class="sv-val" data-plats="' + v.p.k + '">' + head
         + '<h3><button type="button" data-a="open" data-id="' + id + '">' + esc(v.b.name) + '</button></h3>' + piBadge(r)
         + '<ul class="sv-varfor small"><li><b>Grupper:</b> ' + esc(r.grupper) + '</li><li><b>Yta:</b> ' + esc(r.yta) + '</li><li><b>Utrustning:</b> ' + esc(svUtrustning(v.b, r)) + ', ' + esc(r.mv) + '</li>'
         + (v.b.points && v.b.points[0] ? '<li><b>Titta efter:</b> ' + esc(v.b.points[0]) + '</li>' : '') + '</ul>'
         + '<button type="button" class="btn sm" data-a="addTo" data-id="' + id + '" data-kind="' + v.p.k + '">Lägg i pass som ' + esc(kindName(v.p.k).toLowerCase()) + '</button></article>';
-    }).join('') + '</div></section>';
+    }).join('') + '</div>' + (saknas.length ? '<ul class="small sv-saknas-l">' + saknas.map(v => '<li><b>' + v.p.t + ':</b> ' + esc(v.saknas) + '</li>').join('') + '</ul>' : '') + '</section>';
 }
 function svChipsHTML() {
   const q = (ST.bankQ || '').trim(); const lq = sokFold(q);

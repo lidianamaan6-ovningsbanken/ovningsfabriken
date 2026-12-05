@@ -137,7 +137,8 @@ function seVeckaHTML(v) {
 function seKortHTML() {
   const o = seOpt(); const L = seLag(); const { weeks, skip } = seWeeks(o);
   const nPass = weeks.reduce((a, x) => a + seDates(o, x.mon).length, 0); const themes = seThemes(L.age);
-  const teman = []; for (let i = 0, k = 0; i < weeks.length; i += o.len, k++) { const g = weeks.slice(i, i + o.len); teman.push({ t: themes[k % themes.length], from: g[0].w, to: g[g.length - 1].w }); }
+  const teman = []; for (let i = 0, k = 0; i < weeks.length; i += o.len, k++) { const g = weeks.slice(i, i + o.len); teman.push({ t: themes[k % themes.length], from: g[0].w, to: g[g.length - 1].w, ws: g.map(y => y.w) }); }
+  const forsta = weeks.length ? seDates(o, weeks[0].mon)[0] : null;
   const sfTxt = sfOf(L.sf) ? sfOf(L.sf)[1] : L.sf; const redo = o.n > 0 && o.dagar.length > 0;
   const steg = (nr, titel, body) => '<div class="se-steg-k"><span class="se-nr">' + nr + '</span><div class="grow"><h4>' + titel + '</h4>' + body + '</div></div>';
   const step = (k, v, min, max) => '<div class="se-step"><button type="button" class="se-sb" data-a="seAdd" data-k="' + k + '" data-v="-1" aria-label="Färre">−</button><b>' + (v < 0 || (k === 'n' && !v) ? '–' : v) + '</b><button type="button" class="se-sb" data-a="seAdd" data-k="' + k + '" data-v="1" aria-label="Fler">+</button></div>';
@@ -147,11 +148,11 @@ function seKortHTML() {
       + (o.n ? '' : '<p class="se-krav">Välj antal spelare – passen byggs för exakt så många.</p>'))
     + steg(2, 'Träningsdagar och tid', '<div class="se-dagval" role="group" aria-label="Träningsdagar">' + SE_DAGAR.map(([g, kort, lang]) => '<button type="button" class="chip' + (o.dagar.includes(g) ? ' on' : '') + '" data-a="seDag" data-v="' + g + '" aria-pressed="' + o.dagar.includes(g) + '" aria-label="' + lang + '">' + kort + '</button>').join('') + '</div>'
       + '<div class="mini-seg se-min">' + [45, 60, 75, 90].map(x => '<button type="button" data-a="seMin" data-v="' + x + '" class="' + (o.min === x ? 'on' : '') + '">' + x + ' min</button>').join('') + '</div>')
-    + steg(3, 'Perioden', '<div class="se-three"><label><span class="label">Första träningen</span><input type="date" data-se="start" value="' + o.start + '" min="' + seYmd(new Date()) + '"></label>'
+    + steg(3, 'Perioden', '<div class="se-three"><label><span class="label">Planen börjar</span><input type="date" data-se="start" value="' + o.start + '" min="' + seYmd(new Date()) + '">' + (forsta ? '<small class="se-forsta">Första passet: ' + seDagNamn(forsta) + ' ' + seDatum(forsta) + '</small>' : '') + '</label>'
       + '<div><span class="label">Antal veckor</span><div class="mini-seg">' + [4, 6, 8, 10, 12, 16].map(x => '<button type="button" data-a="seVeckor" data-v="' + x + '" class="' + (o.veckor === x ? 'on' : '') + '">' + x + '</button>').join('') + '</div></div>'
       + '<div><span class="label">Veckor per tema</span><div class="mini-seg">' + [1, 2, 3, 4].map(x => '<button type="button" data-a="seLen" data-v="' + x + '" class="' + (o.len === x ? 'on' : '') + '">' + x + '</button>').join('') + '</div></div></div>'
       + '<label class="se-lov"><input type="checkbox" data-se="lov"' + (o.lov ? ' checked' : '') + '> Hoppa över lovveckor' + (skip.length ? ' <span class="muted">(v.' + skip.join(', ') + ' – ' + [...new Set(skip.map(seLovNamn))].join(', ') + ')</span>' : '') + '</label>')
-    + steg(4, 'Översikt', '<ol class="se-teman">' + teman.map(x => '<li><span class="se-tw">v.' + x.from + (x.to !== x.from ? '–' + x.to : '') + '</span><span class="pill ' + PHASES[phaseKey(stagePhase(x.t.stage))].cls + '">' + esc(x.t.stage) + '</span> ' + esc(seTemaNamn(x.t)) + '</li>').join('') + '</ol>'
+    + steg(4, 'Översikt', '<ol class="se-teman">' + teman.map(x => '<li><span class="se-tw">v.' + (x.ws.every((w, i) => !i || w === x.ws[i - 1] + 1) ? x.from + (x.to !== x.from ? '–' + x.to : '') : x.ws.join(', ')) + '</span><span class="pill ' + PHASES[phaseKey(stagePhase(x.t.stage))].cls + '">' + esc(x.t.stage) + '</span> ' + esc(seTemaNamn(x.t)) + '</li>').join('') + '</ol>' + (skip.length ? '<p class="small">Uppehåll: v.' + skip.join(', ') + '. Ni tränar v.' + weeks.map(x => x.w).join(', ') + '.</p>' : '')
       + '<p class="se-sum"><b>' + nPass + ' pass</b> · ' + o.dagar.length + ' dagar i veckan × ' + weeks.length + ' veckor · ' + o.min + ' min · ' + (o.n || '–') + ' spelare</p>'
       + '<p class="small muted">Varje tema har några få kärnövningar. Samma övningar hela veckan, svårare för varje dag: <b>lär in → öka kraven → tävla och spela</b>. Nästa vecka i temat tar ett svårare steg.</p>'
       + '<button type="button" class="btn primary" data-a="seMake"' + (redo ? '' : ' disabled') + '>' + (redo ? 'Skapa ' + nPass + ' pass' : o.n ? 'Välj träningsdagar' : 'Välj antal spelare') + '</button>')
@@ -238,7 +239,7 @@ document.addEventListener('change', e => {
   css.textContent = [
     '.se-kort h3{margin:2px 0 14px}.se-steg-k{display:flex;gap:12px;padding:14px 0;border-top:1px solid var(--line,#e5e7e1)}.se-steg-k h4{margin:2px 0 8px;font-size:16px}',
     '.se-nr{flex:0 0 28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--ink,#13241b);color:#fff;font-weight:800;font-size:14px}',
-    '.se-two,.se-three{display:flex;flex-wrap:wrap;gap:12px 22px}.se-step{display:flex;align-items:center;gap:10px;margin-top:4px}.se-step b{min-width:28px;text-align:center;font-size:20px}',
+    '.se-two,.se-three{display:flex;flex-wrap:wrap;gap:12px 22px}.se-forsta{display:block;font-size:13px;margin-top:4px}.se-step{display:flex;align-items:center;gap:10px;margin-top:4px}.se-step b{min-width:28px;text-align:center;font-size:20px}',
     '.se-sb{width:40px;height:40px;border-radius:50%;border:1px solid var(--line,#ddd);background:var(--surface,#fff);font-size:20px;cursor:pointer;color:inherit}.se-krav{margin:8px 0 0;font-size:13px;color:#a3530f;font-weight:600}',
     '.se-dagval{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}.se-dagval .chip{min-width:54px;justify-content:center}',
     '.se-three input[type=date]{font:inherit;padding:8px 10px;border:1px solid var(--line,#ddd);border-radius:10px;background:var(--surface,#fff);color:inherit}.se-lov{display:flex;gap:8px;align-items:center;margin-top:10px;font-size:14px}',

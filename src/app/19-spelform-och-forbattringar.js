@@ -259,8 +259,9 @@ function workspaceTip() {
   let pool = fit.length >= 10 ? fit : all;
   const tp = teamProfile();
   if (tp) {
-    const ok = pool.filter(b => profOk(b, tp)).sort((a, b) => profScore(b, tp) - profScore(a, tp) || a.id.localeCompare(b.id));
-    if (ok.length >= 6) pool = ok.slice(0, Math.max(6, Math.ceil(ok.length * 0.5)));
+    /* Bara övningar som passar lagets ålder och spelform – annars står det inte "passar" */
+    const ok = all.filter(b => profOk(b, tp) && aldersOk(b, tp.team)).sort((a, b) => profScore(b, tp) - profScore(a, tp) || a.id.localeCompare(b.id));
+    if (ok.length) pool = ok.slice(0, Math.max(Math.min(6, ok.length), Math.ceil(ok.length * 0.5)));
   }
   const day = Math.floor(new Date(todayStr() + 'T12:00').getTime() / 864e5);
   const b = pool[((day * 37 + workspaceTipShift) % pool.length + pool.length) % pool.length];
@@ -271,7 +272,7 @@ function workspaceTip() {
     + '<button type="button" class="of-tip-media" data-a="open" data-id="' + id + '" aria-label="Visa övningen ' + esc(b.name) + '">'
     + '<span class="of-crop"><img data-skydd-src="' + esc(skyddName(OF_FILM_POSTERS[b.id])) + '" alt="" width="720" height="720"></span><span class="of-tip-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span></button>'
     + '<div class="of-tip-body"><span class="of-exercise-stage">' + esc(b.stage || catName(catOf(b))) + '</span>'
-    + '<h3>' + esc(b.name) + '</h3><p>' + range + ' spelare' + (b.ages ? ' · ' + esc(b.ages) : '') + (tp ? ' · passar ' + esc(tp.team.name.replace(/^U\d+ – /, '')) : '') + '</p>'
+    + '<h3>' + esc(b.name) + '</h3><p>' + range + ' spelare' + (b.ages ? ' · ' + esc(b.ages) : '') + (tp && profOk(b, tp) && aldersOk(b, tp.team) ? ' · passar ' + esc(tp.team.name.replace(/^U\d+ – /, '')) : '') + '</p>'
     + '<div class="of-tip-actions"><button type="button" class="btn primary" data-a="open" data-id="' + id + '">Se filmen</button>'
     + '<button type="button" class="btn" data-a="addTo" data-id="' + id + '">Lägg i pass</button></div></div></section>';
 }
@@ -599,6 +600,7 @@ document.addEventListener('change', event => {
   if (field === 'curriculum') ST.lpF = value;
   if (field === 'country') ST.bankLand = value;
   if (field === 'fit') ST.workspaceBankFit = event.target.checked;
+  if (field === 'insp') ST.bankInsp = event.target.checked;
   ST.workspaceFiltersOpen = true;
   workspaceBankLimit = BANK_PAGE_SIZE;
   persist();

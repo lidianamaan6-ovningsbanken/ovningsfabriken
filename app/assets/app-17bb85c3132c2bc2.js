@@ -9298,8 +9298,9 @@ function workspaceTip() {
   let pool = fit.length >= 10 ? fit : all;
   const tp = teamProfile();
   if (tp) {
-    const ok = pool.filter(b => profOk(b, tp)).sort((a, b) => profScore(b, tp) - profScore(a, tp) || a.id.localeCompare(b.id));
-    if (ok.length >= 6) pool = ok.slice(0, Math.max(6, Math.ceil(ok.length * 0.5)));
+    /* Bara övningar som passar lagets ålder och spelform – annars står det inte "passar" */
+    const ok = all.filter(b => profOk(b, tp) && aldersOk(b, tp.team)).sort((a, b) => profScore(b, tp) - profScore(a, tp) || a.id.localeCompare(b.id));
+    if (ok.length) pool = ok.slice(0, Math.max(Math.min(6, ok.length), Math.ceil(ok.length * 0.5)));
   }
   const day = Math.floor(new Date(todayStr() + 'T12:00').getTime() / 864e5);
   const b = pool[((day * 37 + workspaceTipShift) % pool.length + pool.length) % pool.length];
@@ -9310,7 +9311,7 @@ function workspaceTip() {
     + '<button type="button" class="of-tip-media" data-a="open" data-id="' + id + '" aria-label="Visa övningen ' + esc(b.name) + '">'
     + '<span class="of-crop"><img data-skydd-src="' + esc(skyddName(OF_FILM_POSTERS[b.id])) + '" alt="" width="720" height="720"></span><span class="of-tip-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span></button>'
     + '<div class="of-tip-body"><span class="of-exercise-stage">' + esc(b.stage || catName(catOf(b))) + '</span>'
-    + '<h3>' + esc(b.name) + '</h3><p>' + range + ' spelare' + (b.ages ? ' · ' + esc(b.ages) : '') + (tp ? ' · passar ' + esc(tp.team.name.replace(/^U\d+ – /, '')) : '') + '</p>'
+    + '<h3>' + esc(b.name) + '</h3><p>' + range + ' spelare' + (b.ages ? ' · ' + esc(b.ages) : '') + (tp && profOk(b, tp) && aldersOk(b, tp.team) ? ' · passar ' + esc(tp.team.name.replace(/^U\d+ – /, '')) : '') + '</p>'
     + '<div class="of-tip-actions"><button type="button" class="btn primary" data-a="open" data-id="' + id + '">Se filmen</button>'
     + '<button type="button" class="btn" data-a="addTo" data-id="' + id + '">Lägg i pass</button></div></div></section>';
 }
@@ -9638,6 +9639,7 @@ document.addEventListener('change', event => {
   if (field === 'curriculum') ST.lpF = value;
   if (field === 'country') ST.bankLand = value;
   if (field === 'fit') ST.workspaceBankFit = event.target.checked;
+  if (field === 'insp') ST.bankInsp = event.target.checked;
   ST.workspaceFiltersOpen = true;
   workspaceBankLimit = BANK_PAGE_SIZE;
   persist();
@@ -9788,14 +9790,14 @@ function matchAnalysisEntryHTML() { const rows=maRead(), current=rows[0]; return
 function maRecommendations() { const query=MA_REC_KIND==='press'?/press|kontrapress|förhindra speluppbyggnad/i:MA_REC_KIND==='omställning'?/omställ|kontring/i:MA_REC_KIND==='avslut'?/avslut|mål/i:/uppbyggnad|possession|rondo/i; return BANK.filter(b=>query.test(b.name+' '+(b.stage||''))).slice(0,3); }
 function maRender() { const root=$('#match-analysis-root'); if(!root)return; if(!MA_OPEN){root.innerHTML='';return;} const oldPlayer=$('#ma-player'), restoreTime=oldPlayer?.currentTime||0, oldNote=$('#ma-note')?.value||'', rows=maRead(), item=MA_VIDEO&&rows.find(x=>x.id===MA_VIDEO), eventRows=item?.events||[], clipRows=item?.clips||[];
 root.innerHTML='<div class="ma-backdrop" data-a="closeMatchAnalysis"><section class="ma-panel" role="dialog" aria-modal="true" aria-labelledby="ma-title" data-ma-panel><header class="ma-head"><div><span class="ma-eyebrow">ÖVNINGSFABRIKEN · MATCHANALYS</span><h2 id="ma-title">Från match till nästa träning</h2></div><button type="button" class="ma-close" data-a="closeMatchAnalysis" aria-label="Stäng">×</button></header>'+
-'<div class="ma-grid"><aside class="ma-side"><div class="ma-step"><span>01</span><div><b>Välj matchvideo</b><small>MP4, MOV eller WebM · stannar på den här enheten</small></div></div><label class="ma-upload">'+(item?'<span class="ma-upload-icon">✓</span><b>'+esc(item.name)+'</b><small>Välj en annan video</small>':'<span class="ma-upload-icon">↑</span><b>Ladda upp matchvideo</b><small>Tryck för att välja en fil</small>')+'<input id="ma-file" type="file" accept="video/*"></label>'+(rows.length?'<label class="ma-label">Senaste analyser</label>'+rows.map(x=>'<button class="ma-saved '+(x.id===MA_VIDEO?'on':'')+'" data-a="selectMatchAnalysis" data-id="'+x.id+'"><b>'+esc(x.name)+'</b><small>'+x.events.length+' observationer · '+new Date(x.updated).toLocaleDateString('sv-SE')+'</small></button>').join(''):'')+'<div class="ma-privacy">🔒 Videon lämnar inte den här enheten i den här versionen.</div></aside>'+
-'<div class="ma-main">'+(item?'<div class="ma-player-wrap"><video class="ma-player" id="ma-player" controls playsinline></video><div class="ma-now">Position <b id="ma-time">00:00</b></div></div><div class="ma-toolbar"><div><label class="ma-label" for="ma-kind">Vad såg du?</label><select id="ma-kind"><option value="press" '+(MA_KIND==='press'?'selected':'')+'>Presspel</option><option value="omställning" '+(MA_KIND==='omställning'?'selected':'')+'>Omställning</option><option value="avslut" '+(MA_KIND==='avslut'?'selected':'')+'>Avslut och mål</option><option value="uppbyggnad" '+(MA_KIND==='uppbyggnad'?'selected':'')+'>Speluppbyggnad</option></select></div><textarea id="ma-note" maxlength="240" placeholder="Skriv kort vad som hände och vad du vill följa upp"></textarea><button class="btn primary" data-a="addMatchEvent" type="button">＋ Lägg till vid <span id="ma-add-time">00:00</span></button></div><div class="ma-clipbar"><b>Spara ett klipp</b><span>Markera start och slut i videon.</span><button class="btn" data-a="markClipStart" type="button">Markera start</button><span id="ma-clip-start">Ingen start vald</span><button class="btn" data-a="saveMatchClip" type="button">Spara klipp</button></div><div class="ma-columns"><section><div class="ma-section-head"><div><span class="ma-eyebrow">MATCHLOGG</span><h3>Observationer <span>'+eventRows.length+'</span></h3></div></div>'+(eventRows.length?eventRows.slice().reverse().map(ev=>'<article class="ma-event"><time>'+maFmt(ev.time)+'</time><div><b>'+esc(ev.kind)+'</b><p>'+esc(ev.note)+'</p></div><button class="ma-delete" data-a="deleteMatchEvent" data-id="'+ev.id+'" aria-label="Ta bort observation">×</button></article>').join(''):'<div class="ma-empty">Pausa videon och lägg till din första observation.</div>')+(clipRows.length?'<h3 class="ma-subhead">Sparade klipp</h3>'+clipRows.map(c=>'<div class="ma-clip"><span>▶</span><b>'+maFmt(c.start)+'–'+maFmt(c.end)+'</b><small>'+esc(c.note||'Matchklipp')+'</small><button class="ma-delete" data-a="deleteMatchClip" data-id="'+c.id+'">×</button></div>').join(''):'')+'</section><section><div class="ma-section-head"><div><span class="ma-eyebrow">NÄSTA TRÄNING</span><h3>Övningsförslag</h3></div></div><label class="ma-label" for="ma-rec-kind">Utifrån område</label><select id="ma-rec-kind"><option value="press">Presspel</option><option value="omställning">Omställning</option><option value="avslut">Avslut och mål</option><option value="uppbyggnad">Speluppbyggnad</option></select><p class="ma-rec-hint">Förslag från din övningsbank – inte AI-analys.</p>'+maRecommendations().map(b=>'<button class="ma-rec" data-a="maOpenExercise" data-id="'+b.id+'"><span class="ma-rec-icon">↗</span><span><b>'+esc(b.name)+'</b><small>'+esc(b.stage||'Övning')+' · Visa övningen</small></span></button>').join('')+'</section></div>':'<div class="ma-empty">Ladda upp en matchvideo för att börja analysen.</div>')+'</div></div></section></div>';
+'<div class="ma-grid"><aside class="ma-side"><div class="ma-step"><span>01</span><div><b>Öppna videofil</b><small>MP4, MOV eller WebM · videon och anteckningarna stannar på den här enheten</small></div></div><label class="ma-upload">'+(item?'<span class="ma-upload-icon">✓</span><b>'+esc(item.name)+'</b><small>Välj en annan video</small>':'<span class="ma-upload-icon">↑</span><b>Öppna videofil på den här enheten</b><small>Tryck för att välja en fil</small>')+'<input id="ma-file" type="file" accept="video/*"></label>'+(rows.length?'<label class="ma-label">Senaste analyser</label>'+rows.map(x=>'<button class="ma-saved '+(x.id===MA_VIDEO?'on':'')+'" data-a="selectMatchAnalysis" data-id="'+x.id+'"><b>'+esc(x.name)+'</b><small>'+x.events.length+' observationer · '+new Date(x.updated).toLocaleDateString('sv-SE')+'</small></button>').join(''):'')+'<div class="ma-privacy">🔒 Videon lämnar inte den här enheten i den här versionen.</div></aside>'+
+'<div class="ma-main">'+(item?'<div class="ma-player-wrap"><video class="ma-player" id="ma-player" controls playsinline></video><div class="ma-now">Position <b id="ma-time">00:00</b></div></div><div class="ma-toolbar"><div><label class="ma-label" for="ma-kind">Vad såg du?</label><select id="ma-kind"><option value="press" '+(MA_KIND==='press'?'selected':'')+'>Presspel</option><option value="omställning" '+(MA_KIND==='omställning'?'selected':'')+'>Omställning</option><option value="avslut" '+(MA_KIND==='avslut'?'selected':'')+'>Avslut och mål</option><option value="uppbyggnad" '+(MA_KIND==='uppbyggnad'?'selected':'')+'>Speluppbyggnad</option></select></div><textarea id="ma-note" maxlength="240" placeholder="Skriv kort vad som hände och vad du vill följa upp"></textarea><button class="btn primary" data-a="addMatchEvent" type="button">＋ Lägg till vid <span id="ma-add-time">00:00</span></button></div><div class="ma-clipbar"><b>Spara ett klipp</b><span>Markera start och slut i videon.</span><button class="btn" data-a="markClipStart" type="button">Markera start</button><span id="ma-clip-start">Ingen start vald</span><button class="btn" data-a="saveMatchClip" type="button">Spara klipp</button></div><div class="ma-columns"><section><div class="ma-section-head"><div><span class="ma-eyebrow">MATCHLOGG</span><h3>Observationer <span>'+eventRows.length+'</span></h3></div></div>'+(eventRows.length?eventRows.slice().reverse().map(ev=>'<article class="ma-event"><time>'+maFmt(ev.time)+'</time><div><b>'+esc(ev.kind)+'</b><p>'+esc(ev.note)+'</p></div><button class="ma-delete" data-a="deleteMatchEvent" data-id="'+ev.id+'" aria-label="Ta bort observation">×</button></article>').join(''):'<div class="ma-empty">Pausa videon och lägg till din första observation.</div>')+(clipRows.length?'<h3 class="ma-subhead">Sparade klipp</h3>'+clipRows.map(c=>'<div class="ma-clip"><span>▶</span><b>'+maFmt(c.start)+'–'+maFmt(c.end)+'</b><small>'+esc(c.note||'Matchklipp')+'</small><button class="ma-delete" data-a="deleteMatchClip" data-id="'+c.id+'">×</button></div>').join(''):'')+'</section><section><div class="ma-section-head"><div><span class="ma-eyebrow">NÄSTA TRÄNING</span><h3>Övningsförslag</h3></div></div><label class="ma-label" for="ma-rec-kind">Utifrån område</label><select id="ma-rec-kind"><option value="press">Presspel</option><option value="omställning">Omställning</option><option value="avslut">Avslut och mål</option><option value="uppbyggnad">Speluppbyggnad</option></select><p class="ma-rec-hint">Förslag från din övningsbank – inte AI-analys.</p>'+maRecommendations().map(b=>'<button class="ma-rec" data-a="maOpenExercise" data-id="'+b.id+'"><span class="ma-rec-icon">↗</span><span><b>'+esc(b.name)+'</b><small>'+esc(b.stage||'Övning')+' · Visa övningen</small></span></button>').join('')+'</section></div>':'<div class="ma-empty">Öppna en videofil på den här enheten för att börja analysen. Videon och dina anteckningar stannar i den här webbläsaren.</div>')+'</div></div></section></div>';
 const video=$('#ma-player'); if(video&&MA_URL) { if(video.src!==MA_URL){video.src=MA_URL;video.addEventListener('loadedmetadata',()=>{video.currentTime=Math.min(restoreTime,video.duration||restoreTime);},{once:true});} video.ontimeupdate=()=>{const t=maFmt(video.currentTime);const a=$('#ma-time'),b=$('#ma-add-time');if(a)a.textContent=t;if(b)b.textContent=t;}; const note=$('#ma-note');if(note)note.value=oldNote;}const start=$('#ma-clip-start');if(start&&window.MA_CLIP_START!=null)start.textContent='Start '+maFmt(window.MA_CLIP_START);const recSel=$('#ma-rec-kind'),kindSel=$('#ma-kind');if(recSel)recSel.value=MA_REC_KIND;if(kindSel)kindSel.value=MA_KIND;
 }
-function maSaveEvent() { const v=$('#ma-player'), note=($('#ma-note')?.value||'').trim(); if(!v||!note){toast(!v?'Ladda upp en video först':'Skriv en kort observation');return;}const rows=maRead(),item=rows.find(x=>x.id===MA_VIDEO);if(!item)return;item.events.push({id:uid(),time:v.currentTime,kind:MA_KIND,note});item.updated=Date.now();maWrite(rows);maRender(); }
+function maSaveEvent() { const v=$('#ma-player'), note=($('#ma-note')?.value||'').trim(); if(!v||!note){toast(!v?'Öppna en videofil först':'Skriv en kort observation');return;}const rows=maRead(),item=rows.find(x=>x.id===MA_VIDEO);if(!item)return;item.events.push({id:uid(),time:v.currentTime,kind:MA_KIND,note});item.updated=Date.now();maWrite(rows);maRender(); }
 document.addEventListener('change',async e=>{if(e.target.id==='ma-file'&&e.target.files?.[0]){const f=e.target.files[0];if(!f.type.startsWith('video/')){toast('Välj en videofil');return;}const id='ma-'+uid();/* Prestanda: videon visas direkt – sparandet på enheten sker i bakgrunden */const rows=maRead();rows.unshift({id,name:f.name.slice(0,90),size:f.size,type:f.type,updated:Date.now(),events:[],clips:[]});maWrite(rows);MA_VIDEO=id;if(MA_URL)URL.revokeObjectURL(MA_URL);MA_URL=URL.createObjectURL(f);maRender();toast('Videon är redo – du kan börja analysera direkt');try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist();}catch(_){}maVideoPut(id,f).then(()=>toast('Videon är sparad på enheten')).catch(()=>toast('Videon kunde inte sparas på enheten – den finns kvar tills du stänger appen'));}if(e.target.id==='ma-kind')MA_KIND=e.target.value;if(e.target.id==='ma-rec-kind'){MA_REC_KIND=e.target.value;maRender();}});
 function maOpen() { MA_OPEN=true; if(!document.querySelector('#match-analysis-root'))document.body.insertAdjacentHTML('beforeend','<div id="match-analysis-root"></div>'); const rows=maRead();MA_VIDEO=MA_VIDEO||rows[0]?.id||null; maRender();if(MA_VIDEO)maVideoGet(MA_VIDEO).then(f=>{if(f){if(MA_URL)URL.revokeObjectURL(MA_URL);MA_URL=URL.createObjectURL(f);maRender();}}).catch(()=>toast('Videofilen finns inte längre på den här enheten'));document.body.style.overflow='hidden'; }
-Object.assign(A,{openMatchAnalysis:()=>maOpen(),maOpenExercise:el=>{const ex=findEx(el.dataset.id);MA_OPEN=false;maRender();document.body.style.overflow=MOPEN?'hidden':'';if(ex)openBoard(ex);},closeMatchAnalysis:(el,e)=>{if(el?.classList.contains('ma-backdrop')&&e.target!==el)return;MA_OPEN=false;maRender();document.body.style.overflow=MOPEN?'hidden':'';},selectMatchAnalysis:el=>{MA_VIDEO=el.dataset.id;MA_URL='';maVideoGet(MA_VIDEO).then(f=>{if(f)MA_URL=URL.createObjectURL(f);maRender();});},addMatchEvent:()=>maSaveEvent(),markClipStart:()=>{const v=$('#ma-player');if(!v)return toast('Ladda upp en video först');window.MA_CLIP_START=v.currentTime;const s=$('#ma-clip-start');if(s)s.textContent='Start '+maFmt(v.currentTime);},saveMatchClip:()=>{const v=$('#ma-player');if(!v||window.MA_CLIP_START==null)return toast('Markera klippets start först');if(v.currentTime<=window.MA_CLIP_START)return toast('Spela fram till klippets slut först');const rows=maRead(),item=rows.find(x=>x.id===MA_VIDEO);item.clips.push({id:uid(),start:window.MA_CLIP_START,end:v.currentTime,note:($('#ma-note')?.value||'').trim()});item.updated=Date.now();window.MA_CLIP_START=null;maWrite(rows);maRender();},deleteMatchEvent:el=>{const rows=maRead(),item=rows.find(x=>x.id===MA_VIDEO);item.events=item.events.filter(x=>x.id!==el.dataset.id);item.updated=Date.now();maWrite(rows);maRender();},deleteMatchClip:el=>{const rows=maRead(),item=rows.find(x=>x.id===MA_VIDEO);item.clips=item.clips.filter(x=>x.id!==el.dataset.id);item.updated=Date.now();maWrite(rows);maRender();}});
+Object.assign(A,{openMatchAnalysis:()=>maOpen(),maOpenExercise:el=>{const ex=findEx(el.dataset.id);MA_OPEN=false;maRender();document.body.style.overflow=MOPEN?'hidden':'';if(ex)openBoard(ex);},closeMatchAnalysis:(el,e)=>{if(el?.classList.contains('ma-backdrop')&&e.target!==el)return;MA_OPEN=false;maRender();document.body.style.overflow=MOPEN?'hidden':'';},selectMatchAnalysis:el=>{MA_VIDEO=el.dataset.id;MA_URL='';maVideoGet(MA_VIDEO).then(f=>{if(f)MA_URL=URL.createObjectURL(f);maRender();});},addMatchEvent:()=>maSaveEvent(),markClipStart:()=>{const v=$('#ma-player');if(!v)return toast('Öppna en videofil först');window.MA_CLIP_START=v.currentTime;const s=$('#ma-clip-start');if(s)s.textContent='Start '+maFmt(v.currentTime);},saveMatchClip:()=>{const v=$('#ma-player');if(!v||window.MA_CLIP_START==null)return toast('Markera klippets start först');if(v.currentTime<=window.MA_CLIP_START)return toast('Spela fram till klippets slut först');const rows=maRead(),item=rows.find(x=>x.id===MA_VIDEO);item.clips.push({id:uid(),start:window.MA_CLIP_START,end:v.currentTime,note:($('#ma-note')?.value||'').trim()});item.updated=Date.now();window.MA_CLIP_START=null;maWrite(rows);maRender();},deleteMatchEvent:el=>{const rows=maRead(),item=rows.find(x=>x.id===MA_VIDEO);item.events=item.events.filter(x=>x.id!==el.dataset.id);item.updated=Date.now();maWrite(rows);maRender();},deleteMatchClip:el=>{const rows=maRead(),item=rows.find(x=>x.id===MA_VIDEO);item.clips=item.clips.filter(x=>x.id!==el.dataset.id);item.updated=Date.now();maWrite(rows);maRender();}});
 
 async function startWorkspace() {
 try {
@@ -11182,7 +11184,8 @@ function seVeckaHTML(v) {
 function seKortHTML() {
   const o = seOpt(); const L = seLag(); const { weeks, skip } = seWeeks(o);
   const nPass = weeks.reduce((a, x) => a + seDates(o, x.mon).length, 0); const themes = seThemes(L.age);
-  const teman = []; for (let i = 0, k = 0; i < weeks.length; i += o.len, k++) { const g = weeks.slice(i, i + o.len); teman.push({ t: themes[k % themes.length], from: g[0].w, to: g[g.length - 1].w }); }
+  const teman = []; for (let i = 0, k = 0; i < weeks.length; i += o.len, k++) { const g = weeks.slice(i, i + o.len); teman.push({ t: themes[k % themes.length], from: g[0].w, to: g[g.length - 1].w, ws: g.map(y => y.w) }); }
+  const forsta = weeks.length ? seDates(o, weeks[0].mon)[0] : null;
   const sfTxt = sfOf(L.sf) ? sfOf(L.sf)[1] : L.sf; const redo = o.n > 0 && o.dagar.length > 0;
   const steg = (nr, titel, body) => '<div class="se-steg-k"><span class="se-nr">' + nr + '</span><div class="grow"><h4>' + titel + '</h4>' + body + '</div></div>';
   const step = (k, v, min, max) => '<div class="se-step"><button type="button" class="se-sb" data-a="seAdd" data-k="' + k + '" data-v="-1" aria-label="Färre">−</button><b>' + (v < 0 || (k === 'n' && !v) ? '–' : v) + '</b><button type="button" class="se-sb" data-a="seAdd" data-k="' + k + '" data-v="1" aria-label="Fler">+</button></div>';
@@ -11192,11 +11195,11 @@ function seKortHTML() {
       + (o.n ? '' : '<p class="se-krav">Välj antal spelare – passen byggs för exakt så många.</p>'))
     + steg(2, 'Träningsdagar och tid', '<div class="se-dagval" role="group" aria-label="Träningsdagar">' + SE_DAGAR.map(([g, kort, lang]) => '<button type="button" class="chip' + (o.dagar.includes(g) ? ' on' : '') + '" data-a="seDag" data-v="' + g + '" aria-pressed="' + o.dagar.includes(g) + '" aria-label="' + lang + '">' + kort + '</button>').join('') + '</div>'
       + '<div class="mini-seg se-min">' + [45, 60, 75, 90].map(x => '<button type="button" data-a="seMin" data-v="' + x + '" class="' + (o.min === x ? 'on' : '') + '">' + x + ' min</button>').join('') + '</div>')
-    + steg(3, 'Perioden', '<div class="se-three"><label><span class="label">Första träningen</span><input type="date" data-se="start" value="' + o.start + '" min="' + seYmd(new Date()) + '"></label>'
+    + steg(3, 'Perioden', '<div class="se-three"><label><span class="label">Planen börjar</span><input type="date" data-se="start" value="' + o.start + '" min="' + seYmd(new Date()) + '">' + (forsta ? '<small class="se-forsta">Första passet: ' + seDagNamn(forsta) + ' ' + seDatum(forsta) + '</small>' : '') + '</label>'
       + '<div><span class="label">Antal veckor</span><div class="mini-seg">' + [4, 6, 8, 10, 12, 16].map(x => '<button type="button" data-a="seVeckor" data-v="' + x + '" class="' + (o.veckor === x ? 'on' : '') + '">' + x + '</button>').join('') + '</div></div>'
       + '<div><span class="label">Veckor per tema</span><div class="mini-seg">' + [1, 2, 3, 4].map(x => '<button type="button" data-a="seLen" data-v="' + x + '" class="' + (o.len === x ? 'on' : '') + '">' + x + '</button>').join('') + '</div></div></div>'
       + '<label class="se-lov"><input type="checkbox" data-se="lov"' + (o.lov ? ' checked' : '') + '> Hoppa över lovveckor' + (skip.length ? ' <span class="muted">(v.' + skip.join(', ') + ' – ' + [...new Set(skip.map(seLovNamn))].join(', ') + ')</span>' : '') + '</label>')
-    + steg(4, 'Översikt', '<ol class="se-teman">' + teman.map(x => '<li><span class="se-tw">v.' + x.from + (x.to !== x.from ? '–' + x.to : '') + '</span><span class="pill ' + PHASES[phaseKey(stagePhase(x.t.stage))].cls + '">' + esc(x.t.stage) + '</span> ' + esc(seTemaNamn(x.t)) + '</li>').join('') + '</ol>'
+    + steg(4, 'Översikt', '<ol class="se-teman">' + teman.map(x => '<li><span class="se-tw">v.' + (x.ws.every((w, i) => !i || w === x.ws[i - 1] + 1) ? x.from + (x.to !== x.from ? '–' + x.to : '') : x.ws.join(', ')) + '</span><span class="pill ' + PHASES[phaseKey(stagePhase(x.t.stage))].cls + '">' + esc(x.t.stage) + '</span> ' + esc(seTemaNamn(x.t)) + '</li>').join('') + '</ol>' + (skip.length ? '<p class="small">Uppehåll: v.' + skip.join(', ') + '. Ni tränar v.' + weeks.map(x => x.w).join(', ') + '.</p>' : '')
       + '<p class="se-sum"><b>' + nPass + ' pass</b> · ' + o.dagar.length + ' dagar i veckan × ' + weeks.length + ' veckor · ' + o.min + ' min · ' + (o.n || '–') + ' spelare</p>'
       + '<p class="small muted">Varje tema har några få kärnövningar. Samma övningar hela veckan, svårare för varje dag: <b>lär in → öka kraven → tävla och spela</b>. Nästa vecka i temat tar ett svårare steg.</p>'
       + '<button type="button" class="btn primary" data-a="seMake"' + (redo ? '' : ' disabled') + '>' + (redo ? 'Skapa ' + nPass + ' pass' : o.n ? 'Välj träningsdagar' : 'Välj antal spelare') + '</button>')
@@ -11283,7 +11286,7 @@ document.addEventListener('change', e => {
   css.textContent = [
     '.se-kort h3{margin:2px 0 14px}.se-steg-k{display:flex;gap:12px;padding:14px 0;border-top:1px solid var(--line,#e5e7e1)}.se-steg-k h4{margin:2px 0 8px;font-size:16px}',
     '.se-nr{flex:0 0 28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--ink,#13241b);color:#fff;font-weight:800;font-size:14px}',
-    '.se-two,.se-three{display:flex;flex-wrap:wrap;gap:12px 22px}.se-step{display:flex;align-items:center;gap:10px;margin-top:4px}.se-step b{min-width:28px;text-align:center;font-size:20px}',
+    '.se-two,.se-three{display:flex;flex-wrap:wrap;gap:12px 22px}.se-forsta{display:block;font-size:13px;margin-top:4px}.se-step{display:flex;align-items:center;gap:10px;margin-top:4px}.se-step b{min-width:28px;text-align:center;font-size:20px}',
     '.se-sb{width:40px;height:40px;border-radius:50%;border:1px solid var(--line,#ddd);background:var(--surface,#fff);font-size:20px;cursor:pointer;color:inherit}.se-krav{margin:8px 0 0;font-size:13px;color:#a3530f;font-weight:600}',
     '.se-dagval{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}.se-dagval .chip{min-width:54px;justify-content:center}',
     '.se-three input[type=date]{font:inherit;padding:8px 10px;border:1px solid var(--line,#ddd);border-radius:10px;background:var(--surface,#fff);color:inherit}.se-lov{display:flex;gap:8px;align-items:center;margin-top:10px;font-size:14px}',
@@ -13203,7 +13206,7 @@ function passarIdag(b, n, gk) {
 const PI_TXT = { direkt: 'Passar direkt', anpassning: 'Passar med anpassning', inte: 'Passar inte' };
 const piRad = r => r.status === 'inte' ? esc(r.why || 'Går inte att köra med ' + r.n + ' spelare')
   : r.n + ' spelare · ' + esc(r.grupper) + ' · ' + esc(r.yta) + ' · ' + esc(r.mv);
-const piBadge = r => '<span class="pi pi-' + r.status + '">' + PI_TXT[r.status] + '</span>';
+const piBadge = r => r.status !== 'inte' && r.granskad === false ? '<span class="pi pi-ogr">Går att ställa upp · ej granskad</span>' : '<span class="pi pi-' + r.status + '">' + PI_TXT[r.status] + '</span>';
 
 /* ---------- Skiss av dagens uppställning ---------- */
 function piSkiss(r) {
@@ -13255,7 +13258,7 @@ workspaceBankCards = function () {
   const q = (ST.bankQ || '').trim();
   const profile = ST.workspaceBankAllAges ? null : (teamProfile() || bankProf());
   const category = ST.bankCat || 'all'; const stage = ST.workspaceBankStage || ''; const miljo = piMiljo();
-  const memoKey = ['pi', q, category, stage, ST.workspaceBankFit ? 1 : 0, ST.n, piGk(), miljo, ST.lpF || '', profile ? [profile.u, profile.sf, profile.label] : '-', BANK.length].join('|');
+  const memoKey = ['pi', q, category, stage, ST.workspaceBankFit ? 1 : 0, ST.bankInsp ? 1 : 0, ST.n, piGk(), miljo, ST.lpF || '', profile ? [profile.u, profile.sf, profile.label] : '-', BANK.length].join('|');
   let matches = WS_BANK_MEMO.key === memoKey ? WS_BANK_MEMO.list : null;
   if (!matches) {
     let pool = BANK.filter(b => (category === 'all' || catOf(b) === category)
@@ -13263,7 +13266,7 @@ workspaceBankCards = function () {
       && (!profile || q || profOk(b, profile))
       && (miljo === 'alla' || (miljo === 'futsal') === piFutsal(b))
       && (!ST.lpF || [...lpTags(b).fard, ...lpTags(b).spel].includes(ST.lpF)));
-    if (ST.workspaceBankFit) pool = pool.filter(b => passarIdag(b).status !== 'inte');
+    if (ST.workspaceBankFit) pool = pool.filter(b => ST.bankInsp ? passarIdag(b).status !== 'inte' : llStrikt(b));
     const rang = b => { const s = passarIdag(b).status; return s === 'direkt' ? 2 : s === 'anpassning' ? 1 : 0; };
     if (q) matches = searchBank(q, pool, pool.length);
     else {
@@ -13296,7 +13299,7 @@ workspaceBankCards = function () {
   const forut = '<div class="pi-forut"><span>Idag:</span>'
     + '<span class="chip pi-st"><button type="button" data-a="n" data-d="-1" aria-label="En spelare färre">−</button><b>' + ST.n + ' spelare</b><button type="button" data-a="n" data-d="1" aria-label="En spelare fler">+</button></span>'
     + '<span class="chip pi-st"><button type="button" data-a="piGkD" data-d="-1" aria-label="En målvakt färre">−</button><b>' + piGk() + ' MV</b><button type="button" data-a="piGkD" data-d="1" aria-label="En målvakt fler">+</button></span>'
-    + miljoSeg + '<label class="pi-fit"><input type="checkbox" data-bank-field="fit"' + (ST.workspaceBankFit ? ' checked' : '') + '> Visa bara det som passar idag</label></div>';
+    + miljoSeg + '<label class="pi-fit"><input type="checkbox" data-bank-field="fit"' + (ST.workspaceBankFit ? ' checked' : '') + '> Visa bara det som passar idag</label>' + (ST.workspaceBankFit ? '<label class="pi-fit pi-insp"><input type="checkbox" data-bank-field="insp"' + (ST.bankInsp ? ' checked' : '') + '> Visa även övningar som kräver egen anpassning</label>' : '') + '</div>';
   return forut + ageNote + '<p class="of-bank-count" role="status">' + matches.length + (matches.length === 1 ? ' övning' : ' övningar') + (q ? ' för ”' + esc(q) + '” <button type="button" class="of-text-action" data-a="workspaceBankClearQ">Rensa sökningen</button>' : profile ? ' av ' + BANK.length.toLocaleString('sv-SE') : '') + '</p>'
     + (matches.length ? '<div class="of-bank-grid">' + cards.join('') + '</div>'
       : '<div class="of-card"><h2>Inga övningar matchar</h2><p>' + (ST.workspaceBankFit ? 'Ingen övning med de här valen går att köra med ' + ST.n + ' spelare och ' + piGk() + ' målvakter.' : 'Prova ett annat sökord eller välj färre filter.') + '</p>'
@@ -13644,8 +13647,9 @@ detHTML = function (ex) {
   let h = __detHTMLKv.apply(this, arguments);
   const b = bankById(ex.basedOn || String(ex.id).replace(/^bank-/, '')); if (!b) return h;
   const K = kvKoll(b); const R = passarIdag(b);
-  const sec = '<section class="det-sec kv-det"><div class="spread"><h3>Kvalitetskontroll</h3>' + (K.kontrollerad ? '<span class="pi pi-direkt">Kontrollerad</span>' : '<span class="pi kv-insp">Inspiration</span>') + '</div>'
-    + (K.kontrollerad ? '<p class="small">Granskad ' + KV_DATUM + ': roller och antal stämmer, uppställningen går att bygga, ' + (R.anpassad && R.bas ? 'bilden visar grundövningen (' + esc(R.bas) + ')' : 'bilden visar samma uppställning') + ' och coachpunkterna går att säga på planen.</p>'
+  const sec = '<section class="det-sec kv-det"><div class="spread"><h3>Kvalitetskontroll</h3>' + (K.kontrollerad ? '<span class="pi pi-direkt">Kontrollerad grundövning</span>' : '<span class="pi kv-insp">Inspiration</span>') + '</div>'
+    + (K.kontrollerad ? '<p class="small"><b>Grundövningen granskad</b> ' + KV_DATUM + ': roller och antal stämmer, uppställningen går att bygga, ' + (R.anpassad && R.bas ? 'bilden visar grundövningen (' + esc(R.bas) + ')' : 'bilden visar samma uppställning') + ' och coachpunkterna går att säga på planen.</p>'
+      + (R.status === 'inte' ? '<p class="small"><b>Dagens variant:</b> går inte att köra med ' + R.n + ' spelare. ' + esc(R.why || '') + '</p>' : R.anpassad ? '<p class="small"><b>Dagens variant inte granskad:</b> ' + esc(R.grupper) + ' är räknat automatiskt för ' + R.n + ' spelare. Läs igenom den innan ni kör.</p>' : '<p class="small"><b>Dagens variant:</b> samma som grundövningen.</p>')
       : '<p class="small">Föreslås inte automatiskt till ett körklart pass.</p>' + (K.fel.length ? '<ul class="small kv-fel">' + K.fel.map(f => '<li>' + esc(f) + '</li>').join('') + '</ul>' : '<p class="small muted">Klarar den automatiska kontrollen men är inte granskad än.</p>'))
     + (K.varn.length ? '<p class="tiny muted">' + K.varn.map(esc).join(' · ') + '</p>' : '') + '</section>';
   const i = h.indexOf('<button type="button" class="btn ghost sm ar-fel"'); return i >= 0 ? h.slice(0, i) + sec + h.slice(i) : h + sec;
@@ -13655,7 +13659,7 @@ workspaceBankCards = function () {
   let h = __bankCardsKv.apply(this, arguments);
   /* märk kontrollerade kort */
   return h.replace(/(<article class="of-exercise[^"]*">[\s\S]*?data-id="bank-([^"]+)"[\s\S]*?<span class="pi pi-)/g, (m, pre, id) => {
-    const b = bankById(id); return b && kvKontrollerad(b) ? m.replace('<span class="pi pi-', '<span class="pi kv-ok">✓ Kontrollerad</span><span class="pi pi-') : m;
+    const b = bankById(id); return b && kvKontrollerad(b) ? m.replace('<span class="pi pi-', '<span class="pi kv-ok">✓ Granskad grundövning</span><span class="pi pi-') : m;
   });
 };
 /* Kontrollerade först bland lika bra träffar */
@@ -13730,17 +13734,19 @@ function svTreHTML(matches, q) {
   if (!q) return '';
   const V = svTreVal(matches, q);
   if (V.every(v => !v.b)) return '<section class="sv-tre sv-tom" aria-labelledby="sv-h"><h2 id="sv-h">Tre bra val</h2><p class="small">Inga kontrollerade övningar för ”' + esc(q) + '” går att köra idag med ' + ST.n + ' spelare och ' + piGk() + ' MV. Träffarna nedan är inspiration – läs igenom dem innan ni kör.</p></section>';
-  return '<section class="sv-tre" aria-labelledby="sv-h"><h2 id="sv-h">Tre bra val som skiljer sig åt</h2><p class="tiny muted">Kontrollerade övningar för ”' + esc(q) + '” som går att köra idag med ' + ST.n + ' spelare och ' + piGk() + ' MV' + (piMiljo() === 'futsal' ? '' : ', utan futsal') + '.</p><div class="sv-grid">'
+  const antal = V.filter(v => v.b).length; const saknas = V.filter(v => !v.b);
+  const rub = antal === 3 ? 'Tre bra val som skiljer sig åt' : antal === 2 ? 'Två bra val' : 'Ett bra val';
+  return '<section class="sv-tre" aria-labelledby="sv-h"><h2 id="sv-h">' + rub + '</h2><p class="tiny muted">Kontrollerade övningar för ”' + esc(q) + '” som går att köra idag med ' + ST.n + ' spelare och ' + piGk() + ' MV' + (piMiljo() === 'futsal' ? '' : ', utan futsal') + '.</p><div class="sv-grid">'
     + V.map(v => {
       const head = '<span class="sv-plats">' + v.p.t + '</span><span class="tiny muted">' + v.p.d + '</span>';
-      if (!v.b) return '<article class="sv-val sv-saknas">' + head + '<p class="small">' + esc(v.saknas) + '</p></article>';
+      if (!v.b) return '';
       const ex = bankToEx(v.b); const id = esc(ex.id); const r = v.r;
       return '<article class="sv-val" data-plats="' + v.p.k + '">' + head
         + '<h3><button type="button" data-a="open" data-id="' + id + '">' + esc(v.b.name) + '</button></h3>' + piBadge(r)
         + '<ul class="sv-varfor small"><li><b>Grupper:</b> ' + esc(r.grupper) + '</li><li><b>Yta:</b> ' + esc(r.yta) + '</li><li><b>Utrustning:</b> ' + esc(svUtrustning(v.b, r)) + ', ' + esc(r.mv) + '</li>'
         + (v.b.points && v.b.points[0] ? '<li><b>Titta efter:</b> ' + esc(v.b.points[0]) + '</li>' : '') + '</ul>'
         + '<button type="button" class="btn sm" data-a="addTo" data-id="' + id + '" data-kind="' + v.p.k + '">Lägg i pass som ' + esc(kindName(v.p.k).toLowerCase()) + '</button></article>';
-    }).join('') + '</div></section>';
+    }).join('') + '</div>' + (saknas.length ? '<ul class="small sv-saknas-l">' + saknas.map(v => '<li><b>' + v.p.t + ':</b> ' + esc(v.saknas) + '</li>').join('') + '</ul>' : '') + '</section>';
 }
 function svChipsHTML() {
   const q = (ST.bankQ || '').trim(); const lq = sokFold(q);
@@ -14653,3 +14659,167 @@ Object.assign(A, {
     + '.dl-lista{margin:16px 0}.dl-lista h2{font-size:17px;margin:0 0 6px}.dl-m{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:10px 12px;border:1px solid var(--line,#d8ddd4);border-radius:12px;margin:6px 0;background:var(--card,#fff)}';
   document.head.appendChild(css);
 })();
+/* ===== Lanseringsgranskningen: rätt lagläge och inga gröna löften som inte stämmer =====
+ * Lagläge
+ * – Ett lag som inte hör till licensen (t.ex. ett gammalt klubblag efter byte till egen licens, eller efter
+ *   "Jag tränar inget lag just nu") tas bort. Då gäller "Inget lag valt" överallt: rekommendationer, filter och formulär.
+ * – Egen licens (solo) har inga klubbfunktioner: inget Tränarlaget/Bjud in kollega och ingen flik Klubbens delade.
+ * Gröna löften
+ * – "Passar direkt"/"Passar med anpassning" är grönt bara för granskade grundövningar. Ogranskade säger "ej granskad".
+ * – En automatisk anpassning som tar bort övningens poäng (överläget vänds eller försvinner, jokrarna försvinner)
+ *   räknas inte som körbar. Hellre "passar inte" än en övning som tränar något annat.
+ * – "Visa bara det som passar idag" visar bara granskade övningar som går att köra. Resten ligger bakom
+ *   "Visa även övningar som kräver egen anpassning".
+ * – Dagens övning på Idag säger "passar <lag>" bara när ålder och spelform faktiskt passar. */
+
+/* ---------- Ålder: "13+" passar inte ett U12-lag ---------- */
+function aldersOk(b, t) {
+  if (!b || !t || !t.u || !b.ages) return true;
+  const min = parseInt(String(b.ages), 10); return !Number.isFinite(min) || min <= t.u;
+}
+
+/* ---------- Lagläge ---------- */
+const ofSolo = () => { const c = typeof coachClub === 'function' ? coachClub() : null; return !!(c && c.kind === 'solo'); };
+function llRensaLag() {
+  if (SIGNED_IN_TEAM || !ST.team || !window.OF_ACCESS || !window.OF_PROFILE || !window.OF_PROFILE.club) return false;
+  const syns = workspaceVisibleTeams(); if (syns.some(t => t.id === ST.team)) return false;
+  ST.team = ''; ST.bankJ = { t: '', sf: '' }; ST.workspaceTeamChoice = true; persist(); return true;
+}
+const __renderLl = render;
+render = function () { try { llRensaLag(); } catch (e) { } return __renderLl.apply(this, arguments); };
+const __coachesLl = coachesHTML;
+coachesHTML = function () { return ofSolo() ? '' : __coachesLl.apply(this, arguments); };
+const __savedSegLl = savedSegHTML;
+savedSegHTML = function () {
+  if (!ofSolo()) return __savedSegLl.apply(this, arguments);
+  if (ST.savedSub === 'club') ST.savedSub = 'fav';
+  return __savedSegLl.apply(this, arguments).replace(/<button type="button" data-a="savedSub" data-v="club"[^>]*>[^<]*<\/button>/, '');
+};
+
+/* ---------- Två olika övningar hette Dubbelkvadrat ---------- */
+[['svb29370', 'Dubbelkvadrat – 3 mot 1 eller 4 mot 2 per ruta'], ['svb122274', 'Dubbelkvadrat 40 × 20 – två lag och jokrar']].forEach(([id, namn]) => { const b = bankById(id); if (b) b.name = namn; });
+
+/* ---------- Anpassningar som ändrar vad övningen tränar ---------- */
+const __passarIdagLl = passarIdag;
+passarIdag = function (b, n, gk) {
+  const r = __passarIdagLl.apply(this, arguments);
+  if (!r || r.llKlar) return r;
+  r.llKlar = true; r.granskad = kvKontrollerad(b);
+  const S = r.S || {};
+  if (r.status !== 'inte' && !['alla', 'lek', 'ko'].includes(S.mode) && (S.grupper || []).length) {
+    /* Grundövningens överläge läses ur namnet och texten ("4 mot 2", "3 v 1") – inte ur bilden */
+    const txt = [b.name, b.orig, b.org].join(' ');
+    const bas = /skapa|överläg/i.test(b.name) ? null : txt.match(/\b(\d{1,2})\s*(?:mot|v|vs)\s*(\d{1,2})\b/i);
+    const x1 = bas ? +bas[1] : 0, x2 = bas ? +bas[2] : 0;
+    const fel = bas && x1 !== x2 && !/\btill\b/i.test(b.name) && (S.grupper || []).find(g => {
+      if (!g.st) return false; const j = g.st.j || 0; if (j > 0 || /neutral/.test(g.t || '')) return false;   /* jokrar och neutrala skapar överläget */
+      const byt = g.st.a === x2 && g.st.b === x1; const a = byt ? g.st.b : g.st.a, bb = byt ? g.st.a : g.st.b;
+      return Math.sign(x1 - x2) !== Math.sign((a || 0) - (bb || 0));
+    });
+    const joker = /joker|jokrar/i.test(txt) && (S.grupper || []).every(g => g.st && !(g.st.j > 0));
+    if (fel) Object.assign(r, { status: 'inte', why: 'Med ' + r.n + ' spelare blir det ' + fel.t + ' – överläget i grundövningen (' + x1 + ' mot ' + x2 + ') försvinner. Kör den med färre spelare eller välj en annan övning.' });
+    else if (joker) Object.assign(r, { status: 'inte', why: 'Med ' + r.n + ' spelare försvinner jokrarna som övningen bygger på. Kör den med färre spelare eller välj en annan övning.' });
+  }
+  return r;
+};
+/* ---------- Strikt filter ---------- */
+const llStrikt = b => { const r = passarIdag(b); return r.status !== 'inte' && r.granskad; };
+(function () {
+  const css = document.createElement('style');
+  css.textContent = '.pi.pi-ogr{background:#ece8df;color:#4a3d22}.pi-insp{display:block;font-size:14px;margin-top:4px}';
+  document.head.appendChild(css);
+})();
+/* ===== Matchdag: tydliga lägen och en klocka man kan lita på =====
+ * – Läget står överst: Förberedd, Pågår, Periodpaus eller Avslutad.
+ * – Klockan fortsätter när Matchdagen stängs eller telefonen låses. När den öppnas igen räknas tiden ikapp
+ *   (som mest till periodens slut) – både matchklockan och speltiden för dem som var på planen.
+ * – "Nästa period" går inte före avspark. Att avsluta matchen innan full tid måste bekräftas. */
+function mdLage(L) {
+  if (!L) return ['forb', 'Förberedd'];
+  if (L.ended) return ['slut', 'Avslutad'];
+  if (L.running) return ['pagar', 'Pågår'];
+  if (!L.clock || L.clock === (L.lateStart || 0) && !L.everRun) return ['forb', 'Förberedd'];
+  return ['paus', L.clock >= L.period * L.perMin * 60 ? 'Periodpaus' : 'Paus'];
+}
+const __liveCloseMd = liveClose;
+liveClose = function () {
+  const m = LIVE && MX.matches[LIVE.id]; const L = m && m.live; const gick = !!(L && L.running && !LIVE.ro);
+  const r = __liveCloseMd.apply(this, arguments);
+  if (gick) { L.running = true; L.runAt = Date.now(); saveMx('matches', m, true); toast('Klockan fortsätter – öppna Matchdagen för att se den'); }
+  return r;
+};
+const __liveOpenMd = liveOpen;
+liveOpen = function (m) {
+  const L = m && m.live;
+  if (L && L.running && L.runAt) { const ms = Math.max(0, Date.now() - L.runAt); delete L.runAt; LIVE = { id: m.id, last: performance.now() - ms }; try { liveTick(); } catch (e) { } LIVE = null; }
+  return __liveOpenMd.apply(this, arguments);
+};
+/* Telefonen låst eller annan app: tiden räknas också ikapp (setInterval sover i bakgrunden) */
+document.addEventListener('visibilitychange', () => {
+  if (!LIVE || document.visibilityState !== 'visible') return; const m = MX.matches[LIVE.id]; if (!m || !m.live || !m.live.running || LIVE.ro) return;
+  try { liveTick(); } catch (e) { }
+});
+const __liveHTMLMd = liveHTML;
+liveHTML = function (m) {
+  let h = __liveHTMLMd.apply(this, arguments); const L = m.live; const [k, t] = mdLage(L);
+  const forb = k === 'forb';
+  h = h.replace('<div class="lv-score">', '<div class="md-lage md-' + k + '" role="status"><b>' + t + '</b>' + (forb ? '<span>Klockan fortsätter även om du stänger Matchdagen eller låser telefonen.</span>' : k === 'pagar' ? '<span>Period ' + L.period + ' av ' + L.periods + '</span>' : '') + '</div><div class="lv-score">');
+  if (forb) h = h.replace('data-a="livePeriod"', 'data-a="livePeriod" disabled title="Starta matchen först"');
+  return h;
+};
+const __liveToggleMd = A.liveToggle;
+A.liveToggle = el => { const m = MX.matches[LIVE.id]; if (m && m.live) m.live.everRun = true; return __liveToggleMd(el); };
+const __livePeriodMd = A.livePeriod;
+A.livePeriod = el => { const m = MX.matches[LIVE.id]; const L = m && m.live; if (!L || !L.everRun && !L.clock) { toast('Starta matchen först'); return; } return __livePeriodMd(el); };
+const __liveEndMd = A.liveEnd;
+A.liveEnd = el => {
+  const m = LIVE && MX.matches[LIVE.id]; const L = m && m.live;
+  if (L && !L.ended) {
+    const tot = L.periods * L.perMin * 60;
+    if (L.clock < tot - 1) { const mm = s => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0'); if (!confirm('Matchen är inte slut enligt klockan (' + mm(L.clock) + ' av ' + mm(tot) + '). Avsluta ändå?')) return; }
+  }
+  return __liveEndMd(el);
+};
+(function () {
+  const css = document.createElement('style');
+  css.textContent = '.md-lage{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;margin:4px 0 8px;padding:6px 10px;border-radius:10px;background:rgba(255,255,255,.1);font-size:14px}.md-lage b{text-transform:uppercase;letter-spacing:.04em}.md-pagar b{color:#7ee2a8}.md-paus b{color:#ffd36b}.md-slut b{color:#ffb3a7}';
+  document.head.appendChild(css);
+})();
+/* ===== Fokus i dialoger (Hjälp, övningsvisning, ritverktyget, Matchanalys …) =====
+ * – När en dialog öppnas flyttas fokus in i den (om fokus låg utanför).
+ * – Tab och Shift+Tab stannar i den översta dialogen – fokus hamnar aldrig på knappar bakom den.
+ * – När dialogen stängs går fokus tillbaka till knappen som öppnade den. */
+const DF_SEL = 'a[href],button:not([disabled]),input:not([disabled]):not([type=hidden]),select:not([disabled]),textarea:not([disabled]),summary,[tabindex]:not([tabindex="-1"])';
+const dfSynlig = el => !!(el && el.getClientRects().length) && getComputedStyle(el).visibility !== 'hidden';
+const dfOversta = () => { const L = [...document.querySelectorAll('[aria-modal="true"]')].filter(dfSynlig); return L[L.length - 1] || null; };
+const dfFokuserbara = d => [...d.querySelectorAll(DF_SEL)].filter(e => dfSynlig(e) && !e.closest('[inert]') && !(e.closest('details:not([open])') && e.tagName !== 'SUMMARY'));
+const DF_STACK = [];   /* [{ dialog, tillbaka }] */
+function dfKoll() {
+  /* stängda dialoger: ge tillbaka fokus */
+  for (let i = DF_STACK.length - 1; i >= 0; i--) {
+    const x = DF_STACK[i]; if (x.dialog.isConnected && dfSynlig(x.dialog)) continue;
+    DF_STACK.splice(i, 1);
+    const a = document.activeElement; const tappat = !a || a === document.body || !a.isConnected || x.dialog.contains(a) || !dfSynlig(a);
+    let t = x.tillbaka; if (t && !t.isConnected && x.sel) t = document.querySelector(x.sel);
+    if (tappat && t && t.isConnected && dfSynlig(t)) { try { t.focus({ preventScroll: true }); } catch (e) { } }
+  }
+  /* ny dialog: flytta in fokus */
+  const d = dfOversta(); if (!d || DF_STACK.some(x => x.dialog === d)) return;
+  const fore = document.activeElement; const tb = fore && fore !== document.body && !d.contains(fore) ? fore : null;
+  const sel = tb ? (tb.id ? '#' + CSS.escape(tb.id) : tb.dataset && tb.dataset.a ? '[data-a="' + tb.dataset.a + '"]' + (tb.dataset.id ? '[data-id="' + CSS.escape(tb.dataset.id) + '"]' : '') : tb.classList.length ? '.' + [...tb.classList].map(c => CSS.escape(c)).join('.') : '') : '';
+  DF_STACK.push({ dialog: d, tillbaka: tb, sel });
+  if (!d.contains(document.activeElement)) {
+    const m = d.querySelector('[autofocus]') || dfFokuserbara(d)[0];
+    try { if (m) m.focus({ preventScroll: true }); else { d.setAttribute('tabindex', '-1'); d.focus({ preventScroll: true }); } } catch (e) { }
+  }
+}
+let DF_T = 0;
+new MutationObserver(() => { clearTimeout(DF_T); DF_T = setTimeout(dfKoll, 0); }).observe(document.body, { childList: true, subtree: true });
+document.addEventListener('keydown', e => {
+  if (e.key !== 'Tab') return; const d = dfOversta(); if (!d) return;
+  const F = dfFokuserbara(d); if (!F.length) { e.preventDefault(); return; }
+  const a = document.activeElement; const i = F.indexOf(a);
+  if (!d.contains(a)) { e.preventDefault(); (e.shiftKey ? F[F.length - 1] : F[0]).focus(); return; }
+  if (e.shiftKey && i <= 0) { e.preventDefault(); F[F.length - 1].focus(); }
+  else if (!e.shiftKey && i === F.length - 1) { e.preventDefault(); F[0].focus(); }
+}, true);
