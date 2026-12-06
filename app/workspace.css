@@ -938,8 +938,8 @@ html[data-sun] .pass-way.primary small, html[data-sun] .of-hero .of-eyebrow { co
 .cal-wk, .cal-row { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 1px; }
 .cal-wk span { background: var(--surface-2, #f3f3ee); text-align: center; font-size: 12px; font-weight: 700; padding: 6px 0; color: var(--muted, #5b6660); }
 .cal-d { background: var(--surface, #fff); min-height: 92px; padding: 4px; display: flex; flex-direction: column; gap: 3px; min-width: 0; }
-.cal-d.out { background: #fafaf7; }
-.cal-d.out .cal-n { color: #9aa29d; }
+.cal-d.out { background: var(--surface-2); opacity: .75; }
+.cal-d.out .cal-n { color: var(--muted); }
 .cal-d.lov { background-image: repeating-linear-gradient(135deg, rgba(0,0,0,.035) 0 5px, transparent 5px 10px); }
 .cal-n { align-self: stretch; text-align: left; border: 0; background: none; font: inherit; font-weight: 700; font-size: 13px; padding: 2px 3px; border-radius: 6px; cursor: pointer; color: inherit; display: flex; flex-direction: column; line-height: 1.15; }
 .cal-n:hover { background: rgba(31,90,67,.08); }
