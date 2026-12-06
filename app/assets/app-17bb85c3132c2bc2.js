@@ -14976,3 +14976,116 @@ workspaceBankCards = function () {
   ].join('\n');
   document.head.appendChild(css);
 })();
+
+/* ---------- Matchsidan: matchkort överst, fasindikator och tydligare sektioner ---------- */
+function utsMatchKort(m) {
+  const idag = todayStr(); const d = m.date || '';
+  const dagar = d ? Math.round((new Date(d + 'T12:00') - new Date(idag + 'T12:00')) / 864e5) : null;
+  const L = m.live || {}; const slut = !!L.ended; const res = Array.isArray(L.score) ? L.score : null;
+  const fas = slut || (dagar != null && dagar < 0) ? 'efter' : (dagar === 0 || (L.start && !slut)) ? 'dag' : 'fore';
+  const nar = slut && res ? 'Slutresultat ' + res[0] + '–' + res[1]
+    : dagar == null ? 'Datum saknas' : dagar === 0 ? 'Match i dag' : dagar === 1 ? 'I morgon' : dagar > 1 ? 'Om ' + dagar + ' dagar' : 'Spelad';
+  const sf = sfOf(m.sf); const plats = m.home ? m.home[0].toUpperCase() + m.home.slice(1) : '';
+  const steg = [['fore', 'Före'], ['dag', 'Matchdag'], ['efter', 'Efter']]; const fi = steg.findIndex(s => s[0] === fas);
+  return '<section class="uts-mk" aria-label="Matchen i korthet">'
+    + '<div class="uts-mk-top"><span class="uts-mk-tag">' + [plats, sf && sf[1]].filter(Boolean).map(esc).join(' · ') + '</span><span class="uts-mk-nar' + (fas === 'dag' ? ' idag' : '') + '">' + esc(nar) + '</span></div>'
+    + '<h2 class="uts-mk-mot"><span>Mot</span> ' + esc(m.oppName || 'motståndare') + '</h2>'
+    + '<p class="uts-mk-tid">' + (d ? esc(fmtDate(d)) : 'Välj datum') + (m.time ? ' · avspark ' + esc(m.time) : '') + (m.surface ? ' · ' + esc(m.surface) : '') + '</p>'
+    + '<ol class="uts-fas" aria-label="Var i matchen ni är">' + steg.map(([k, t], i) => '<li class="' + (i < fi ? 'klar' : i === fi ? 'nu' : '') + '"' + (i === fi ? ' aria-current="step"' : '') + '><span></span>' + t + '</li>').join('') + '</ol>'
+    + '</section>';
+}
+const __openMatchUts = openMatch;
+openMatch = function (id) {
+  const r = __openMatchUts.apply(this, arguments);
+  try {
+    const m = MX.matches[id] || MX_DRAFT[id]; const inn = document.querySelector('#match-root .mdet .sess-in, .mdet .sess-in');
+    if (m && inn && !m.draft) { inn.querySelector('.uts-mk')?.remove(); inn.insertAdjacentHTML('afterbegin', utsMatchKort(m)); }
+  } catch (e) { }
+  return r;
+};
+(function () {
+  const css = document.createElement('style');
+  css.textContent = [
+    /* matchkortet: mörkgrönt i båda lägena */
+    '.uts-mk{position:relative;overflow:hidden;margin:2px 0 14px;padding:18px 18px 16px;border-radius:20px;color:#f1f7f2;background:radial-gradient(120% 140% at 100% 0%,#2f7a55 0%,#1b4a35 45%,#11291f 100%);box-shadow:0 10px 30px rgba(10,30,20,.25)}',
+    '.uts-mk::after{content:"";position:absolute;right:-40px;bottom:-60px;width:180px;height:180px;border:2px solid rgba(255,255,255,.08);border-radius:50%}',
+    '.uts-mk-top{display:flex;justify-content:space-between;align-items:center;gap:8px}',
+    '.uts-mk-tag{font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#b9dcc6}',
+    '.uts-mk-nar{font-size:12.5px;font-weight:800;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.14);color:#fff;white-space:nowrap}',
+    '.uts-mk-nar.idag{background:#ff8a3d;color:#1b1206}',
+    '.uts-mk-mot{margin:10px 0 2px;font-size:clamp(26px,7.5vw,34px);line-height:1.05;letter-spacing:-.03em;color:#fff}',
+    '.uts-mk-mot span{font-weight:500;opacity:.7}',
+    '.uts-mk-tid{margin:0;font-size:14px;color:#cfe5d7}',
+    '.uts-fas{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:16px 0 0;padding:0;position:relative;z-index:1}',
+    '.uts-fas li{display:grid;gap:6px;font-size:12px;font-weight:700;color:#a9c9b5}',
+    '.uts-fas li span{height:5px;border-radius:3px;background:rgba(255,255,255,.16)}',
+    '.uts-fas li.klar span{background:#8fd3a8}.uts-fas li.nu span{background:#ff8a3d}.uts-fas li.nu{color:#fff}',
+    /* toppraden: Ta bort lugnare */
+    '.mdet .det-bar .danger{color:var(--muted)!important;font-weight:600;font-size:13px;opacity:.85}',
+    '.mdet .det-bar-t{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}',
+    /* sektionerna */
+    '.mdet .sess-in>details.card,.mdet .sess-in>.card{border-radius:18px}',
+    '.mdet details.msec>summary,.mdet details.m-deep>summary{list-style:none;position:relative;padding-right:30px;cursor:pointer}',
+    '.mdet details.msec>summary::-webkit-details-marker,.mdet details.m-deep>summary::-webkit-details-marker{display:none}',
+    '.mdet details.msec>summary::after,.mdet details.m-deep>summary::after{content:"";position:absolute;right:4px;top:50%;width:9px;height:9px;margin-top:-6px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);transition:transform .2s}',
+    '.mdet details[open]>summary::after{transform:rotate(225deg);margin-top:-1px}',
+    '.mdet details.msec>summary b,.mdet details.m-deep>summary b{font-size:17px}',
+    '.mdet .msec-s{font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;background:var(--surface-2);color:var(--muted)}',
+    '.mdet details.m-deep>summary{display:grid;gap:2px}',
+    '.mdet .m-deep>summary b::before,.mdet .m-deep[open]>summary b::before{content:none}',
+    '.mdet .msec-s{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:48%}',
+    '.mdet details.msec>summary{gap:8px;align-items:center}',
+    '.mdet .m-deep>summary .small{font-size:13px}',
+    '@media (max-width:520px){.mdet details.m-deep{padding-left:12px;padding-right:12px}.mdet .m-deep-in details.card{border-radius:14px}}',
+    /* Matchdagen-kortet */
+    '.mdet .m-day{border-width:1.5px;padding:16px}',
+    '.mdet .m-day-h b{font-size:19px}',
+    '.mdet .m-day .btn.primary.big{width:100%;margin:10px 0 6px}',
+    '.mdet .m-day .ls-alt{display:grid!important;gap:0;margin:4px 0 0}',
+    '.mdet .m-day .ls-alt .btn,.mdet .m-day .dl-rad .btn{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:48px;padding:10px 2px;border:0;border-top:1px solid var(--line);border-radius:0;background:none;font-size:15px;font-weight:650;text-align:left}',
+    '.mdet .m-day .ls-alt .btn::after,.mdet .m-day .dl-rad .btn::after{content:"›";font-size:22px;line-height:1;color:var(--muted)}',
+    '.mdet .m-day .dl-rad{display:grid;gap:2px;margin:0}',
+    '.mdet .m-day .dl-rad .tiny{padding:0 2px 2px}',
+  ].join('\n');
+  document.head.appendChild(css);
+})();
+
+/* ---------- Matchlistan: datumblock, nedräkning och nästa match framhävd ---------- */
+const __matchTabUts = matchTabHTML;
+matchTabHTML = function () {
+  let h = __matchTabUts.apply(this, arguments); let forst = true;
+  const kom = h.indexOf('<h3>Kommande</h3>'), spel = h.indexOf('<h3>Spelade</h3>');
+  return h.replace(/<button type="button" class="sess-card" data-a="openMatch" data-id="([^"]+)"><span class="sess-date">[^<]*<\/span>/g, (hel, id, pos) => {
+    const m = MX.matches[id]; if (!m || !m.date) return hel;
+    const x = new Date(m.date + 'T12:00'); if (isNaN(x)) return hel;
+    const dagar = Math.round((x - new Date(todayStr() + 'T12:00')) / 864e5);
+    const kommande = kom >= 0 && pos > kom && (spel < 0 || pos < spel);
+    const nasta = kommande && forst; if (nasta) forst = false;
+    const nar = m.live && m.live.ended ? '' : dagar === 0 ? 'I dag' : dagar === 1 ? 'I morgon' : dagar > 1 ? 'Om ' + dagar + ' d' : '';
+    const vd = x.toLocaleDateString('sv-SE', { weekday: 'short' }).replace('.', '');
+    const man = x.toLocaleDateString('sv-SE', { month: 'short' }).replace('.', '');
+    return '<button type="button" class="sess-card uts-mc' + (nasta ? ' uts-nasta' : '') + (m.live && m.live.ended ? ' uts-spelad' : '') + '" data-a="openMatch" data-id="' + id + '">'
+      + '<span class="uts-mc-dag" aria-hidden="true"><small>' + esc(vd) + '</small><strong>' + x.getDate() + '</strong><small>' + esc(man) + '</small></span>'
+      + (nar ? '<span class="uts-mc-nar">' + nar + '</span>' : '')
+      + '<span class="sess-date">' + [nasta ? 'Nästa match' : '', m.time ? 'kl ' + esc(m.time) : '', esc(m.home || '')].filter(Boolean).join(' · ') + '</span>';
+  });
+};
+(function () {
+  const css = document.createElement('style');
+  css.textContent = [
+    '.sess-card.uts-mc{position:relative;display:grid;grid-template-columns:58px minmax(0,1fr);column-gap:14px;row-gap:2px;align-items:center;text-align:left;padding:14px 16px;border-radius:18px}',
+    '.uts-mc>*:not(.uts-mc-dag):not(.uts-mc-nar){grid-column:2}',
+    '.uts-mc-dag{grid-column:1;grid-row:1/span 3;display:grid;justify-items:center;align-content:center;height:62px;border-radius:14px;background:var(--surface-2);color:var(--ink);line-height:1.05}',
+    '.uts-mc-dag strong{font-size:24px;letter-spacing:-.02em}.uts-mc-dag small{font-size:11px;font-weight:700;text-transform:uppercase;color:var(--muted)}',
+    '.uts-mc .sess-date{font-size:11.5px;padding-right:72px}',
+    '.uts-mc b{font-size:19px}',
+    '.uts-mc-nar{position:absolute;top:12px;right:12px;font-size:12px;font-weight:800;padding:3px 9px;border-radius:999px;background:var(--surface-2);color:var(--ink)}',
+    '.uts-mc.uts-spelad .uts-mc-dag{opacity:.7}',
+    /* nästa match: samma gröna känsla som matchkortet */
+    '.sess-card.uts-nasta{border:0;color:#f1f7f2;background:radial-gradient(120% 160% at 100% 0%,#2f7a55 0%,#1b4a35 50%,#11291f 100%);box-shadow:0 10px 26px rgba(10,30,20,.22)}',
+    '.uts-nasta .sess-date{color:#ffb27d!important}.uts-nasta b{color:#fff}.uts-nasta .small,.uts-nasta .muted{color:#c6dfcf!important}',
+    '.uts-nasta .uts-mc-dag{background:rgba(255,255,255,.12);color:#fff}.uts-nasta .uts-mc-dag small{color:#b9dcc6}',
+    '.uts-nasta .uts-mc-nar{background:#ff8a3d;color:#1b1206}',
+  ].join('\n');
+  document.head.appendChild(css);
+})();
