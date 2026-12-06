@@ -505,3 +505,218 @@ _SAM('sam23', [_Z(20, 3, 60, 58), _L(20, 22.3, 80, 22.3), _L(20, 41.7, 80, 41.7)
   ['Avslut.', { a6: [58, 10] }, [52, 2]],
   ['Vinner blå bollen ska de göra mål – orange återerövrar. Tre försök, sedan byts uppgifterna.', { g1: [50, 58], a1: [36, 50], a3: [44, 38], b3: [46, 36], b5: [42, 44] }, 'b3'],
 ]);
+
+(function () {
+  /* Fyra par samtidigt; paret uppe till höger visas med boll, de andra speglas */
+  const M = [[1, 1], [-1, 1], [1, -1], [-1, -1]];
+  const sp = (p, m) => [Math.round((50 + (p[0] - 50) * m[0]) * 10) / 10, Math.round((32 + (p[1] - 32) * m[1]) * 10) / 10];
+  const B = [[56, 26], [56, 26], [62, 28], [61, 27], [54, 18], [53, 19], [56, 26]];
+  const A = [[68, 14], [60, 20], [60, 24], [60, 24], [58, 21], [56, 22], [68, 14]];
+  const pl = {}; M.forEach((m, i) => { pl['a' + (i + 1)] = sp(B[0], m); pl['b' + (i + 1)] = sp(A[0], m); });
+  const steg = k => { const o = {}; M.forEach((m, i) => { o['a' + (i + 1)] = sp(B[k], m); o['b' + (i + 1)] = sp(A[k], m); }); return o; };
+  _SAM('sam24', [..._sq(30, 12, 70, 52), ..._sq(44, 26, 56, 38)], pl, [
+    ['16 × 16 meter. B står i mitten, A i hörnen. En boll per par.', {}, 'b1'],
+    ['A passar till B och följer efter som passiv press.', steg(1), 'a1'],
+    ['B driver åt höger eller vänster …', steg(2), 'a1'],
+    ['… och vänder bort från A – droppa axeln, ta bollen med foten längst från motståndaren.', steg(3), 'a1'],
+    ['Ny yta och en ny vändning. A är följsam men tar inte bollen.', steg(4), 'a1'],
+    ['Öka tempot ut ur vändningen.', steg(5), 'a1'],
+    ['B driver tillbaka till mitten, A tillbaka till hörnet. Ny vändning efter cirka 3 minuter.', steg(6), 'a1'],
+  ]);
+})();
+
+_SAM('sam25', [_Z(36, 4, 28, 5), _Z(36, 55, 28, 5), _Z(36, 9, 28, 46), ..._sq(36, 4, 64, 60)], {
+  j1: [50, 6.5], j2: [50, 57.5], a1: [42, 18], a2: [58, 28], a3: [44, 42], b1: [46, 22], b2: [54, 32], b3: [56, 44],
+}, [
+  ['25 × 15 meter med endzoner på 3 meter. En joker i varje endzon. Passa från joker till joker.', {}, 'j1'],
+  ['Orientera dig innan passningen och bli halvt rättvänd.', { a1: [40, 14] }, 'a1'],
+  ['Ta emot bort från pressande spelare, oftast med bortre foten.', { b1: [42, 18], a2: [60, 24] }, 'a2'],
+  ['Få tillslag – spela tidigt till lagkamraten.', { b2: [58, 30], a3: [42, 46] }, 'a3'],
+  ['Passning till jokern i andra endzonen.', {}, 'j2'],
+  ['Joker till joker: den som tar emot får bara använda en touch.', { b3: [50, 50] }, 'j1'],
+  ['Vid bollförlust: återerövra – det är okej att ta bollen från jokern.', { b1: [48, 10], a1: [44, 14] }, 'b1'],
+]);
+
+_SAM('sam26', [_C(34, 16), _C(66, 16), _C(34, 48), _C(66, 48)], {
+  a1: [31, 13], a2: [27, 13], a3: [23, 13], a4: [19, 13],
+}, [
+  ['15 × 15 meter med fyra koner. Spelarna börjar vid första konen.', {}, null],
+  ['Diagonal löpning så snabbt du kan.', { a1: [66, 49] }, null],
+  ['Kortsidan joggar du långsamt.', { a1: [34, 50], a2: [66, 49] }, null],
+  ['Ny diagonal i full fart.', { a1: [67, 15], a2: [34, 50], a3: [66, 49] }, null],
+  ['Jogga tillbaka till start. 3–6 gånger per spelare.', { a1: [15, 13], a2: [67, 15], a3: [34, 50], a4: [66, 49] }, null],
+]);
+ANIMS.sam26.noBall = true;
+
+_SAM('sam27', [..._sq(34, 12, 66, 52), _C(37, 12), _C(42, 12), _C(58, 12), _C(63, 12)], {
+  a1: [52, 50, 'A'], a2: [50, 32, 'B'], b1: [50, 28, 'C'], a3: [44, 57], a4: [40, 58],
+}, [
+  ['Spelare B har försvararen C i ryggen. Två mål på kortsidan.', {}, 'a1'],
+  ['A passar till B.', {}, 'a2'],
+  ['Felvänd: lura med en kroppsfint – droppa axeln.', { a2: [53, 31], b1: [52, 28] }, 'a2'],
+  ['Vänd bort C och öka tempot.', { a2: [57, 24], b1: [53, 27] }, 'a2'],
+  ['Mål i ett av målen.', { a2: [60, 15], b1: [57, 20] }, [60.5, 10]],
+  ['Vinner C bollen ska C driva över linjen på motsatt sida. Rotation: alla flyttar ett steg uppåt, försvararen ställer sig sist i ledet.', { a2: [50, 32], b1: [36, 58], a1: [52, 50], a3: [44, 55] }, 'a1'],
+]);
+
+_SAM('sam28', [..._sq(34, 10, 66, 58), _C(34, 30), _C(34, 38), _C(66, 30), _C(66, 38)], {
+  a1: [44, 8, 'A'], a2: [40, 4, 'A'], b1: [31, 34, 'B'], b2: [27, 34, 'B'], j1: [69, 34, 'C'], j2: [73, 34, 'C'],
+}, [
+  ['Tre lag, alla mot alla. A driver, B och C startar från sidorna samtidigt.', {}, 'a1'],
+  ['Alla startar samtidigt!', { a1: [46, 22], b1: [40, 33], j1: [60, 33] }, 'a1'],
+  ['A ska förbi båda – fint och tempoväxling.', { a1: [48, 32], b1: [45, 33], j1: [53, 34] }, 'a1'],
+  ['Ryck förbi med hög fart.', { a1: [54, 44], b1: [48, 38], j1: [56, 40] }, 'a1'],
+  ['Mål: A driver bollen över linjen rakt över.', { a1: [54, 59] }, 'a1'],
+  ['Ny omgång. Vinner B eller C bollen gör de mål i det lilla målet de kom ifrån.', { a1: [44, 8], a2: [46, 30], b1: [31, 34], b2: [40, 33], j1: [56, 31] }, 'j1'],
+  ['C vinner bollen och gör mål i sitt lilla mål.', { j1: [67, 34], a2: [58, 32] }, 'j1'],
+]);
+
+_SAM('sam29', [_Z(28, 8, 44, 48), { ..._G(38, 8), small: true }, { ..._G(62, 8), small: true }, { ..._G(38, 56), small: true }, { ..._G(62, 56), small: true }], {
+  a1: [36, 44], a2: [60, 46], a3: [44, 30], a4: [62, 24], b1: [40, 18], b2: [58, 16], b3: [50, 36], b4: [44, 48],
+}, [
+  ['4 mot 4. Varje lag försvarar två mål och anfaller mot två.', {}, 'a1'],
+  ['Spela framåt.', { b4: [40, 44] }, 'a3'],
+  ['Stängt mot ena målet – byt till det andra.', { a3: [48, 26], b1: [44, 22], a4: [64, 18] }, 'a4'],
+  ['Utmana 1 mot 1 och gör mål.', { a4: [63, 12], b2: [58, 14] }, [62, 7]],
+  ['45–60 sekunders intervaller.', { b2: [58, 16], a4: [62, 24], b3: [52, 34] }, 'b3'],
+]);
+
+_SAM('sam30', [_Z(38, 8, 24, 48), _L(38, 24, 62, 24), _L(38, 40, 62, 40)], {
+  g1: [50, 5], g2: [50, 59], a1: [42, 14], a2: [58, 30], a3: [44, 34], a4: [56, 46], a5: [44, 50],
+  b1: [56, 16], b2: [48, 20], b3: [54, 34], b4: [42, 46], b5: [56, 52],
+}, [
+  ['30 × 15 meter i tre zoner. En målvakt på varje kortsida som spelar med båda lagen.', {}, 'g1'],
+  ['Spela från målvakt till målvakt.', { a1: [40, 16] }, 'a1'],
+  ['Minst en spelare har bollen under kontroll i varje tredjedel.', { a3: [44, 30], b3: [50, 30] }, 'a3'],
+  ['Gör dig spelbar halvt rättvänd och ta med bollen med bortre foten.', { a4: [58, 44], b4: [46, 44] }, 'a4'],
+  ['Passning till målvakten på andra sidan.', {}, 'g2'],
+  ['Nu andra hållet. Byt målvakt då och då.', { b5: [54, 50], b4: [44, 42] }, 'b5'],
+]);
+
+_SAM('sam31', [_Z(20, 3, 60, 58), _L(20, 22.3, 80, 22.3), _L(20, 41.7, 80, 41.7), _G(50, 3), _G(50, 61)], {
+  g1: [50, 58], a1: [38, 50], a2: [62, 50], a3: [30, 32], a4: [50, 34], a5: [70, 32], a6: [50, 14], g2: [50, 6],
+  b1: [40, 26], b2: [60, 26], b3: [42, 36], b4: [58, 36],
+}, [
+  ['2-3-1 mot 4 försvarare. En lagdel i varje tredjedel. Försvararna startar bakom retreatlinjen.', {}, 'g1'],
+  ['Målvakten startar. Två försvarare får pressa direkt.', { b3: [40, 46], b4: [58, 46] }, 'a1'],
+  ['Spela igenom försvararnas lagdelar – annars utanför dem.', { a4: [48, 32], b3: [44, 40] }, 'a4'],
+  ['Alla försvarare får pressa i mittredjedelen.', { b1: [43, 28], b2: [54, 28], a6: [54, 18] }, 'a6'],
+  ['De två andra pressar i sista tredjedelen.', { b2: [58, 21] }, 'a6'],
+  ['Passning till målvakten – poäng om försvararna inte nuddat bollen.', {}, 'g2'],
+  ['Vinner försvararna bollen gör de mål i valfritt mål.', { b3: [44, 44], a1: [40, 50] }, 'b3'],
+]);
+
+(function () {
+  /* Fyra par i takt; bollen visas hos första paret */
+  const Y = [14, 26, 38, 50];
+  const pl = {}; Y.forEach((y, i) => { pl['a' + (i + 1)] = [28, y]; pl['b' + (i + 1)] = [72, y]; });
+  const st = (ax, bx) => { const o = {}; Y.forEach((y, i) => { o['a' + (i + 1)] = [ax, y]; if (bx != null) o['b' + (i + 1)] = [bx, y]; }); return o; };
+  const st2 = bx => { const o = {}; Y.forEach((y, i) => { o['b' + (i + 1)] = [bx, y]; }); return o; };
+  _SAM('sam32', [_L(50, 8, 50, 56)], pl, [
+    ['Två spelare mittemot varandra med en boll per par.', {}, 'a1'],
+    ['Driv upp bollen mot din partner.', st(58), 'a1'],
+    ['180-gradersvändning – ta bollen med foten längst från motståndaren.', st(60), 'a1'],
+    ['Öka tempot tillbaka till startpositionen.', st(28), 'a1'],
+    ['Passa till partnern.', {}, 'b1'],
+    ['Partnern gör samma sak. Tränaren väljer sätt att driva och vända.', st2(42), 'b1'],
+    ['Vänd och tillbaka. 3 minuter övning, 1 minut förberedelseträning.', st2(72), 'b1'],
+  ]);
+})();
+
+_SAM('sam33', [_Z(38, 8, 24, 48), _L(38, 24, 62, 24), _L(38, 40, 62, 40)], {
+  a1: [46, 60], a2: [54, 61], a3: [42, 48], a4: [57, 32], a5: [45, 16], a6: [40, 63], a7: [43, 64],
+}, [
+  ['21 × 12 meter i tre zoner. En anfallare i varje zon. Två spelare startar med boll.', {}, 'a1'],
+  ['Driv in i första zonen.', { a1: [47, 52], a2: [55, 54] }, 'a1'],
+  ['Spela med zonspelaren – väggspel.', { a1: [49, 46] }, 'a3'],
+  ['Tillbaka i djupet. Zonspelaren stannar i sin zon.', { a1: [48, 38] }, 'a1'],
+  ['In i nästa zon – passning till zonspelaren.', { a2: [59, 38] }, 'a4'],
+  ['Medspelaren tar löpningen framåt och får bollen.', { a2: [56, 22], a1: [46, 26] }, 'a2'],
+  ['Kombinera i sista zonen.', { a1: [50, 14] }, 'a5'],
+  ['Driv över linjen. Byt zonspelare efter en stund. Progression: en försvarare i varje zon.', { a1: [51, 6] }, 'a1'],
+]);
+
+_SAM('sam34', [_Z(4, 3, 92, 59), _Z(28, 3, 44, 16), _G(50, 3)], {
+  g1: [50, 6], a1: [50, 57], a2: [14, 40], a3: [56, 38], a4: [86, 40], a5: [50, 26],
+  b1: [36, 26], b2: [64, 26], b3: [46, 38],
+}, [
+  ['Anfall 1-3-1 mot 2-1 på en planhalva. Start från mittcirkeln.', {}, 'a1'],
+  ['Spela ut på kanten.', { a4: [86, 36] }, 'a4'],
+  ['Djupledslöpning in i guldzonen – kanten driver in i assistytan.', { a4: [84, 18], a5: [56, 13], b1: [42, 13], b2: [62, 15], a3: [48, 24], b3: [46, 30] }, 'a4'],
+  ['Passning in i guldzonen.', {}, 'a5'],
+  ['Avslut med få tillslag.', {}, [52, 2]],
+  ['Ny start. Försvararna vill vinna bollen och driva förbi mittlinjen.', { a1: [50, 57], a2: [14, 40], a3: [56, 38], a4: [86, 40], a5: [50, 26], b1: [36, 26], b2: [64, 26], b3: [46, 38] }, 'a1'],
+  ['Försvarare bryter passningen …', { b3: [52, 46] }, 'b3'],
+  ['… och kontrar över mittlinjen.', { b3: [54, 62], a1: [50, 58] }, 'b3'],
+]);
+
+_SAM('sam35', [_Z(25, 3, 50, 58), _L(25, 22.3, 75, 22.3), _L(25, 41.7, 75, 41.7), _G(50, 3), _G(50, 61)], {
+  g1: [50, 6], a1: [36, 12], a2: [64, 12], a3: [30, 30], a4: [50, 32], a5: [70, 30], a6: [52, 47],
+  g2: [50, 58], b1: [40, 25], b2: [60, 25], b3: [42, 36], b4: [58, 36], b5: [42, 50], b6: [60, 51],
+}, [
+  ['7 mot 7. Blå har två spelare låsta i varje tredjedel. Orange rör sig fritt.', {}, 'g1'],
+  ['Orange målvakt startar. Blås främre par kliver in från retreatlinjen.', { b1: [40, 16], b2: [58, 15] }, 'a1'],
+  ['Spela vidare mot kanten.', { a3: [28, 28], b3: [34, 31] }, 'a3'],
+  ['In i sista tredjedelen.', { a6: [52, 46], a4: [40, 50], b5: [46, 48] }, 'a6'],
+  ['Passning in i guldzonen.', { a4: [43, 53] }, 'a4'],
+  ['Avslut!', { b5: [48, 50] }, [48, 62]],
+  ['Vinner blå bollen försöker de göra mål på orange. Byt roller efter en stund.', {}, 'g2'],
+]);
+
+const _S36 = [_Z(4, 3, 92, 59), _Z(28, 3, 44, 17), _L(28, 32, 72, 32), _L(28, 48, 72, 48), _C(30, 48), _C(36, 48), _C(64, 48), _C(70, 48), _G(50, 3)];
+_SAM('sam36', _S36, {
+  g1: [50, 6], a1: [30, 20], a2: [70, 20], a3: [16, 18], a4: [84, 18],
+  b1: [32, 35], b2: [68, 35], b3: [16, 36], b4: [84, 36],
+}, [
+  ['Målvakt + två backar mot två forwards. Forwards startar bakom 15-meterslinjen.', {}, 'g1'],
+  ['Inspark till backen – öppen kroppsvinkel framåt.', { b1: [32, 28], b2: [54, 28] }, 'a1'],
+  ['Spelvändning till andra backen.', { b1: [36, 22], b2: [62, 26] }, 'a2'],
+  ['Hota framåt och driv.', { a2: [72, 36], b2: [66, 34] }, 'a2'],
+  ['Passning in i konmålet – poäng!', {}, [67, 48]],
+  ['Ny inspark. Vilande spelare går in när bollen är ur spel.', { a2: [70, 20], b1: [32, 35], b2: [68, 35] }, 'g1'],
+  ['Forwards pressar utåt och vinner bollen …', { b1: [30, 23], a1: [28, 20] }, 'b1'],
+  ['… och går på avslut.', { b1: [38, 16] }, [46, 2]],
+]);
+
+_SAM('sam37', [_Z(10, 3, 80, 58), _Z(30, 3, 40, 14), _G(50, 3), _C(18, 60), _C(25, 60), _C(75, 60), _C(82, 60)], {
+  g1: [50, 6], a1: [38, 12], a2: [62, 12], a3: [18, 24], a4: [50, 26], a5: [82, 24], a6: [36, 40], a7: [64, 40], a8: [50, 52],
+  b1: [42, 18], b2: [58, 18], b3: [30, 30], b4: [50, 32], b5: [70, 30], b6: [34, 48], b7: [50, 44], b8: [66, 48],
+}, [
+  ['Anfallande lag 2-3-2-1 mot hög press. Mål görs i konmålen vid mittlinjen.', {}, 'g1'],
+  ['Målvakten spelar till mittback.', { b1: [41, 15] }, 'a1'],
+  ['Ut till ytter – orientera dig före passningen.', { a3: [16, 26], b3: [22, 28], b1: [36, 14] }, 'a3'],
+  ['Spela igenom lagdelen till halvt rättvänd mittfältare.', { a6: [34, 38], b4: [42, 36], b3: [24, 30] }, 'a6'],
+  ['Spela tidigt till forwarden.', { a8: [44, 52], b7: [48, 48], b6: [36, 52] }, 'a8'],
+  ['Driv mot konmålet …', { a8: [28, 56], b6: [30, 54] }, 'a8'],
+  ['… och spela in bollen. Mål!', {}, [21.5, 60]],
+  ['Försvarande lag pressar intensivt – vinner de bollen kontrar de mot mål.', { a8: [50, 52], b6: [34, 48], b4: [46, 20], a4: [50, 26], b7: [50, 44] }, 'b4'],
+  ['Kontra och avslut.', { b4: [50, 12] }, [48, 2]],
+]);
+
+_SAM('sam38', [_Z(5, 3, 90, 58), _L(23, 3, 23, 61), _L(41, 3, 41, 61), _L(59, 3, 59, 61), _L(77, 3, 77, 61), _G(50, 3), _G(50, 61)], {
+  g1: [50, 6], a1: [32, 12], a2: [68, 12], a3: [14, 24], a4: [50, 24], a5: [86, 24], a6: [32, 38], a7: [68, 38], a8: [50, 48],
+  g2: [50, 58], b1: [42, 18], b2: [58, 18], b3: [24, 30], b4: [50, 34], b5: [76, 30], b6: [36, 47], b7: [64, 47], b8: [56, 53],
+}, [
+  ['9 mot 9 i fem korridorer. Max två passningar i samma korridor.', {}, 'g1'],
+  ['Speluppbyggnad från målvakten.', { b1: [38, 15] }, 'a1'],
+  ['Byt korridor – spelbar i alla fem.', { a3: [14, 26], b3: [20, 28] }, 'a3'],
+  ['Spela till rättvänd spelare i ny korridor.', { a6: [32, 34], b4: [42, 34] }, 'a6'],
+  ['Flytta upp laget när bollen spelas framåt.', { a4: [50, 30], a1: [32, 20], a2: [68, 20], b4: [44, 36] }, 'a4'],
+  ['Spelvändning till bortre sidan.', { a7: [70, 40], b5: [74, 34], b7: [66, 46] }, 'a7'],
+  ['In i djupet …', { a8: [56, 50], b8: [60, 54] }, 'a8'],
+  ['… och avslut.', {}, [47, 62]],
+]);
+
+_SAM('sam39', _S36, {
+  g1: [50, 6], a1: [30, 20], a2: [70, 20], a3: [48, 30], a4: [16, 18], a5: [84, 18],
+  b1: [32, 35], b2: [68, 35], b3: [53, 36], b4: [16, 36], b5: [84, 36],
+}, [
+  ['Målvakt + två backar + innermittfältare mot två forwards + innermittfältare.', {}, 'g1'],
+  ['Inspark till backen.', { b1: [32, 27] }, 'a1'],
+  ['Passning till innermittfältaren.', { a3: [46, 28], b3: [50, 32], b1: [34, 24] }, 'a3'],
+  ['Vänd ut ur pressen och driv.', { a3: [42, 38], b3: [46, 36] }, 'a3'],
+  ['Över 24-meterslinjen eller in i konmålet – poäng!', { a3: [36, 44], b3: [40, 42] }, [33, 48]],
+  ['Ny inspark. Vinner motståndarna bollen …', { a1: [30, 20], a3: [48, 30], b1: [32, 35], b3: [53, 36] }, 'g1'],
+  ['… pressar de utåt och bryter passningen.', { b3: [48, 26] }, 'b3'],
+  ['Avslut!', { b3: [50, 16] }, [52, 2]],
+]);
