@@ -154,7 +154,7 @@ function workspaceToday() {
     : todaysPasses.length ? 'Dagens träning' + (todaysPasses[0].time ? ' kl ' + todaysPasses[0].time : '') + ': ' + todaysPasses[0].name + '.'
     : finishedPass ? 'Dagens träning är genomförd. Bra jobbat!'
     : 'Inget planerat idag. Bygg ett pass på några minuter.';
-  const stat = (label, value) => '<div class="of-hero-stat"><span>' + label + '</span><strong>' + esc(String(value)) + '</strong></div>';
+  const stat = (label, value, sub) => '<div class="of-hero-stat"><span>' + label + '</span><strong>' + esc(String(value)) + '</strong>' + (sub ? '<small class="of-hero-sub">' + esc(sub) + '</small>' : '') + '</div>';
   const fresh = !weekPasses.length && !nextPass && !todaysPasses.length;
   const crest = team?.club ? (team.club === JFA_NAME ? (window.OF_PROFILE?.crest || CLUB_LOGO) : globalThis.OF_SIGN_IN?.crests?.[team.club]) : '';
   const teamChip = '<button type="button" class="of-hero-team" data-a="workspaceTeamToggle" aria-label="' + (team ? 'Byt lag, nu ' + esc(team.name) : 'Välj lag') + '">'
@@ -169,7 +169,7 @@ function workspaceToday() {
         + '<button type="button" class="of-hero-btn" data-a="view" data-v="plan">Planera veckan <span aria-hidden="true">→</span></button></div>'
       : '<div class="of-hero-stats">' + stat('Pass i veckan', weekPasses.length)
         + stat('Nästa pass', nextPass ? workspaceDate(nextPass.date, { weekday: 'short', day: 'numeric' }).replace('.', '') : '–')
-        + stat('Övningsfilmer', OF_EXERCISE_FILM_IDS.size) + '</div>')
+        + stat('Övningar', BANK.length.toLocaleString('sv-SE'), OF_EXERCISE_FILM_IDS.size.toLocaleString('sv-SE') + ' med film') + '</div>')
     + '</header>';
   if (firstVisit && !IS_OPEN) {
     return '<div class="of-home">' + header

@@ -174,6 +174,7 @@ matchTabHTML = function () {
     '.uts-mc b{font-size:19px}',
     '.uts-mc-nar{position:absolute;top:12px;right:12px;font-size:12px;font-weight:800;padding:3px 9px;border-radius:999px;background:var(--surface-2);color:var(--ink)}',
     '.uts-mc.uts-spelad .uts-mc-dag{opacity:.7}',
+    '.of-hero-sub{display:block;margin-top:2px;font-size:12px;font-weight:600;opacity:.75;white-space:nowrap}',
     '.uts-res{font-size:14px;padding:4px 11px;font-variant-numeric:tabular-nums}',
     '.uts-res-v{background:#2f7a55;color:#fff}',
     '.uts-res-f{background:rgba(190,60,40,.14);color:#b0402a}',
