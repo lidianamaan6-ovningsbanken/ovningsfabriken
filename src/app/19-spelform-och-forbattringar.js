@@ -331,9 +331,9 @@ function workspaceTools() {
     + tools.map(([view, label, text, icon]) => '<button type="button" class="of-card of-tool" data-a="' + (view === 'plan' ? 'workspaceCurriculum' : 'view')
       + '" data-v="' + view + '"><span class="of-card-icon" aria-hidden="true">' + icon + '</span><strong>' + label + '</strong><span>' + text + '</span></button>').join('')
     + '</div>'
-    + '<button type="button" class="of-card of-tool of-tool-acc" data-a="ofAccount"><span class="of-card-icon" aria-hidden="true">' + workspaceIcon(0) + '</span><strong>Konto och klubb</strong>'
+    + '<button type="button" class="of-card of-tool of-tool-acc" data-a="ofAccount"><span class="of-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></span><strong>Konto och klubb</strong>'
     + '<span data-moln-line-tools>' + (window.OF_ACCESS?.clubs?.some(c => c.role === 'owner') ? 'Klubbadministration: bjud in och ta bort tränare, se platser och enheter.' : window.OF_MOLN?.state.user ? 'Inloggad som ' + esc(OF_MOLN.state.user.email) : 'Logga in så sparas dina pass på alla enheter.') + '</span></button>'
-    + '<button type="button" class="of-card of-tool" data-a="dataInfo"><span class="of-card-icon" aria-hidden="true">' + workspaceIcon(0) + '</span><strong>Så sparas dina data</strong><span>Vad som finns på ditt konto, vad som bara finns på enheten och vem som ser vad.</span></button>';
+    + '<button type="button" class="of-card of-tool" data-a="dataInfo"><span class="of-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><strong>Så sparas dina data</strong><span>Vad som finns på ditt konto, vad som bara finns på enheten och vem som ser vad.</span></button>';
 }
 
 const renderWorkspacePage = render;

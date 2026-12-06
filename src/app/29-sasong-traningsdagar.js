@@ -238,7 +238,7 @@ document.addEventListener('change', e => {
   const css = document.createElement('style');
   css.textContent = [
     '.se-kort h3{margin:2px 0 14px}.se-steg-k{display:flex;gap:12px;padding:14px 0;border-top:1px solid var(--line,#e5e7e1)}.se-steg-k h4{margin:2px 0 8px;font-size:16px}',
-    '.se-nr{flex:0 0 28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--ink,#13241b);color:#fff;font-weight:800;font-size:14px}',
+    '.se-nr{flex:0 0 28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--ink,#13241b);color:var(--bg,#fff);font-weight:800;font-size:14px}',
     '.se-two,.se-three{display:flex;flex-wrap:wrap;gap:12px 22px}.se-forsta{display:block;font-size:13px;margin-top:4px}.se-step{display:flex;align-items:center;gap:10px;margin-top:4px}.se-step b{min-width:28px;text-align:center;font-size:20px}',
     '.se-sb{width:40px;height:40px;border-radius:50%;border:1px solid var(--line,#ddd);background:var(--surface,#fff);font-size:20px;cursor:pointer;color:inherit}.se-krav{margin:8px 0 0;font-size:13px;color:#a3530f;font-weight:600}',
     '.se-dagval{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}.se-dagval .chip{min-width:54px;justify-content:center}',

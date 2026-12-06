@@ -9372,9 +9372,9 @@ function workspaceTools() {
     + tools.map(([view, label, text, icon]) => '<button type="button" class="of-card of-tool" data-a="' + (view === 'plan' ? 'workspaceCurriculum' : 'view')
       + '" data-v="' + view + '"><span class="of-card-icon" aria-hidden="true">' + icon + '</span><strong>' + label + '</strong><span>' + text + '</span></button>').join('')
     + '</div>'
-    + '<button type="button" class="of-card of-tool of-tool-acc" data-a="ofAccount"><span class="of-card-icon" aria-hidden="true">' + workspaceIcon(0) + '</span><strong>Konto och klubb</strong>'
+    + '<button type="button" class="of-card of-tool of-tool-acc" data-a="ofAccount"><span class="of-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></span><strong>Konto och klubb</strong>'
     + '<span data-moln-line-tools>' + (window.OF_ACCESS?.clubs?.some(c => c.role === 'owner') ? 'Klubbadministration: bjud in och ta bort tränare, se platser och enheter.' : window.OF_MOLN?.state.user ? 'Inloggad som ' + esc(OF_MOLN.state.user.email) : 'Logga in så sparas dina pass på alla enheter.') + '</span></button>'
-    + '<button type="button" class="of-card of-tool" data-a="dataInfo"><span class="of-card-icon" aria-hidden="true">' + workspaceIcon(0) + '</span><strong>Så sparas dina data</strong><span>Vad som finns på ditt konto, vad som bara finns på enheten och vem som ser vad.</span></button>';
+    + '<button type="button" class="of-card of-tool" data-a="dataInfo"><span class="of-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><strong>Så sparas dina data</strong><span>Vad som finns på ditt konto, vad som bara finns på enheten och vem som ser vad.</span></button>';
 }
 
 const renderWorkspacePage = render;
@@ -11287,7 +11287,7 @@ document.addEventListener('change', e => {
   const css = document.createElement('style');
   css.textContent = [
     '.se-kort h3{margin:2px 0 14px}.se-steg-k{display:flex;gap:12px;padding:14px 0;border-top:1px solid var(--line,#e5e7e1)}.se-steg-k h4{margin:2px 0 8px;font-size:16px}',
-    '.se-nr{flex:0 0 28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--ink,#13241b);color:#fff;font-weight:800;font-size:14px}',
+    '.se-nr{flex:0 0 28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--ink,#13241b);color:var(--bg,#fff);font-weight:800;font-size:14px}',
     '.se-two,.se-three{display:flex;flex-wrap:wrap;gap:12px 22px}.se-forsta{display:block;font-size:13px;margin-top:4px}.se-step{display:flex;align-items:center;gap:10px;margin-top:4px}.se-step b{min-width:28px;text-align:center;font-size:20px}',
     '.se-sb{width:40px;height:40px;border-radius:50%;border:1px solid var(--line,#ddd);background:var(--surface,#fff);font-size:20px;cursor:pointer;color:inherit}.se-krav{margin:8px 0 0;font-size:13px;color:#a3530f;font-weight:600}',
     '.se-dagval{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}.se-dagval .chip{min-width:54px;justify-content:center}',
@@ -15021,7 +15021,7 @@ openMatch = function (id) {
     '.uts-fas li span{height:5px;border-radius:3px;background:rgba(255,255,255,.16)}',
     '.uts-fas li.klar span{background:#8fd3a8}.uts-fas li.nu span{background:#ff8a3d}.uts-fas li.nu{color:#fff}',
     /* toppraden: Ta bort lugnare */
-    '.mdet .det-bar .danger{color:var(--muted)!important;font-weight:600;font-size:13px;opacity:.85}',
+    '.det-bar .btn.danger{color:var(--muted)!important;font-weight:600;font-size:13px;opacity:.85}',
     '.mdet .det-bar-t{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}',
     /* sektionerna */
     '.mdet .sess-in>details.card,.mdet .sess-in>.card{border-radius:18px}',
@@ -15087,5 +15087,33 @@ matchTabHTML = function () {
     '.uts-nasta .uts-mc-dag{background:rgba(255,255,255,.12);color:#fff}.uts-nasta .uts-mc-dag small{color:#b9dcc6}',
     '.uts-nasta .uts-mc-nar{background:#ff8a3d;color:#1b1206}',
   ].join('\n');
+  document.head.appendChild(css);
+})();
+
+/* ---------- Flikrader: får alltid plats (rullar i sidled på mobil i stället för att klippas) ---------- */
+(function () {
+  const css = document.createElement('style');
+  css.textContent = [
+    '@media (max-width:640px){',
+    '  .seg.lp-seg:not(.m-seg){display:flex!important;overflow-x:auto;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;scrollbar-width:none;gap:4px;padding:4px;mask-image:linear-gradient(90deg,#000 88%,transparent);-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent)}',
+    '  .seg.lp-seg:not(.m-seg)::-webkit-scrollbar{display:none}',
+    '  .seg.lp-seg:not(.m-seg) button{flex:0 0 auto;white-space:nowrap!important;padding:0 14px!important;font-size:13.5px!important;scroll-snap-align:start;min-height:40px}',
+    '}',
+  ].join('\n');
+  document.head.appendChild(css);
+})();
+/* aktiv flik rullas fram så att den syns */
+const __renderSegUts = render;
+render = function () {
+  const r = __renderSegUts.apply(this, arguments);
+  try { const on = document.querySelector('.seg.lp-seg:not(.m-seg) button.on'); if (on && on.parentElement.scrollWidth > on.parentElement.clientWidth) on.parentElement.scrollLeft = Math.max(0, on.offsetLeft - 16); } catch (e) { }
+  return r;
+};
+
+/* ---------- Läroplan: rutan "Vad betyder 40/60" läsbar i det gröna ålderskortet ---------- */
+(function () {
+  const css = document.createElement('style');
+  css.textContent = '.lp-hero .fv.card{background:rgba(255,255,255,.1)!important;border:1px solid rgba(255,255,255,.22)!important;color:#fff!important;box-shadow:none}'
+    + '.lp-hero .fv.card *{color:inherit}.lp-hero .fv.card .muted{color:#d5e8dc!important}';
   document.head.appendChild(css);
 })();

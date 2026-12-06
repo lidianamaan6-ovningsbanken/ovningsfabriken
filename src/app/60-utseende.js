@@ -111,7 +111,7 @@ openMatch = function (id) {
     '.uts-fas li span{height:5px;border-radius:3px;background:rgba(255,255,255,.16)}',
     '.uts-fas li.klar span{background:#8fd3a8}.uts-fas li.nu span{background:#ff8a3d}.uts-fas li.nu{color:#fff}',
     /* toppraden: Ta bort lugnare */
-    '.mdet .det-bar .danger{color:var(--muted)!important;font-weight:600;font-size:13px;opacity:.85}',
+    '.det-bar .btn.danger{color:var(--muted)!important;font-weight:600;font-size:13px;opacity:.85}',
     '.mdet .det-bar-t{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}',
     /* sektionerna */
     '.mdet .sess-in>details.card,.mdet .sess-in>.card{border-radius:18px}',
@@ -177,5 +177,33 @@ matchTabHTML = function () {
     '.uts-nasta .uts-mc-dag{background:rgba(255,255,255,.12);color:#fff}.uts-nasta .uts-mc-dag small{color:#b9dcc6}',
     '.uts-nasta .uts-mc-nar{background:#ff8a3d;color:#1b1206}',
   ].join('\n');
+  document.head.appendChild(css);
+})();
+
+/* ---------- Flikrader: får alltid plats (rullar i sidled på mobil i stället för att klippas) ---------- */
+(function () {
+  const css = document.createElement('style');
+  css.textContent = [
+    '@media (max-width:640px){',
+    '  .seg.lp-seg:not(.m-seg){display:flex!important;overflow-x:auto;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;scrollbar-width:none;gap:4px;padding:4px;mask-image:linear-gradient(90deg,#000 88%,transparent);-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent)}',
+    '  .seg.lp-seg:not(.m-seg)::-webkit-scrollbar{display:none}',
+    '  .seg.lp-seg:not(.m-seg) button{flex:0 0 auto;white-space:nowrap!important;padding:0 14px!important;font-size:13.5px!important;scroll-snap-align:start;min-height:40px}',
+    '}',
+  ].join('\n');
+  document.head.appendChild(css);
+})();
+/* aktiv flik rullas fram så att den syns */
+const __renderSegUts = render;
+render = function () {
+  const r = __renderSegUts.apply(this, arguments);
+  try { const on = document.querySelector('.seg.lp-seg:not(.m-seg) button.on'); if (on && on.parentElement.scrollWidth > on.parentElement.clientWidth) on.parentElement.scrollLeft = Math.max(0, on.offsetLeft - 16); } catch (e) { }
+  return r;
+};
+
+/* ---------- Läroplan: rutan "Vad betyder 40/60" läsbar i det gröna ålderskortet ---------- */
+(function () {
+  const css = document.createElement('style');
+  css.textContent = '.lp-hero .fv.card{background:rgba(255,255,255,.1)!important;border:1px solid rgba(255,255,255,.22)!important;color:#fff!important;box-shadow:none}'
+    + '.lp-hero .fv.card *{color:inherit}.lp-hero .fv.card .muted{color:#d5e8dc!important}';
   document.head.appendChild(css);
 })();
