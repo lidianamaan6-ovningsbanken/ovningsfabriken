@@ -90,6 +90,8 @@ openMatch = function (id) {
   try {
     const m = MX.matches[id] || MX_DRAFT[id]; const inn = document.querySelector('#match-root .mdet .sess-in, .mdet .sess-in');
     if (m && inn && !m.draft) { inn.querySelector('.uts-mk')?.remove(); inn.insertAdjacentHTML('afterbegin', utsMatchKort(m)); }
+    /* spelad match: Matchdagen är historik, inte nästa steg – ta bort den gröna/orange framhävningen */
+    if (m && m.live && m.live.ended) document.querySelectorAll('#match-root .m-day [data-a=liveOpen], #match-root .m-bar [data-a=liveOpen]').forEach(b => b.classList.remove('primary'));
   } catch (e) { }
   return r;
 };
@@ -157,6 +159,7 @@ matchTabHTML = function () {
     return '<button type="button" class="sess-card uts-mc' + (nasta ? ' uts-nasta' : '') + (m.live && m.live.ended ? ' uts-spelad' : '') + '" data-a="openMatch" data-id="' + id + '">'
       + '<span class="uts-mc-dag" aria-hidden="true"><small>' + esc(vd) + '</small><strong>' + x.getDate() + '</strong><small>' + esc(man) + '</small></span>'
       + (nar ? '<span class="uts-mc-nar">' + nar + '</span>' : '')
+      + (m.live && m.live.ended && Array.isArray(m.live.score) ? '<span class="uts-mc-nar uts-res uts-res-' + (m.live.score[0] > m.live.score[1] ? 'v' : m.live.score[0] < m.live.score[1] ? 'f' : 'o') + '" aria-label="Resultat ' + m.live.score[0] + ' mot ' + m.live.score[1] + '">' + m.live.score[0] + '–' + m.live.score[1] + '</span>' : '')
       + '<span class="sess-date">' + [nasta ? 'Nästa match' : '', m.time ? 'kl ' + esc(m.time) : '', esc(m.home || '')].filter(Boolean).join(' · ') + '</span>';
   });
 };
@@ -171,6 +174,11 @@ matchTabHTML = function () {
     '.uts-mc b{font-size:19px}',
     '.uts-mc-nar{position:absolute;top:12px;right:12px;font-size:12px;font-weight:800;padding:3px 9px;border-radius:999px;background:var(--surface-2);color:var(--ink)}',
     '.uts-mc.uts-spelad .uts-mc-dag{opacity:.7}',
+    '.uts-res{font-size:14px;padding:4px 11px;font-variant-numeric:tabular-nums}',
+    '.uts-res-v{background:#2f7a55;color:#fff}',
+    '.uts-res-f{background:rgba(190,60,40,.14);color:#b0402a}',
+    ':root[data-theme=dark] .uts-res-f{background:rgba(240,110,80,.18);color:#ff9d84}',
+    '@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .uts-res-f{background:rgba(240,110,80,.18);color:#ff9d84}}',
     /* nästa match: samma gröna känsla som matchkortet */
     '.sess-card.uts-nasta{border:0;color:#f1f7f2;background:radial-gradient(120% 160% at 100% 0%,#2f7a55 0%,#1b4a35 50%,#11291f 100%);box-shadow:0 10px 26px rgba(10,30,20,.22)}',
     '.uts-nasta .sess-date{color:#ffb27d!important}.uts-nasta b{color:#fff}.uts-nasta .small,.uts-nasta .muted{color:#c6dfcf!important}',
