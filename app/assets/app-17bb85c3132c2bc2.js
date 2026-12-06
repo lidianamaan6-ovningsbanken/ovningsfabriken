@@ -13787,7 +13787,7 @@ Object.assign(A, {
 (function () {
   const css = document.createElement('style');
   css.textContent = '.sv-chips{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:4px 0 8px}.sv-chips>span{font-weight:700;font-size:14px;margin-right:2px}.sv-chip{cursor:pointer;font:inherit;font-size:14px}.sv-chip.on{background:var(--ink,#16261c);color:#fff;border-color:transparent}'
-    + '.sv-tre{margin:10px 0 14px;padding:12px;border:1px solid var(--line,#d8ddd4);border-radius:12px;background:var(--card,#fff)}.sv-tre h2{font-size:17px;margin:0 0 2px}'
+    + '.sv-tre{margin:10px 0 14px;padding:12px;border:1px solid var(--line,#d8ddd4);border-radius:12px;background:var(--surface,#fff)}.sv-tre h2{font-size:17px;margin:0 0 2px}'
     + '.sv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-top:8px}.sv-val{display:flex;flex-direction:column;gap:4px;padding:10px;border-radius:10px;background:var(--bg2,#f4f6f1)}'
     + '.sv-val h3{font-size:15px;margin:2px 0}.sv-val h3 button{all:unset;cursor:pointer;text-decoration:underline;text-underline-offset:2px}.sv-plats{font-weight:800;text-transform:uppercase;font-size:12px;letter-spacing:.04em}'
     + '.sv-varfor{margin:2px 0 6px;padding-left:16px}.sv-varfor li{margin:1px 0}.sv-val .btn{align-self:flex-start;margin-top:auto}.sv-saknas{opacity:.9;border:1px dashed var(--line,#c9cfc4);background:none}'
@@ -14330,7 +14330,7 @@ liveHTML = function (m) {
     + '.fd-sum{display:block;flex-basis:100%;font-size:13px;color:var(--muted,#5a6b60);margin-top:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}'
     + '.mdet details.msec>summary{flex-wrap:wrap}.mdet .msec-s{white-space:normal}.fd-mer{margin-top:10px}.fd-mer>summary{cursor:pointer;font-weight:700;padding:6px 0}'
     + '.fd-brief{border-left:4px solid var(--accent,#e85d1a)}.fd-brief h3{margin:0 0 6px;font-size:16px}.fd-br-r{display:grid;grid-template-columns:110px 1fr;gap:8px;padding:4px 0;border-top:1px solid var(--line,#e2e6de)}.fd-br-r span{font-size:13px;color:var(--muted,#5a6b60)}'
-    + '.fd-prev{border:2px dashed var(--line,#c9cfc4);border-radius:12px;padding:10px;margin:6px 0}.fd-pp{border:1px solid var(--line,#d8ddd4);border-radius:10px;padding:10px;margin:8px 0;background:var(--card,#fff)}.fd-pp.bort{background:none}'
+    + '.fd-prev{border:2px dashed var(--line,#c9cfc4);border-radius:12px;padding:10px;margin:6px 0}.fd-pp{border:1px solid var(--line,#d8ddd4);border-radius:10px;padding:10px;margin:8px 0;background:var(--surface,#fff)}.fd-pp.bort{background:none}'
     + '.fd-bl{margin:6px 0;padding-left:18px}.fd-bl li{margin:4px 0}.fd-dat{max-width:200px}.fd-varn{margin-top:6px}.fd-ok{color:#1f7a4d}.fd-nk .fd-f{max-width:160px}'
     + '.fd-sparat{font-size:12px;color:var(--muted,#5a6b60);opacity:0;transition:opacity .3s;margin-left:auto;margin-right:8px}.fd-sparat.on{opacity:1}'
     + '.fd-trodde,.fd-sag{margin:0 0 10px}.fd-trodde h4,.fd-sag h4{margin:6px 0}.fd-sag-r{display:flex;flex-direction:column;gap:4px;margin:6px 0}.fd-mark{display:block;flex-basis:100%}'
@@ -14660,7 +14660,7 @@ Object.assign(A, {
   const css = document.createElement('style');
   css.textContent = '.dl-rad{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin-top:10px}.dl-ro{margin:6px 0 10px;padding:10px;border-radius:10px;background:#fff3cd;color:#3d2e00;font-size:14px}.dl-ro .btn{margin-top:6px}'
     + '.dl-du{margin:4px 0 8px;opacity:.9}.dl-ro-on .lv-grid,.dl-ro-on .qn,.dl-ro-on .rw-txt,.dl-ro-on .lv-set,.dl-ro-on .lv-mal,.dl-ro-on .lv-ctl,.dl-ro-on .lv-score button{pointer-events:none}.dl-ro-on .lv-ctl,.dl-ro-on .qn,.dl-ro-on .rw-txt,.dl-ro-on .lv-end{opacity:.45}'
-    + '.dl-lista{margin:16px 0}.dl-lista h2{font-size:17px;margin:0 0 6px}.dl-m{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:10px 12px;border:1px solid var(--line,#d8ddd4);border-radius:12px;margin:6px 0;background:var(--card,#fff)}';
+    + '.dl-lista{margin:16px 0}.dl-lista h2{font-size:17px;margin:0 0 6px}.dl-m{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:10px 12px;border:1px solid var(--line,#d8ddd4);border-radius:12px;margin:6px 0;background:var(--surface,#fff)}';
   document.head.appendChild(css);
 })();
 /* ===== Lanseringsgranskningen: rätt lagläge och inga gröna löften som inte stämmer =====
