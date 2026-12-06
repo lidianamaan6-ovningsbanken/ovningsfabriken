@@ -533,7 +533,7 @@ function workspaceBankCards() {
     const starred = Boolean(SAVED[exercise.id] && !SAVED[exercise.id].removed);
     const label = esc(exercise.name);
     const state = exerciseAnimationState(exercise).level;
-    const media = OF_EXERCISE_FILM_IDS.has(b.id) ? 'Övningsfilm' : state === 'bild' ? 'Ritad övning' : state === 'reviewed' ? 'Genomgången animation'
+    const media = OF_EXERCISE_FILM_IDS.has(b.id) ? 'Övningsfilm' : state === 'bild' ? (typeof SAM_ANIM !== 'undefined' && SAM_ANIM.has(b.id) ? 'Ritad övning + animation' : 'Ritad övning') : state === 'reviewed' ? 'Genomgången animation'
       : state === 'schematic' ? 'Schematisk animation' : state === 'text' ? 'Textinstruktion' : 'Visas i animation';
     const hasDiagram = state !== 'text';
     return '<article class="of-exercise"><div class="of-exercise-visual' + (hasDiagram ? '' : ' of-exercise-cover') + '">'

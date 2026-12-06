@@ -802,3 +802,23 @@ Varje steg följer övningens egen text. Löp-, koordinations- och lekövningar 
 | svb96622 | Ö5 - Spelövning 2 - Djupledsspel och frilägen | Smålagsspel | Fokusord |
 | svb89745 | Ö5 – Spelövning 1 – djupledsspel och frilägen | Smålagsspel | Fokusord |
 | svb96613 | Ö6 - Spelövning 2 - Skott | Smålagsspel | Fokusord |
+
+## Sams 86 egna övningar – animationer (december 2026)
+
+Alla 86 övningar (sam01–sam93) har nu en animation som följer övningens text. Ritningen visas som förut, och animationen visas under den. Bankkortet säger "Ritad övning + animation".
+
+Ritningar som verkar höra till en annan övning (animationen följer texten, inte bilden):
+
+| Övning | Bilden visar |
+|---|---|
+| sam10, sam11 | sam08:s uppställning |
+| sam19 | sam18:s cirkelrondo |
+| sam21, sam23 | sam22:s löpintervaller |
+| sam25 | sam16:s fyrarutor |
+| sam38 | sam36:s inspark med 9/15/24 m-linjer |
+| sam47, sam48 | sam44:s passningsstjärna |
+| sam49 | sam45:s fyra rutor |
+| sam57 | sam56:s korridorer |
+| sam86 | sam74:s par i 20 × 20 |
+
+sam62 har bara syfte och bild i dokumentet, ingen beskrivning. Animationen följer därför enbart bilden.
