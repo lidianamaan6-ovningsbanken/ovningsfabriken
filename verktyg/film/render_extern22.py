@@ -62,7 +62,7 @@ fp = [(0, 'Tre mot tre eller fyra mot fyra', 'Mål i båda ändar.'),
       (cnt[1], 'Räkna passningarna', ''),
       (tg - 0.4, 'Mål efter fem passningar: 5 poäng', ''),
       (tg + 0.6, 'Inspark vid utboll', 'Flest poäng vinner.')]
-finish(d, 'mk03', 'barcelona-passningar-blir-poang', ['Barcelona', 'Passningar blir poäng'], 'Rutnät med mål i båda ändar',
+finish(d, 'mk03', 'passningar-blir-poang', ['Passningar', 'Blir poäng'], 'Rutnät med mål i båda ändar',
        fp, 'SMÅLAGSSPEL', [('box', 12, 2, 88, 98)], counter(cnt, pos=(84, 50), last=None) + [lab(tg, tg + 2.0, (46, 14), '+5')])
 C[-1]['goals'] = [(50, 0), (50, 100)]; C[-1]['keep_goals'] = True
 

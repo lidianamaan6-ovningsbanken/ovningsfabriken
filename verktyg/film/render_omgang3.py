@@ -296,7 +296,7 @@ t = chain(d, b, t, ['bf0', 'b4']); t = d.pas(b, t + 0.2, (56, -1), 0.5); tg = t
 b2 = d.newball((200, 200)); d.balls[b2] = [(0, (200, 200)), (tg + 0.5, (200, 200)), (tg + 0.51, (6, 52)), (tg + 1.3, rec(d, 'b0', tg + 1.3))]   # tränaren slår in ny boll
 d.mv('r0', tg + 0.6, tg + 1.4, (32, 52)); t3 = d.pas(b2, tg + 1.6, rec(d, 'r0', tg + 1.9), 0.3)   # rött vinner bollen i mittzonen
 d.mv('r0', t3, t3 + 0.8, (18, 62)); d.carry(b2, 'r0', t3, t3 + 0.8); d.pas(b2, t3 + 0.9, (7, 66), 0.4)   # direkt i småmål
-finish(d, 't59', 'ajax-mittzon-och-anfall-i-andzonerna', ['Ajax: mittzon', 'Och anfall i ändzonerna'], 'Mittzon 5 mot 5 · Ändzoner 2 mot 1 med stort mål · Fyra småmål',
+finish(d, 't59', 'mittzon-och-anfall-i-andzonerna', ['Mittzon', 'Och anfall i ändzonerna'], 'Mittzon 5 mot 5 · Ändzoner 2 mot 1 med stort mål · Fyra småmål',
        [(0, 'Lagen spelar i mittzonen', 'Två anfallare väntar i ändzonen, en försvarare i den andra.'),
         (tin - 0.8, 'Spela in till anfallarna', 'Spela framåt när anfallarna är spelbara.'),
         (tin + 0.2, 'Passningsläggaren följer med: 3 mot 1', 'Följ din passning in i ändzonen.'),

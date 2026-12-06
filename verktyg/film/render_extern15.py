@@ -287,7 +287,7 @@ fp = [(0, 'En spelare vid varje kon', 'Max tre vid startkonen.'),
       (1.2, 'Ta med och spela vidare', 'Bollen går enligt mönstret.'),
       (marks[0] - 0.2, 'Sista spelaren driver mellan konerna', 'Och ställer sig sist.'),
       (marks[0] + 2.6, 'Variant: väggspel vid varje kon', '')]
-finish(d, 'ok23', 'ajax-monstret', ['Ajax-', 'mönstret'], 'Fyra koner 5 m isär · Max tre vid startkonen',
+finish(d, 'ok23', 'passningsmonster-mellan-fyra-koner', ['Passningsmönster', 'Mellan fyra koner'], 'Fyra koner 5 m isär · Max tre vid startkonen',
        fp, 'PASSNINGSÖVNING', [('cone',) + v for v in CN.values()])
 
 if __name__ == '__main__': render(C, sys.argv)

@@ -85,8 +85,8 @@ for side, sx in (('l', -1), ('r', 1)):
 fp = [(0, 'Två speglade halvor', 'Åtta koner, två bollar.'),
       (1.4, 'Löparen mot mittkonen – vägg', 'Ett touch där det går.'),
       (3.2, 'Diagonal passning och överlapp', 'Följ din passning.'),
-      (8.0, 'Kör i tio minuter', 'Ursprungligen NC Courages uppvärmning.')]
-finish(d, 'gh03', 'passningscirkeln-nc-courage', ['Passningscirkeln', 'Från NC Courage'], 'Ruta 22 × 15 m · Åtta koner · Två bollar',
+      (8.0, 'Kör i tio minuter', 'Gärna med paus halvvägs.')]
+finish(d, 'gh03', 'passningscirkeln-atta-koner', ['Passningscirkeln', 'Åtta koner · två bollar'], 'Ruta 22 × 15 m · Åtta koner · Två bollar',
        fp, 'PASSNINGSÖVNING', [('cone', 20, 84), ('cone', 80, 84), ('cone', 40, 50), ('cone', 60, 50), ('cone', 20, 16), ('cone', 80, 16), ('cone', 12, 88), ('cone', 88, 88)])
 
 # ============ gh04 Passnings- och kommunikationsrutan ============

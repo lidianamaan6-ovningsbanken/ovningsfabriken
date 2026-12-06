@@ -56,7 +56,7 @@ for k, ps in enumerate(WH): d.mv(f'w{k}', h2, h2 + 3.0, ps)
 d.balls[b2] += [(h2 + 0.3, at(d.balls[b2], h2 + 0.3)), (h2 + 0.301, (200, 200)), (h2 + 0.999, (200, 200)), (h2 + 1.0, rec(d, 'y3', h2 + 1.0))]
 t = attack(b2, h2 + 1.2, 'y', 'w', ['y0', 'y2'], (99, 50), 'y2')
 
-finish(d, 't60', 'dortmund-fyra-lag-och-fyra-mal', ['Dortmund', 'Fyra lag och fyra mål'], 'Fyra lag om 4–5 · Ett mål på varje sida · Två bollar',
+finish(d, 't60', 'fyra-lag-och-fyra-mal', ['Fyra lag', 'Och fyra mål'], 'Fyra lag om 4–5 · Ett mål på varje sida · Två bollar',
        [(0, 'Två matcher korsvis på samma plan', 'Blått mot rött på kortsidorna, gult mot vitt på långsidorna.'),
         (2.5, 'Scanna hela tiden', 'Lyft blicken innan du tar emot, så undviker du krockar.'),
         (min(g1, h1) - 0.5, 'Vanligt spel i båda matcherna', 'Mål – nästa boll startar direkt hos motståndarna.'),

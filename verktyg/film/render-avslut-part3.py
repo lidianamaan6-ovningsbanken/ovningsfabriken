@@ -1,6 +1,6 @@
 from render_avslut_base import *
 C.clear()
-add('t39','Bayern-avslutsovning',['Bayern','Avslutsövning'],'Lång passning · Avlägg · Diagonal löpning · Avslut',
+add('t39','avslutsovning-fran-kanterna',['Avslutsövning','Från kanterna'],'Lång passning · Avlägg · Diagonal löpning · Avslut',
 [p('A',B,(0,(12,68)),(3,(12,68)),(5,(34,54)),(7,(46,45))),p('B',B,(0,(88,68)),(5,(88,68)),(7,(77,44)),(9,(61,19)),(10,(60,17))),fixed('C',G,(50,35)),fixed('D',G,(50,88)),fixed('A',B,(8,76)),fixed('B',B,(92,76)),mv()],
 [(0,(12,66)),(1,(12,66)),(3,(88,66)),(4,(88,66)),(5,(50,37)),(6,(50,37)),(7,(46,47)),(8,(46,47)),(9,(61,21)),(10,(60,19)),(10.7,(54,-2)),(13,(50,86)),(18,(50,86))],
 [(0,'A slår den långa passningen till B','Anpassa tyngden så att B kan spela vidare.'),(4,'B spelar in till C','A löper framåt för att få avlägget.'),(6,'C lägger av till A på en touch','B startar sin diagonala löpning bakom försvaret.'),(8,'A spelar framför B i djupled','Löp bakom och gå mot mål.'),(10.7,'B avslutar – D spelar nästa boll','Rotera stationer efter aktionen.')],special='bayern')
@@ -18,7 +18,7 @@ add('t42','Avslut-pa-djupled',['Avslut','På djupled'],'B till A till C · Avlä
 [p('B',B,(0,(52,87)),(3,(52,83)),(5,(52,59)),(7,(52,56))),fixed('A',G,(58,65)),p('C',G,(0,(47,37)),(2,(47,37)),(4,(47,46))),p('D',B,(0,(17,44)),(6,(17,44)),(7,(22,29)),(8,(35,21)),(9,(37,19))),fixed('B',B,(46,94)),fixed('B',B,(58,94)),mv()],
 [(0,(52,85)),(1,(52,85)),(2,(58,67)),(3,(58,67)),(4,(47,48)),(5,(52,61)),(6,(52,61)),(8,(35,23)),(9,(37,21)),(9.7,(57,-2)),(18,(57,-2))],
 [(0,'B passar till A','C kommer mot bollen från straffområdet.'),(3,'A hittar C som möter','C lägger av till B som har löpt fram.'),(6,'D startar när B tar emot','B söker passningen bakom käppen.'),(8,'Passningen framför djupledslöparen','D tar emot i fart och förbereder avslutet.'),(9.7,'Avsluta lågt i bortre hörnet','Alla går en station vidare.')],special='deep-pole')
-add('t43','City-avslut-dubbel-variant',['City avslut','Dubbel variant'],'Två mål på samma kortsida · Två banor · Andraboll',
+add('t43','avslut-dubbel-variant',['Avslut','Dubbel variant'],'Två mål på samma kortsida · Två banor · Andraboll',
 [fixed('A',B,(23,80)),fixed('B',G,(24,52)),p('C',B,(0,(12,62)),(3,(12,62)),(5,(20,42)),(10,(28,26))),p('D',B,(0,(40,46)),(3,(40,46)),(5,(34,26)),(6,(30,18))),fixed('T',G,(6,14)),fixed('A',B,(18,89)),fixed('A',R,(77,80)),fixed('B',G,(76,52)),p('C',R,(0,(88,62)),(3,(88,62)),(5,(80,42)),(10,(72,26))),p('D',R,(0,(60,46)),(3,(60,46)),(5,(66,26)),(6,(70,18))),fixed('T',G,(94,14)),fixed('A',R,(82,89)),mv(25,5),mv(75,5)],
 [(0,(23,78)),(1,(23,78)),(2,(24,54)),(3,(12,60)),(4,(12,60)),(5,(34,28)),(6,(30,20)),(7,(25,-2)),(8,(6,16)),(9,(6,16)),(10,(28,28)),(11,(28,26)),(12,(30,-2)),(18,(30,-2))],
 [(0,'Två banor spelar samtidigt','A passar upp och anfallaren lägger av.'),(3,'Djupledspassning framför löparen','Avsluta med fart in mot målet.'),(7,'Första avslutet – var redo igen','Tränaren har en andra boll vid sidan.'),(9,'Tränaren spelar nästa boll direkt','Nästa spelare möter och går till avslut.'),(12,'Andra avslutet – följ passningen','Rotera roller och starta en ny repetition.')],special='city-twin')

@@ -205,9 +205,9 @@ for k, (x, y) in enumerate(RUN):
     if k == 1: continue
     d.path(f'k{k}', 7.6 + 0.1 * k, [(x + (6 if k % 2 else -6), 36), (x + (-6 if k % 2 else 6), 64), (x, 90)], 1.2)
 d.mv('k1', 7.8, 9.4, rec(d, 'k3', 9.4)); d.mv('j1', 7.8, 9.4, (56, 66)); d.mv('j0', 7.8, 9.4, (32, 62)); tk2 = 9.4
-fp = [(0, '”Vem är rädd för … Messi?”', '– ”Inte jag!”'), (2.4, 'Ta dig till andra kortsidan', 'Riktningsförändring, finter och snabbhet.'),
+fp = [(0, '”Vem är rädd för … hajen?”', '– ”Inte jag!”'), (2.4, 'Ta dig till andra kortsidan', 'Riktningsförändring, finter och snabbhet.'),
       (tk - 0.2, 'Kullad? Du blir jägare nästa omgång', ''), (7.6, 'Fortsätt tills alla är tagna', 'Jägarna: reagera snabbt och kom upp i fart.')]
-finish(d, 'svb142819', 'futsal-vem-ar-radd-for-u7-u10-svb142819', ['Futsal – Vem är rädd för …?', 'U7–U10'], 'Ca 6 spelare · Yta 15 × 8 m · Västar', fp, 'LEK',
+finish(d, 'svb142819', 'futsal-vem-ar-radd-for-u7-u10-svb142819-v2', ['Futsal – Vem är rädd för …?', 'U7–U10'], 'Ca 6 spelare · Yta 15 × 8 m · Västar', fp, 'LEK',
        [('box', 12, 6, 88, 94), ('line', [(12, 84), (88, 84)]), ('line', [(12, 16), (88, 16)])],
        [lab(0.4, 1.4, (50, 40), '”VEM ÄR RÄDD FÖR …”'), lab(1.4, 2.4, (50, 80), '”INTE JAG!”'), lab(tk, tk + 1.2, (36, 40), 'KULLAD!'), lab(tk2, tk2 + 1.2, (66, 54), 'KULLAD!')])
 fc = factor(fp); color_at(1, lambda tt, a=tk * fc: R if tt >= a else B)

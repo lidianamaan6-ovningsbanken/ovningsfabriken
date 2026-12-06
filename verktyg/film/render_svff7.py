@@ -197,7 +197,7 @@ tw = win(d, b, 'b0', 'r0', t + 0.4, 0.6); d.mv('b1', tw - 0.4, tw + 0.8, (66, 40
 t = drive(d, b, 'b1', t, (60, 20), 16); d.mv('mvr', t - 0.4, t, (56, 8)); tg = shoot(d, b, t + 0.05, (44, 1)); hide(d, b, tg + 0.3); ex.append(lab(tg, tg + 1.2, (44, 12), 'MÅL'))
 fp = [(0, 'Spel 2 mot 2 med målvakter', '5 mot 5-regler med mittlinjen som retreatlinje.'), (0.6, 'Målvakten spelar ut – motståndarna backar', 'Rulla, kasta eller passa till fri medspelare.'),
       (tw - 0.2, 'Pressa, bryt – ta bollen framåt', 'Tempoväxla och riktningsförändra.'), (tg - 0.4, 'Avslut', 'Byten efter 1–2 minuter.')]
-finish(d, 'svb48731', 'svff-d-spelovning-spelform-5v5-svb48731', ['SvFF D – Spelövning', 'Spelform 5 mot 5'], '6–11 spelare · Yta 20 × 15 m · Två mål', fp, 'SPELUPPBYGGNAD',
+finish(d, 'svb48731', 'spelovning-spelform-5v5-svb48731', ['Spelövning', 'Spelform 5 mot 5'], '6–11 spelare · Yta 20 × 15 m · Två mål', fp, 'SPELUPPBYGGNAD',
        [('box', 14, 4, 86, 96), ('line', [(14, 50), (86, 50)])], ex + [lab(0.4, 1.6, (76, 54), 'RETREAT')])
 C[-1]['goals'] = [(50, 0), (50, 100)]; C[-1]['keep_goals'] = True
 

@@ -93,7 +93,7 @@ fp = [(0, '3 mot 3 med bandare', 'Bandarna spelar med laget som har bollen.'),
       (1.4, 'Använd bandarna', ''),
       (tg - 0.4, 'Mål', 'Efter dribbling eller spel in i zonen.'),
       (tg + 0.6, 'Laget som släppte in mål blir bandare', 'Först till fem mål.')]
-finish(d, 'db03', 'horst-wein-med-bandare', ['Horst Wein', 'Med bandare'], 'Yta 20–25 m · Tre lag',
+finish(d, 'db03', 'tre-lag-spel-med-bandare', ['Tre lag', 'Spel med bandare'], 'Yta 20–25 m · Tre lag',
        fp, 'SMÅLAGSSPEL', [('box', 12, 2, 88, 98)])
 C[-1]['goals'] = [(50, 0), (50, 100)]; C[-1]['keep_goals'] = True
 f = factor(fp); ids = {k: i for i, k in enumerate(d.order)}
@@ -173,7 +173,7 @@ fp = [(0, 'Sju mot sju', 'Mål: dribbla över motståndarnas baklinje.'),
       (ts1, 'Passning i sidled – sprinta 5–8 m framåt', ''),
       (ts2, 'Glömmer någon sprinten?', 'Då får motståndarna poäng.'),
       (tg - 0.6, 'Över baklinjen: mål', 'Tio passningar i rad ger extra poäng.')]
-finish(d, 'db07', 'united-spelet', ['United-', 'spelet'], 'Yta 30 × 50 m · Sju mot sju',
+finish(d, 'db07', 'sju-mot-sju-med-kanter', ['Sju mot sju', 'Med kanter'], 'Yta 30 × 50 m · Sju mot sju',
        fp, 'SPELÖVNING', [('box', 8, 4, 92, 96)], [lab(ts1, ts1 + 1.2, (64, 72), 'SPRINT'), lab(ts2, ts2 + 1.2, (28, 50), 'SPRINT'), lab(tg, tg + 1.8, (62, 10), 'MÅL')])
 
 # ============ db08 Fotbollstennis ============

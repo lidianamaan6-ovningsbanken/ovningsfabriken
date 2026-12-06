@@ -293,7 +293,7 @@ d.mv('b3', t - 0.4, t + 0.8, GAP[2]); t = d.pas(b, t + 0.4, (GAP[2][0] + 1.8, GA
 d.mv('b2', t - 1, t + 1, (GAP[2][0] + 5, GAP[2][1] + 8))
 t = d.pas(b, t + 0.5, (61.8, 11.2)); d.mv('b3', t - 0.8, t + 1.4, (54, 16))                            # E: upp till toppen
 t = d.pas(b, t + 0.5, (31.8, 88.8), 1.7); d.mv('top', t - 1.5, t + 1.4, (36, 86))                      # G: lång tillbaka
-finish(d, 't26', 'ajax-uppvarmning', ['Ajax uppvärmning', 'Passningsövning'], 'Halvplan med dockor · Bollar vid start',
+finish(d, 't26', 'passningsuppvarmning-med-dockor', ['Passningsuppvärmning', 'Med dockor'], 'Halvplan med dockor · Bollar vid start',
        [(0, 'A: passning till B mellan dockorna', 'Visa dig mellan dockorna.'),
         (1.9, 'C: vidare till nästa mellan dockorna', 'Vänd med första touchen.'),
         (3.3, 'D: ny spelare kommer fram', 'Alla följer sin passning.'),

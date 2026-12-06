@@ -31,15 +31,15 @@ C[-1]['goals'] = [(50, 0)]; C[-1]['keep_goals'] = True
 
 # ============ b24 Backlinjens djup under press ============
 d = Drill()
-team(d, 'b', B, [(30, 72), (70, 72), (50, 60), (36, 44), (64, 44), (50, 30)])
-team(d, 'r', R, [(28, 24), (44, 22), (56, 22), (72, 24), (40, 52), (60, 52)])
+team(d, 'b', B, [(30, 72), (70, 72), (50, 60), (36, 44), (64, 44), (50, 30), (12, 52), (88, 52)])   # 8 mot 8
+team(d, 'r', R, [(28, 24), (44, 22), (56, 22), (72, 24), (40, 52), (60, 52), (20, 40), (80, 40)])
 b = d.newball(rec(d, 'b2', 0))
 t = chain(d, b, 0.4, ['b0', 'b3'])
 for k, x in enumerate([28, 44, 56, 72]): d.mv(f'r{k}', t - 1, t + 0.4, (x, 18))             # backlinjen faller i takt
 d.mv('b5', t - 0.4, t + 1.2, (46, 12)); t = d.pas(b, t + 0.4, rec(d, 'b5', t + 1.3), 1.0); tl = t   # djupledsboll mot målytan
 d.mv('r1', tl - 1, tl + 0.2, (45, 11)); tw = d.pas(b, tl + 0.2, rec(d, 'r1', tl + 0.4), 0.3)   # försvaret hinner före
 d.mv('b5', tw + 0.2, tw + 1.6, (56, 30)); t = d.pas(b, tw + 0.3, rec(d, 'r4', tw + 1)); t = chain(d, b, t, ['r5'])
-finish(d, 'b24', 'backlinjens-djup-under-press', ['Backlinjens djup', 'Under press'], '8 mot 8 · En målyta i varje ände',
+finish(d, 'b24', 'backlinjens-djup-under-press-fg', ['Backlinjens djup', 'Under press'], '8 mot 8 · En målyta i varje ände',
        [(0, 'Blått anfaller', 'Mål görs genom att ta emot kontrollerat i målytan.'),
         (2, 'Backlinjen faller i takt', 'Spelaren, bollen, ytan och målet.'),
         (tl - 1, 'Djupledspassning mot målytan', 'Rätt djup gör att försvaret hinner först.'),

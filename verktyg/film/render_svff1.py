@@ -70,7 +70,7 @@ fp = [(0, 'Två matcher 1 mot 1 i samma yta', 'Mål görs i konmålen.'),
       (ta - 0.3, 'Driv genom konmålet', ''),
       (tw - 0.2, 'Bollvinst – anfall åt andra hållet', 'Byten när bollen går ur spel.'),
       (tp + 0.2, 'Progression: 2 mot 2', 'Lagen försvarar två mål var.')]
-finish(d, 'svb48719', 'svff-d-spelovning-spelform-3v3-svb48719', ['SvFF D – Spelövning', 'Spelform 3 mot 3'], '6–11 spelare · Yta 15 × 10 m · Konmål',
+finish(d, 'svb48719', 'spelovning-spelform-3v3-svb48719', ['Spelövning', 'Spelform 3 mot 3'], '6–11 spelare · Yta 15 × 10 m · Konmål',
        fp, 'SPELUPPBYGGNAD', [('box', 12, 10, 88, 90)] + [('cone', x + dx, y) for x in (30, 70) for y in (10, 90) for dx in (-5, 5)],
        [lab(ta, ta + 1.2, (32, 22), 'MÅL'), lab(t, t + 1.4, (24, 22), 'MÅL')])
 
