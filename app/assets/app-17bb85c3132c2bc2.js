@@ -6349,7 +6349,9 @@ function matchTabHTML() {
   if (past.length) h += '<h3>Spelade</h3><div class="sess-list">' + past.slice(0, 12).map(card).join('') + '</div>';
   const teams = teamList();
   if (teams.length) h += '<details class="card"><summary><b>Lagprofiler (' + teams.length + ')</b></summary><div class="stack" style="gap:8px;padding-top:8px">' + teams.map(t => { const ms = teamMatches(t.id); return '<div class="team-row"><b>' + esc(t.name) + '</b><span class="small muted">' + ms.length + ' match' + (ms.length === 1 ? '' : 'er') + (ms.length ? ' · senast ' + esc(fmtDate(ms[ms.length - 1].date)) : '') + '</span></div>'; }).join('') + '</div></details>';
-  if (!list.length) h += '<div class="card empty"><h3 style="color:var(--ink)">Ingen match än</h3><p>Lägg in nästa match. Motståndaren sparas som lagprofil, så att analysen finns kvar nästa gång ni möts.</p></div>';
+  if (!list.length) h += '<div class="card empty m-tom"><h3 style="color:var(--ink)">Ingen match än</h3><p>Lägg in nästa match. Motståndaren sparas som lagprofil, så att analysen finns kvar nästa gång ni möts.</p>'
+    + '<ol class="m-tom-steg"><li><b>Före</b><span>Trupp, startelva och matchplan</span></li><li><b>Under</b><span>Byten, speltid och noteringar live</span></li><li><b>Efter</b><span>Reflektion och vad ni tränar på</span></li></ol>'
+    + '<button type="button" class="btn primary" data-a="newMatch">Lägg in första matchen</button></div>';
   return h;
 }
 function msec(id, title, body, open) { return '<details class="card msec"' + (open ? ' open' : '') + ' data-sec="' + id + '"><summary><span class="msec-n num">' + title[0] + '</span><b>' + title[1] + '</b>' + (title[2] ? '<span class="msec-s">' + title[2] + '</span>' : '') + '</summary><div class="msec-b">' + body + '</div></details>'; }
@@ -13206,7 +13208,7 @@ function passarIdag(b, n, gk) {
 const PI_TXT = { direkt: 'Passar direkt', anpassning: 'Passar med anpassning', inte: 'Passar inte' };
 const piRad = r => r.status === 'inte' ? esc(r.why || 'Går inte att köra med ' + r.n + ' spelare')
   : r.n + ' spelare · ' + esc(r.grupper) + ' · ' + esc(r.yta) + ' · ' + esc(r.mv);
-const piBadge = r => r.status !== 'inte' && r.granskad === false ? '<span class="pi pi-ogr">Går att ställa upp · ej granskad</span>' : '<span class="pi pi-' + r.status + '">' + PI_TXT[r.status] + '</span>';
+const piBadge = r => r.status !== 'inte' && r.granskad === false ? '<span class="pi pi-ogr" title="Går att ställa upp, men övningen är inte granskad än">Ej granskad</span>' : '<span class="pi pi-' + r.status + '">' + PI_TXT[r.status] + '</span>';
 
 /* ---------- Skiss av dagens uppställning ---------- */
 function piSkiss(r) {
@@ -13270,8 +13272,10 @@ workspaceBankCards = function () {
     const rang = b => { const s = passarIdag(b).status; return s === 'direkt' ? 2 : s === 'anpassning' ? 1 : 0; };
     if (q) matches = searchBank(q, pool, pool.length);
     else {
-      const sc = new Map(pool.map(b => [b, [rang(b), profile ? profScore(b, profile) : 0, Number(b.src === 'svb')]]));
-      matches = pool.sort((a, b) => { const A2 = sc.get(a), B2 = sc.get(b); return B2[0] - A2[0] || B2[1] - A2[1] || A2[2] - B2[2]; });
+      const media = b => OF_EXERCISE_FILM_IDS.has(b.id) ? 2 : exerciseAnimationState(bankToEx(b)).level !== 'text' ? 1 : 0;
+      const sc = new Map(pool.map(b => [b, [rang(b), media(b), profile ? profScore(b, profile) : 0, Number(b.src === 'svb')]]));
+      /* bäst passande först; inom samma nivå övningar med film eller animation före rena textövningar */
+      matches = pool.sort((a, b) => { const A2 = sc.get(a), B2 = sc.get(b); return B2[0] - A2[0] || B2[1] - A2[1] || B2[2] - A2[2] || A2[3] - B2[3]; });
     }
     WS_BANK_MEMO.key = memoKey; WS_BANK_MEMO.list = matches;
   }
@@ -13293,7 +13297,7 @@ workspaceBankCards = function () {
       + piBadge(r) + '<p class="pi-rad">' + piRad(r) + '</p>'
       + (r.anpassad && r.bas ? '<p class="tiny muted">Grundövningen: ' + esc(r.bas) + (film ? ' · filmen visar grundövningen' : '') + '</p>' : film ? '<p class="tiny muted">Övningsfilm</p>' : '')
       + '<div class="pi-knappar"><button type="button" class="btn of-exercise-add" data-a="addTo" data-id="' + id + '" aria-label="Lägg till ' + label + ' i pass"' + (r.status === 'inte' ? ' disabled' : '') + '>Lägg i pass</button>'
-      + '<button type="button" class="btn ghost pi-fav" data-a="workspaceBankFavorite" data-id="' + id + '" aria-pressed="' + starred + '" aria-label="Favorit: ' + label + '">' + (starred ? '★ Favorit' : '☆ Spara favorit') + '</button></div></div></article>';
+      + '<button type="button" class="btn ghost pi-fav" data-a="workspaceBankFavorite" data-id="' + id + '" aria-pressed="' + starred + '" aria-label="' + (starred ? 'Ta bort favorit: ' : 'Spara som favorit: ') + label + '" title="' + (starred ? 'Favorit' : 'Spara som favorit') + '">' + (starred ? '★' : '☆') + '</button></div></div></article>';
   });
   const miljoSeg = '<div class="mini-seg pi-miljo" role="group" aria-label="Utomhus eller futsal">' + [['ute', 'Utomhus'], ['futsal', 'Futsal'], ['alla', 'Alla']].map(([k, l]) => '<button type="button" data-a="bankMiljo" data-v="' + k + '" class="' + (miljo === k ? 'on' : '') + '" aria-pressed="' + (miljo === k) + '">' + l + '</button>').join('') + '</div>';
   const forut = '<div class="pi-forut"><span>Idag:</span>'
@@ -14896,3 +14900,71 @@ _AN('sam58', [_L(36, 3, 36, 61), _L(64, 3, 64, 61), _Z(3, 3, 94, 58)], {
 const FG_INGEN_ANIMATION = ['svb38980', 'svb38392', 'svb69618', 'svb58510', 'svb58330', 'svb58308', 'svb38386', 'svb38383', 'svb38382', 'svb38380',
   'svb23419', 'svb23480', 'svb23413', 'svb23411', 'svb23407', 'svb22905', 'svb4417'];
 FG_INGEN_ANIMATION.forEach(id => { delete ANIMS[id]; });
+/* ---------- Utseende: övningsbankens kort, feedbackfliken och matchfliken ----------
+ * – Textövningar (utan film och animation) får ett ljust, lugnt omslag i stället för ett mörkt gräsfoto.
+ *   Den ärliga texten "Textinstruktion · Ingen animation ännu" flyttas från bilden till kortets text,
+ *   så att den inte klipps på mobil.
+ * – Mobil: bilden överst i kortet i full bredd; textövningar visas utan tomt omslag.
+ * – "Lägg i pass" och favoritstjärnan på samma rad.
+ * – Feedbackfliken är mindre och täcker inte innehållet.
+ * – På dator syns loggan bara en gång (i sidomenyn).
+ */
+const __bankCardsUts = workspaceBankCards;
+workspaceBankCards = function () {
+  const h = __bankCardsUts.apply(this, arguments);
+  return h.replace(/<article class="of-exercise[\s\S]*?<\/article>/g, kort => {
+    const m = kort.match(/<span class="an-ingen-kort">([^<]*)<\/span>/);
+    if (!m) return kort;
+    return kort.replace(m[0], '')
+      .replace('of-exercise-visual of-exercise-cover"', 'of-exercise-visual of-exercise-cover uts-text"')
+      .replace(/(<h2>[\s\S]*?<\/h2>)/, '$1<p class="uts-ingen">' + m[1] + '</p>');
+  });
+};
+(function () {
+  const css = document.createElement('style');
+  css.textContent = [
+    /* ljust omslag för textövningar */
+    '.of-exercise-cover.uts-text{background:#e9efe9;background-image:repeating-linear-gradient(90deg,transparent 0 23px,rgba(28,77,53,.06) 23px 24px),linear-gradient(#eef3ee,#e3ebe4)}',
+    '.of-exercise-cover.uts-text .of-cover-icon{color:#2a5a43;background:#fff;border-color:#cfdcd2;box-shadow:0 1px 3px rgba(20,50,35,.08);margin-top:0}',
+    '.of-exercise-cover.uts-text .of-exercise-preview{min-height:84px}',
+    ':root[data-theme="dark"] .of-exercise-cover.uts-text{background:#1d2a23;background-image:none}',
+    ':root[data-theme="dark"] .of-exercise-cover.uts-text .of-cover-icon{background:#26372e;color:#cfe3d6;border-color:#3a5245}',
+    '@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .of-exercise-cover.uts-text{background:#1d2a23;background-image:none}:root:not([data-theme="light"]) .of-exercise-cover.uts-text .of-cover-icon{background:#26372e;color:#cfe3d6;border-color:#3a5245}}',
+    '.uts-ingen{margin:2px 0 4px;font-size:12px;color:var(--muted,#5d6b62)}',
+    /* märkning och knappar */
+    '.of-exercise .pi{white-space:nowrap;font-size:12px;padding:3px 9px}',
+    '.pi-knappar{flex-wrap:nowrap;align-items:center}',
+    '.pi-knappar .of-exercise-add{flex:1 1 auto}',
+    '.pi-knappar .pi-fav{flex:0 0 auto;width:44px;height:44px;padding:0;display:grid;place-items:center;font-size:20px;line-height:1;border-radius:12px}',
+    '.pi-knappar .pi-fav[aria-pressed="true"]{color:#c58a00}',
+    /* mobil: bilden överst i full bredd, textövningar utan tomt omslag */
+    '.of-cover-icon svg{min-height:0!important;height:20px!important;width:20px}',
+    '@media (max-width:475px){',
+    '  .of-exercise{grid-template-columns:1fr}',
+    '  .of-exercise-visual:not(.of-exercise-cover) .of-exercise-preview{height:150px;min-height:0}',
+    '  .of-exercise-visual:not(.of-exercise-cover) .of-exercise-preview svg{height:100%;min-height:0;width:100%}',
+    '  .of-exercise-cover.uts-text{display:none}',
+    '  .of-exercise-cover:not(.uts-text) .of-exercise-preview{min-height:90px}',
+    '  .of-exercise-body{padding:12px 14px 14px}',
+    '  .of-exercise-body h2{font-size:18px;line-height:1.2}',
+    '  .of-exercise .pi-rad{font-size:13px;line-height:1.35}',
+    '  .pi-knappar .of-exercise-add{min-height:42px;padding:8px 18px;font-size:15px}',
+    '  .pi-knappar .pi-fav{width:42px;height:42px}',
+    '}',
+    /* feedbackfliken: liten och ur vägen */
+    '.fb-tab{padding:10px 5px;font-size:12px;opacity:.92;border-radius:0 10px 10px 0}',
+    '@media (min-width:1050px){.fb-tab{top:auto;bottom:24px}}',
+    '@media (max-width:1049px){.fb-tab{writing-mode:horizontal-tb;transform:none;top:auto;right:12px;bottom:calc(84px + env(safe-area-inset-bottom));padding:0;width:42px;height:42px;border-radius:50%;justify-content:center}.fb-tab span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.fb-tab svg{transform:none;width:20px;height:20px}}',
+    /* dator: loggan visas redan i sidomenyn */
+    '@media (min-width:1050px){header.top .brand{display:none}header.top{justify-content:flex-end}}',
+    /* matchfliken: tomläge */
+    '.m-tom{display:grid;justify-items:center;gap:10px;padding:26px 20px}',
+    '.m-tom p{max-width:520px;margin:0}',
+    '.m-tom-steg{list-style:none;margin:8px 0 6px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;width:100%;max-width:620px;counter-reset:mt}',
+    '.m-tom-steg li{counter-increment:mt;display:grid;gap:3px;text-align:left;padding:12px 12px 12px 46px;position:relative;border:1px solid var(--line,#dfe5df);border-radius:14px;background:var(--surface-2,#f5f7f4)}',
+    '.m-tom-steg li::before{content:counter(mt);position:absolute;left:12px;top:12px;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:13px;background:#1f5a40;color:#fff}',
+    '.m-tom-steg b{color:var(--ink)}.m-tom-steg span{font-size:13px;color:var(--muted,#5d6b62)}',
+    '@media (max-width:640px){.m-tom{padding:20px 14px}.m-tom-steg{grid-template-columns:1fr;gap:6px}.m-tom-steg li{padding:8px 10px 8px 42px;grid-template-columns:auto 1fr;gap:8px;align-items:baseline}.m-tom-steg li::before{top:8px;left:10px;width:22px;height:22px}}',
+  ].join('\n');
+  document.head.appendChild(css);
+})();

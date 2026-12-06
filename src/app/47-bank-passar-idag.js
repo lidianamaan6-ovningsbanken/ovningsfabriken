@@ -34,7 +34,7 @@ function passarIdag(b, n, gk) {
 const PI_TXT = { direkt: 'Passar direkt', anpassning: 'Passar med anpassning', inte: 'Passar inte' };
 const piRad = r => r.status === 'inte' ? esc(r.why || 'Går inte att köra med ' + r.n + ' spelare')
   : r.n + ' spelare · ' + esc(r.grupper) + ' · ' + esc(r.yta) + ' · ' + esc(r.mv);
-const piBadge = r => r.status !== 'inte' && r.granskad === false ? '<span class="pi pi-ogr">Går att ställa upp · ej granskad</span>' : '<span class="pi pi-' + r.status + '">' + PI_TXT[r.status] + '</span>';
+const piBadge = r => r.status !== 'inte' && r.granskad === false ? '<span class="pi pi-ogr" title="Går att ställa upp, men övningen är inte granskad än">Ej granskad</span>' : '<span class="pi pi-' + r.status + '">' + PI_TXT[r.status] + '</span>';
 
 /* ---------- Skiss av dagens uppställning ---------- */
 function piSkiss(r) {
@@ -98,8 +98,10 @@ workspaceBankCards = function () {
     const rang = b => { const s = passarIdag(b).status; return s === 'direkt' ? 2 : s === 'anpassning' ? 1 : 0; };
     if (q) matches = searchBank(q, pool, pool.length);
     else {
-      const sc = new Map(pool.map(b => [b, [rang(b), profile ? profScore(b, profile) : 0, Number(b.src === 'svb')]]));
-      matches = pool.sort((a, b) => { const A2 = sc.get(a), B2 = sc.get(b); return B2[0] - A2[0] || B2[1] - A2[1] || A2[2] - B2[2]; });
+      const media = b => OF_EXERCISE_FILM_IDS.has(b.id) ? 2 : exerciseAnimationState(bankToEx(b)).level !== 'text' ? 1 : 0;
+      const sc = new Map(pool.map(b => [b, [rang(b), media(b), profile ? profScore(b, profile) : 0, Number(b.src === 'svb')]]));
+      /* bäst passande först; inom samma nivå övningar med film eller animation före rena textövningar */
+      matches = pool.sort((a, b) => { const A2 = sc.get(a), B2 = sc.get(b); return B2[0] - A2[0] || B2[1] - A2[1] || B2[2] - A2[2] || A2[3] - B2[3]; });
     }
     WS_BANK_MEMO.key = memoKey; WS_BANK_MEMO.list = matches;
   }
@@ -121,7 +123,7 @@ workspaceBankCards = function () {
       + piBadge(r) + '<p class="pi-rad">' + piRad(r) + '</p>'
       + (r.anpassad && r.bas ? '<p class="tiny muted">Grundövningen: ' + esc(r.bas) + (film ? ' · filmen visar grundövningen' : '') + '</p>' : film ? '<p class="tiny muted">Övningsfilm</p>' : '')
       + '<div class="pi-knappar"><button type="button" class="btn of-exercise-add" data-a="addTo" data-id="' + id + '" aria-label="Lägg till ' + label + ' i pass"' + (r.status === 'inte' ? ' disabled' : '') + '>Lägg i pass</button>'
-      + '<button type="button" class="btn ghost pi-fav" data-a="workspaceBankFavorite" data-id="' + id + '" aria-pressed="' + starred + '" aria-label="Favorit: ' + label + '">' + (starred ? '★ Favorit' : '☆ Spara favorit') + '</button></div></div></article>';
+      + '<button type="button" class="btn ghost pi-fav" data-a="workspaceBankFavorite" data-id="' + id + '" aria-pressed="' + starred + '" aria-label="' + (starred ? 'Ta bort favorit: ' : 'Spara som favorit: ') + label + '" title="' + (starred ? 'Favorit' : 'Spara som favorit') + '">' + (starred ? '★' : '☆') + '</button></div></div></article>';
   });
   const miljoSeg = '<div class="mini-seg pi-miljo" role="group" aria-label="Utomhus eller futsal">' + [['ute', 'Utomhus'], ['futsal', 'Futsal'], ['alla', 'Alla']].map(([k, l]) => '<button type="button" data-a="bankMiljo" data-v="' + k + '" class="' + (miljo === k ? 'on' : '') + '" aria-pressed="' + (miljo === k) + '">' + l + '</button>').join('') + '</div>';
   const forut = '<div class="pi-forut"><span>Idag:</span>'

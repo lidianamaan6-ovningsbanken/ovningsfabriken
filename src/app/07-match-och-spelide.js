@@ -423,7 +423,9 @@ function matchTabHTML() {
   if (past.length) h += '<h3>Spelade</h3><div class="sess-list">' + past.slice(0, 12).map(card).join('') + '</div>';
   const teams = teamList();
   if (teams.length) h += '<details class="card"><summary><b>Lagprofiler (' + teams.length + ')</b></summary><div class="stack" style="gap:8px;padding-top:8px">' + teams.map(t => { const ms = teamMatches(t.id); return '<div class="team-row"><b>' + esc(t.name) + '</b><span class="small muted">' + ms.length + ' match' + (ms.length === 1 ? '' : 'er') + (ms.length ? ' · senast ' + esc(fmtDate(ms[ms.length - 1].date)) : '') + '</span></div>'; }).join('') + '</div></details>';
-  if (!list.length) h += '<div class="card empty"><h3 style="color:var(--ink)">Ingen match än</h3><p>Lägg in nästa match. Motståndaren sparas som lagprofil, så att analysen finns kvar nästa gång ni möts.</p></div>';
+  if (!list.length) h += '<div class="card empty m-tom"><h3 style="color:var(--ink)">Ingen match än</h3><p>Lägg in nästa match. Motståndaren sparas som lagprofil, så att analysen finns kvar nästa gång ni möts.</p>'
+    + '<ol class="m-tom-steg"><li><b>Före</b><span>Trupp, startelva och matchplan</span></li><li><b>Under</b><span>Byten, speltid och noteringar live</span></li><li><b>Efter</b><span>Reflektion och vad ni tränar på</span></li></ol>'
+    + '<button type="button" class="btn primary" data-a="newMatch">Lägg in första matchen</button></div>';
   return h;
 }
 function msec(id, title, body, open) { return '<details class="card msec"' + (open ? ' open' : '') + ' data-sec="' + id + '"><summary><span class="msec-n num">' + title[0] + '</span><b>' + title[1] + '</b>' + (title[2] ? '<span class="msec-s">' + title[2] + '</span>' : '') + '</summary><div class="msec-b">' + body + '</div></details>'; }

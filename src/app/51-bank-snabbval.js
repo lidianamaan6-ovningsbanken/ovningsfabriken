@@ -104,7 +104,7 @@ Object.assign(A, {
 (function () {
   const css = document.createElement('style');
   css.textContent = '.sv-chips{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:4px 0 8px}.sv-chips>span{font-weight:700;font-size:14px;margin-right:2px}.sv-chip{cursor:pointer;font:inherit;font-size:14px}.sv-chip.on{background:var(--ink,#16261c);color:#fff;border-color:transparent}'
-    + '.sv-tre{margin:10px 0 14px;padding:12px;border:1px solid var(--line,#d8ddd4);border-radius:12px;background:var(--card,#fff)}.sv-tre h2{font-size:17px;margin:0 0 2px}'
+    + '.sv-tre{margin:10px 0 14px;padding:12px;border:1px solid var(--line,#d8ddd4);border-radius:12px;background:var(--surface,#fff)}.sv-tre h2{font-size:17px;margin:0 0 2px}'
     + '.sv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-top:8px}.sv-val{display:flex;flex-direction:column;gap:4px;padding:10px;border-radius:10px;background:var(--bg2,#f4f6f1)}'
     + '.sv-val h3{font-size:15px;margin:2px 0}.sv-val h3 button{all:unset;cursor:pointer;text-decoration:underline;text-underline-offset:2px}.sv-plats{font-weight:800;text-transform:uppercase;font-size:12px;letter-spacing:.04em}'
     + '.sv-varfor{margin:2px 0 6px;padding-left:16px}.sv-varfor li{margin:1px 0}.sv-val .btn{align-self:flex-start;margin-top:auto}.sv-saknas{opacity:.9;border:1px dashed var(--line,#c9cfc4);background:none}'

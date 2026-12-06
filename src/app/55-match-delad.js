@@ -199,6 +199,6 @@ Object.assign(A, {
   const css = document.createElement('style');
   css.textContent = '.dl-rad{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin-top:10px}.dl-ro{margin:6px 0 10px;padding:10px;border-radius:10px;background:#fff3cd;color:#3d2e00;font-size:14px}.dl-ro .btn{margin-top:6px}'
     + '.dl-du{margin:4px 0 8px;opacity:.9}.dl-ro-on .lv-grid,.dl-ro-on .qn,.dl-ro-on .rw-txt,.dl-ro-on .lv-set,.dl-ro-on .lv-mal,.dl-ro-on .lv-ctl,.dl-ro-on .lv-score button{pointer-events:none}.dl-ro-on .lv-ctl,.dl-ro-on .qn,.dl-ro-on .rw-txt,.dl-ro-on .lv-end{opacity:.45}'
-    + '.dl-lista{margin:16px 0}.dl-lista h2{font-size:17px;margin:0 0 6px}.dl-m{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:10px 12px;border:1px solid var(--line,#d8ddd4);border-radius:12px;margin:6px 0;background:var(--card,#fff)}';
+    + '.dl-lista{margin:16px 0}.dl-lista h2{font-size:17px;margin:0 0 6px}.dl-m{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:10px 12px;border:1px solid var(--line,#d8ddd4);border-radius:12px;margin:6px 0;background:var(--surface,#fff)}';
   document.head.appendChild(css);
 })();
