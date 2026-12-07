@@ -1,52 +1,52 @@
 {
- "svb96636": {
-  "fil": "render_hand1.py",
-  "titel": "Spelövning 3 Speluppbyggnad",
+ "svb96683": {
+  "fil": "render_hand2.py",
+  "titel": "Förberedelseträning Skott – målvakter",
   "fel": []
  },
- "svb96620": {
-  "fil": "render_hand1.py",
-  "titel": "Blockera skott Vid avslut",
+ "svb96684": {
+  "fil": "render_hand2.py",
+  "titel": "Färdighetsövning 1 Skott – målvakter",
   "fel": []
  },
- "svb35765": {
-  "fil": "render_hand1.py",
-  "titel": "Futsal – Felvänd pivot Mottagning och avslut · U11–U15",
+ "svb96607": {
+  "fil": "render_hand2.py",
+  "titel": "Färdighetsövning 1 Skott – sidledsförflyttning",
   "fel": []
  },
- "svb164776": {
-  "fil": "render_hand1.py",
-  "titel": "Futsal – Par-jage Lek · U16+",
+ "svb96622": {
+  "fil": "render_hand2.py",
+  "titel": "Spelövning 2 Djupledsspel och frilägen",
   "fel": []
  },
- "svb48347": {
-  "fil": "render_hand1.py",
-  "titel": "Färdighetsövning Speluppbyggnad",
+ "svb96635": {
+  "fil": "render_hand2.py",
+  "titel": "Spelövning 2 Speluppbyggnad",
   "fel": []
  },
- "svb96632": {
-  "fil": "render_hand1.py",
-  "titel": "Förberedelseträning Speluppbyggnad för målvakter",
+ "svb96685": {
+  "fil": "render_hand2.py",
+  "titel": "Färdighetsövning 2 Skott – kasta sig och fånga",
   "fel": []
  },
- "svb96633": {
-  "fil": "render_hand1.py",
-  "titel": "Spelövning 1 Speluppbyggnad",
+ "svb96609": {
+  "fil": "render_hand2.py",
+  "titel": "Färdighetsövning 3 Skott – målvakter i par",
   "fel": []
  },
- "svb96621": {
-  "fil": "render_hand1.py",
+ "svb96606": {
+  "fil": "render_hand2.py",
+  "titel": "Förberedelseträning Skott – fånga och passa",
+  "fel": []
+ },
+ "svb89745": {
+  "fil": "render_hand2.py",
   "titel": "Spelövning 1 Djupledsspel och frilägen",
   "fel": []
  },
- "svb96608": {
-  "fil": "render_hand1.py",
-  "titel": "Färdighetsövning 2 Skott – målvakter",
-  "fel": []
- },
- "svb96619": {
-  "fil": "render_hand1.py",
-  "titel": "Färdighetsövning 1 Blockera avslut vid frilägen",
+ "svb89744": {
+  "fil": "render_hand2.py",
+  "titel": "Färdighetsövning 3 Djupledsspel och frilägen",
   "fel": []
  }
 }
