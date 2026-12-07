@@ -571,7 +571,9 @@ CATS.push(['fys', 'Fotbollsfys och förberedelse', 'Fotbollsfys från SvFF: för
     else if (isGame) { type = 'Smålagsspel'; cat = stage === 'Speluppbyggnad' ? 'poss' : stage === 'Komma till avslut och göra mål' ? 'fin' : stage === 'Kontring' ? 'spel' : stage === 'Förhindra och rädda avslut' ? 'def' : 'press'; }
     else { cat = stage === 'Speluppbyggnad' ? 'pass' : stage === 'Komma till avslut och göra mål' || stage === 'Kontring' ? 'fin' : stage === 'Förhindra och rädda avslut' ? 'def' : 'duel';
       type = cat === 'pass' ? 'Passningsövning' : cat === 'fin' ? 'Avslutsövning' : 'Duell (1 mot 1, 2 mot 2)'; }
-    const minSf = sf.length ? Math.min(...sf) : 9; const ages = (SVB_AGE[minSf] || 10) + '+';
+    const minSf = sf.length ? Math.min(...sf) : 9; let ages = (SVB_AGE[minSf] || 10) + '+';
+    const uAge = /\bU(\d{1,2})\b/.exec(t);   // namnets ålder (t.ex. futsal ”U11+”) är mer exakt än spelformen
+    if (uAge) ages = [15, 13, 10, 8, 6].find(a => a <= Number(uAge[1])) + '+';
     const tot = np + gk; const min = tot ? Math.max(1, tot - 2) : 4; const max = tot ? tot + 6 : 24;
     const pts = labs ? labs.split('|') : (SVB_PTS[stage] || ['Hög aktivitet', 'Kvalitet före antal', 'Tydlig organisation från start']);
     const id = 'svb' + sid;
