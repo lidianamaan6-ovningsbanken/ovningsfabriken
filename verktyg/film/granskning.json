@@ -1,77 +1,52 @@
 {
+ "svb96636": {
+  "fil": "render_hand1.py",
+  "titel": "Spelövning 3 Speluppbyggnad",
+  "fel": []
+ },
+ "svb96620": {
+  "fil": "render_hand1.py",
+  "titel": "Blockera skott Vid avslut",
+  "fel": []
+ },
+ "svb35765": {
+  "fil": "render_hand1.py",
+  "titel": "Futsal – Felvänd pivot Mottagning och avslut · U11–U15",
+  "fel": []
+ },
+ "svb164776": {
+  "fil": "render_hand1.py",
+  "titel": "Futsal – Par-jage Lek · U16+",
+  "fel": []
+ },
+ "svb48347": {
+  "fil": "render_hand1.py",
+  "titel": "Färdighetsövning Speluppbyggnad",
+  "fel": []
+ },
  "svb96632": {
-  "fil": "render_alla2.py",
-  "titel": "Förberedelseträning Speluppbyggnad",
+  "fil": "render_hand1.py",
+  "titel": "Förberedelseträning Speluppbyggnad för målvakter",
   "fel": []
  },
  "svb96633": {
-  "fil": "render_alla2.py",
-  "titel": "Speluppbyggnad Spelövning 1",
+  "fil": "render_hand1.py",
+  "titel": "Spelövning 1 Speluppbyggnad",
   "fel": []
  },
  "svb96621": {
-  "fil": "render_alla2.py",
-  "titel": "Djupledsspel och frilägen Spelövning 1",
+  "fil": "render_hand1.py",
+  "titel": "Spelövning 1 Djupledsspel och frilägen",
   "fel": []
  },
  "svb96608": {
-  "fil": "render_alla2.py",
-  "titel": "Skott Färdighetsövning 2",
+  "fil": "render_hand1.py",
+  "titel": "Färdighetsövning 2 Skott – målvakter",
   "fel": []
  },
  "svb96619": {
-  "fil": "render_alla2.py",
-  "titel": "Blockera avslut vid frilägen Färdighetsövning 1",
-  "fel": []
- },
- "svb96683": {
-  "fil": "render_alla2.py",
-  "titel": "Förberedelseträning Skott",
-  "fel": []
- },
- "svb96684": {
-  "fil": "render_alla2.py",
-  "titel": "Skott Färdighetsövning 1",
-  "fel": []
- },
- "svb96607": {
-  "fil": "render_alla2.py",
-  "titel": "Skott Färdighetsövning 1",
-  "fel": []
- },
- "svb96622": {
-  "fil": "render_alla2.py",
-  "titel": "Djupledsspel och frilägen Spelövning 2",
-  "fel": []
- },
- "svb96635": {
-  "fil": "render_alla2.py",
-  "titel": "Speluppbyggnad Spelövning 2",
-  "fel": []
- },
- "svb96685": {
-  "fil": "render_alla2.py",
-  "titel": "Skott Färdighetsövning 2",
-  "fel": []
- },
- "svb96609": {
-  "fil": "render_alla2.py",
-  "titel": "Skott Färdighetsövning 3",
-  "fel": []
- },
- "svb96606": {
-  "fil": "render_alla2.py",
-  "titel": "Förberedelseträning Skott",
-  "fel": []
- },
- "svb89745": {
-  "fil": "render_alla2.py",
-  "titel": "djupledsspel och frilägen Spelövning 1",
-  "fel": []
- },
- "svb89744": {
-  "fil": "render_alla2.py",
-  "titel": "djupledsspel och frilägen Färdighetsövning 3",
+  "fil": "render_hand1.py",
+  "titel": "Färdighetsövning 1 Blockera avslut vid frilägen",
   "fel": []
  }
 }
