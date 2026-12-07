@@ -8,7 +8,7 @@ html.of-grind-on #nav-root, html.of-grind-on #app, html.of-grind-on body > main,
 .of-grind-card { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.05fr); width:min(980px,100%); min-height:560px; border-radius:28px; overflow:hidden;
   margin:auto; flex:none; background:#f7f5ef; box-shadow:0 40px 100px -30px rgba(0,0,0,.6), inset 0 0 0 1px rgba(217,189,132,.25); }
 .of-grind-side { position:relative; display:flex; align-items:flex-end; padding:36px; color:#fff;
-  background:linear-gradient(180deg,rgba(8,21,15,.15) 0%,rgba(8,21,15,.85) 100%),url("./assets/traningsplan-kvall.webp") center/cover #163026; }
+  background:linear-gradient(180deg,rgba(8,21,15,.15) 0%,rgba(8,21,15,.85) 100%),url("./assets/inloggning-tranare.webp") 40% 30%/cover #163026; }
 .of-grind-side .of-grind-logo { width:200px; height:auto; }
 .of-grind-side p { margin:18px 0 0; font-family:"Fraunces",Georgia,serif; font-size:30px; line-height:1.15; letter-spacing:-.015em; }
 .of-grind-main { padding:48px 46px 40px; display:flex; flex-direction:column; justify-content:center; }
@@ -44,7 +44,7 @@ html.of-grind-on #nav-root, html.of-grind-on #app, html.of-grind-on body > main,
   .of-grind-card { display:block; width:100%; min-height:100%; margin:0; border-radius:0; overflow:visible; }
   .of-grind-side { display:none; }
   .of-grind-main { padding:28px 22px calc(48px + env(safe-area-inset-bottom,0px)); justify-content:flex-start; }
-  .of-grind-mobile-logo { display:block; margin:-28px -22px 26px; padding:22px; background:linear-gradient(180deg,rgba(8,21,15,.35),rgba(8,21,15,.85)),url("./assets/traningsplan-kvall.webp") center/cover #163026; }
+  .of-grind-mobile-logo { display:block; margin:-28px -22px 26px; padding:22px; background:linear-gradient(180deg,rgba(8,21,15,.35),rgba(8,21,15,.85)),url("./assets/inloggning-tranare.webp") 50% 14%/cover #163026; }
   .of-grind-mobile-logo .of-grind-logo { width:170px; height:auto; }
   .of-grind h1 { font-size:34px; }
 }
@@ -58,7 +58,7 @@ html.of-grind-on #nav-root, html.of-grind-on #app, html.of-grind-on body > main,
 .of-grind-club img { width:64px; height:auto; max-height:72px; object-fit:contain; filter:drop-shadow(0 6px 14px rgba(0,0,0,.35)); }
 .of-grind-club b { display:block; font-size:20px; letter-spacing:-.01em; color:#fff; }
 .of-grind-club small { display:block; color:#d8e4da; font-size:12px; letter-spacing:.08em; text-transform:uppercase; margin-top:2px; }
-.of-grind-card.has-club .of-grind-side { background:linear-gradient(180deg, color-mix(in srgb, var(--klubb,#163026) 55%, transparent) 0%, rgba(8,21,15,.88) 100%), url("./assets/traningsplan-kvall.webp") center/cover #163026; }
+.of-grind-card.has-club .of-grind-side { background:linear-gradient(180deg, color-mix(in srgb, var(--klubb,#163026) 55%, transparent) 0%, rgba(8,21,15,.88) 100%), url("./assets/inloggning-tranare.webp") 40% 30%/cover #163026; }
 .of-grind-card.has-club .of-grind-side .of-grind-club img { width:96px; max-height:110px; }
 .of-grind-card.has-club .of-grind-btn:not(.is-ghost) { background:color-mix(in srgb, var(--klubb,#16392b) 70%, #0b1f17); }
 .of-grind-teams { border:0; padding:0; margin:14px 0 0; display:flex; flex-wrap:wrap; gap:8px; }
@@ -69,7 +69,7 @@ html.of-grind-on #nav-root, html.of-grind-on #app, html.of-grind-on body > main,
 .of-grind-team input:checked + span { background:#16392b; border-color:#16392b; color:#fff; }
 .of-grind-team input:focus-visible + span { outline:2px solid #b8924a; outline-offset:2px; }
 @media (max-width:760px) {
-  .of-grind-card.has-club .of-grind-mobile-logo { background:linear-gradient(180deg, color-mix(in srgb, var(--klubb,#163026) 70%, transparent), rgba(8,21,15,.85)), url("./assets/traningsplan-kvall.webp") center/cover #163026; }
+  .of-grind-card.has-club .of-grind-mobile-logo { background:linear-gradient(180deg, color-mix(in srgb, var(--klubb,#163026) 70%, transparent), rgba(8,21,15,.85)), url("./assets/inloggning-tranare.webp") 50% 14%/cover #163026; }
   .of-grind-mobile-logo .of-grind-club img { width:56px; }
 }
 .of-grind-select { min-height:50px; padding:0 14px; border:1px solid #d6dcd3; border-radius:13px; background:#fff; color:#13221b; font:inherit; font-size:16px; }
