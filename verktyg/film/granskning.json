@@ -1,82 +1,77 @@
 {
- "svb89718": {
-  "fil": "render_svff7.py",
-  "titel": "Ö1 – Förberedelseträning Förhindra och rädda avslut",
+ "svb96632": {
+  "fil": "render_alla2.py",
+  "titel": "Förberedelseträning Speluppbyggnad",
   "fel": []
  },
- "svb201": {
-  "fil": "render_svff7.py",
-  "titel": "Målvakt C – 6–9 år Skott – rädda avslut (SÖ 2)",
+ "svb96633": {
+  "fil": "render_alla2.py",
+  "titel": "Speluppbyggnad Spelövning 1",
   "fel": []
  },
- "svb312": {
-  "fil": "render_svff7.py",
-  "titel": "Spelövning 1 – skott Rädda avslut (MV)",
+ "svb96621": {
+  "fil": "render_alla2.py",
+  "titel": "Djupledsspel och frilägen Spelövning 1",
   "fel": []
  },
- "svb198": {
-  "fil": "render_svff7.py",
-  "titel": "Målvakt C – 6–9 år Greppteknik – fånga längs marken",
+ "svb96608": {
+  "fil": "render_alla2.py",
+  "titel": "Skott Färdighetsövning 2",
   "fel": []
  },
- "svb140364": {
-  "fil": "render_svff7.py",
-  "titel": "Futsal – Par-jage U7+",
+ "svb96619": {
+  "fil": "render_alla2.py",
+  "titel": "Blockera avslut vid frilägen Färdighetsövning 1",
   "fel": []
  },
- "svb140357": {
-  "fil": "render_svff7.py",
-  "titel": "Futsal – Motorikstopp U7–U12",
-  "fel": [
-   "spelare : skakar fram och tillbaka (10 gånger)",
-   "spelare : skakar fram och tillbaka (11 gånger)",
-   "spelare : skakar fram och tillbaka (12 gånger)",
-   "spelare : skakar fram och tillbaka (9 gånger)"
-  ]
- },
- "svb140374": {
-  "fil": "render_svff7.py",
-  "titel": "Futsal – Svansleken U7–U12",
+ "svb96683": {
+  "fil": "render_alla2.py",
+  "titel": "Förberedelseträning Skott",
   "fel": []
  },
- "svb140359": {
-  "fil": "render_svff7.py",
-  "titel": "Futsal – Kängurustafett U7–U10",
+ "svb96684": {
+  "fil": "render_alla2.py",
+  "titel": "Skott Färdighetsövning 1",
   "fel": []
  },
- "svb142864": {
-  "fil": "render_svff7.py",
-  "titel": "Futsal – Gladiatorerna U7–U10",
+ "svb96607": {
+  "fil": "render_alla2.py",
+  "titel": "Skott Färdighetsövning 1",
   "fel": []
  },
- "svb122289": {
-  "fil": "render_svff7.py",
-  "titel": "1 mot 1 med avslut",
+ "svb96622": {
+  "fil": "render_alla2.py",
+  "titel": "Djupledsspel och frilägen Spelövning 2",
   "fel": []
  },
- "svb48731": {
-  "fil": "render_svff7.py",
-  "titel": "SvFF D – Spelövning Spelform 5 mot 5",
+ "svb96635": {
+  "fil": "render_alla2.py",
+  "titel": "Speluppbyggnad Spelövning 2",
   "fel": []
  },
- "svb122274": {
-  "fil": "render_svff7.py",
-  "titel": "Dubbelkvadrat Speluppbyggnad",
+ "svb96685": {
+  "fil": "render_alla2.py",
+  "titel": "Skott Färdighetsövning 2",
   "fel": []
  },
- "svb289": {
-  "fil": "render_svff7.py",
-  "titel": "Spelövning 1 (smålagsspel) Passa",
+ "svb96609": {
+  "fil": "render_alla2.py",
+  "titel": "Skott Färdighetsövning 3",
   "fel": []
  },
- "svb288": {
-  "fil": "render_svff7.py",
-  "titel": "Färdighetsövning 1 Passa",
+ "svb96606": {
+  "fil": "render_alla2.py",
+  "titel": "Förberedelseträning Skott",
   "fel": []
  },
- "svb69819": {
-  "fil": "render_svff7.py",
-  "titel": "Futsal – Passa och ta emot bollen · U9+",
+ "svb89745": {
+  "fil": "render_alla2.py",
+  "titel": "djupledsspel och frilägen Spelövning 1",
+  "fel": []
+ },
+ "svb89744": {
+  "fil": "render_alla2.py",
+  "titel": "djupledsspel och frilägen Färdighetsövning 3",
   "fel": []
  }
 }
