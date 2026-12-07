@@ -45,7 +45,7 @@ h3{font-size:20px;line-height:1.25;letter-spacing:-.015em}
 .band{padding:clamp(72px,10vw,128px) 0;position:relative}
 .dark{background:var(--dark);color:var(--dink)}
 .dark .muted,.dark .sub,.dark .head .sub{color:var(--dmuted)}
-.glow{background:radial-gradient(900px 520px at 0% 0%,var(--glow),transparent 70%),radial-gradient(700px 520px at 100% 100%,rgba(201,86,31,.16),transparent 70%),var(--dark)}
+.glow{background:var(--dark)}
 .eyebrow{display:block;font-size:12.5px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--acc);margin:0 0 18px}
 .dark .eyebrow{color:var(--accl)}
 .eyebrow.line{display:flex;align-items:center;gap:14px}
@@ -91,10 +91,34 @@ header{position:sticky;top:0;z-index:20;background:rgba(246,244,238,.9);-webkit-
 
 /* hero */
 .hero{position:relative;overflow:hidden;background:var(--dark);color:var(--dink)}
-.hero::before{content:"";position:absolute;inset:0;background:
+.hero::before{content:"";position:absolute;inset:-15%;background:
  radial-gradient(760px 520px at 78% 30%,rgba(46,138,90,.42),transparent 68%),
  radial-gradient(600px 420px at 12% 100%,rgba(201,86,31,.22),transparent 70%);pointer-events:none}
-.hero .pitch{position:absolute;inset:0;opacity:.09;background:repeating-linear-gradient(90deg,#fff 0 1px,transparent 1px 160px);mask-image:linear-gradient(180deg,transparent,#000 40%,#000 70%,transparent);-webkit-mask-image:linear-gradient(180deg,transparent,#000 40%,#000 70%,transparent);pointer-events:none}
+.hero .pitch{position:absolute;left:50%;bottom:-22%;width:min(1500px,150%);transform:translateX(-50%) perspective(1100px) rotateX(62deg);opacity:.16;pointer-events:none;-webkit-mask-image:radial-gradient(closest-side,#000 55%,transparent);mask-image:radial-gradient(closest-side,#000 55%,transparent)}
+.hero .pitch svg{display:block;width:100%;height:auto}
+.hero .pitch .moving circle{opacity:.9}
+.hero .beams{position:absolute;inset:-20% -10% 0;pointer-events:none;background:
+ conic-gradient(from 200deg at 92% -6%,transparent 0deg,rgba(220,255,230,.10) 10deg,transparent 22deg),
+ conic-gradient(from 140deg at 8% -6%,transparent 0deg,rgba(220,255,230,.07) 9deg,transparent 20deg);
+ animation:beams 16s ease-in-out infinite alternate;transform-origin:50% 0}
+@keyframes beams{from{transform:rotate(-1.5deg)}to{transform:rotate(1.5deg)}}
+.hero::before{animation:drift 22s ease-in-out infinite alternate}
+@keyframes drift{0%{transform:translate3d(0,0,0) scale(1)}50%{transform:translate3d(-4%,3%,0) scale(1.06)}100%{transform:translate3d(3%,-2%,0) scale(1.02)}}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.06;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+/* mörka partier: drivande sken och gräsränder */
+.glow{overflow:hidden;isolation:isolate}
+.glow::before{content:"";position:absolute;inset:-25%;z-index:-1;pointer-events:none;background:
+ radial-gradient(38% 34% at 22% 26%,rgba(46,138,90,.40),transparent 70%),
+ radial-gradient(30% 30% at 80% 78%,rgba(201,86,31,.20),transparent 70%),
+ radial-gradient(26% 24% at 70% 18%,rgba(60,196,224,.08),transparent 70%);
+ animation:drift 26s ease-in-out infinite alternate}
+.glow::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:repeating-linear-gradient(90deg,rgba(255,255,255,.022) 0 110px,transparent 110px 220px);-webkit-mask-image:linear-gradient(180deg,transparent,#000 25%,#000 75%,transparent);mask-image:linear-gradient(180deg,transparent,#000 25%,#000 75%,transparent)}
+/* ljusa partier: svaga gräsränder och mjukt grönt ljus */
+main{background:repeating-linear-gradient(90deg,rgba(46,138,90,.03) 0 110px,transparent 110px 220px),var(--cream)}
+main>.band:not(.dark){background:radial-gradient(55% 45% at 100% 0%,rgba(46,138,90,.08),transparent 70%)}
+#ovningar{background:radial-gradient(55% 40% at 100% 0%,rgba(46,138,90,.08),transparent 70%),radial-gradient(45% 30% at 0% 60%,rgba(201,86,31,.05),transparent 70%)!important}
+main>#licenser{background:none}
+@media (prefers-reduced-motion:reduce){.hero .beams,.hero::before,.glow::before{animation:none}.hero .pitch .moving{display:none}}
 .hero .wrap{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;padding-top:clamp(64px,9vw,120px);padding-bottom:clamp(64px,9vw,112px)}
 .hero h1{font-size:clamp(44px,6.4vw,80px);line-height:1;letter-spacing:-.045em}
 .hero .lead{margin-top:26px;font-size:19px;line-height:1.55;color:#C9D3CC;max-width:34em}
@@ -303,7 +327,9 @@ footer{background:var(--cream2);border-top:1px solid var(--line);padding:64px 0 
 
 <main id="top">
 <section class="hero">
-<div class="pitch" aria-hidden="true"></div>
+<div class="pitch" aria-hidden="true"><svg viewBox="0 0 1050 680" preserveAspectRatio="xMidYMid meet"><g fill="none" stroke="#fff" stroke-width="3"><rect x="20" y="20" width="1010" height="640"/><line x1="525" y1="20" x2="525" y2="660"/><circle cx="525" cy="340" r="92"/><rect x="20" y="158" width="168" height="364"/><rect x="20" y="248" width="58" height="184"/><rect x="862" y="158" width="168" height="364"/><rect x="972" y="248" width="58" height="184"/><path d="M188 268a92 92 0 010 144M862 268a92 92 0 000 144"/></g><circle cx="525" cy="340" r="5" fill="#fff"/>
+<g class="moving"><circle r="9" fill="#E98A55"><animateMotion dur="14s" repeatCount="indefinite" path="M300 200 C420 260 380 420 520 460 S760 380 700 220 S420 140 300 200z"/></circle><circle r="9" fill="#E98A55"><animateMotion dur="18s" repeatCount="indefinite" path="M640 520 C560 430 720 360 820 420 S900 560 760 590 S700 600 640 520z"/></circle><circle r="9" fill="#3CC4E0"><animateMotion dur="16s" repeatCount="indefinite" path="M420 480 C520 400 600 470 640 380 S560 220 460 280 S340 540 420 480z"/></circle><circle r="9" fill="#3CC4E0"><animateMotion dur="20s" repeatCount="indefinite" path="M760 160 C840 220 900 300 820 340 S640 260 700 200 S700 120 760 160z"/></circle><circle r="6" fill="#fff"><animateMotion dur="9s" repeatCount="indefinite" path="M300 200 L520 460 L700 220 L820 420 L640 380 L300 200z"/></circle></g></svg></div>
+<div class="beams" aria-hidden="true"></div><div class="grain" aria-hidden="true"></div>
 <div class="wrap">
 <div>
 <span class="eyebrow line">För fotbollstränare och klubbar</span>
