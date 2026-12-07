@@ -16,11 +16,11 @@ module.exports = {
     ok('direkt återerövring visar bollförlusten och reaktionen', /Bollförlust/.test(r.ater) && /Reaktionen direkt/.test(r.ater), r.ater);
     ok('Kontring 1 mot 1 (som delade animation med pressen) visar ingen mallanimation', r.sd16 && r.olika === 4, r);
     /* Kortet och detaljvyn säger ärligt att animation saknas */
-    await pg.evaluate(() => { ST.bankQ = 'Färdighetsövning 1 - press'; render(); }); await pg.waitForTimeout(400);
+    await pg.evaluate(() => { ST.bankQ = 'Agilitybana stafett'; render(); }); await pg.waitForTimeout(400);
     const kort = await pg.locator('.of-exercise').first().innerText();
     const textomslag = await pg.locator('.of-exercise').first().evaluate(e => !!e.querySelector('.bd-text-cover') && !!e.querySelector('.bd-tag-text'));
     ok('kort utan animation: märkt ”Textinstruktion” med textomslag, ingen animation', /Textinstruktion/.test(kort) && !/Animation/.test(kort) && textomslag, kort.slice(0, 200));
-    await pg.evaluate(() => openDet('bank-svb408')); await pg.waitForTimeout(400);
+    await pg.evaluate(() => openDet('bank-svb35694')); await pg.waitForTimeout(400);
     ok('detaljvyn säger Textinstruktion, ingen animation ännu', /Ingen animation ännu/.test(await pg.locator('#detail-root').innerText()));
     await pg.evaluate(() => closeDet()); await pg.waitForTimeout(400);
     /* Rätt animation följer med i passet – både nya och gamla pass */
