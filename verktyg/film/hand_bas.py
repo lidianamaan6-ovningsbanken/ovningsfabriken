@@ -13,6 +13,13 @@ C.clear()
 WHITE = '#f3f5ef'; YEL = '#f2cf45'; ORA = '#ff9a4d'; T_COL = '#1b211e'; MVC = YEL
 
 
+_g = _finish.__globals__; _orig_continue = _g['_continue']
+def _continue_utan_gomda(pl, balls, end=16.8):
+    # En boll som gömts för gott (sista läget utanför planen) ska inte spelas vidare automatiskt.
+    _orig_continue(pl, [bb for bb in balls if bb[-1][1][0] < 150], end)
+_g['_continue'] = _continue_utan_gomda
+
+
 def finish(d, *a, **k):
     if not d.balls: d.balls.append([(0, (130, 0)), (14.0, (131, 0))])   # osynlig boll
     return _finish(d, *a, **k)
