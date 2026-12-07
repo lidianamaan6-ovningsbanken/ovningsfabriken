@@ -122,6 +122,7 @@ def spel(id_, slug, titel, setup, label, texter, na, nb, mal='2', mv=True, jokra
         tg = drive(d, b, last, tt, (_cl(sh[0], X1 + 6, X2 - 6), Y2 + 0.5), 18); lpos = (_cl(sh[0], 20, 80), Y2 - 8)
         d.mv(last, tg, tg + 0.6, (_cl(sh[0], X1 + 6, X2 - 6), Y2 - 3)); d.carry(b, last, tg, tg + 0.6)
     fp = _fp(texter, [t_spel, tw - 0.3, tg - 0.6])
+    if mal != 'linje': hide(d, b, tg + 0.3)
     extras = [lab(tg, tg + 1.8, lpos, 'MÅL' if mal != 'linje' else 'POÄNG')]
     if rakna: extras += counter(times, pos=(84, 8), last=None)
     finish(d, id_, slug, titel, setup, fp, label, shapes, extras)
@@ -144,13 +145,14 @@ def duell(id_, slug, titel, setup, label, texter, n=1, mal='2små', mv=False, se
     q = rundor
     BQ = [(X1 - 6, Y2 - 6 - 5 * k) for k in range(n * q)]; RQ = [(X2 + 6, Y1 + 6 + 5 * k) for k in range(n * q)]
     team(d, 'b', B, BQ); team(d, 'r', R, RQ)
-    if inspel == 'T': d.p('t', 'T', T_COL, (X1 - 6, 50))
+    TP = (X1 - 6, Y1 + 6)
+    if inspel == 'T': d.p('t', 'T', T_COL, TP)
     times = []; t = 0.3; ball = None; extras = []
     for rd in range(rundor):
         att = [f'b{rd * n + k}' for k in range(n)]; dfn = [f'r{rd * n + k}' for k in range(n)]
-        for k, p in enumerate(att): d.mv(p, t, t + 0.9, (40 + 20 * k if n > 1 else 46, Y2 - 14))
-        for k, p in enumerate(dfn): d.mv(p, t, t + 0.9, (42 + 16 * k if n > 1 else 52, Y1 + 30))
-        b = d.newball((X1 - 4, 50) if inspel == 'T' else rec(d, att[0], t)); t += 0.9
+        for k, p in enumerate(att): d.mv(p, t, t + 1.5, (40 + 20 * k if n > 1 else 46, Y2 - 14))
+        for k, p in enumerate(dfn): d.mv(p, t, t + 1.5, (42 + 16 * k if n > 1 else 52, Y1 + 30))
+        b = d.newball((TP[0] + 2, TP[1] + 1) if inspel == 'T' else rec(d, att[0], t)); t += 1.5
         if inspel == 'T': t = d.pas(b, t, rec(d, att[0], t + 0.7))
         holder = att[0]
         if rd % 2 == 0:  # anfallarna lyckas
@@ -179,8 +181,8 @@ def duell(id_, slug, titel, setup, label, texter, n=1, mal='2små', mv=False, se
             else: tg = drive(d, b, dfn[0], t2, (50, Y2 + 0.5), 16); lp = (50, Y2 - 8)
             extras.append(lab(tg, tg + 1.4, lp, 'MÅL' if mal != 'linje' else 'POÄNG')); times.append(tg); hide(d, b, tg + 0.6)
         # tillbaka till kön
-        for k, p in enumerate(att): d.mv(p, tg + 0.4, tg + 1.8, (X1 - 6, Y2 - 6 - 5 * (n * q + rd * n + k)))
-        for k, p in enumerate(dfn): d.mv(p, tg + 0.4, tg + 1.8, (X2 + 6, Y1 + 6 + 5 * (n * q + rd * n + k)))
+        for k, p in enumerate(att): d.mv(p, tg + 0.3, tg + 2.9, (X1 - 6, Y2 - 6 - 5 * (n * q + rd * n + k)))
+        for k, p in enumerate(dfn): d.mv(p, tg + 0.3, tg + 2.9, (X2 + 6, Y1 + 6 + 5 * (n * q + rd * n + k)))
         t = tg + 0.8
     fp = _fp(texter, [1.0, times[0] + 0.4 if times else 3, times[-2] if len(times) > 2 else (times[-1] - 0.8)])
     finish(d, id_, slug, titel, setup, fp, label, shapes, extras)
@@ -240,11 +242,12 @@ def avslut(id_, slug, titel, setup, label, texter, start=(30, 74), passare=None,
     if inlagg: d.p('k', 'K', B, inlagg)
     if forsvarare: d.p('f', 'F', R, (50, 30))
     t = 0.4; times = []; extras = []
-    kq = [f's{k}' for k in range(n)]
+    kq = [f's{k}' for k in range(n)]; busy = {}
     qpos = lambda i: (start[0] - 4 * i, start[1] + 4 * i)
     for k in range(n):
         s = kq.pop(0)
-        for j, w in enumerate(kq): d.mv(w, t, t + 0.8, qpos(j))
+        for j, w in enumerate(kq):
+            t0 = max(t, busy.get(w, 0) + 0.05); d.mv(w, t0, t0 + 0.8, qpos(j)); busy[w] = t0 + 0.8
         if passare:
             b = d.newball(d.at_feet('p'))
             path = vag or [(start[0] + 10, 40)]
@@ -265,7 +268,8 @@ def avslut(id_, slug, titel, setup, label, texter, start=(30, 74), passare=None,
         tg = shoot(d, b, t + 0.05, (gx + rnd.uniform(-3, 3), -0.5)); times.append(tg)
         extras.append(lab(tg, tg + 1.2, (50, 12), 'MÅL'))
         hide(d, b, tg + 0.5)
-        kq.append(s); d.mv(s, tg + 0.3, tg + 2.2, qpos(len(kq) - 1))
+        kq.append(s); qx, qy = qpos(len(kq) - 1); sx1, sy1 = d.pos(s)
+        du = max(1.9, math.hypot(qx - sx1, qy - sy1) / 17); d.mv(s, tg + 0.3, tg + 0.3 + du, (qx, qy)); busy[s] = tg + 0.3 + du
         if inlagg: d.mv('k', tg, tg + 1.2, inlagg)
         t = tg + 0.4
     fp = _fp(texter, [times[0] - 1.5, times[1] - 1.0 if n > 1 else times[0], times[-1] - 0.8])

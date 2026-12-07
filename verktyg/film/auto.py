@@ -162,12 +162,12 @@ def bygg(id_, **over):
         na, nb = p['mot'] or (None, None)
         if not na:
             n = p['n'] or 8; na = nb = max(2, min(7, n // 2))
-        na, nb = max(1, min(8, na)), max(1, min(8, nb))
+        na, nb = max(2, min(6, na)), max(1, min(6, nb))
         mal = over.get('mal') or p['mal'] or ('0' if re.search(r'bollinnehav|behåll|passningar i rad|rondo', (sv.get('anv') or '') + e['name'], re.I) else '2små')
         return spel(id_, slug, t, s, lb, tx, na, nb, mal=mal, mv=over.get('mv', p['mv'] and mal == '2'),
                     jokrar=min(p['jokrar'], 4), joker_ut=p['joker_ut'], seed=seed)
     if mall == 'duell':
-        n = (p['mot'] or (1, 1))[0]; n = max(1, min(3, n))
+        n = (p['mot'] or (1, 1))[0]; n = max(1, min(2, n))
         mal = over.get('mal') or p['mal'] or '2små'
         return duell(id_, slug, t, s, lb, tx, n=n, mal=mal, mv=over.get('mv', p['mv'] and mal == '2'), seed=seed)
     if mall == 'avslut':
