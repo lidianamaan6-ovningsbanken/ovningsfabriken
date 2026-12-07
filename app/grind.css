@@ -118,3 +118,18 @@ html.of-grind-on #nav-root, html.of-grind-on #app, html.of-grind-on body > main,
 .of-grind-main { position:relative; }
 .of-grind-lang { position:absolute; top:14px; inset-inline-end:14px; z-index:2; display:inline-flex; align-items:center; gap:6px; min-height:40px; padding:6px 12px; border:1px solid rgba(0,0,0,.12); border-radius:999px; background:rgba(255,255,255,.75); color:inherit; font:inherit; font-size:13px; cursor:pointer; }
 .of-grind-lang:hover { background:#fff; }
+
+/* Välkomsten: foto efter tid på dygnet, mörkt tonat (med en svag ton av klubbens färg) så texten alltid går att läsa */
+.of-valk[data-ljus]{background-color:#0c1f17;background-size:cover;background-position:center;
+  --valk-ton:linear-gradient(180deg,color-mix(in srgb,var(--valk) 10%,transparent),color-mix(in srgb,var(--valk) 6%,transparent)),
+             linear-gradient(180deg,rgba(6,16,11,.42) 0%,rgba(6,16,11,.62) 55%,rgba(6,16,11,.9) 100%)}
+.of-valk[data-ljus="dag"]{background-image:var(--valk-ton),url("./assets/foto-dag.webp")}
+.of-valk[data-ljus="kvall"]{background-image:var(--valk-ton),url("./assets/foto-kvall.webp")}
+.of-valk[data-ljus="natt"]{background-image:var(--valk-ton),url("./assets/foto-natt.webp")}
+@media (orientation:portrait){
+  .of-valk[data-ljus="kvall"]{background-image:var(--valk-ton),url("./assets/foto-kvall-hel.webp")}
+  .of-valk[data-ljus="natt"]{background-image:var(--valk-ton),url("./assets/foto-natt-hel.webp")}
+}
+.of-valk[data-ljus] blockquote{background:rgba(0,0,0,.32);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.of-valk[data-ljus] :is(h1,.of-valk-lead,.of-valk-eyebrow){text-shadow:0 2px 18px rgba(0,0,0,.45)}
+.of-valk[data-ljus] .of-valk-btn{color:#13221b}

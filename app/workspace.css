@@ -283,7 +283,7 @@ body { background:var(--bg); }
 }
 
 /* Explicit text colours on photography, dark training views and action cards. */
-.of-home-photo { background-image:linear-gradient(90deg,#0c2119ef 0%,#0c2119b8 48%,#0c21194d 100%),url("./assets/traningsplan-kvall.webp"); }
+.of-home-photo { background-image:linear-gradient(90deg,#0c2119ef 0%,#0c2119b8 48%,#0c21194d 100%),var(--of-foto,url("./assets/traningsplan-kvall.webp")); }
 .of-home-photo :is(h1,.of-home-date,.of-home-club) { color:#fff; }
 .of-home-passlist > .of-today-pass :is(h3,p,.of-text-action) { color:#fff; }
 .of-home-passlist > .of-today-pass .btn.primary { color:#142a20; }
@@ -470,7 +470,7 @@ i.pass { background:#3f8a5f; } i.done { background:#a9b9ad; } i.match { backgrou
 
 /* Toppbild */
 .of-hero2 { position:relative; min-height:330px; padding:30px 36px 32px; border-radius:28px; row-gap:26px; align-content:space-between;
-  background-image:linear-gradient(100deg,#07160fF2 0%,#0a1d15d9 38%,#0a1d1566 70%,#0a1d1526 100%),url("./assets/traningsplan-kvall.webp");
+  background-image:linear-gradient(100deg,#07160fF2 0%,#0a1d15d9 38%,#0a1d1566 70%,#0a1d1526 100%),var(--of-foto,url("./assets/traningsplan-kvall.webp"));
   box-shadow:inset 0 0 0 1px rgba(217,189,132,.22),0 30px 60px -30px rgba(6,20,14,.55); }
 .of-hero2::after { content:""; position:absolute; left:36px; right:36px; bottom:0; height:1px; background:linear-gradient(90deg,transparent,rgba(217,189,132,.55),transparent); }
 .of-hero2 .of-eyebrow { color:var(--lux-gold-2); }
@@ -1037,3 +1037,10 @@ button.of-mobile-title { border:0; background:none; padding:0; font:inherit; col
 .of-fb-meta { color:var(--muted); word-break:break-word; }
 .of-fb-img img { display:block; max-width:100%; max-height:420px; border-radius:10px; border:1px solid var(--line); }
 .of-fb-act { display:flex; flex-wrap:wrap; gap:14px; }
+
+/* Foto efter tid på dygnet (data-ljus sätts av grind.js): dag, kväll, natt */
+:root[data-ljus="dag"]{--of-foto:url("./assets/foto-dag.webp")}
+:root[data-ljus="kvall"]{--of-foto:url("./assets/foto-kvall.webp")}
+:root[data-ljus="natt"]{--of-foto:url("./assets/foto-natt.webp")}
+:root[data-ljus="kvall"] .of-hero2{background-position:center 40%}
+:root[data-ljus="natt"] .of-hero2{background-position:center 60%}

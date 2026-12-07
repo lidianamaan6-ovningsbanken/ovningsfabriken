@@ -151,6 +151,10 @@
     const close = () => { el.classList.remove('is-in'); el.classList.add('is-out'); setTimeout(() => { el.remove(); document.getElementById('g-first')?.focus(); }, 500); };
     el.querySelector('[data-intro]').addEventListener('click', close); el.querySelector('[data-intro]').focus({ preventScroll: true });
   }
+  // Tid på dygnet styr fotot i välkomsten och på Idag: dag 05–16, kväll 16–20, natt 20–05.
+  function ljus() { const h = new Date().getHours(); return h >= 5 && h < 16 ? 'dag' : h >= 16 && h < 20 ? 'kvall' : 'natt'; }
+  function satsLjus() { document.documentElement.dataset.ljus = ljus(); }
+  satsLjus(); setInterval(satsLjus, 10 * 60 * 1000);
   function welcome(force) {
     const user = M()?.state.user; if (!user || wEl) return;
     if (!force && (g('ST') || {}).view === 'dev') return;
@@ -182,7 +186,7 @@
         + '<span class="of-valk-bar" aria-hidden="true"><i></i></span>';
     wEl = document.createElement('div'); wEl.id = 'of-valkomst'; wEl.className = 'of-valk' + (first ? ' is-first' : '');
     wEl.setAttribute('role', 'dialog'); wEl.setAttribute('aria-modal', 'true'); wEl.setAttribute('aria-label', 'Välkommen');
-    wEl.style.setProperty('--valk', b?.color || DEF_COLOR);
+    wEl.style.setProperty('--valk', b?.color || DEF_COLOR); wEl.dataset.ljus = ljus();
     wEl.innerHTML = '<div class="of-valk-inner">' + crest + html + '</div>';
     const img = wEl.querySelector('.of-valk-crest img');
     if (img) img.addEventListener('load', () => { if (img.naturalWidth >= 240) img.parentNode.classList.add('is-large'); });
