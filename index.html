@@ -65,7 +65,14 @@ h3{font-size:20px;line-height:1.25;letter-spacing:-.015em}
 .btn[disabled]{opacity:.6;cursor:wait}
 
 /* meny */
-header{position:sticky;top:0;z-index:20;background:rgba(246,244,238,.9);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:20;background:rgba(12,22,17,.86);color:var(--dink);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--dline)}
+/* mörk menyrad: samma toner som hero och inloggningen */
+header .brand b,header .brand .mark{color:#6FCF97}
+header .links a{color:var(--dmuted)}header .links a:hover{color:#fff}
+header .lang-btn{border-color:var(--dline)}header .lang-btn:hover{background:rgba(255,255,255,.08)}
+header .btn.line{border-color:rgba(255,255,255,.22);color:var(--dink)}header .btn.line:hover{background:rgba(255,255,255,.08)}
+header .menu-btn{color:var(--dink)}
+header .mnav{border-top-color:var(--dline)}header .mnav a{color:var(--dink);border-bottom-color:var(--dline)}
 .nav{max-width:1440px;margin:0 auto;padding:12px max(4vw,16px);display:flex;align-items:center;gap:28px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;font-size:18px;letter-spacing:-.02em}
 .brand .mark{width:20px;height:26px;color:var(--green);flex:none}
