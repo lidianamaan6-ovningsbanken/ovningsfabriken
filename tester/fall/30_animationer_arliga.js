@@ -18,7 +18,8 @@ module.exports = {
     /* Kortet och detaljvyn säger ärligt att animation saknas */
     await pg.evaluate(() => { ST.bankQ = 'Färdighetsövning 1 - press'; render(); }); await pg.waitForTimeout(400);
     const kort = await pg.locator('.of-exercise').first().innerText();
-    ok('kort utan animation: ”Textinstruktion · Ingen animation ännu”', /Textinstruktion · Ingen animation ännu/.test(kort), kort.slice(0, 200));
+    const textomslag = await pg.locator('.of-exercise').first().evaluate(e => !!e.querySelector('.bd-text-cover') && !!e.querySelector('.bd-tag-text'));
+    ok('kort utan animation: märkt ”Textinstruktion” med textomslag, ingen animation', /Textinstruktion/.test(kort) && !/Animation/.test(kort) && textomslag, kort.slice(0, 200));
     await pg.evaluate(() => openDet('bank-svb408')); await pg.waitForTimeout(400);
     ok('detaljvyn säger Textinstruktion, ingen animation ännu', /Ingen animation ännu/.test(await pg.locator('#detail-root').innerText()));
     await pg.evaluate(() => closeDet()); await pg.waitForTimeout(400);
