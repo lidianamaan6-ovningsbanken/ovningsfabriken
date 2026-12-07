@@ -144,7 +144,8 @@ render = function () {
     '.bd-tag-text{background:rgba(255,255,255,.92);color:#1d3a2c}',
     /* filmens stillbild */
     '.bd-film-cover .bd-poster{display:block;width:100%;height:150px}',
-    '.bd-film-cover .bd-poster img{width:100%;height:100%;object-fit:cover;display:block}',
+    '.bd-film-cover .bd-poster{position:relative;aspect-ratio:auto;background:#0d2219}',
+    '.bd-film-cover .bd-poster img{position:static;left:auto;top:auto;max-width:100%;width:100%;height:100%;object-fit:cover;object-position:50% 50%;display:block}',
     '.bd-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:50px;height:50px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.92);color:#c2410c;box-shadow:0 6px 18px rgba(0,0,0,.35)}',
     '.bd-play svg{width:24px;height:24px;margin-left:3px}',
     /* textomslag: samma plan som animationerna */
