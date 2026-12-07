@@ -1,52 +1,52 @@
 {
- "svb96683": {
-  "fil": "render_hand2.py",
-  "titel": "Förberedelseträning Skott – målvakter",
+ "svb89743": {
+  "fil": "render_hand3.py",
+  "titel": "Färdighetsövning 2 Blockera avslut vid frilägen",
   "fel": []
  },
- "svb96684": {
-  "fil": "render_hand2.py",
-  "titel": "Färdighetsövning 1 Skott – målvakter",
+ "svb96611": {
+  "fil": "render_hand3.py",
+  "titel": "Spelövning 1 Skott – 3 mot 1 per halva",
   "fel": []
  },
- "svb96607": {
-  "fil": "render_hand2.py",
-  "titel": "Färdighetsövning 1 Skott – sidledsförflyttning",
+ "svb96613": {
+  "fil": "render_hand3.py",
+  "titel": "Spelövning 2 Skott – 4 mot 4",
   "fel": []
  },
- "svb96622": {
-  "fil": "render_hand2.py",
-  "titel": "Spelövning 2 Djupledsspel och frilägen",
+ "svb96618": {
+  "fil": "render_hand3.py",
+  "titel": "Förberedelseträning Djupledsspel och frilägen",
   "fel": []
  },
- "svb96635": {
-  "fil": "render_hand2.py",
-  "titel": "Spelövning 2 Speluppbyggnad",
+ "svb96686": {
+  "fil": "render_hand3.py",
+  "titel": "Färdighetsövning 3 Skott – väggspel och avslut",
   "fel": []
  },
- "svb96685": {
-  "fil": "render_hand2.py",
-  "titel": "Färdighetsövning 2 Skott – kasta sig och fånga",
+ "svb96687": {
+  "fil": "render_hand3.py",
+  "titel": "Spelövning 1 Skott – 3 mot 3 med jokrar",
   "fel": []
  },
- "svb96609": {
-  "fil": "render_hand2.py",
-  "titel": "Färdighetsövning 3 Skott – målvakter i par",
+ "svb89742": {
+  "fil": "render_hand3.py",
+  "titel": "Färdighetsövning 1 Blockera avslut vid frilägen",
   "fel": []
  },
- "svb96606": {
-  "fil": "render_hand2.py",
-  "titel": "Förberedelseträning Skott – fånga och passa",
+ "svb89741": {
+  "fil": "render_hand3.py",
+  "titel": "Förberedelseträning Djupledsspel och frilägen",
   "fel": []
  },
- "svb89745": {
-  "fil": "render_hand2.py",
-  "titel": "Spelövning 1 Djupledsspel och frilägen",
+ "svb96694": {
+  "fil": "render_hand3.py",
+  "titel": "Spelövning 1 Inlägg",
   "fel": []
  },
- "svb89744": {
-  "fil": "render_hand2.py",
-  "titel": "Färdighetsövning 3 Djupledsspel och frilägen",
+ "svb96695": {
+  "fil": "render_hand3.py",
+  "titel": "Spelövning 2 Inlägg",
   "fel": []
  }
 }

@@ -28,3 +28,8 @@ def block(d, b, shooter_t, keeper, out):
     """Skottet tas emot av målvakten/blockeraren och studsar ut mot out."""
     t = d.pas(b, shooter_t, rec(d, keeper, shooter_t + 0.4), 0.4)
     return d.pas(b, t, out, 0.5)
+
+
+def catch(d, b, t, pid, hold=0.5):
+    """Målvakten fångar och håller bollen."""
+    d.carry(b, pid, t, t + hold); return t + hold
