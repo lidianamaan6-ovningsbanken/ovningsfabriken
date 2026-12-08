@@ -15,6 +15,7 @@
   const KIND = { sess: 'Pass', match: 'Matcher', mxteam: 'Matchlag', mxform: 'Uppställningar', saved: 'Favoriter', settings: 'Inställningar' };
   let lager = null, lagerErr = '', upp = null;
   let drift = null, driftErr = '', backupBusy = false;
+  let users = null, usersErr = '', userQ = '';   // alla konton (admin)
   let fb = null, fbErr = '', fbImg = {}, fbVisa = 'oppna';   // feedback från tränarna (admin)   // felbevakning och säkerhetskopior (admin)
   const ago = t => { if (!t) return 'aldrig'; const m = Math.round((Date.now() - new Date(t)) / 6e4); return m < 60 ? m + ' min sedan' : m < 1440 ? Math.round(m / 60) + ' tim sedan' : Math.round(m / 1440) + ' dagar sedan'; };
   const kb = b => b > 1e6 ? (b / 1e6).toFixed(1).replace('.', ',') + ' MB' : Math.round((b || 0) / 1e3) + ' kB';
@@ -140,6 +141,23 @@
         + '<div class="of-dev-actions"><button class="btn primary" data-dev="backup"' + (backupBusy ? ' disabled' : '') + '>' + (backupBusy ? 'Skapar kopia …' : 'Ladda ner säkerhetskopia') + '</button></div>'
         + '<p class="of-muted-note">Kopian innehåller klubbar, licenser, tränarkonton (e-post), tränarnas pass och matcher, inbjudningar och övningsbanken. Den innehåller personuppgifter – förvara den säkert. De 14 senaste nattkopiorna sparas i databasen och skyddar mot misstag. Gratisplanen i Supabase har inga egna säkerhetskopior.</p>';
 
+    const ROLE = { owner: 'ansvarig', coach: 'tränare' };
+    const uq = userQ.trim().toLowerCase();
+    const uText = u => [u.email, u.name, ...(u.clubs || []).map(c => c.name)].map(x => String(x || '').toLowerCase()).join(' ');
+    const uRows = users || [];
+    const konton = !adminOk ? '<p class="of-muted-note">Logga in som admin för att se och ta bort konton.</p>'
+      : !users ? '<p class="of-muted-note">' + esc(usersErr || 'Hämtar …') + '</p>'
+      : '<p class="of-dev-big">' + nf.format(users.length) + ' ' + (users.length === 1 ? 'konto' : 'konton') + '</p>'
+        + '<label class="of-dev-search"><span class="sr-only">Sök konto</span><input id="of-dev-uq" type="search" placeholder="Sök på e-post, namn eller klubb" value="' + esc(userQ) + '"></label>'
+        + (uRows.length ? '<table class="of-dev-table of-dev-users"><thead><tr><th>Konto</th><th>Klubb</th><th>Skapat</th><th>Senast inloggad</th><th></th></tr></thead><tbody>' + uRows.map(u =>
+          '<tr data-s="' + esc(uText(u)) + '"' + (uq && !uText(u).includes(uq) ? ' hidden' : '') + '><td><b>' + esc(u.email || '–') + '</b>' + (u.name ? '<br><small class="of-muted-note">' + esc(u.name) + '</small>' : '') + (u.admin ? ' <span class="of-dev-tag">admin</span>' : '') + '</td>'
+          + '<td>' + ((u.clubs || []).length ? u.clubs.map(c => esc(c.name) + ' <small class="of-muted-note">(' + (c.kind === 'solo' ? 'egen licens' : (ROLE[c.role] || c.role)) + ')</small>').join('<br>') : '<small class="of-muted-note">Ingen klubb</small>') + '</td>'
+          + '<td><small>' + esc(String(u.created_at || '').slice(0, 10)) + '</small></td><td><small>' + esc(ago(u.last_sign_in_at)) + '</small></td>'
+          + '<td>' + (u.admin || u.id === st.user?.id ? '' : '<button class="of-text-action of-dev-danger" data-dev="deluser" data-id="' + esc(u.id) + '" data-email="' + esc(u.email || '') + '" data-items="' + (u.items || 0) + '">Ta bort</button>') + '</td></tr>').join('') + '</tbody></table>'
+          : '<p class="of-muted-note">Inga konton än.</p>')
+        + '<div class="of-dev-actions"><button class="btn" data-dev="users">Uppdatera</button></div>'
+        + '<p class="of-muted-note">När ett konto tas bort försvinner inloggningen och tränarens pass, matcher och inställningar för gott, och platsen i klubben blir ledig. Admin-konton och ditt eget konto kan inte tas bort här. Ta gärna en säkerhetskopia först.</p>';
+
     const FBK = { fel: 'Fel', forslag: 'Förslag', annat: 'Annat' }, FBS = { ny: 'Ny', pagar: 'Pågår', klar: 'Klar' };
     const fbRows = (fb?.rows || []).filter(r => fbVisa === 'alla' || r.status !== 'klar');
     const feedback = !adminOk ? '<p class="of-muted-note">Logga in som admin för att läsa tränarnas feedback.</p>'
@@ -158,6 +176,7 @@
     return top + '<div class="of-home2 of-dev">' + '<div class="of-dev-grid">'
       + card('Feedback', 'Från tränarna', feedback, true)
       + card('Licenser', 'Admin', lic, true)
+      + card('Konton', 'Admin', konton, true)
       + card('Felbevakning', 'Alla tränare', felbev, true)
       + card('Säkerhetskopia', 'Databasen', backup)
       + card('Skyddad lagring', 'Övningar och filmer', skydd, true)
@@ -220,7 +239,7 @@
       if (window.OF_ACCESS?.admin) {
         try { adminClubs = await M().rpc('admin_clubs'); adminErr = ''; } catch (e) { adminErr = e.message; }
         try { await checkLager(); } catch (e) { lagerErr = e.message; }
-        await loadDrift(); loadFb().then(rerender);
+        await loadDrift(); loadFb().then(rerender); loadUsers().then(rerender);
       }
     }
     rerender();
@@ -228,6 +247,10 @@
   async function loadDrift() {
     try { const [errors, backup] = await Promise.all([M().rpc('admin_errors', { n_days: 7 }), M().rpc('admin_backup_status')]); drift = { errors, backup }; driftErr = ''; }
     catch (e) { drift = null; driftErr = /admin_errors|admin_backup_status|function/i.test(e.message || '') ? 'Kör databasändringen 0014_drift.sql för att slå på felbevakning och säkerhetskopior.' : (e.message || String(e)); }
+  }
+  async function loadUsers() {
+    try { users = await M().rpc('admin_users'); usersErr = ''; }
+    catch (e) { users = null; usersErr = /admin_users|function/i.test(e.message || '') ? 'Kör databasändringen 0017_ta_bort_konto.sql för att se och ta bort konton.' : (e.message || String(e)); }
   }
   async function loadFb() {
     try { fb = await Promise.race([M().rpc('admin_feedback', { n_days: 180 }), new Promise((_, no) => setTimeout(() => no(new Error('Feedbacken svarar inte just nu – tryck Uppdatera')), 10000))]); fbErr = ''; }
@@ -264,6 +287,7 @@
     if (bound) return; bound = true;
     document.addEventListener('input', e => {
       if (e.target.id === 'of-dev-q') { searchQ = e.target.value; runSearch(); }
+      if (e.target.id === 'of-dev-uq') { userQ = e.target.value; const q = userQ.trim().toLowerCase(); document.querySelectorAll('.of-dev-users tbody tr').forEach(tr => { tr.hidden = !!q && !tr.dataset.s.includes(q); }); }
       // välj klubb i katalogen → färg och kortnamn fylls i automatiskt
       if (e.target.name === 'catalog' && e.target.form?.dataset.devform === 'club') {
         const f = e.target.form, v = e.target.value.trim(), col = window.OF_CLUB_COLORS?.[v];
@@ -298,6 +322,16 @@
       const b = e.target.closest('[data-dev]'); if (!b) return;
       const a = b.dataset.dev; const T = g('toast') || alert;
       if (a === 'backup') { if (!backupBusy) downloadBackup(); return; }
+      if (a === 'users') { await loadUsers(); rerender(); return; }
+      if (a === 'deluser') {
+        const em = b.dataset.email, n = Number(b.dataset.items || 0);
+        const svar = prompt('Ta bort kontot ' + em + '?\n\nInloggningen' + (n ? ' och tränarens ' + n + ' sparade saker (pass, matcher, inställningar)' : '') + ' tas bort för gott och kan inte återställas. Platsen i klubben blir ledig.\n\nSkriv e-postadressen för att bekräfta:');
+        if (svar === null) return;
+        if (svar.trim().toLowerCase() !== em.toLowerCase()) { T('E-postadressen stämde inte – inget togs bort'); return; }
+        try { const r = await M().rpc('admin_delete_user', { uid: b.dataset.id }); T('Kontot ' + (r?.email || em) + ' är borttaget'); }
+        catch (err) { T('Kunde inte ta bort kontot: ' + (err.message || err)); }
+        await loadUsers(); try { adminClubs = await M().rpc('admin_clubs'); } catch (err) { } rerender(); return;
+      }
       if (a === 'fb') { fb = null; rerender(); await loadFb(); rerender(); return; }
       if (a === 'fbvisa') { fbVisa = fbVisa === 'alla' ? 'oppna' : 'alla'; rerender(); return; }
       if (a === 'fbimg') { try { fbImg[b.dataset.id] = await M().rpc('admin_feedback_image', { fid: Number(b.dataset.id) }); } catch (err) { T(err.message); } rerender(); return; }

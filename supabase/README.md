@@ -45,6 +45,11 @@ För en tränare som inte hör till någon klubb med licens (migrering 0013).
 - Tränaren lägger själv upp sitt lag (namn, kön, födelseår) – sparas i `club_members.own_teams` via `set_my_own_team`. Spelformen väljs efter åldern.
 - Förläng i Utvecklare med *+1 månad*. Funktioner: `admin_create_solo`, `set_my_own_team`, `is_solo`.
 
+### Ta bort konton (migrering 0017)
+Admin ser alla konton i Utvecklare → *Konton* och kan ta bort ett konto (bekräftas genom att skriva e-postadressen).
+Inloggningen, tränarens pass/matcher/inställningar, klubbmedlemskap och enheter tas bort. Admin-konton och det egna kontot kan inte tas bort.
+Funktioner: `admin_users`, `admin_delete_user`.
+
 ## Skyddad lagring
 Bucket `skyddat` (privat): `app/<version>.js` (appens kod) och `media/<fil>` (filmer och bilder).
 Läses bara av aktiv licens eller admin, via tillfälliga länkar. Se `verktyg/skydd/LAS_MIG.md`.
