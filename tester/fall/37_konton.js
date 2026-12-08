@@ -18,6 +18,7 @@ module.exports = {
     const syns = await pg.evaluate(() => [...document.querySelectorAll('.of-dev-users tbody tr')].filter(r => !r.hidden).length);
     ok('sökningen filtrerar på klubb', syns === 1, syns);
     await pg.fill('#of-dev-uq', '');
+    const tidigare = pg.listeners('dialog'); pg.removeAllListeners('dialog');
     pg.once('dialog', d => d.accept('fel@exempel.se'));
     await pg.locator('[data-dev=deluser][data-id=u-anna]').click(); await pg.waitForTimeout(600);
     ok('fel e-post i bekräftelsen tar inte bort något', borttagen === null);
@@ -25,5 +26,6 @@ module.exports = {
     await pg.locator('[data-dev=deluser][data-id=u-anna]').click(); await pg.waitForTimeout(1200);
     t = await pg.evaluate(() => document.querySelector('.of-dev-users')?.closest('section')?.innerText || '');
     ok('rätt e-post tar bort kontot', borttagen === 'u-anna' && /2 konton/.test(t) && !/anna@exempel\.se/.test(t), t.slice(0, 200));
+    tidigare.forEach(f => pg.on('dialog', f));
   }
 };
