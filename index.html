@@ -275,7 +275,7 @@ main>#licenser{background:none}
 @media(max-width:760px){.plans thead{display:none}.plans,.plans tbody,.plans tr,.plans th,.plans td{display:block}.plans tr{padding:18px 20px;border-bottom:1px solid var(--line)}.plans tbody tr:last-child{border-bottom:0}.plans th,.plans td{padding:4px 0;border:0;text-align:left!important}.plans td:last-child{margin-top:12px}}
 
 /* om Sam */
-.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:center}
+.about{display:block;max-width:820px}
 .about figure{margin:0;position:relative}
 .about img{display:block;width:100%;height:auto;border-radius:var(--r);box-shadow:0 50px 90px -40px rgba(0,0,0,.8)}
 .about figcaption{position:absolute;left:16px;bottom:16px;padding:9px 14px;border-radius:12px;background:rgba(12,19,16,.78);font-size:14px;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
@@ -285,7 +285,7 @@ blockquote{margin:0;font-size:clamp(28px,3.2vw,42px);font-weight:600;letter-spac
 .txt{margin-top:28px;padding-top:28px;border-top:1px solid var(--dline);display:grid;gap:14px;color:#C9D3CC}
 .readmore{display:inline-flex;gap:10px;align-items:center;margin-top:28px;font-weight:600;text-decoration:none;color:#fff;border-bottom:1px solid var(--accl);padding-bottom:4px}
 .readmore span{color:var(--accl)}
-@media(max-width:900px){.about{grid-template-columns:1fr;gap:40px}.about figure{max-width:340px}}
+
 
 /* frågor */
 .qa{display:grid;grid-template-columns:.75fr 1.25fr;gap:64px}
@@ -518,7 +518,6 @@ footer{background:var(--cream2);border-top:1px solid var(--line);padding:64px 0 
 
 <section class="band dark glow" id="om">
 <div class="wrap about">
-<figure class="rv"><img src="bilder/sam-nouman.jpg" srcset="bilder/sam-nouman-480.jpg 480w, bilder/sam-nouman.jpg 800w" sizes="(max-width:900px) 340px, 34vw" width="800" height="1000" loading="lazy" alt="Sam Nouman, grundare av Övningsfabriken"><figcaption>Sam Nouman, grundare</figcaption></figure>
 <div>
 <span class="eyebrow">Byggd av en tränare</span>
 <blockquote class="rv">”Varför ska varje tränare behöva leta och rita sina övningar själv?”</blockquote>
