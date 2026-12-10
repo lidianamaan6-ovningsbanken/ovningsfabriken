@@ -7,6 +7,7 @@
   'use strict';
   const URL_ = 'https://fwgvfmkdmrpmgririxpt.supabase.co';
   const KEY = 'sb_publishable_Gi3qXYCia2WPxGIXcT8spQ_0ck6NMiT'; // publik nyckel, data skyddas av RLS
+  const SETTINGS_DEF = { n: 12, gk: 1, age: '13–15 år', level: 'Fördjupning' };   // samma förval som ST i appen
   const SETTINGS_KEYS = ['team', 'n', 'gk', 'age', 'level', 'passDur', 'workspaceTeamChoice', 'bankJ', 'idea', 'season', 'lpAge', 'lpWeeks', 'lpLen'];   // spelidé och säsongsplan följer också med kontot
 
   const state = { user: null, status: 'av', lastSync: 0, lastError: '', pushing: false, pulling: false, pending: 0, log: [] };
@@ -174,8 +175,13 @@
     const br = /Edg\//.test(u) ? 'Edge' : /Chrome\//.test(u) ? 'Chrome' : /Firefox\//.test(u) ? 'Firefox' : /Safari\//.test(u) ? 'Safari' : '';
     return os + (br ? ' · ' + br : '');
   }
-  async function signOut() {
+  /* GR-025: logga inte ut (och töm inte enheten) om ändringar inte nått molnet – om inte tränaren valt det */
+  async function signOut(opts) {
     await push().catch(() => { });
+    if (state.user && !opts?.force) {
+      let left = 0; try { left = diff().length; } catch (e) { }
+      if (left) { const err = new Error(left + (left === 1 ? ' ändring' : ' ändringar') + ' har inte sparats i molnet ännu (ingen anslutning?). Loggar du ut nu försvinner ' + (left === 1 ? 'den' : 'de') + ' från enheten.'); err.code = 'osynkat'; err.antal = left; throw err; }
+    }
     try { if (state.user) await sb.rpc('forget_device', { dev: deviceId() }); } catch (e) { }
     await sb.auth.signOut();
     clearLocal();
@@ -201,8 +207,10 @@
   function clearLocal() {
     const SESS = g('SESS'), MX = g('MX'), SAVED = g('SAVED');
     [SESS, MX?.matches, MX?.teams, MX?.forms, SAVED].forEach(o => { if (o) Object.keys(o).forEach(k => delete o[k]); });
+    // GR-026: tränarens inställningar (spelidé, säsongsplan, lag …) ska inte följa med till nästa tränare på enheten
+    const ST = g('ST'); if (ST) SETTINGS_KEYS.forEach(k => { if (k in SETTINGS_DEF) ST[k] = SETTINGS_DEF[k]; else delete ST[k]; });
     quiet = true;
-    try { g('persist')?.(); localStorage.setItem(g('LS_S'), '{}'); localStorage.setItem(g('LS_M'), JSON.stringify(g('MX') || {})); } catch (e) { }
+    try { (g('persistNow') || g('persist'))?.(); localStorage.setItem(g('LS_S'), '{}'); localStorage.setItem(g('LS_M'), JSON.stringify(g('MX') || {})); } catch (e) { }
     quiet = false;
     try { g('render')?.(); } catch (e) { }
   }

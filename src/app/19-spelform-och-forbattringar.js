@@ -55,7 +55,7 @@ renderNav = function () {
   $('#nav-root').innerHTML = '<nav class="of-nav" aria-label="Huvudmeny">'
     + '<button class="of-brand" type="button" data-a="view" data-v="today">' + workspaceBrand() + '</button>'
     + '<div class="of-links">' + WORKSPACE_PAGES.map(([view, label], i) =>
-      '<button type="button" data-a="view" data-v="' + view + '"' + (active === view ? ' aria-current="page"' : '') + '>' + workspaceIcon(i) + '<span>' + label + '</span></button>').join('')
+      '<button type="button" data-a="view" data-v="' + view + '"' + (active === view ? ' aria-current="page"' : '') + '>' + workspaceIcon(i) + (view === 'bank' ? '<span><span class="l-long">' + label + '</span><span class="l-short">Övningar</span></span>' : '<span>' + label + '</span>') + '</button>').join('')
     + '<button type="button" class="of-more" data-a="navMore"' + (['tools', 'dev', 'draw', 'saved', 'make'].includes(active) ? ' aria-current="page"' : '') + ' aria-label="Mer: verktyg och konto"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span>Mer</span></button></div>'
     + workspaceNavTeam() + workspaceNavLang() + '<button type="button" class="of-nav-acc" data-a="ofAccount" data-moln-nav>' + (window.OF_KONTO ? OF_KONTO.navHTML() : 'Logga in') + '</button>'
     + workspaceClubBadge('of-nav-club', 'Tränarverktyg') + '</nav>';
@@ -117,18 +117,6 @@ function workspaceTeamChoice(team, firstVisit) {
     + '</div></form>';
 }
 
-function workspaceClubSwitch(team) {
-  const groups = new Map();
-  workspaceVisibleTeams().forEach(t => {
-    if (!groups.has(t.group)) groups.set(t.group, []);
-    groups.get(t.group).push('<option value="' + esc(t.id) + '"' + (t.id === team.id ? ' selected' : '') + '>' + esc(t.name) + '</option>');
-  });
-  const options = [...groups].map(([label, entries]) => label
-    ? '<optgroup label="' + esc(label) + '">' + entries.join('') + '</optgroup>' : entries.join('')).join('');
-  return '<form class="of-home-team-form" method="post" action="/club-team">'
-    + '<label for="of-club-team">Byt till ett lag i klubben</label><select id="of-club-team" name="team" required>' + options + '</select>'
-    + '<div class="of-home-actions"><button type="submit" class="btn primary">Öppna laget</button></div></form>';
-}
 
 function workspaceToday() {
   const team = clubTeam();
@@ -186,12 +174,7 @@ function workspaceToday() {
     : '<details class="of-home-team of-team-drawer"><summary><span>' + esc(team?.name || 'Inget lag valt') + '</span>'
     + (team ? '<small>' + esc([team.series, sfOf(team.sf)?.[1]].filter(Boolean).join(' · ')) + '</small>' : '')
     + '<span class="of-home-team-action">' + (HAS_CLUB_LICENSE ? 'Byt lag' : SIGNED_IN_TEAM ? 'Lagkonto' : team ? 'Byt lag' : 'Välj lag') + '</span></summary>'
-    + (SIGNED_IN_TEAM ? (PERSONAL_COACH
-      ? (IS_APP_ADMIN ? '<div class="of-home-account"><a href="/admin">Appadministration</a><form method="post" action="/admin/logout"><button class="of-text-action" type="submit">Logga ut</button></form></div>'
-        : '<div class="of-home-account"><a href="/coach?lag">Mina lag</a><form method="post" action="/coach/logout"><button class="of-text-action" type="submit">Logga ut</button></form></div>')
-      : (HAS_CLUB_LICENSE ? workspaceClubSwitch(team) : '') + '<div class="of-home-account"><a href="index.html">Logga in på ett annat lag</a>'
-      + '<form method="post" action="/logout"><button class="of-text-action" type="submit">Logga ut</button></form></div>')
-      : workspaceTeamChoice(team, false)) + '</details>';
+    + workspaceTeamChoice(team, false) + '</details>';
   const training = todaysPasses.length ? workspaceTodayPasses(todaysPasses) : '';
   const match = todayMatch ? '<section class="of-home-panel of-home-match"><h2>Match idag</h2>'
     + '<h3>' + esc(todayMatch.oppName ? 'Mot ' + todayMatch.oppName : 'Planerad match') + '</h3>'

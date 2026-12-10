@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /app/
+Disallow: /src/
+Disallow: /tester/
+Disallow: /verktyg/
+Disallow: /supabase/
+Disallow: /filmgranskning/
+Disallow: /app-ny/
+Sitemap: https://ovningsfabriken.se/sitemap.xml

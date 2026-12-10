@@ -1044,3 +1044,23 @@ button.of-mobile-title { border:0; background:none; padding:0; font:inherit; col
 :root[data-ljus="natt"]{--of-foto:url("./assets/foto-natt.webp")}
 :root[data-ljus="kvall"] .of-hero2{background-position:center 40%}
 :root[data-ljus="natt"] .of-hero2{background-position:center 60%}
+
+/* ===== Lanseringsgranskning fas 2 (GR-010, GR-035, GR-036) ===== */
+/* GR-010: innehållet längst ner ska gå att scrolla fram förbi feedback-knappen och bottenmenyn */
+@media (max-width:899px){ #app{ padding-bottom:calc(150px + env(safe-area-inset-bottom,0px)); } }
+/* GR-035: klickytor minst 24 px och ingen text under 12 px */
+.of-bank input[type=checkbox]{ width:24px; height:24px; margin:1px; accent-color:var(--accent,#1f6b47); }
+.of-bank button[data-a=open]{ min-height:32px; }
+.of-eyebrow,.lb small,.of-home2 .of-day small,.of-pass-bl small,.of-home2 .of-tip-body .of-exercise-stage,.cal-more,.of-up-date{ font-size:12px; }
+.of-nav .l-short{ display:none; }
+/* GR-036: små telefoner (320–360 px) – sidhuvudet krymper i stället för att knuffa ut knappar */
+@media (max-width:360px){
+  header.top{ gap:6px; }
+  header.top .brand{ gap:8px; min-width:0; }
+  header.top .brand b{ font-size:18px; }
+  header.top .brand span{ font-size:12px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  header.top .brand .mark{ width:32px; height:32px; flex:none; }
+  header.top .help-b,header.top .sun-b{ min-width:44px; padding:0 9px; }
+  .of-nav .l-long{ display:none; }
+  .of-nav .l-short{ display:inline; }
+}

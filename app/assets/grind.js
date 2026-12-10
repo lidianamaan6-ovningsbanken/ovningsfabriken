@@ -354,6 +354,8 @@
   }
 
   /* ---------- Logik ---------- */
+  // GR-021: en ogiltig inbjudan ska inte se ut som en giltig
+  function dropInvite() { invite = null; try { localStorage.removeItem('of-inbjudan'); } catch (e) { } try { const u = new URL(location.href); u.searchParams.delete('inbjudan'); history.replaceState(null, '', u); } catch (e) { } }
   const friendly = (e) => {
     const m = e?.message || String(e);
     if (/Invalid login credentials/i.test(m)) return 'Fel e-post eller lösenord.';
@@ -361,6 +363,7 @@
     if (/Password should be at least/i.test(m)) return 'Lösenordet måste vara minst 8 tecken.';
     if (/Email not confirmed/i.test(m)) return 'E-postadressen är inte bekräftad än.';
     if (/rate|seconds/i.test(m)) return 'För många försök. Vänta en stund och försök igen.';
+    if (/Failed to fetch|NetworkError|Load failed|network/i.test(m)) return 'Ingen kontakt med Övningsfabriken. Kontrollera nätet och försök igen.';
     return esc(m);
   };
 
@@ -472,7 +475,7 @@
     if (a === 'mode') { st.mode = b.dataset.v; st.msg = ''; show(); }
     if (a === 'req') { st.reqFrom = st.phase; st.phase = 'request'; st.reqDone = ''; st.msg = ''; show(); }
     if (a === 'reqback') { st.phase = st.reqFrom || 'login'; st.reqDone = ''; st.msg = ''; show(); }
-    if (a === 'out') { open = false; writeCache(null); await M().signOut(); st.msg = ''; show(); }
+    if (a === 'out') { try { await M().signOut(); } catch (err) { if (err.code !== 'osynkat' || !confirm(err.message + '\n\nLogga ut ändå?')) { st.msg = err.code === 'osynkat' ? 'Du är kvar inloggad. Anslut till nätet så sparas ändringarna, logga sedan ut.' : friendly(err); show(); return; } await M().signOut({ force: true }); } open = false; writeCache(null); st.msg = ''; show(); }
     if (a === 'retry') { st.msg = ''; check(); }
     if (a === 'teamskip') { try { localStorage.setItem(skipKey(M().state.user.id, st.teamClub?.id), '1'); } catch (err) { } open = true; st.phase = 'open'; refreshApp(); welcome(); }
     if (a === 'teamcancel') { open = true; st.phase = 'open'; hide(); }
@@ -493,7 +496,7 @@
     if (!M()) { setTimeout(boot, 50); return; }
     if (open) window.OF_SKYDD?.loadApp();
     if (!M().sb) { open = false; st.phase = 'nolicense'; st.msg = 'Kunde inte ansluta till Övningsfabriken. Kontrollera nätet och ladda om sidan.'; show(); return; }
-    if (invite && M().sb) M().rpc('invite_info', { invite_token: invite }).then(r => { if (r?.ok) { st.inviteClub = r.name; st.inviteRole = r.role; setBrand(r, false); if (!open) show(); if (!M().state.user) inviteIntro(r); } }).catch(() => { });
+    if (invite && M().sb) M().rpc('invite_info', { invite_token: invite }).then(r => { if (r?.ok) { st.inviteClub = r.name; st.inviteRole = r.role; setBrand(r, false); if (!open) show(); if (!M().state.user) inviteIntro(r); } else if (r && r.ok === false) { dropInvite(); st.mode = 'login'; st.msg = 'Inbjudningslänken gäller inte längre. Den kan vara använd, borttagen eller för gammal. Be klubbens ansvariga om en ny länk. Har du redan ett konto kan du logga in här.'; if (!open) show(); } }).catch(() => { });
     else if (q.get('klubb') && M().sb) M().rpc('club_brand', { club_slug: q.get('klubb') }).then(r => { if (r?.name) { setBrand(r, true); if (!open) show(); } }).catch(() => { });
     M().ready.then(() => { lastUid = M().state.user?.id; if (open && lastUid) welcome(); check(); });
     M().on(s => { const uid = s.user?.id; if (uid !== lastUid) { lastUid = uid; open = false; check(); } });

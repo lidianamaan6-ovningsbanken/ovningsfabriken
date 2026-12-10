@@ -11,11 +11,39 @@ function dataInfoHTML() {
         'Det försvinner om du rensar webbläsarens data eller byter enhet.')
     + sec('Delas med klubben', [(club ? esc(club) + ': ' : '') + 'klubbens ansvariga ser vilka tränare som är med (e-post och roll) och hur aktiva de är: aktiva dagar och antal pass, matcher, säsongsperioder och egna övningar – aldrig vad som står i dem', 'Ingenting av det du skapar delas automatiskt'], '')
     + sec('Spelare', ['Skriv aldrig spelarnas namn – använd tröjnummer', 'Ladda inte upp bilder där spelare syns'], '')
-    + sec('Ta bort', ['Ett pass, en match eller en övning tar du bort i appen – den försvinner då från alla dina enheter', 'Matchvideo: Match → Matchanalys → välj videon → Ta bort', 'Vill du ta bort hela kontot? Kontakta klubbens ansvariga eller Övningsfabriken'], '')
+    + sec('Ta bort', ['Ett pass, en match eller en övning tar du bort i appen – den försvinner då från alla dina enheter', 'Matchvideo: Match → Matchanalys → välj videon → Ta bort', inl ? 'Hela kontot tar du bort med knappen nedan. Allt på kontot raderas och kan inte återställas.' : 'Vill du ta bort hela kontot? Logga in och öppna den här rutan igen'], '')
+    + (inl ? '<section class="di-sec"><h3>Dina uppgifter</h3><div class="up-btns" style="justify-content:flex-start;flex-wrap:wrap"><button type="button" class="btn" data-a="dataExport">Ladda ner mina uppgifter</button><button type="button" class="btn ghost" data-a="dataDelete">Ta bort mitt konto</button></div><p class="small muted">Nedladdningen är en JSON-fil med dina pass, matcher, sparade övningar och inställningar.</p></section>' : '')
     + '<div class="up-btns"><button type="button" class="btn primary" data-a="dataInfoClose">Stäng</button></div></div></div>';
 }
 window.OF_DATA_INFO = () => { const r = $('#m2-root'); if (r) { r.innerHTML = dataInfoHTML(); r.querySelector('[data-a=dataInfoClose]')?.focus(); } };
 Object.assign(A, { dataInfo: () => window.OF_DATA_INFO(), dataInfoClose: () => closeM2() });
+/* GR-024: tränaren laddar själv ner sina uppgifter och kan ta bort kontot (GDPR art. 15, 17, 20) */
+function dataExportNow() {
+  const u = window.OF_MOLN?.state.user;
+  const keys = ['team', 'n', 'gk', 'age', 'level', 'passDur', 'idea', 'season', 'lpAge', 'lpWeeks', 'lpLen'];
+  const inst = {}; keys.forEach(k => { if (ST[k] !== undefined) inst[k] = ST[k]; });
+  const data = { app: 'Övningsfabriken', exporterad: new Date().toISOString(), konto: u ? { id: u.id, epost: u.email } : null,
+    installningar: inst, pass: SESS, matcher: MX?.matches || {}, lag: MX?.teams || {}, formationer: MX?.forms || {}, sparat: SAVED };
+  const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob);
+  a.download = 'ovningsfabriken-mina-uppgifter-' + new Date().toLocaleDateString('sv-SE') + '.json';
+  document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+  toast('Dina uppgifter laddas ner');
+}
+async function dataDeleteNow() {
+  const M = window.OF_MOLN; const u = M?.state.user; if (!u) return;
+  if (!confirm('Ta bort kontot ' + u.email + '?\n\nAlla pass, matcher och sparade övningar på kontot raderas för alltid. Ladda gärna ner dina uppgifter först.')) return;
+  if (!confirm('Är du helt säker? Det går inte att ångra.')) return;
+  try { await M.rpc('delete_my_account'); }
+  catch (e) {
+    const m = e?.message || '';
+    if (/delete_my_account|function|schema cache/i.test(m) && !/ansvarig|Admin/.test(m)) { alert('Kontoradering är inte aktiverad än. Kontakta Övningsfabriken så tar vi bort kontot.'); return; }
+    alert(/Failed to fetch|network/i.test(m) ? 'Ingen kontakt med servern. Försök igen när du har nät.' : m); return;
+  }
+  try { await M.signOut({ force: true }); } catch (e) { }
+  closeM2(); alert('Kontot är borttaget.'); location.reload();
+}
+Object.assign(A, { dataExport: dataExportNow, dataDelete: () => { dataDeleteNow(); } });
 
 /* ---------- G9: matchvideo – vem ser den, hur länge, hur den tas bort ---------- */
 async function maVideoDel(id) { const db = await maDb(); return new Promise((resolve) => { const tx = db.transaction('videos', 'readwrite'); tx.objectStore('videos').delete(id); tx.oncomplete = resolve; tx.onerror = () => resolve(); }); }

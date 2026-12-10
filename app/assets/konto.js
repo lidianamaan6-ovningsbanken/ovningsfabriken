@@ -116,7 +116,7 @@
         if (a === 'data') { d.close(); window.OF_DATA_INFO?.(); }
         if (a === 'ownteam') { d.close(); window.OF_GRIND?.pickTeam(); }
         if (a === 'sync') { await M().pull(false, true); await M().push(); d.innerHTML = dialogHTML(); }
-        if (a === 'out') { await M().signOut(); clubCache = ''; d.close(); }
+        if (a === 'out') { try { await M().signOut(); } catch (err) { if (err.code !== 'osynkat') { alert(err.message); return; } if (!confirm(err.message + '\n\nLogga ut ändå?')) return; await M().signOut({ force: true }); } clubCache = ''; d.close(); }
         if (a === 'forget') { try { await M().rpc('forget_device', { dev: e.target.closest('[data-dev]').dataset.dev }); } catch (err) { alert(err.message); } loadClub(); }
         if (a === 'copy') copy(e.target.closest('[data-url]').dataset.url);
         if (a === 'revoke') { const t = e.target.closest('[data-token]').dataset.token; if (confirm('Ta bort inbjudan? Länken slutar fungera.')) { try { await M().rpc('revoke_invite', { invite_token: t }); } catch (err) { alert(err.message); } loadClub(); } }

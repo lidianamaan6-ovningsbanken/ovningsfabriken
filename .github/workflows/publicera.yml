@@ -1,6 +1,7 @@
 # Vid varje publicering till main:
 # 1) kontrollerar att appens JavaScript-filer går att läsa in (stoppar trasig kod),
-# 2) laddar upp den nya appversionen och nya filmer till den skyddade lagringen i Supabase.
+# 2) kör hela testsviten (tester.yml) och laddar bara upp om den är grön,
+# 3) laddar upp den nya appversionen och nya filmer till den skyddade lagringen i Supabase.
 # Kräver hemligheten SUPABASE_SERVICE_ROLE_KEY under Settings → Secrets and variables → Actions.
 name: Publicera
 on:
@@ -9,7 +10,11 @@ on:
     paths: ['app/**', 'verktyg/skydd/**', '.github/workflows/publicera.yml']
   workflow_dispatch:
 jobs:
+  # GR-032: inget laddas upp förrän hela testsviten är grön
+  tester:
+    uses: ./.github/workflows/tester.yml
   kontroll-och-lagring:
+    needs: tester
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

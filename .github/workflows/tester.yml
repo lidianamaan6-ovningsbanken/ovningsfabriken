@@ -8,6 +8,7 @@ on:
     branches: [main, ny-design]
   pull_request:
   workflow_dispatch:
+  workflow_call:
 jobs:
   tester:
     runs-on: ubuntu-latest
