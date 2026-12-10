@@ -249,7 +249,7 @@
     catch (e) { drift = null; driftErr = /admin_errors|admin_backup_status|function/i.test(e.message || '') ? 'Kör databasändringen 0014_drift.sql för att slå på felbevakning och säkerhetskopior.' : (e.message || String(e)); }
   }
   async function loadUsers() {
-    try { users = await M().rpc('admin_users'); usersErr = ''; }
+    try { const r = await M().rpc('admin_users'); users = Array.isArray(r) ? r : []; usersErr = ''; }
     catch (e) { users = null; usersErr = /admin_users|function/i.test(e.message || '') ? 'Kör databasändringen 0017_ta_bort_konto.sql för att se och ta bort konton.' : (e.message || String(e)); }
   }
   async function loadFb() {
