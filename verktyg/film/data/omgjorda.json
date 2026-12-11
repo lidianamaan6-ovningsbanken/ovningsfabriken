@@ -873,5 +873,180 @@
    "Håll händerna aktiva bredvid kroppen",
    "Upp snabbt efter räddningen"
   ]
+ },
+ "svb35730": {
+  "name": "Futsal: 1 mot 1 till målzon med kontringsbonus",
+  "fmt": "Futsal 1 mot 1 i två led",
+  "kit": {
+   "a": 3,
+   "b": 3,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 8,
+   "balls": 6,
+   "players": 6
+  },
+  "min": 4,
+  "max": 10,
+  "andring": "Vinner försvararen bollen och når anfallarens målzon inom fem sekunder ger det 2 poäng, så omställningen åt båda håll belönas.",
+  "org": "Sex spelare i två lag om tre. Futsalyta cirka 20 × 10 m med en målzon på 3 × 10 m vid varje kortsida. Lagen står i led bakom varsin målzon.",
+  "rules": "Blå 1 driver mot gul 2 och ska ta sig in i guls målzon med bollen under kontroll (1 poäng). Vinner gul bollen och når blås målzon inom fem sekunder får gul 2 poäng. När duellen är avgjord ställer anfallaren om till försvar och nästa gul spelare utmanar. Spelarna ställer sig sist i sitt led.",
+  "points": [
+   "Driv med tempo mot försvararen",
+   "Utmana – fintera och accelerera",
+   "Vid bollförlust: ställ om direkt och stör",
+   "Försvarare: vinkla anfallaren mot sidlinjen"
+  ]
+ },
+ "svb35728": {
+  "name": "Futsal: 5 mot 4 med återerövringspoäng",
+  "fmt": "Futsal 5 mot 4",
+  "kit": {
+   "a": 5,
+   "b": 4,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 8,
+   "balls": 7,
+   "players": 9
+  },
+  "min": 8,
+  "max": 11,
+  "andring": "Återerövrar laget bollen inom fem sekunder efter bollförlust ger det 1 poäng, och fem passningar i rad ger också 1 poäng.",
+  "org": "Nio spelare: ett gult lag om fem och ett blått lag om fyra. Futsalyta cirka 20 × 20 m.",
+  "rules": "Gult lag håller bollen och blått försöker vinna den. Fem passningar i rad ger gult 1 poäng. Förlorar gult bollen har de fem sekunder på sig att vinna tillbaka den – lyckas de ger det 1 poäng, och possessionspelet fortsätter. Byt lag efter tre minuter.",
+  "points": [
+   "Gör planen stor när ni har bollen",
+   "Vid bollförlust: närmaste pressar direkt",
+   "De andra stänger passningsvägarna",
+   "Vinn bollen framåt"
+  ]
+ },
+ "svb35726": {
+  "name": "Futsal: 4 mot 4 possession med hörnzoner",
+  "fmt": "Futsal 4 mot 4",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 12,
+   "balls": 6,
+   "players": 8
+  },
+  "min": 8,
+  "max": 10,
+  "andring": "Fyra hörnzoner: laget som vinner bollen får 1 poäng om det dribblar in i en hörnzon, så återerövrande lag måste stänga djupet direkt.",
+  "org": "Åtta spelare i två lag om fyra. Futsalyta cirka 20 × 20 m med en zon på cirka 3 × 3 m i varje hörn.",
+  "rules": "Blått lag håller bollen. När gult vinner bollen ska blått återerövra den innan gult hunnit slå fyra passningar – det ger blått 1 poäng. Gult får i stället 1 poäng om de dribblar in i en hörnzon eller hinner fyra passningar. Efter varje poäng tar spelarna en kort paus och lagen byter uppgift. Stegring: spela utan avbrott.",
+  "points": [
+   "Vid bollförlust: press inom en sekund",
+   "Stäng vägen mot hörnzonerna först",
+   "Kommunicera – vem pressar, vem täcker?",
+   "Gult: spela bort pressen eller dribbla in i zonen"
+  ]
+ },
+ "svb35724": {
+  "name": "Futsal: 4 mot 3 med väggar och poäng till kortsidan",
+  "fmt": "Futsal 4 mot 3 + väggar",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 2,
+   "gk": 0,
+   "goals": 0,
+   "cones": 8,
+   "balls": 8,
+   "players": 10
+  },
+  "min": 10,
+  "max": 12,
+  "andring": "Efter återerövring måste gult spela till en av sina två väggar på kortsidorna för att få poäng.",
+  "org": "Tio spelare: gult lag om fyra med två väggar på kortsidorna, blått lag om fyra (tre inne och en utanför). Futsalyta cirka 15 × 10 m.",
+  "rules": "Gult spelar 4 mot 3 och håller bollen. Vinner blått bollen passar de till sin medspelare utanför, som driver in – nu är det 4 mot 4 och gult ska återerövra snabbt. Efter återerövring ska gult spela till en vägg på kortsidan för 1 poäng. Spelaren som kom in i blått lag går tillbaka ut. Byt uppgifter efter tre minuter.",
+  "points": [
+   "Ställ om direkt vid bollförlust",
+   "Pressa bollhållaren innan hen hinner driva in",
+   "Efter vinst: titta upp efter väggen",
+   "Väggarna: rör er längs kortsidan för att vara spelbara"
+  ]
+ },
+ "svb35707": {
+  "name": "Futsal: 2 mot 1 som blir 2 mot 2",
+  "fmt": "Futsal 2 mot 1 + MV, sen försvarare",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 6,
+   "balls": 7,
+   "players": 9
+  },
+  "min": 8,
+  "max": 12,
+  "andring": "En andra försvarare startar från bortre linjen två sekunder efter passningen, så anfallarna måste avgöra innan det blir 2 mot 2.",
+  "org": "Två målvakter (en vilar) och nio utespelare i tre led: ett försvarsled och två anfallsled. Futsalyta cirka 20 × 20 m med ett mål.",
+  "rules": "Målvakten rullar bollen till den orange försvararen, som passar till en av de gula anfallarna. De två gula anfaller mot den orange spelaren och målvakten. Två sekunder efter passningen startar en andra orange försvarare från bortre linjen. Spelarna ställer sig sist i sina led och övningen fortsätter med tre nya utespelare. Byt målvakt efter tre avslut.",
+  "points": [
+   "Målvakten: täck närmaste stolpen och läs passningen",
+   "Försvararen: fördröj och ta bort passningen",
+   "Anfallare: avgör snabbt innan hjälpen kommer",
+   "Kommunicera mellan målvakt och försvarare"
+  ]
+ },
+ "svb35703": {
+  "name": "Futsal: 3 mot 3 med kontringsport",
+  "fmt": "Futsal 3 mot 3 + MV",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 8,
+   "balls": 7,
+   "players": 9
+  },
+  "min": 8,
+  "max": 10,
+  "andring": "Det försvarande laget får 1 poäng om det vinner bollen och driver eller passar genom en konport vid mittlinjen.",
+  "org": "Två målvakter (en vilar) och åtta utespelare i två lag. Futsalyta cirka 20 × 20 m med ett mål och två konportar vid mittlinjen.",
+  "rules": "Lagen spelar två anfall 3 mot 3 mot målet. Anfallande lag försöker göra mål. Vinner försvarande lag bollen kontrar de mot en av konportarna – genom porten ger 1 poäng. Spelet pågår tills det blir mål, poäng eller bollen går ut. Därefter byts utespelarna.",
+  "points": [
+   "Press: närmaste spelare går på bollhållaren",
+   "Täckning: andra spelaren stänger vägen bakom",
+   "Understöd: tredje spelaren hjälper till centralt",
+   "Vid bollvinst: titta direkt efter porten"
+  ]
+ },
+ "svb35687": {
+  "name": "Futsal: dubbel räddning – palma och flytta",
+  "fmt": "Futsal-målvakter, dubbel räddning",
+  "kit": {
+   "a": 1,
+   "b": 0,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 4,
+   "balls": 6,
+   "players": 2
+  },
+  "min": 2,
+  "max": 4,
+  "andring": "Direkt efter första räddningen kastar tränaren en andra boll mot motsatt hörn, så målvakten måste resa sig och flytta i sidled.",
+  "org": "Två målvakter och målvaktstränaren. Yta cirka 7 × 7 m med ett mål.",
+  "rules": "Mv1 står något framför mållinjen. Mv2 kastar eller skjuter mot ett förutbestämt hörn och Mv1 palmar bollen utåt. Direkt efter kastar tränaren en andra boll mot motsatt hörn, och Mv1 flyttar i sidled och fångar. Byt efter sex dubbla räddningar. Variant: djupare grundposition.",
+  "points": [
+   "Palma bollen utåt, bort från målet",
+   "Upp snabbt efter första räddningen",
+   "Sidledsförflyttning utan korsade ben",
+   "Fånga med händerna bakom bollen"
+  ]
  }
 }

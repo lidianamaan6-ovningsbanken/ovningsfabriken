@@ -1,37 +1,37 @@
 {
- "svb96694": {
-  "fil": "render_egen5.py",
-  "titel": "Inlägg Med tidig-zon",
+ "svb35730": {
+  "fil": "render_egen6.py",
+  "titel": "Futsal: 1 mot 1 till målzon Med kontringsbonus",
   "fel": []
  },
- "svb96695": {
-  "fil": "render_egen5.py",
-  "titel": "Inläggsmatch Med snabbt utkast",
+ "svb35728": {
+  "fil": "render_egen6.py",
+  "titel": "Futsal: 5 mot 4 Med återerövringspoäng",
   "fel": []
  },
- "svb96692": {
-  "fil": "render_egen5.py",
-  "titel": "Fånga eller boxa Till sidozon",
+ "svb35726": {
+  "fil": "render_egen6.py",
+  "titel": "Futsal: 4 mot 4 possession Med hörnzoner",
   "fel": []
  },
- "svb96693": {
-  "fil": "render_egen5.py",
-  "titel": "Inlägg med rop \"Min!\" och främre stolpen",
+ "svb35724": {
+  "fil": "render_egen6.py",
+  "titel": "Futsal: 4 mot 3 med väggar Poäng till kortsidan",
   "fel": []
  },
- "svb191": {
-  "fil": "render_egen5.py",
-  "titel": "Inlägg från två sidor Med försvarare",
+ "svb35707": {
+  "fil": "render_egen6.py",
+  "titel": "Futsal: 2 mot 1 Som blir 2 mot 2",
   "fel": []
  },
- "svb35787": {
-  "fil": "render_egen5.py",
-  "titel": "Futsal: uppbyggnad 4 + MV mot 3 Med splitpassning",
+ "svb35703": {
+  "fil": "render_egen6.py",
+  "titel": "Futsal: 3 mot 3 Med kontringsport",
   "fel": []
  },
- "svb35684": {
-  "fil": "render_egen5.py",
-  "titel": "Futsal: spliträddning Med rörlig skymmare",
+ "svb35687": {
+  "fil": "render_egen6.py",
+  "titel": "Futsal: dubbel räddning Palma och flytta",
   "fel": []
  }
 }
