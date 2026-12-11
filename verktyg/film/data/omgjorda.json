@@ -2798,5 +2798,180 @@
    "Ta med bollen i rätt riktning",
    "Kommunicera med zonspelarna"
   ]
+ },
+ "svb140460": {
+  "name": "Futsal: bollstafett – slalom tillbaka till starten",
+  "fmt": "Lek: lag om 4–6",
+  "kit": {
+   "a": 5,
+   "b": 5,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 2,
+   "players": 10
+  },
+  "min": 8,
+  "max": 12,
+  "andring": "Den sista spelaren springer inte bara fram. Hen dribblar bollen i slalom mellan lagkamraterna fram till första platsen.",
+  "org": "Lag om fyra till sex spelare med en boll per lag. Spelarna står på led med någon meters mellanrum. Koner markerar första och sista plats. Yta cirka 15 × 12 m.",
+  "rules": "Nummer ett lämnar bollen över huvudet till nummer två, som lämnar den mellan benen till nummer tre, och så vidare. Den sista spelaren dribblar i slalom mellan lagkamraterna och ställer sig först, medan resten tar ett steg bakåt. Laget är klart när alla varit först och sitter på sina ursprungliga platser.",
+  "points": [
+   "Kommunicera – ropa när bollen kommer",
+   "Rätt avstånd i ledet",
+   "Små touch i slalomen",
+   "Hjälp varandra till rätt plats"
+  ]
+ },
+ "svb140415": {
+  "name": "Futsal: kortsida till kortsida – två touch innan väggen",
+  "fmt": "Futsal: 3 mot 3 + 2 väggar",
+  "kit": {
+   "a": 3,
+   "b": 3,
+   "j": 2,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 6,
+   "players": 8
+  },
+  "min": 8,
+  "max": 10,
+  "andring": "Minst två spelare i laget ska röra bollen innan passningen till andra väggen. Det ger 1 poäng, och den som slog passningen byter plats med väggen.",
+  "org": "Två lag om tre spelare och en vägg på varje kortsida. Yta cirka 12–15 × 20 m.",
+  "rules": "Lagen spelar mot varandra och försöker passa bollen från kortsida till kortsida. Väggarna spelar med båda lagen och använder få tillslag. Minst två spelare ska röra bollen innan passningen till andra väggen. Den som passar väggen byter plats med hen, och väggen driver in med bollen.",
+  "points": [
+   "Möt bollen halvt rättvänd",
+   "Sulmottagning",
+   "Passa på foten längst från motspelaren",
+   "Ta med bollen i den riktning du vill"
+  ]
+ },
+ "svb140295": {
+  "name": "Futsal: spelvändning i mitten – inom tre tillslag",
+  "fmt": "Passningsövning: 4 spelare",
+  "kit": {
+   "a": 4,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 2,
+   "players": 4
+  },
+  "min": 4,
+  "max": 8,
+  "andring": "Spelaren i mitten ska vända spelet inom tre tillslag. Gruppen räknar lyckade spelvändningar på 60 sekunder och försöker slå sitt rekord.",
+  "org": "Fyra spelare, två på varje sida. Yta cirka 10 × 20 m.",
+  "rules": "Spelaren utan boll springer in i mitten och får en passning. Hen tar emot med sulan, tar med bollen framåt och snett bakåt, vänder och spelar över till motsatt sida inom tre tillslag. Sedan backar hen ut till sidan hen inte passade till. Nästa spelare springer in. Variant: stoppa med sulan och kliv över bollen i samma rörelse.",
+  "points": [
+   "Använd foten längst från tänkt motspelare",
+   "Sulmottagning",
+   "Lock åt ena sidan – vänd till den andra",
+   "Högst tre tillslag"
+  ]
+ },
+ "svb140414": {
+  "name": "Futsal: kvadraten 3 + joker mot 1",
+  "fmt": "Passningsövning: 3 + joker mot 1",
+  "kit": {
+   "a": 3,
+   "b": 1,
+   "j": 1,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 4,
+   "players": 5
+  },
+  "min": 5,
+  "max": 7,
+  "andring": "En joker på kvadratens fjärde sida spelar med laget som har bollen, men får bara ett tillslag. Tio passningar i rad ger 1 poäng.",
+  "org": "Tre spelare och en joker runt en kvadrat, en spelare i mitten. Yta 7–10 × 7–10 m med koner i hörnen.",
+  "rules": "Spelarna på sidorna håller bollen utan att mittspelaren bryter. Inga passningar rakt igenom kvadraten. Jokern spelar alltid med bollhållarna och får bara ett tillslag. Tio passningar i rad ger 1 poäng. Bryter mittspelaren byter hen plats med den som tappade bollen.",
+  "points": [
+   "Gör dig spelbar åt båda sidor",
+   "Öppen kroppsställning",
+   "Sulmottagning",
+   "Titta upp och kommunicera"
+  ]
+ },
+ "svb140296": {
+  "name": "Futsal: rotation med tre – varannan rotation direktspel",
+  "fmt": "Passningsövning: 3 spelare",
+  "kit": {
+   "a": 3,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 1,
+   "players": 3
+  },
+  "min": 3,
+  "max": 9,
+  "andring": "Varannan rotation spelas med ett tillslag. Fem rotationer i rad utan misslyckad mottagning ger 1 poäng.",
+  "org": "Tre spelare med en boll: en libero och två vingar. Yta cirka 10 × 20 m.",
+  "rules": "Vinge 1 passar snett bakåt till liberon, som spelar över till vinge 2. Vinge 1 rör sig in i mitten och blir spelbar. Liberon backar ut mot motsatt sida. Vinge 2 passar liberon och rör sig mot liberons utgångsposition, och rotationen fortsätter. Varannan rotation spelas med ett tillslag.",
+  "points": [
+   "Alla mottagningar med sulan",
+   "Tajma rörelsen",
+   "Välj antal tillslag",
+   "Gör dig spelbar för två"
+  ]
+ },
+ "svb140055": {
+  "name": "Futsal: bollstafett med fötterna – runt konen och först",
+  "fmt": "Lek: lag om 4–6",
+  "kit": {
+   "a": 5,
+   "b": 5,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 6,
+   "balls": 2,
+   "players": 10
+  },
+  "min": 8,
+  "max": 12,
+  "andring": "Bollen passas bakåt mellan benen med sulan. Den sista spelaren driver bollen längs utsidan, runt en kon framför laget och ställer sig först.",
+  "org": "Lag om fyra till sex spelare med en boll per lag. Spelarna står på led med någon meters mellanrum. Koner markerar första och sista plats och en vändkon framför laget.",
+  "rules": "Nummer ett passar bollen bakåt mellan benen med sulan till nummer två, och så vidare. Den sista spelaren driver bollen längs utsidan, runt vändkonen och ställer sig först. Resten tar ett steg bakåt. Laget är klart när alla har varit först och sitter på sina ursprungliga platser.",
+  "points": [
+   "Sulan – kort och exakt",
+   "Kommunicera i ledet",
+   "Nära bollen runt konen",
+   "Hjälp varandra till rätt plats"
+  ]
+ },
+ "svb140410": {
+  "name": "Futsal: 3 mot 3 mot fyra småmål – vänd spelet",
+  "fmt": "Futsal: 3 mot 3",
+  "kit": {
+   "a": 3,
+   "b": 3,
+   "j": 0,
+   "gk": 0,
+   "goals": 4,
+   "cones": 4,
+   "balls": 6,
+   "players": 6
+  },
+  "min": 6,
+  "max": 8,
+  "andring": "Mål efter en spelvändning, när bollen har bytt kant innan avslutet, ger 2 poäng. Övriga mål ger 1 poäng.",
+  "org": "Två lag om tre spelare. Yta cirka 12–15 × 20 m med två småmål på varje kortsida.",
+  "rules": "Spel 3 mot 3 med två mål på varje sida. Anfallarna passerar motståndarna genom att driva, vända, finta eller passa, och väljer det mål som är bäst. Mål efter en spelvändning ger 2 poäng. Variation: byt spelriktning så att planen blir bredare och kortare.",
+  "points": [
+   "Locka över motståndarna åt ena sidan",
+   "Vänd spelet till fri yta",
+   "Ta tillbaka bollen direkt vid bolltapp",
+   "Försvar: hjälps åt och styr"
+  ]
  }
 }
