@@ -698,5 +698,180 @@
    "Ta emot med foten och vrid ut kroppen",
    "Lyssna på ropet – passa med insidan"
   ]
+ },
+ "svb96694": {
+  "name": "Inlägg med tidig-zon och kontring",
+  "fmt": "Inlägg · 3 målvakter + 8 utespelare",
+  "kit": {
+   "a": 5,
+   "b": 3,
+   "j": 0,
+   "gk": 3,
+   "goals": 2,
+   "cones": 8,
+   "balls": 9,
+   "players": 11
+  },
+  "min": 9,
+  "max": 13,
+  "andring": "En markerad zon längs kanten: ett inlägg som slås innan kantspelaren når zonen och leder till mål ger 2 poäng; bryter försvaret får de kontra via Mv1.",
+  "org": "Tre målvakter och åtta utespelare. Plan cirka 30 × 50 m med två mål. En markerad inläggszon längs kanten de sista 15 metrarna före mållinjen.",
+  "rules": "Mv1 passar till Mv2, som spelar ut till kantspelaren. Kantspelaren driver och väljer tidigt inlägg (innan zonen) eller sent inlägg (inne i zonen). I straffområdet försvarar Mv3 och en utespelare, och två anfallare försöker göra mål. Mål efter tidigt inlägg ger 2 poäng, efter sent inlägg 1 poäng. Fångar Mv3 bollen kastar hen den till Mv1, och bryter försvararen spelar hen till Mv1 – sedan startar nästa anfall.",
+  "points": [
+   "Målvakten: flytta med bollen och stå i balans när inlägget slås",
+   "Ta tidigt beslut – fånga, boxa eller stanna kvar",
+   "Anfallare: en mot främre och en mot bortre stolpen",
+   "Kantspelare: titta upp innan inlägget"
+  ]
+ },
+ "svb96695": {
+  "name": "Inläggsmatch med snabbt utkast",
+  "fmt": "Inläggsmatch · 3 målvakter + 12 utespelare",
+  "kit": {
+   "a": 6,
+   "b": 6,
+   "j": 0,
+   "gk": 3,
+   "goals": 2,
+   "cones": 8,
+   "balls": 12,
+   "players": 15
+  },
+  "min": 13,
+  "max": 17,
+  "andring": "Gör målvakten utkast till en kantspelare inom tre sekunder efter att ha fångat ett inlägg får laget 1 poäng, så snabba omställningar belönas.",
+  "org": "Tre målvakter och tolv utespelare i två lag med kantspelare, backar och forwards. Plan cirka 30 × 50 m med två mål.",
+  "rules": "Mv1 slår ett inlägg mot Mv2, som fångar och gör utkast till en kantspelare på motståndarnas planhalva. Kommer utkastet inom tre sekunder ger det 1 poäng. Kantspelaren slår ett inlägg mot Mv3, som försvarar med två backar, och forwards och bortre kantspelaren går på avslut. Spelet fortsätter tills det blir mål eller bollen går ut. Fångar Mv3 bollen gör hen själv ett snabbt utkast åt andra hållet.",
+  "points": [
+   "Fånga inlägget högt och i steget",
+   "Titta upp direkt – var är den fria kantspelaren?",
+   "Utkast: snabbt, längs marken eller i en båge",
+   "Backar: markera tätt när inlägget kommer"
+  ]
+ },
+ "svb96692": {
+  "name": "Fånga eller boxa till sidozon",
+  "fmt": "Tre målvakter, inlägg från kanten",
+  "kit": {
+   "a": 1,
+   "b": 0,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 6,
+   "players": 3
+  },
+  "min": 3,
+  "max": 5,
+  "andring": "Två markerade sidozoner vid varje mål: fångad boll ger 2 poäng och en boxning ut i en sidozon 1 poäng.",
+  "org": "Tre målvakter. Yta cirka 18 × 50 m med ett mål i var ände och en markerad sidozon på var sida om varje mål. En målvakt är inläggsspelare på kanten.",
+  "rules": "Mv1 kastar ut bollen till spelaren på kanten, som slår ett inlägg mot Mv2. Mv2 fångar (2 poäng) eller boxar bollen ut i en sidozon (1 poäng). Sedan kastar Mv2 ut till kanten och inlägget går mot Mv1. Byt uppgifter efter åtta inlägg. Svårare: ställ två käppar framför varje mål som motspelare.",
+  "points": [
+   "Ta tidigt beslut: fånga eller boxa",
+   "Fånga högt med fingrarna bakom bollen",
+   "Boxa med båda händerna högt och långt ut åt sidan",
+   "Avstamp på ett ben med knät uppåt"
+  ]
+ },
+ "svb96693": {
+  "name": "Inlägg med rop \"Min!\" och tränare vid främre stolpen",
+  "fmt": "Tre målvakter och tränare, inlägg",
+  "kit": {
+   "a": 2,
+   "b": 0,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 4,
+   "balls": 6,
+   "players": 3
+  },
+  "min": 3,
+  "max": 5,
+  "andring": "Kantspelaren väljer mellan högt inlägg mot bortre stolpen och inspel längs marken; målvakten ropar \"Min!\" när hen tar bollen, och utan rop räknas räddningen inte.",
+  "org": "Tre målvakter och tränaren. Yta cirka 15 × 55 m med ett mål. Tränaren står som försvarare vid främre stolpen.",
+  "rules": "Bollhållaren spelar ut till kantspelaren. Målvakten korrigerar sin position. Kantspelaren slår ett högt inlägg mot bortre stolpen eller ett inspel längs marken mot främre. Medspelaren försöker avsluta och målvakten ska förhindra eller rädda – och ropa \"Min!\" när hen tar bollen. Byt skytt och målvakt efter två inlägg och kantspelare efter åtta. Träna från båda sidor.",
+  "points": [
+   "Flytta med bollen – stå mellan bollen och målets mitt",
+   "Ropa tidigt och tydligt",
+   "Fånga i högsta punkten",
+   "Läs om inlägget går högt eller längs marken"
+  ]
+ },
+ "svb191": {
+  "name": "Inlägg från två sidor med försvarare i straffområdet",
+  "fmt": "2 målvakter, 8 utespelare, inlägg",
+  "kit": {
+   "a": 7,
+   "b": 1,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 6,
+   "balls": 7,
+   "players": 9
+  },
+  "min": 8,
+  "max": 12,
+  "andring": "En försvarare i straffområdet får bryta inläggen, och mål på första tillslaget ger 2 poäng.",
+  "org": "Två målvakter (en vilar), åtta utespelare och ett mål. Två led på var sida med passare, inläggsspelare och avslutare. En försvarare i straffområdet.",
+  "rules": "A passar till B som slår inlägg. A och C försöker avsluta, försvararen försöker bryta och målvakten hindrar avslutet. Sedan går anfallet från andra sidan: D passar till E som slår inlägg, och D och F avslutar. Mål på första tillslaget ger 2 poäng, annars 1. Byt målvakt och försvarare efter några inlägg.",
+  "points": [
+   "Målvakten: kom ut på inlägg du når, annars stanna och täck",
+   "Kommunicera med försvararen – vem tar bollen?",
+   "Avslutare: angrip främre och bortre stolpen",
+   "Inläggsspelare: slå bollen bort från målvakten"
+  ]
+ },
+ "svb35787": {
+  "name": "Futsal: uppbyggnad 4 + MV mot 3 med splitpassning",
+  "fmt": "Futsal 4 + MV mot 3",
+  "kit": {
+   "a": 4,
+   "b": 3,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 6,
+   "balls": 6,
+   "players": 8
+  },
+  "min": 8,
+  "max": 10,
+  "andring": "En passning mellan två försvarare rakt in i målzonen ger 2 poäng direkt, oavsett antal passningar.",
+  "org": "En målvakt och sju utespelare. Futsalyta cirka 12 × 20 m med ett mål och en markerad målzon i andra änden.",
+  "rules": "Lagen spelar 4 + målvakt mot 3. Målvakten startar med utkast längs marken till valfri medspelare, även i målzonen. Fem passningar inom laget och sedan en passning till medspelaren i målzonen ger 1 poäng. En passning mellan två försvarare in i målzonen ger 2 poäng direkt. Vid brytning ska försvarande lag avsluta inom fem sekunder. Byt uppgift efter tio anfall.",
+  "points": [
+   "Skapa bredd och djup – ingen står på samma linje",
+   "Leta luckan mellan två försvarare",
+   "Passningar längs marken med rätt fart",
+   "Vid bollförlust: pressa direkt"
+  ]
+ },
+ "svb35684": {
+  "name": "Futsal: spliträddning med rörlig skymmare",
+  "fmt": "Futsal-målvakter, spliträddning",
+  "kit": {
+   "a": 1,
+   "b": 0,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 6,
+   "balls": 6,
+   "players": 2
+  },
+  "min": 2,
+  "max": 4,
+  "andring": "Skymmaren rör sig i sidled och kliver undan precis före skottet, och skotten kommer från tre olika koner, så målvakten ser bollen sent.",
+  "org": "Två målvakter och målvaktstränaren. Yta cirka 7 × 7 m med ett mål och tre skottkoner.",
+  "rules": "Mv1 står något framför mållinjen. Mv2 skymmer sikten och rör sig i sidled, och kliver undan precis innan skottet. Tränaren skjuter låga skott från någon av de tre konerna, i mitten eller vid sidan av målvakten, och Mv1 räddar med benen i en split. Byt efter åtta skott. Variant: Mv1 kastar sig och stöter bort bollen med händerna.",
+  "points": [
+   "Låg tyngdpunkt och vikten på främre delen av foten",
+   "Spliträddning: fäll ut benet längs marken mot bollen",
+   "Håll händerna aktiva bredvid kroppen",
+   "Upp snabbt efter räddningen"
+  ]
  }
 }
