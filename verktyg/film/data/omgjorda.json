@@ -2973,5 +2973,180 @@
    "Ta tillbaka bollen direkt vid bolltapp",
    "Försvar: hjälps åt och styr"
   ]
+ },
+ "svb140292": {
+  "name": "Futsal: possession 4 mot 4 + 2 jokrar – lång passning ger poäng",
+  "fmt": "Futsal: 4 + 2 jokrar mot 4",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 2,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 6,
+   "players": 10
+  },
+  "min": 10,
+  "max": 12,
+  "andring": "Efter minst tre korta passningar ger en lång passning längs marken till en joker 1 poäng.",
+  "org": "Två lag om fyra och två jokrar. Yta cirka 20 × 20 m.",
+  "rules": "Laget med boll och de två jokrarna håller bollen inom laget. När det andra laget erövrar bollen går jokrarna över till dem. Minst tre korta passningar följda av en lång passning längs marken till en joker ger 1 poäng. Stegring: från fritt antal tillslag till högst två eller tre.",
+  "points": [
+   "Spelbredd, speldjup, olika spelavstånd",
+   "Byt position – öppna yta för medspelare",
+   "Sulmottagning till fri yta",
+   "Korta, korta – sedan lång förbi pressen"
+  ]
+ },
+ "svb140323": {
+  "name": "Futsal: två lag mot ett – passning mellan lagen räknas",
+  "fmt": "Futsal: 3 + 3 mot 3",
+  "kit": {
+   "a": 6,
+   "b": 3,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 6,
+   "players": 9
+  },
+  "min": 9,
+  "max": 12,
+  "andring": "Bara passningar mellan de två bollhållande lagen räknas. Sex sådana passningar i rad ger 1 poäng.",
+  "org": "Tre lag om tre spelare. Yta cirka 20–30 × 20 m.",
+  "rules": "Två lag håller bollen mot ett jagande lag. Bara passningar från det ena bollhållande laget till det andra räknas, och sex i rad ger 1 poäng. Byt jagande lag efter bestämd tid. Progression: laget som tappar bollen blir jagande lag direkt, och antalet tillslag begränsas.",
+  "points": [
+   "Gör dig spelbar för andra laget",
+   "Sulmottagning till fri yta",
+   "Lång passning förbi pressen",
+   "Jagarna: samarbeta och styr"
+  ]
+ },
+ "svb122852": {
+  "name": "Spel 8 mot 8 – överläge på kanten ger poäng",
+  "fmt": "Spel: 7 + MV mot 7 + MV",
+  "kit": {
+   "a": 7,
+   "b": 7,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 8,
+   "balls": 10,
+   "players": 16
+  },
+  "min": 16,
+  "max": 18,
+  "andring": "Ett uppspel där laget skapar 2 mot 1 på kanten och tar sig in i sista tredjedelen ger 1 poäng. Mål ger 1 poäng.",
+  "org": "Två lag om sju utespelare och en målvakt var. Yta cirka 70 × 40 m med två mål och sista tredjedelen markerad.",
+  "rules": "Spel med 11 mot 11-regler. Laget med boll bygger upp i formation 4-2-1 och laget utan boll försvarar kompakt i 2-4-1. Ett uppspel med 2 mot 1 på kanten in i sista tredjedelen ger 1 poäng.",
+  "points": [
+   "Skapa överläge mot forward och på kanterna",
+   "Ta bollen framåt när det går",
+   "Målvakten: speldjup bakåt",
+   "Försvar: kompakt och flytta över"
+  ]
+ },
+ "svb122831": {
+  "name": "Rondo 7 mot 4 – spelvändning ger dubbelt",
+  "fmt": "Passningsövning: 4 + joker + 2 MV mot 4",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 1,
+   "gk": 2,
+   "goals": 0,
+   "cones": 4,
+   "balls": 4,
+   "players": 11
+  },
+  "min": 11,
+  "max": 12,
+  "andring": "Passning från målvakt till målvakt ger 1 poäng. Har bollen bytt kant på vägen ger det 2 poäng.",
+  "org": "Två lag om fyra, två målvakter på kortsidorna och en joker. Yta cirka 25 × 15 m.",
+  "rules": "Inled med att lagen har varsin boll och spelar från den ena målvakten till den andra. Jokern deltar i båda lagen. Stegra sedan till spel där jokern och målvakterna är med laget som har bollen: 7 mot 4. Laget utan boll erövrar och spelar till en målvakt. Från målvakt till målvakt ger 1 poäng, och med spelvändning på vägen 2 poäng.",
+  "points": [
+   "Skapa överläge på kanterna",
+   "Ta bollen framåt när det går",
+   "Målvakten: speldjup bakåt",
+   "Försvar: kompakt 1-2-1 och flytta över"
+  ]
+ },
+ "svb122846": {
+  "name": "Anfall mot försvar + joker – djupledspassning ger dubbelt",
+  "fmt": "Smålagsspel: 6 + joker + MV mot 5",
+  "kit": {
+   "a": 6,
+   "b": 5,
+   "j": 1,
+   "gk": 1,
+   "goals": 1,
+   "cones": 6,
+   "balls": 8,
+   "players": 13
+  },
+  "min": 13,
+  "max": 14,
+  "andring": "En joker spelar med det anfallande laget, så det blir 6 + 1 mot 5. Att driva över mittlinjen ger 1 poäng, och en passning till djupledslöpare bakom mittlinjen ger 2.",
+  "org": "En planhalva med ett mål och en målvakt. Ett anfallande lag om sex plus en joker och ett försvarande lag om fem. Mittlinjen är offsidelinje.",
+  "rules": "Övningen startar hos målvakten. Anfallande lag driver över mittlinjen (1 poäng) eller passar till en djupledslöpare som tar emot bakom mittlinjen (2 poäng). Försvarande lag erövrar bollen och förhindrar spel över mittlinjen. Vid bollvinst ska de göra mål.",
+  "points": [
+   "Skapa numerärt överläge",
+   "Ta bollen framåt när det går",
+   "Djupledslöpning i rätt ögonblick",
+   "Försvar: kompakt och flytta över"
+  ]
+ },
+ "svb122286": {
+  "name": "Spel med olika försvarsspel – hög bollvinst ger dubbelt",
+  "fmt": "Smålagsspel: 5 + MV mot 5 + MV",
+  "kit": {
+   "a": 5,
+   "b": 5,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 6,
+   "balls": 8,
+   "players": 12
+  },
+  "min": 8,
+  "max": 12,
+  "andring": "Mål efter bollvinst på offensiv planhalva ger 2 poäng. Övriga mål ger 1 poäng.",
+  "org": "Två lag med lika många spelare och målvakter. Yta dubbla straffområden med två mål och en mittlinje.",
+  "rules": "Anfallande lag ska göra mål. Försvarande lag markerar varsin motståndare på offensiv planhalva och täcker ytor på egen planhalva. Mål efter bollvinst på offensiv planhalva ger 2 poäng.",
+  "points": [
+   "Närmaste spelare pressar bollhållaren",
+   "Offensiv halva: markera sidoställd nära",
+   "Egen halva: täck bakom den som pressar",
+   "Målvakten täcker ytan bakom backlinjen"
+  ]
+ },
+ "svb122278": {
+  "name": "Spel med understöd 2 mot 2 – snabb bollvinst ger dubbelt",
+  "fmt": "Duell: 2 mot 2 + joker",
+  "kit": {
+   "a": 2,
+   "b": 2,
+   "j": 1,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 6,
+   "players": 5
+  },
+  "min": 5,
+  "max": 9,
+  "andring": "Försvararna får 1 poäng när de bryter och passar jokern. Bryter de inom tre passningar efter jokerns start ger det 2 poäng.",
+  "org": "Två lag om två och en joker med boll bakom ytan. Yta cirka 20 × 40 m.",
+  "rules": "Jokern startar genom att passa det anfallande laget, och kan användas för tillbakaspel med högst tre tillslag. Anfallarna ska driva bollen över motsatt kortlinje. Försvararna bryter och passar jokern: först genom att markera, efter en tid genom att täcka. Bollvinst inom tre passningar ger 2 poäng.",
+  "points": [
+   "Närmaste spelare pressar bollhållaren",
+   "Markera sidoställd mellan mål och motståndare",
+   "Täck bakom den som pressar",
+   "Ingen passning mellan er"
+  ]
  }
 }

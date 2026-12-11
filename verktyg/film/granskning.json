@@ -1,37 +1,37 @@
 {
- "svb140460": {
-  "fil": "render_egen17.py",
-  "titel": "Futsal: bollstafett Slalom tillbaka till starten",
+ "svb140292": {
+  "fil": "render_egen18.py",
+  "titel": "Futsal: possession 4 mot 4 + 2 Lång passning ger poäng",
   "fel": []
  },
- "svb140415": {
-  "fil": "render_egen17.py",
-  "titel": "Futsal: kortsida till kortsida Två i laget innan väggen",
+ "svb140323": {
+  "fil": "render_egen18.py",
+  "titel": "Futsal: två lag mot ett Passning mellan lagen räknas",
   "fel": []
  },
- "svb140295": {
-  "fil": "render_egen17.py",
-  "titel": "Futsal: spelvändning i mitten Inom tre tillslag",
+ "svb122852": {
+  "fil": "render_egen18.py",
+  "titel": "Spel 8 mot 8 Överläge på kanten ger poäng",
   "fel": []
  },
- "svb140414": {
-  "fil": "render_egen17.py",
-  "titel": "Futsal: kvadraten 3 + joker mot 1",
+ "svb122831": {
+  "fil": "render_egen18.py",
+  "titel": "Rondo 7 mot 4 Spelvändning ger dubbelt",
   "fel": []
  },
- "svb140296": {
-  "fil": "render_egen17.py",
-  "titel": "Futsal: rotation med tre Varannan rotation direktspel",
+ "svb122846": {
+  "fil": "render_egen18.py",
+  "titel": "Anfall mot försvar + joker Djupledspassning ger dubbelt",
   "fel": []
  },
- "svb140055": {
-  "fil": "render_egen17.py",
-  "titel": "Futsal: bollstafett med fötterna Runt konen och först",
+ "svb122286": {
+  "fil": "render_egen18.py",
+  "titel": "Spel med olika försvarsspel Hög bollvinst ger dubbelt",
   "fel": []
  },
- "svb140410": {
-  "fil": "render_egen17.py",
-  "titel": "Futsal: 3 mot 3 mot fyra småmål Vänd spelet",
+ "svb122278": {
+  "fil": "render_egen18.py",
+  "titel": "Spel med understöd 2 mot 2 Snabb bollvinst ger dubbelt",
   "fel": []
  }
 }
