@@ -3323,5 +3323,180 @@
    "Passa i ytan bakom",
    "Backlinjen: håll linjen och kommunicera"
   ]
+ },
+ "svb50864": {
+  "name": "Ta bollen framåt – djupledspassning över mittlinjen",
+  "fmt": "Passningsövning: två lag + 2 MV",
+  "kit": {
+   "a": 5,
+   "b": 5,
+   "j": 0,
+   "gk": 2,
+   "goals": 0,
+   "cones": 4,
+   "balls": 4,
+   "players": 12
+  },
+  "min": 7,
+  "max": 12,
+  "andring": "Bollen ska passera mittlinjen med en passning till en spelare i djupled, inte genom att driva. En lyckad passning utan offside ger 1 poäng.",
+  "org": "Två lag med varsin boll och två målvakter. Yta cirka 47–54 × 41–46 m. Mittlinjen är offsidelinje.",
+  "rules": "Lagen startar på varsin planhalva och spelar bollen från målvakt till målvakt. De måste först spela sig över mittlinjen med en djupledspassning utan offside, sedan spela till målvakten. Progression: tre försvarare försöker ta bollen, kontra och göra mål, och det anfallande laget får återerövra.",
+  "points": [
+   "Löp på passningen – inte före",
+   "Passa i ytan bakom mittlinjen",
+   "Ta bollen framåt när det går",
+   "Titta upp innan mottagningen"
+  ]
+ },
+ "svb48740": {
+  "name": "Spel 5 mot 5 + MV med retreatlinje – snabbt till mitten",
+  "fmt": "Smålagsspel: 5 + MV mot 5 + MV",
+  "kit": {
+   "a": 5,
+   "b": 5,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 8,
+   "players": 12
+  },
+  "min": 12,
+  "max": 14,
+  "andring": "När målvakten satt igång spelet och laget når mittlinjen inom fyra passningar ger det 1 poäng.",
+  "org": "Två lag om fem utespelare och en målvakt var. Yta cirka 36–41 × 19 m med två mål och retreatlinjer.",
+  "rules": "Spel 5 mot 5 med målvakter och retreatlinje. När målvakten har bollen backar motståndarna bakom retreatlinjen. Når laget mittlinjen inom fyra passningar efter målvaktens igångsättning ger det 1 poäng. Mål ger 1 poäng. Byt spelare varje minut om ni har avbytare.",
+  "points": [
+   "Gör dig spelbar när målvakten har bollen",
+   "Bred och djup uppställning",
+   "Spela framåt när det går",
+   "Retreatlinjen: backa snabbt"
+  ]
+ },
+ "svb48738": {
+  "name": "Ta bollen framåt – passa förbi pressaren",
+  "fmt": "Passningsövning: 5 + MV mot 5 + MV",
+  "kit": {
+   "a": 5,
+   "b": 5,
+   "j": 0,
+   "gk": 2,
+   "goals": 0,
+   "cones": 6,
+   "balls": 6,
+   "players": 12
+  },
+  "min": 7,
+  "max": 12,
+  "andring": "En spelare får springa in och pressa så fort målvakten startar spelet. Att passa förbi hen och nå mittzonen ger 1 poäng.",
+  "org": "Två lag och två målvakter. Yta cirka 36–41 × 19 m indelad i tredjedelar.",
+  "rules": "Ett lag spelar bollen från egen målvakt till motsatt målvakt. Det försvarande laget startar i den mellersta tredjedelen, men när målvakten startar spelet får en spelare springa in och pressa i sista tredjedelen. Når laget mittzonen förbi pressaren ger det 1 poäng. Försvarande lag tar bollen, kontrar och gör mål, och det anfallande laget får återerövra.",
+  "points": [
+   "Spela bort från pressaren",
+   "Bred uppställning – gör ytan stor",
+   "Målvakten väljer rätt sida",
+   "Ta emot halvt rättvänd"
+  ]
+ },
+ "svb38518": {
+  "name": "Uppspel från egen planhalva – byt kant först",
+  "fmt": "Smålagsspel: 6 + MV mot 4",
+  "kit": {
+   "a": 6,
+   "b": 4,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 4,
+   "balls": 8,
+   "players": 11
+  },
+  "min": 12,
+  "max": 18,
+  "andring": "Ett uppspel där bollen byter kant innan laget tar sig över mittlinjen ger 2 poäng. Annars ger det 1 poäng.",
+  "org": "En planhalva med ett mål och en målvakt. Ett anfallande lag i numerärt överläge mot ett försvarande lag. Mittlinjen är offsidelinje.",
+  "rules": "Övningen startar hos det anfallande lagets målvakt. Laget tar sig över mittlinjen med bollen under kontroll, genom att driva eller passa till en djupledslöpare. Har bollen bytt kant först ger det 2 poäng. Det försvarande laget erövrar bollen, kontrar och gör mål. Progression: fler försvarare.",
+  "points": [
+   "Locka till ena sidan – spela till den andra",
+   "Målvakten som speldjup",
+   "Ta bollen framåt när det går",
+   "Försvar: flytta över tillsammans"
+  ]
+ },
+ "svb343": {
+  "name": "Lek: kompis kom och hjälp – med boll",
+  "fmt": "Lek: alla spelare",
+  "kit": {
+   "a": 8,
+   "b": 2,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 8,
+   "players": 10
+  },
+  "min": 8,
+  "max": 20,
+  "andring": "Alla som inte är jägare dribblar en boll. Den som blir kullad lämnar sin boll och blir ny jägare.",
+  "org": "Två till tre jägare utan boll. Övriga dribblar en boll var. Yta cirka 20 × 20 m.",
+  "rules": "Jägarna försöker kulla de andra. Man klarar sig genom att ta en kamrat i handen och bilda par, med bollarna kvar vid fötterna. Jägarna kan räkna ut ett par genom att slå fem slag på deras ryggar, och då måste paret skiljas. Den som blir kullad lämnar sin boll och blir ny jägare.",
+  "points": [
+   "Bollen nära foten",
+   "Titta upp – var är jägarna?",
+   "Ropa på en kompis",
+   "Snabba riktningsändringar"
+  ]
+ },
+ "svb344": {
+  "name": "Lek: förstenad på tid – med boll",
+  "fmt": "Lek: två lag",
+  "kit": {
+   "a": 6,
+   "b": 4,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 6,
+   "players": 10
+  },
+  "min": 8,
+  "max": 20,
+  "andring": "Laget som ska förstenas dribblar varsin boll. Den förstenade står med sulan på bollen, och en kamrat väcker hen genom att dribbla ett varv runt hen.",
+  "org": "Två lag. Det ena laget dribblar varsin boll. Yta cirka 20 × 20 m.",
+  "rules": "Det ena laget kullar – förstenar – det andra. Den som blir kullad står still med sulan på bollen. En kamrat väcker hen genom att dribbla ett varv runt hen. När alla är förstenade byter lagen uppgift. Vilket lag förstenade alla på kortast tid?",
+  "points": [
+   "Bollen nära foten",
+   "Titta upp",
+   "Hjälp en förstenad kamrat",
+   "Jägarna: samarbeta"
+  ]
+ },
+ "svb345": {
+  "name": "Lek: bollstafett i sicksack – passa längs marken",
+  "fmt": "Lek: lag om 4–6",
+  "kit": {
+   "a": 5,
+   "b": 5,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 2,
+   "players": 10
+  },
+  "min": 8,
+  "max": 12,
+  "andring": "Spelarna står i sicksack och passar bollen längs marken med insidan. Den sista spelaren driver bollen fram längs utsidan och ställer sig först.",
+  "org": "Lag om fyra till sex spelare med en boll per lag. Spelarna står i sicksack med två till tre meters mellanrum. Koner markerar första och sista plats.",
+  "rules": "Nummer ett passar med insidan till nummer två, som passar till nummer tre, och så vidare i sicksack. Den sista spelaren driver bollen fram längs utsidan och ställer sig först. Resten tar ett steg bakåt. Laget är klart när alla har varit först och står på sina ursprungliga platser.",
+  "points": [
+   "Insidan – stödjebenet mot målet",
+   "Ta emot och passa vidare snabbt",
+   "Små touch när du driver",
+   "Ropa när bollen kommer"
+  ]
  }
 }
