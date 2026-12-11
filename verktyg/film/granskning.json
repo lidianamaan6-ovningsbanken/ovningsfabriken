@@ -1,37 +1,37 @@
 {
- "svb164619": {
-  "fil": "render_egen14.py",
-  "titel": "Futsal: felvänd pivot Vända eller lägga tillbaka",
+ "svb164601": {
+  "fil": "render_egen15.py",
+  "titel": "Futsal: rotationer i 4-0 Mot två passiva försvarare",
   "fel": []
  },
- "svb164612": {
-  "fil": "render_egen14.py",
-  "titel": "Futsal: 1 mot 1 centralt På tid",
+ "svb164600": {
+  "fil": "render_egen15.py",
+  "titel": "Futsal: avslut efter rotation i 3-1 Markerad pivot",
   "fel": []
  },
- "svb164607": {
-  "fil": "render_egen14.py",
-  "titel": "Futsal: 1 mot 1 mot två mål Passning från olika håll",
+ "svb164599": {
+  "fil": "render_egen15.py",
+  "titel": "Futsal: rotation på tre spelare Attackera ytan",
   "fel": []
  },
- "svb164605": {
-  "fil": "render_egen14.py",
-  "titel": "Futsal: uppbyggnad i 4-0 Mot hög press – rotationspoäng",
+ "svb164598": {
+  "fil": "render_egen15.py",
+  "titel": "Futsal: spelvändning Efter försvararens position",
   "fel": []
  },
- "svb164604": {
-  "fil": "render_egen14.py",
-  "titel": "Futsal: uppbyggnad i 3-1 Avläggning på tid",
+ "svb164596": {
+  "fil": "render_egen15.py",
+  "titel": "Futsal: passa och ta emot 30-sekundersutmaning",
   "fel": []
  },
- "svb164603": {
-  "fil": "render_egen14.py",
-  "titel": "Futsal: förhindra uppbyggnad 1-1-3 – bollvinst högt ger 2",
+ "svb100857": {
+  "fil": "render_egen15.py",
+  "titel": "Pendelspel Genom tredjedelarna – på passningar",
   "fel": []
  },
- "svb164602": {
-  "fil": "render_egen14.py",
-  "titel": "Futsal: förhindra uppbyggnad 1-1-1-2 – stäng pivoten",
+ "svb100858": {
+  "fil": "render_egen15.py",
+  "titel": "5 mot 3 med målvakter Passningspoäng och återerövring",
   "fel": []
  }
 }

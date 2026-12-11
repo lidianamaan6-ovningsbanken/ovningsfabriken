@@ -2448,5 +2448,180 @@
    "Liberon läser och kliver in",
    "Ställ om direkt vid bollvinst"
   ]
+ },
+ "svb164601": {
+  "name": "Futsal: rotationer i 4-0 mot två passiva försvarare",
+  "fmt": "Futsal: 4 + MV mot 2 passiva",
+  "kit": {
+   "a": 4,
+   "b": 2,
+   "j": 0,
+   "gk": 1,
+   "goals": 0,
+   "cones": 6,
+   "balls": 6,
+   "players": 7
+  },
+  "min": 7,
+  "max": 9,
+  "andring": "Två passiva försvarare följer bollen. När rotationen vänder tillbaka ska laget spela en passning in bakom försvararna genom en konport – det ger 1 poäng.",
+  "org": "En målvakt, fyra spelare i 4-0 och två passiva försvarare. Yta cirka 30 × 20 m med en konport i bortre änden.",
+  "rules": "De fyra roterar efter ett mönster: två och två på samma sida, alla fyra diagonalt, med parallell löpning eller väggspel. Försvararna förflyttar sig mot bollen. När rotationen vänder tillbaka spelar laget in genom konporten till en löpande spelare för 1 poäng.",
+  "points": [
+   "Tajming i rörelse och passning",
+   "Var redo att attackera när rotationen vänder",
+   "Rätt fot i rätt position",
+   "Spela in i ytan som försvararna lämnar"
+  ]
+ },
+ "svb164600": {
+  "name": "Futsal: avslut efter rotation i 3-1 – markerad pivot",
+  "fmt": "Futsal: 3-1 + MV mot försvarare + MV",
+  "kit": {
+   "a": 4,
+   "b": 1,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 5,
+   "players": 7
+  },
+  "min": 7,
+  "max": 9,
+  "andring": "En försvarare markerar pivoten. Mål via pivoten ger 2 poäng, annat mål 1 poäng.",
+  "org": "Två målvakter, fyra spelare i 3-1 – libero, två vingar och pivot – och en försvarare på pivoten. Yta cirka 25 × 20 m med två mål.",
+  "rules": "Målvakten rullar ut till liberon. Laget roterar och använder väggspel, parallell löpning eller understödspassning med den mötande vingen. Försvararen markerar pivoten – först passivt, sedan aktivt. Mål via pivoten ger 2 poäng.",
+  "points": [
+   "Rätt fot efter position och situation",
+   "Alla mottagningar med sulan",
+   "Tajma löpningen in i ytan",
+   "Pivoten: frigör dig från markeringen"
+  ]
+ },
+ "svb164599": {
+  "name": "Futsal: rotation på tre spelare – attackera ytan",
+  "fmt": "Futsal: rotation, tre och tre",
+  "kit": {
+   "a": 3,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 2,
+   "balls": 1,
+   "players": 3
+  },
+  "min": 3,
+  "max": 18,
+  "andring": "Efter tre passningsvarv får vingen som tar emot driva fram genom en konport framför sig – \"attackera ytan\".",
+  "org": "Spelare tre och tre med en boll: en libero och två vingar. Yta cirka 5 × 20 m per grupp med en konport framför varje vinge.",
+  "rules": "Vinge 1 passar snett bakåt till liberon och rör sig in mot mitten. Liberon passar vinge 2 och backar ut mot motsatt sida. Vinge 2 passar liberon och rör sig mot liberons plats – och så vidare. Efter tre varv attackerar vingen som får bollen genom konporten.",
+  "points": [
+   "Rätt fot beroende på position",
+   "Skydda bollen med foten längst bort",
+   "Bli spelbar för både liberon och vingen",
+   "Attackera ytan med första tillslaget"
+  ]
+ },
+ "svb164598": {
+  "name": "Futsal: spelvändning efter försvararens position",
+  "fmt": "Futsal: spelvändning, 3 + försvarare",
+  "kit": {
+   "a": 3,
+   "b": 1,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 2,
+   "balls": 1,
+   "players": 4
+  },
+  "min": 4,
+  "max": 16,
+  "andring": "En passiv försvarare står i mitten. Spelaren väljer spelvändning efter var försvararen står: kliva över bollen, ta med den framåt eller spela i luften.",
+  "org": "Grupper om tre spelare plus en passiv försvarare. Yta cirka 5 × 20 m per grupp.",
+  "rules": "Två spelare står på ena långsidan, en med boll på den andra. Första spelaren i paret springer in i mitten och får passning. Står försvararen nära kliver spelaren över bollen, står hen på avstånd tar spelaren med bollen framåt, står hen i passningslinjen spelas bollen i luften. Rotera efter varje vändning.",
+  "points": [
+   "Foten längst bort från försvararen",
+   "Läs försvararen innan mottagningen",
+   "Kliva över: sälj finten",
+   "Luftboll: lätt, över försvararen"
+  ]
+ },
+ "svb164596": {
+  "name": "Futsal: passa och ta emot – 30-sekundersutmaning",
+  "fmt": "Futsal: passning tre och tre",
+  "kit": {
+   "a": 3,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 3,
+   "balls": 1,
+   "players": 3
+  },
+  "min": 3,
+  "max": 18,
+  "andring": "Varje variant blir en 30-sekundersutmaning: hur många passningar klarar trion utan att en mottagning sker utan sulan?",
+  "org": "Spelare tre och tre med 5–6 meter mellan varandra, en boll per grupp.",
+  "rules": "Tränaren ropar varianten: ett tillslag, två tillslag med valfri fot, flytta och passa med andra foten, passa tillbaka utan att sätta ner foten, kort skoppass eller utsida. Trion räknar passningar i 30 sekunder. Mottagning utan sulan nollar räkningen.",
+  "points": [
+   "Alla mottagningar med sulan",
+   "Sikta med stödjebenet",
+   "Passa direkt efter mottagningen",
+   "Kommunicera – räkna högt"
+  ]
+ },
+ "svb100857": {
+  "name": "Pendelspel genom tredjedelarna – på passningar",
+  "fmt": "Pendelspel: 3 + 3 + 2 MV",
+  "kit": {
+   "a": 3,
+   "b": 3,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 6,
+   "balls": 6,
+   "players": 8
+  },
+  "min": 8,
+  "max": 10,
+  "andring": "Når laget motsatt målvakt på högst sex passningar och via alla tre tredjedelar ger det 1 poäng.",
+  "org": "Två målvakter och två lag om tre. Yta cirka 30 × 20 m indelad i tre tredjedelar med koner.",
+  "rules": "Målvakterna har var sin boll. Mv1 passar närmaste spelare i lag X, Mv2 närmaste i lag O. Laget passar inom laget och till motsatt målvakt. Alla utespelare ska röra bollen och bollen ska passera alla tre tredjedelar. Högst sex passningar ger 1 poäng.",
+  "points": [
+   "Rikta stödjebenet dit mottagningen ska",
+   "Passa med insidan – vrid ut foten",
+   "Rör dig till ny tredjedel efter passningen",
+   "Snabbt men exakt"
+  ]
+ },
+ "svb100858": {
+  "name": "5 mot 3 med målvakter – passningspoäng och återerövring",
+  "fmt": "Smålagsspel: 3 + 2 MV mot 3",
+  "kit": {
+   "a": 3,
+   "b": 3,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 6,
+   "players": 8
+  },
+  "min": 8,
+  "max": 10,
+  "andring": "Åtta passningar i rad ger 1 poäng. Vinner laget som tappade bollen tillbaka den inom fem sekunder ger det också 1 poäng.",
+  "org": "Två målvakter och två lag om tre. Yta cirka 30 × 20 m med två mål.",
+  "rules": "Lag X och målvakterna spelar 5 mot 3 mot lag O och håller bollen. Åtta passningar ger 1 poäng. Om lag O erövrar bollen går målvakterna över till dem. Återerövring inom fem sekunder ger 1 poäng. Progression: bollvinst – avsluta mot valfritt mål.",
+  "points": [
+   "Spelbarhet: sök fri yta",
+   "Speldjup: bollhållaren kan spela framåt och bakåt",
+   "Spelavstånd: inte för nära, inte för långt",
+   "Ställ om direkt vid bolltapp"
+  ]
  }
 }
