@@ -1,37 +1,37 @@
 {
- "svb96636": {
-  "fil": "render_egen1.py",
-  "titel": "Kantjokrar i 6 mot 6 Speluppbyggnad",
+ "svb96621": {
+  "fil": "render_egen2.py",
+  "titel": "Djupledsspel 4 mot 2 Med djupjoker",
   "fel": []
  },
- "svb96620": {
-  "fil": "render_egen1.py",
-  "titel": "Blockera skott Efter dribbling genom port",
+ "svb96608": {
+  "fil": "render_egen2.py",
+  "titel": "Skarv i djupled Med returlöpare",
   "fel": []
  },
- "svb35765": {
-  "fil": "render_egen1.py",
-  "titel": "Felvänd pivot Med väggjoker · U11–U15",
+ "svb96619": {
+  "fil": "render_egen2.py",
+  "titel": "Blockera friläget Dubbel duell",
   "fel": []
  },
- "svb164776": {
-  "fil": "render_egen1.py",
-  "titel": "Par-jage Med frizoner · U16+",
+ "svb96683": {
+  "fil": "render_egen2.py",
+  "titel": "Skott-triangel Med riktningsbyte",
   "fel": []
  },
- "svb48347": {
-  "fil": "render_egen1.py",
-  "titel": "Målvakt till målvakt Med mittjoker",
+ "svb96684": {
+  "fil": "render_egen2.py",
+  "titel": "Sidledsförflyttning Från stolpen",
   "fel": []
  },
- "svb96632": {
-  "fil": "render_egen1.py",
-  "titel": "Målvaktsuppbyggnad Mot pressande tränare",
+ "svb96607": {
+  "fil": "render_egen2.py",
+  "titel": "Sidledsräddning Tre vinklar och utkast",
   "fel": []
  },
- "svb96633": {
-  "fil": "render_egen1.py",
-  "titel": "3 mot 3 + joker Med tre målvakter",
+ "svb96622": {
+  "fil": "render_egen2.py",
+  "titel": "5 mot 5 i tre zoner Med mittjoker",
   "fel": []
  }
 }

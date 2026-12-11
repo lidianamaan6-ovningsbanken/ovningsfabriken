@@ -173,5 +173,180 @@
    "balls": 8,
    "players": 10
   }
+ },
+ "svb96621": {
+  "name": "Djupledsspel 4 mot 2 med djupjoker",
+  "fmt": "4 mot 2 + 1 joker + 3 målvakter",
+  "kit": {
+   "a": 4,
+   "b": 2,
+   "j": 1,
+   "gk": 3,
+   "goals": 2,
+   "cones": 8,
+   "balls": 8,
+   "players": 10
+  },
+  "min": 9,
+  "max": 12,
+  "andring": "En joker på försvarszonens linje som anfallarna kan spela vägg med; genombrott via jokern ger 2 poäng. Kontring med 6 sekunders nedräkning.",
+  "org": "Tre målvakter, fyra anfallare, två försvarare och en joker (10 spelare). Plan cirka 30 × 20 m med två mål och en markerad försvarszon framför det mål som anfallarna attackerar.",
+  "rules": "Mv1 startar med en passning till anfallarna. Fyra anfallare mot två försvarare i mittzonen. Anfallarna ska spela in bollen i försvarszonen till en löpande medspelare och avsluta mot Mv2. Jokern står på försvarszonens linje och spelar alltid direkt med anfallarna – genombrott efter vägg med jokern ger 2 poäng. Försvararna får inte gå in i försvarszonen. Vinner försvararna bollen har de 6 sekunder på sig att göra mål mot Mv3. Målvakterna byter uppgift efter fem anfall.\nSvårare: en försvarare får följa med in i försvarszonen.",
+  "points": [
+   "Målvakten startar högt och täcker ytan bakom försvararna",
+   "Fånga bollen i steget med ena benet framför det andra",
+   "Vid friläge: kom nära, böj knäna och blockera",
+   "Anfallare: spela in bollen i rätt ögonblick – när löparen är i fart"
+  ]
+ },
+ "svb96608": {
+  "name": "Skarv i djupled med returlöpare",
+  "fmt": "Fyra målvakter, skarv och retur",
+  "kit": {
+   "a": 3,
+   "b": 0,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 4,
+   "balls": 6,
+   "players": 4
+  },
+  "min": 4,
+  "max": 6,
+  "andring": "En andra löpare följer med och tar returen om målvakten inte håller bollen; målvakten får poäng bara när bollen fångas utan retur.",
+  "org": "Fyra målvakter och tränaren. Yta cirka 15 × 15 m med ett mål. Två målvakter agerar avslutare och en väntar.",
+  "rules": "X1 passar tränaren, som skarvar bollen i djupled. X1 löper efter och avslutar mot målvakten. X2 startar samtidigt och följer med för att ta en eventuell retur. Målvakten får 1 poäng om hen fångar bollen utan retur. Efter fyra avslut per målvakt byter alla uppgifter.\nLättare: X2 väntar och spelar bara på returer från utsidan.",
+  "points": [
+   "Fånga låga bollar med händerna under bollen och ta in den mot kroppen",
+   "Möt höga bollar framför kroppen",
+   "Kan du inte hålla bollen – palma ut den mot långsidan, bort från returlöparen",
+   "Snabbt upp igen efter en räddning"
+  ]
+ },
+ "svb96619": {
+  "name": "Blockera friläget – dubbel duell",
+  "fmt": "Tre målvakter, dubbel duell om bollen",
+  "kit": {
+   "a": 1,
+   "b": 1,
+   "j": 0,
+   "gk": 1,
+   "goals": 2,
+   "cones": 4,
+   "balls": 6,
+   "players": 3
+  },
+  "min": 3,
+  "max": 5,
+  "andring": "Den som blockerar blir direkt anfallare mot det andra konmålet; avslutaren har tre sekunder på sig.",
+  "org": "Tre målvakter och tränaren. Yta cirka 10 × 10 m med ett konmål i varje ände.",
+  "rules": "Tränaren spelar in bollen mot Mv1, som har tre sekunder på sig att avsluta mot det övre konmålet. Mv2 kliver ut och blockerar. Lyckas blocket tar Mv2 bollen och anfaller direkt mot det nedre konmålet, där Mv1 har backat hem. Mv3 spelar in nästa boll. Byt efter sex dueller.\nSvårare: tränaren spelar bollen så att båda har lika långt till den.",
+  "points": [
+   "Starta några meter framför mållinjen",
+   "Kom nära, böj knäna och håll benen tätt ihop",
+   "Armarna nära kroppen vid block",
+   "Ställ om direkt – från målvakt till anfallare"
+  ]
+ },
+ "svb96683": {
+  "name": "Skott-triangel med riktningsbyte",
+  "fmt": "Tre målvakter i triangel",
+  "kit": {
+   "a": 2,
+   "b": 0,
+   "j": 0,
+   "gk": 1,
+   "goals": 3,
+   "cones": 6,
+   "balls": 6,
+   "players": 3
+  },
+  "min": 3,
+  "max": 4,
+  "andring": "Målvakterna står kvar i sina mål och bollen går runt; på tränarens rop \"Vänd!\" byter bollen riktning.",
+  "org": "Tre målvakter i var sitt konmål som bildar en triangel, cirka 15 meter mellan målen.",
+  "rules": "Mv1 skjuter mot Mv2, som fångar, och skjuter vidare på volley mot Mv3. Bollen går runt i triangeln. När tränaren ropar \"Vänd!\" går bollen åt andra hållet. Varje fångad boll utan retur ger 1 poäng.\nVariation: växla mellan låga skott och halvhöga volleys.",
+  "points": [
+   "Låga bollar: händerna under bollen och in mot kroppen",
+   "Höga bollar: möt bollen framför kroppen",
+   "Bollar vid sidan: förflytta dig i sidled och kom bakom bollen",
+   "Vänd snabbt med blicken mot nästa mål"
+  ]
+ },
+ "svb96684": {
+  "name": "Kontrollerad sidledsförflyttning från stolpen",
+  "fmt": "Tre målvakter, skott efter sidledsförflyttning",
+  "kit": {
+   "a": 2,
+   "b": 0,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 6,
+   "balls": 6,
+   "players": 3
+  },
+  "min": 3,
+  "max": 5,
+  "andring": "Målvakten startar med att röra en kon vid stolpen och måste flytta i sidled till rätt position innan skottet.",
+  "org": "Tre målvakter och tränaren. Yta cirka 15 × 15 m med ett mål och en kon vid varje stolpe.",
+  "rules": "Målvakten rör konen vid ena stolpen. Tränaren passar till X1, och målvakten flyttar i sidled till rätt position. X1 avslutar på andra tillslaget i olika höjd men nära målvakten, så att hen kan fånga utan att kasta sig. Nästa gång startar målvakten vid andra stolpen. Byt målvakt efter sex avslut.",
+  "points": [
+   "Sidledsförflyttning utan korsade ben",
+   "Stå still och i balans när skottet kommer",
+   "Låga bollar: händerna under bollen",
+   "Höga bollar: möt bollen framför kroppen"
+  ]
+ },
+ "svb96607": {
+  "name": "Sidledsräddning från tre vinklar med utkast",
+  "fmt": "Fyra målvakter, tre skyttar och utkast",
+  "kit": {
+   "a": 3,
+   "b": 0,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 8,
+   "balls": 6,
+   "players": 4
+  },
+  "min": 4,
+  "max": 6,
+  "andring": "Tre avslutare i olika vinklar som tränaren väljer mellan; efter räddningen ska målvakten kasta ut bollen genom en konport för 1 poäng.",
+  "org": "Fyra målvakter och tränaren. Yta cirka 15 × 20 m med ett mål, tre skyttar i vänster, central och höger vinkel och två konportar vid sidlinjerna.",
+  "rules": "Tränaren passar till en av de tre skyttarna, som avslutar på första eller andra tillslaget. Målvakten förflyttar sig i sidled och räddar. Håller målvakten bollen kastar hen ut den genom en av konportarna – det ger 1 poäng. Byt efter fyra avslut per målvakt. Börja med skott nära målvakten, skjut sedan vid sidan så att hen måste kasta sig.",
+  "points": [
+   "Sidledsförflyttning efter bollens läge",
+   "I balans när skottet kommer",
+   "Kasta dig med frånskjut från foten närmast bollen",
+   "Kasta ut snabbt och exakt – ny attack direkt"
+  ]
+ },
+ "svb96622": {
+  "name": "5 mot 5 i tre zoner med mittjoker",
+  "fmt": "5 mot 5 + 1 joker + 2 målvakter",
+  "kit": {
+   "a": 5,
+   "b": 5,
+   "j": 1,
+   "gk": 2,
+   "goals": 2,
+   "cones": 8,
+   "balls": 10,
+   "players": 13
+  },
+  "min": 11,
+  "max": 16,
+  "andring": "En joker i mittzonen spelar med laget som har bollen (6 mot 5 i mitten); djupledspass direkt till löpare i anfallszonen ger 2 poäng.",
+  "org": "Två målvakter, tio utespelare i två lag och en joker (13 spelare). Plan cirka 30 × 35 m med två mål, indelad i tre zoner.",
+  "rules": "Målvakten startar med en passning till en medspelare. Lagen spelar 5 mot 5 i mittzonen och jokern spelar med laget som har bollen. Anfallande lag ska med djupledsspel skapa genombrott in i anfallszonen och avsluta. Mål efter en direkt djupledspassning till en löpare ger 2 poäng. När laget försvarar får utespelarna inte gå in i egen försvarszon.\nSvårare: en till tre försvarare får följa med in när bollen spelats in i zonen.",
+  "points": [
+   "Målvakten täcker ytan bakom försvararna",
+   "Löp i djupled i rätt ögonblick",
+   "Sök direkt brytpassning när du vinner bollen",
+   "Jokern: spela på få tillslag"
+  ]
  }
 }
