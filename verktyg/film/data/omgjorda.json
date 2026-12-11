@@ -2098,5 +2098,180 @@
    "Överblick – vilket mål är öppet?",
    "Kommunicera"
   ]
+ },
+ "svb164670": {
+  "name": "Futsal: övertalsvågor som slutar 4 mot 3",
+  "fmt": "Futsal: övertalsvågor, 1 MV",
+  "kit": {
+   "a": 7,
+   "b": 0,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 4,
+   "balls": 7,
+   "players": 8
+  },
+  "min": 8,
+  "max": 14,
+  "andring": "En fjärde våg läggs till: nästa spelare i mittledet går med som fjärde anfallare, så sista vågen blir 4 mot 3.",
+  "org": "En målvakt och minst sju spelare i tre led vid mittlinjen. Plan cirka 20 × 20 m med ett mål.",
+  "rules": "Våg 1: målvakten rullar till spelare 1 som avslutar ensam. Våg 2: två anfaller mot spelare 1. Våg 3: tre anfaller mot två. Våg 4: tre från leden plus nästa i mittledet anfaller mot tre. Försvararna går av efter sin våg. Variant: max två tillslag per spelare.",
+  "points": [
+   "Attackera bollen med sulan och full fart",
+   "2 mot 1: spelbredd och fart",
+   "3 mot 2: in centralt, ut på kanten",
+   "4 mot 3: fyll alla fyra hörn i anfallet"
+  ]
+ },
+ "svb164669": {
+  "name": "Futsal: 3 mot 3 med byte efter avslut – övertalsmål ger 2",
+  "fmt": "Futsal: 3 mot 3 + byten, 2 MV",
+  "kit": {
+   "a": 5,
+   "b": 5,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 10,
+   "players": 12
+  },
+  "min": 10,
+  "max": 14,
+  "andring": "Gör laget mål medan motståndarna är i undertal efter ett byte ger det 2 poäng.",
+  "org": "Två lag med tre spelare och målvakt på planen och två till tre avbytare i ett hörn. Plan cirka 20 × 20 m med två mål.",
+  "rules": "Lagen spelar 3 mot 3. Den som avslutar springer direkt ut och byter med en avbytare i hörnet på motståndarnas förlängda mållinje – så uppstår 3 mot 2 eller 2 mot 1. Mål i övertal ger 2 poäng, annat mål 1 poäng. Går bollen ut bakom mål startar målvakten på den sidan nytt anfall.",
+  "points": [
+   "Utnyttja övertalet direkt",
+   "Skapa yta för dig och medspelaren",
+   "Avsluta – och byt snabbt",
+   "Försvaret: fördröj tills bytet är klart"
+  ]
+ },
+ "svb164660": {
+  "name": "Futsal: driva med översikt – färger och byt boll",
+  "fmt": "Futsal: drivning, alla spelare",
+  "kit": {
+   "a": 8,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 8,
+   "balls": 8,
+   "players": 8
+  },
+  "min": 6,
+  "max": 16,
+  "andring": "Utöver färgerna kan tränaren ropa \"Byt!\" – då lämnar alla sin boll och tar över närmaste medspelares boll.",
+  "org": "Alla spelare med var sin boll. Plan cirka 20 × 20 m med västar och koner i olika färger utspridda.",
+  "rules": "Spelarna driver fritt utan att krocka. Tränaren ropar en följd av färger – spelarna driver till ett föremål i varje färg i rätt ordning. På \"Byt!\" lämnar alla bollen och tar närmaste medspelares boll. Svårighetsgraden höjs med fler färger.",
+  "points": [
+   "Bollen nära fötterna",
+   "Titta upp – undvik krockar",
+   "Använd sulan för riktningsförändring",
+   "Reagera direkt på ropet"
+  ]
+ },
+ "svb164659": {
+  "name": "Futsal: tåpaj före försvararen",
+  "fmt": "Futsal: avslut, 1 MV + försvarare",
+  "kit": {
+   "a": 4,
+   "b": 1,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 4,
+   "balls": 5,
+   "players": 6
+  },
+  "min": 6,
+  "max": 12,
+  "andring": "När passningen slås startar en försvarare från mållinjen. Skytten ska hinna tåpaja innan försvararen är framme.",
+  "org": "En målvakt, två led och en försvarare vid mållinjen. Yta cirka 20 × 20 m med ett mål.",
+  "rules": "Spelaren i mittledet passar ut till spelaren vid sidlinjen. Samtidigt startar försvararen. Mottagaren tar med bollen mot mål med sulan och avslutar snabbt med tåpaj innan försvararen hinner fram. Spelarna byter position, försvararen byts efter fem försök. Byt sida efter en stund.",
+  "points": [
+   "Ta emot med sulan, närmaste fot",
+   "Ta med bollen framåt i mottagningen",
+   "Tåpaj: kort tillslag, ingen lång pendel",
+   "Avsluta innan försvararen är där"
+  ]
+ },
+ "svb164623": {
+  "name": "Futsal: markering med väggpoäng",
+  "fmt": "Futsal: 4 mot 4 + 4 väggar",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 4,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 4,
+   "players": 12
+  },
+  "min": 9,
+  "max": 12,
+  "andring": "Laget med bollen får 1 poäng när det spelar från en vägg till väggen på motsatt sida via minst en spelare inne i ytan.",
+  "org": "Tolv spelare i tre lag om fyra: två lag spelar inne i ytan, ett lag är väggar runt om. Yta cirka 20 × 15 m.",
+  "rules": "Det ena laget markerar och får bara ta bollen från sin egen motspelare eller bryta passningar till hen. Laget med bollen spelar med väggarna – från vägg till motsatt vägg via en spelare inne ger 1 poäng. Väggarna får hålla bollen högst fem sekunder. Vid bolltapp byter lagen roller.",
+  "points": [
+   "Markera: se både boll och motspelare",
+   "Läs spelet – kliv in och bryt",
+   "Bollhållande lag: frigör dig från din markering",
+   "Väggarna: spela snabbt vidare"
+  ]
+ },
+ "svb164622": {
+  "name": "Futsal: skott från fyra hörn förbi passiv försvarare",
+  "fmt": "Futsal: avslut, 1 MV + försvarare",
+  "kit": {
+   "a": 8,
+   "b": 1,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 4,
+   "balls": 9,
+   "players": 10
+  },
+  "min": 8,
+  "max": 14,
+  "andring": "En passiv försvarare står i mitten. Skytten skjuter med foten längst bort från försvararen – mål i bortre hörnet ger 2 poäng.",
+  "org": "En målvakt, fyra led – två vid mittlinjen och två vid kortlinjen – och en passiv försvarare. Yta cirka 20 × 20 m med ett mål.",
+  "rules": "Spelarna på kortlinjen spelar en diagonal boll till leden vid mittlinjen. Skytten väljer: attackera med sulan och skjut, direktskott eller sula fram en gång till förbi försvararen. Mål i bortre hörnet ger 2 poäng, annat mål 1 poäng. Spelarna byter led. Progression: skop-pass och volley.",
+  "points": [
+   "Attackera bollen med foten längst bort",
+   "Höger fot från vänster, vänster fot från höger",
+   "Sula fram för att komma ifrån försvararen",
+   "Sikta på bortre hörnet"
+  ]
+ },
+ "svb164621": {
+  "name": "Futsal: 1 mot 1 skydda slottet – kontra till småmål",
+  "fmt": "Futsal: 1 mot 1, 1 MV",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 6,
+   "balls": 8,
+   "players": 9
+  },
+  "min": 5,
+  "max": 12,
+  "andring": "Vinner försvararen bollen ska hen göra mål i ett småmål vid mittlinjen i stället för att bara driva förbi linjen.",
+  "org": "Två led vid sidlinjen, en målvakt och ett mål. Yta cirka 20 × 12 m med ett \"slott\" av koner i mitten och ett småmål vid mittlinjen.",
+  "rules": "Försvararen passar till anfallaren och går upp i press. Hen styr anfallaren utåt. Tar sig anfallaren in i slottet mellan konerna får försvararen inte fortsätta. Kommer anfallaren förbi på kanten får försvararen följa med. Vinner försvararen bollen kontrar hen mot småmålet vid mittlinjen. Byt led efter varje anfall.",
+  "points": [
+   "Försvararen: in i press medan passningen går",
+   "Snedställd, böjda ben – styr utåt",
+   "Anfallaren: sök vägen in i slottet",
+   "Kontringen: blicken upp, avsluta snabbt"
+  ]
  }
 }
