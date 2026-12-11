@@ -1573,5 +1573,180 @@
    "Blockposition när skottet kommer rakt",
    "Tryck ner bollen mot golvet med handflatorna"
   ]
+ },
+ "svb164777": {
+  "name": "Futsal MV: konflytt, block med fotpass och spliträddning",
+  "fmt": "Futsal MV: 2 målvakter",
+  "kit": {
+   "a": 0,
+   "b": 0,
+   "j": 0,
+   "gk": 2,
+   "goals": 1,
+   "cones": 4,
+   "balls": 6,
+   "players": 2
+  },
+  "min": 2,
+  "max": 6,
+  "andring": "Efter varje blockräddning spelar målvakten bollen tillbaka till Mv2 med fötterna – passningen ska vara klar innan nästa konflytt.",
+  "org": "Två målvakter (eller målvakt och tränare). Yta cirka 8 × 6 m med ett mål och koner på båda sidor.",
+  "rules": "Mv1 tar upp en kon, flyttar den i sidled till den ensamma konen och går tillbaka in i mitten. Mv2 skjuter längs golvet – Mv1 gör blockräddning och passar tillbaka med fötterna. Upprepa med alla koner. Efter sista blocket rundar Mv1 konerna och avslutar med en spliträddning. Byt efter varje omgång.",
+  "points": [
+   "Små korta steg i sidled",
+   "Block: tryck ner bollen med handflatorna",
+   "Fotpassen: träff mitt på bollen, rakt till Mv2",
+   "Split: sträck ut benet längs golvet"
+  ]
+ },
+ "svb164772": {
+  "name": "Futsal MV: snabb igångsättning efter räddning",
+  "fmt": "Futsal MV: 2 MV + 2 utespelare",
+  "kit": {
+   "a": 1,
+   "b": 1,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 6,
+   "balls": 4,
+   "players": 4
+  },
+  "min": 4,
+  "max": 6,
+  "andring": "Räddar målvakten och sätter igång till sin medspelare inom tre sekunder ger ett mål i det anfallet 2 poäng.",
+  "org": "Två lag med en målvakt och en utespelare vardera. Yta cirka 18 × 14 m med två mål.",
+  "rules": "Målvakten sätter igång till sin utespelare som ska avsluta. Försvararen täcker passivt de centrala ytorna och stannar på offensiv planhalva. Räddar den andra målvakten sätter hen direkt igång till sin medspelare – inom tre sekunder ger mål 2 poäng, annars 1 poäng.",
+  "points": [
+   "Tajma igångsättningen med anfallarens rörelse",
+   "Snabbt i position – täck så mycket av målet som möjligt",
+   "Fånga och sätt igång direkt",
+   "Välj utrullning eller utkast efter avståndet"
+  ]
+ },
+ "svb164725": {
+  "name": "Futsal MV: grundräddningar – tre avslutsalternativ",
+  "fmt": "Futsal MV: 3 målvakter",
+  "kit": {
+   "a": 0,
+   "b": 0,
+   "j": 0,
+   "gk": 3,
+   "goals": 1,
+   "cones": 2,
+   "balls": 8,
+   "players": 3
+  },
+  "min": 3,
+  "max": 6,
+  "andring": "Ett tredje alternativ läggs till: pivoten (Mv2) kan lägga av bollen till direktskott från Mv3. Målvakten måste läsa tre olika avslut.",
+  "org": "Tre målvakter (eller målvakt och två skyttar). Yta cirka 12 × 8 m med ett mål.",
+  "rules": "Mv2 står strax utanför straffområdet som pivot och Mv3 fyra meter längre ut. De passar några gånger. Sedan: Mv2 vänder upp och skjuter, Mv3 sular fram och skjuter utifrån, eller Mv2 lägger av till direktskott från Mv3. Mv1 läser och räddar. Byt efter några avslut.",
+  "points": [
+   "Läs spelet – var beredd på olika avslut",
+   "Pivoten vänder: ut snabbt och blockera",
+   "Skott utifrån: välj räddning",
+   "Avläggning: förflytta innan skottet"
+  ]
+ },
+ "svb164723": {
+  "name": "Futsal MV: block, knäslide och snabb utrullning",
+  "fmt": "Futsal MV: 3 målvakter",
+  "kit": {
+   "a": 0,
+   "b": 0,
+   "j": 0,
+   "gk": 3,
+   "goals": 1,
+   "cones": 6,
+   "balls": 6,
+   "players": 3
+  },
+  "min": 3,
+  "max": 6,
+  "andring": "Efter knäsliden reser sig målvakten och rullar snabbt ut bollen genom en av två konportar vid sidlinjen – träff ger 1 poäng.",
+  "org": "Tre målvakter (eller målvakt och tränare). Yta cirka 25 × 20 m med ett mål och två konportar vid sidlinjerna.",
+  "rules": "Mv1 och Mv3 passar några gånger. Mv1 går framåt och blockerar Mv3:s avslut, tillbaka till utgångsläget och ut mot Mv2 som skjuter längs golvet – Mv1 räddar med knäslide. Sedan upp och utrullning genom en konport. Byt efter två repetitioner.",
+  "points": [
+   "Block: låg kroppsställning, nära bollhållaren",
+   "Knäslide: ner på knät i skottriktningen",
+   "Upp snabbt efter räddningen",
+   "Utrullningen: låg och exakt"
+  ]
+ },
+ "svb164722": {
+  "name": "Futsal MV: utkast, räddning och avslut – poängtävling",
+  "fmt": "Futsal MV: 3 målvakter",
+  "kit": {
+   "a": 0,
+   "b": 0,
+   "j": 0,
+   "gk": 3,
+   "goals": 1,
+   "cones": 5,
+   "balls": 6,
+   "players": 3
+  },
+  "min": 3,
+  "max": 6,
+  "andring": "Övningen blir en poängtävling: träff i kastzonen ger 1 poäng, räddning ger 1 poäng och mål ger skytten 1 poäng. Flest poäng efter fyra omgångar vinner.",
+  "org": "Tre målvakter (eller målvakt och tränare). Yta cirka 25 × 20 m med ett mål och en kastzon med en kon på motståndarnas planhalva.",
+  "rules": "Mv1 gör utkast mot konen i kastzonen. Sedan utrullning till Mv2 vid sidlinjen, som driver, passar Mv3, får tillbaka och avslutar. Mv1 räddar. Poäng: kastzonen 1, räddning 1, mål 1. Byt uppgifter efter 3–4 omgångar och variera avsluten.",
+  "points": [
+   "Utkastet: handbollspassning som avslutas med en stöt",
+   "Varierade höga och låga utkast",
+   "Skytten: blicken uppe, bra passning",
+   "Välj räddning efter avslutet"
+  ]
+ },
+ "svb164721": {
+  "name": "Futsal MV: palmning, block och split – okänd ordning",
+  "fmt": "Futsal MV: 3 målvakter",
+  "kit": {
+   "a": 0,
+   "b": 0,
+   "j": 0,
+   "gk": 3,
+   "goals": 1,
+   "cones": 2,
+   "balls": 6,
+   "players": 3
+  },
+  "min": 3,
+  "max": 6,
+  "andring": "Mv2 och Mv3 bestämmer själva vem som avslutar först – målvakten vet inte i förväg vilket avslut som kommer.",
+  "org": "Tre målvakter (eller målvakt och tränare). Yta cirka 8 × 8 m med ett mål.",
+  "rules": "Mv1 gör snabba sidledsförflyttningar och rör båda stolparna. Sedan avslutar antingen Mv3 från kanten (palmning) eller Mv2 nära stolpen (blockräddning) – ordningen varierar. Efter andra avslutet reser sig Mv1 och räddar ett skott längs golvet med split. Turas om.",
+  "points": [
+   "Små korta steg i sidled",
+   "Palmning: sträckta fingrar, båda händerna",
+   "Block: låg kroppsställning",
+   "Läs vem som skjuter – förflytta tidigt"
+  ]
+ },
+ "svb164720": {
+  "name": "Futsal MV: palmning och split + avslutande blockräddning",
+  "fmt": "Futsal MV: 2 målvakter",
+  "kit": {
+   "a": 0,
+   "b": 0,
+   "j": 0,
+   "gk": 2,
+   "goals": 1,
+   "cones": 3,
+   "balls": 6,
+   "players": 2
+  },
+  "min": 2,
+  "max": 6,
+  "andring": "Efter spliträddningen kommer ett fjärde avslut: Mv2 sular fram en ny boll och skjuter rakt – målvakten ska upp och göra en blockräddning.",
+  "org": "Två målvakter (eller målvakt och tränare). Yta cirka 8 × 8 m med ett mål och tre koner.",
+  "rules": "Mv1 rör första konen – Mv2 skjuter i luften, palmning. Till andra konen – palmning. Till tredje konen – skott längs golvet, spliträddning. Sedan upp direkt: Mv2 sular fram och skjuter, Mv1 blockerar. Turas om, byt sida efter en stund.",
+  "points": [
+   "Små korta steg i sidled",
+   "Palmning: styr bollen bort med båda händerna",
+   "Split: sträck ut benet längs golvet",
+   "Upp direkt efter splitten"
+  ]
  }
 }
