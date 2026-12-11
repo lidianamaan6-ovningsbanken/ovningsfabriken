@@ -1223,5 +1223,180 @@
    "Passa precis när ytan öppnas",
    "Ta emot rättvänd och spela vidare"
   ]
+ },
+ "svb35673": {
+  "name": "Futsal MV: tillbakaspel, förflyttning och dubbelräddning",
+  "fmt": "Futsal MV: 2 målvakter + tränare",
+  "kit": {
+   "a": 0,
+   "b": 0,
+   "j": 0,
+   "gk": 2,
+   "goals": 1,
+   "cones": 4,
+   "balls": 8,
+   "players": 2
+  },
+  "min": 2,
+  "max": 6,
+  "andring": "Efter den första räddningen skjuter tränaren direkt ett andra skott mot andra halvan av målet – målvakten ska resa sig och förflytta sig igen.",
+  "org": "Två målvakter och en målvaktstränare. Yta cirka 7 × 7 m med ett mål och bollar hos tränaren.",
+  "rules": "Mv1 startar mitt i målet och flyttar till ena stolpen. Mv2 passar, Mv1 spelar tillbaka med ett tillslag och förflyttar sig till andra halvan. Tränaren skjuter – Mv1 räddar och tar direkt ett andra skott mot motsatt halva. Byt efter tre repetitioner.",
+  "points": [
+   "Passa med träff mitt på bollen",
+   "Tyngden på främre delen av fötterna",
+   "Snabba sidledssteg – korsa inte benen",
+   "Upp i grundposition direkt efter första räddningen"
+  ]
+ },
+ "svb34246": {
+  "name": "Futsal: hög press 4 mot 4 med joker bakåt",
+  "fmt": "Futsal: 4 mot 4 + joker, 2 MV",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 1,
+   "gk": 2,
+   "goals": 2,
+   "cones": 6,
+   "balls": 8,
+   "players": 11
+  },
+  "min": 9,
+  "max": 13,
+  "andring": "Det anfallande laget får en joker bakåt som spelar direkt. Erövrar det pressande laget bollen och gör mål inom fem sekunder ger det 2 poäng.",
+  "org": "Två målvakter, två lag om fyra och en joker. Plan cirka 40 × 20 m med två mål.",
+  "rules": "Målvakten rullar ut till en medspelare på egen planhalva. Tre försvarare pressar högt och den fjärde markerar pivoten. Anfallarna får spela via jokern och ska nå pivoten. Bollvinst och mål inom fem sekunder ger 2 poäng, annars 1 poäng.",
+  "points": [
+   "Utgångspositioner: stäng passningen till pivoten",
+   "Kort avstånd mellan försvararna",
+   "Pressa med kroppen snett – styr åt ett håll",
+   "Avsluta snabbt efter bollvinst"
+  ]
+ },
+ "svb35791": {
+  "name": "Futsal: 3 mot 3 + jokrar på kortsidorna",
+  "fmt": "Futsal: 3 mot 3 + 2 jokrar",
+  "kit": {
+   "a": 3,
+   "b": 3,
+   "j": 2,
+   "gk": 0,
+   "goals": 0,
+   "cones": 6,
+   "balls": 6,
+   "players": 8
+  },
+  "min": 8,
+  "max": 12,
+  "andring": "I stället för en joker i spelet står två jokrar på var sin kortsida. Efter fem passningar ger bolltransport över kortsidan 1 poäng – passning till jokern på motståndarnas kortsida ger 2 poäng.",
+  "org": "Åtta spelare: två lag om tre och två jokrar. Plan cirka 14 × 20 m med koner.",
+  "rules": "Lagen spelar 3 mot 3. Båda jokrarna spelar med laget som har bollen och rör sig längs sin kortsida. Efter fem passningar får laget göra poäng: driv över motståndarnas kortsida (1 poäng) eller passa jokern där (2 poäng). Jokern spelar direkt tillbaka in.",
+  "points": [
+   "Skapa 2 mot 1 med jokern bakom",
+   "Dummy runs öppnar ytan",
+   "Rotera – kantspelaren tar central position",
+   "Spelvänd via den bakre jokern"
+  ]
+ },
+ "svb140456": {
+  "name": "Futsal: 1 mot 1 + MV med kontring till konport",
+  "fmt": "Futsal: 1 mot 1 + MV",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 8,
+   "balls": 8,
+   "players": 9
+  },
+  "min": 5,
+  "max": 13,
+  "andring": "Vinner försvararen eller målvakten bollen ska de kontra genom en av två konportar vid mittlinjen – lyckas det får försvaret 1 poäng.",
+  "org": "Två led, en målvakt och ett mål. Yta cirka 15 × 12 m med två konportar vid mittlinjen.",
+  "rules": "Målvakten kastar eller rullar till anfallaren. Samtidigt springer en försvarare ut och det blir 1 mot 1 + MV. Mål ger anfallaren 1 poäng. Bollvinst eller räddning: försvararen eller målvakten kontrar genom en konport för 1 poäng. Byt led efter varje försök.",
+  "points": [
+   "Attackera bollen med sulan",
+   "Tempoväxling och riktningsförändring förbi försvararen",
+   "Försvararen: bryt mellan tillslagen",
+   "Målvakten: fånga med kroppen bakom och starta kontringen"
+  ]
+ },
+ "svb140459": {
+  "name": "Futsal: 3 mot 3 + joker mot två mål",
+  "fmt": "Futsal: 3 mot 3 + joker",
+  "kit": {
+   "a": 3,
+   "b": 3,
+   "j": 1,
+   "gk": 0,
+   "goals": 4,
+   "cones": 8,
+   "balls": 6,
+   "players": 7
+  },
+  "min": 7,
+  "max": 9,
+  "andring": "En joker spelar med laget som har bollen. Mål i det ena målet efter en spelvändning från andra sidan ger 2 poäng.",
+  "org": "Sju spelare: två lag om tre och en joker. Yta cirka 15 × 12 m med två små mål på varje kortsida.",
+  "rules": "3 mot 3 + joker. Varje lag anfaller två små mål. Vanligt mål ger 1 poäng. Spelar laget bollen från ena kanten till den andra och gör mål i målet på andra sidan ger det 2 poäng. Variera genom att vända planen så att den blir bred och kort.",
+  "points": [
+   "Titta upp – vilket mål är öppet?",
+   "Vänd spelet när motståndarna klumpar ihop sig",
+   "Ta tillbaka bollen direkt efter bollförlust",
+   "Jokern: spela bort från trycket"
+  ]
+ },
+ "svb140060": {
+  "name": "Futsal: ta bollen – med genombrottspoäng",
+  "fmt": "Futsal: 4 mot 4 i tre zoner",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 8,
+   "balls": 8,
+   "players": 8
+  },
+  "min": 6,
+  "max": 10,
+  "andring": "Bollhållaren får nu också göra poäng: driver hen bollen hela vägen genom mittzonen in i zon C ger det 1 poäng för det anfallande laget.",
+  "org": "Åtta spelare i två lag. Yta cirka 20 × 12 m indelad i tre zoner: A, B (större mittzon) och C.",
+  "rules": "Anfallarna hämtar var sin boll i zon A och driver in i zon B. Försvararna erövrar bollar och driver in dem i zon C. Anfallaren som tar sig igenom till zon C med bollen ger sitt lag 1 poäng. Inga passningar. Ta tid tills alla bollar ligger i zon C, byt sedan uppgifter.",
+  "points": [
+   "Kroppen mellan boll och motståndare, gärna snedställd",
+   "Kontrollera bollen med sulan",
+   "Försvarare: kom nära och bryt mellan tillslagen",
+   "Ställ om direkt vid bollvinst"
+  ]
+ },
+ "svb69880": {
+  "name": "Futsal: vågor 1–2–3 med kontring till konportar",
+  "fmt": "Futsal: övertalsvågor, 1 MV",
+  "kit": {
+   "a": 6,
+   "b": 0,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 4,
+   "balls": 6,
+   "players": 7
+  },
+  "min": 7,
+  "max": 14,
+  "andring": "Vinner försvararna bollen eller räddar målvakten får försvaret kontra genom en av två konportar vid mittlinjen – det ger 1 poäng.",
+  "org": "En målvakt och minst sex utespelare i tre led vid mittlinjen. Plan cirka 20 × 20 m med ett mål och två konportar vid mittlinjen.",
+  "rules": "Våg 1: målvakten rullar till spelare 1 som avslutar ensam. Våg 2: nästa boll till en kantspelare – två anfaller mot spelare 1 som nu försvarar. Våg 3: tre anfaller mot två. Bollvinst eller räddning: kontra genom en konport för 1 poäng.",
+  "points": [
+   "Attackera bollen med sulan och full fart",
+   "2 mot 1: använd bredden",
+   "3 mot 2: in centralt, sedan 2 mot 1 på kanten",
+   "Försvaret: styr ut mot kanten, stäng passningen i sidled"
+  ]
  }
 }
