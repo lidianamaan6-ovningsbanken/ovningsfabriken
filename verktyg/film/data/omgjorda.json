@@ -1048,5 +1048,180 @@
    "Sidledsförflyttning utan korsade ben",
    "Fånga med händerna bakom bollen"
   ]
+ },
+ "svb35761": {
+  "name": "Futsal: 4 mot 4 + väggar med byte efter mål",
+  "fmt": "Futsal 4 mot 4 + 2 väggar + 2 MV",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 2,
+   "gk": 2,
+   "goals": 2,
+   "cones": 8,
+   "balls": 9,
+   "players": 12
+  },
+  "min": 10,
+  "max": 12,
+  "andring": "Väggarna spelar bara direkt, mål efter en väggpassning ger 2 poäng och målskytten byter direkt plats med väggen.",
+  "org": "Två målvakter, åtta utespelare i två lag och två väggar, en på varje långsida (12 spelare). Futsalyta cirka 30 × 15 m med två mål.",
+  "rules": "Spel 4 mot 4. Väggarna spelar med laget som har bollen och får bara spela direkt, men får avsluta. Mål ger 1 poäng, och mål direkt efter en väggpassning ger 2 poäng. Den som gör mål byter plats med väggen på sin sida.",
+  "points": [
+   "Sök avslut så ofta det går",
+   "Använd väggen för att spela er förbi en försvarare",
+   "Löp in i ytan efter väggpassningen",
+   "Vid byte: in i spelet direkt"
+  ]
+ },
+ "svb35764": {
+  "name": "Futsal: skop-pass och avslut i hörnzon",
+  "fmt": "Futsal: 2 MV, 6 utespelare, avslut",
+  "kit": {
+   "a": 6,
+   "b": 0,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 6,
+   "balls": 6,
+   "players": 7
+  },
+  "min": 6,
+  "max": 10,
+  "andring": "Två markerade hörnzoner i målet; mål i en hörnzon ger 2 poäng, och mottagaren ropar hur bollen kommer tillbaka (\"Volley!\" eller \"Rull!\").",
+  "org": "Två målvakter (en vilar) och sex utespelare i par. Yta cirka 20 × 20 m med ett mål. Koner vid stolparna markerar två hörnzoner.",
+  "rules": "Bollhållaren chippar bollen till sin medspelare utanför straffområdet, som fångar den med händerna. Medspelaren ropar och lämnar tillbaka: kastar upp bollen för volley eller rullar den för direktskott. Bollhållaren avslutar. Mål i en hörnzon ger 2 poäng, annars 1. Paren byter roller efter varje avslut.",
+  "points": [
+   "Chippa med tån under bollen",
+   "Volley: titta på bollen hela vägen, låst fotled",
+   "Direktskott: stödjebenet bredvid bollen",
+   "Sikta på hörnen"
+  ]
+ },
+ "svb35779": {
+  "name": "Futsal: kontringsvågor med nedräkning",
+  "fmt": "Futsal: kontringsvågor, 2 MV + 7 utespelare",
+  "kit": {
+   "a": 4,
+   "b": 3,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 6,
+   "balls": 7,
+   "players": 9
+  },
+  "min": 9,
+  "max": 11,
+  "andring": "Varje kontringsvåg ska avslutas inom sex sekunder, annars får det försvarande laget en poäng.",
+  "org": "Två målvakter och sju utespelare: gult lag om fyra och blått lag om tre. Futsalyta cirka 40 × 20 m med två mål.",
+  "rules": "Gul spelare löper längs kanten och målvakten gör utkast framför hen, som avslutar mot blå målvakt. Direkt efter kontrar blått 2 mot 1, sedan gult 3 mot 2 och till sist blått 4 mot 3. Varje våg har sex sekunder på sig att avsluta – hinner den inte får försvarande lag 1 poäng. Därefter paus eller sju nya utespelare.",
+  "points": [
+   "Målvakten: utkast tidigt framför löparen",
+   "Kontra med fart – spring raka vägen mot mål",
+   "Bred och djup – skapa överläge",
+   "Försvarare: fördröj tills hjälpen kommer"
+  ]
+ },
+ "svb35786": {
+  "name": "Futsal: kontring 2 mot 0 med inspel",
+  "fmt": "Futsal: 2 MV, 10 utespelare, kontringar",
+  "kit": {
+   "a": 10,
+   "b": 0,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 6,
+   "balls": 9,
+   "players": 12
+  },
+  "min": 8,
+  "max": 14,
+  "andring": "Två löpare i stället för en: inspel till medlöparen som gör mål direkt ger 2 poäng, och målvakten som fångar startar direkt nästa kontring.",
+  "org": "Två målvakter och tio utespelare i led vid båda målen. Futsalyta cirka 28 × 20 m med två mål.",
+  "rules": "Två spelare löper längs kanterna. Mv1 gör utkast framför den ena, som tar emot och spelar in till medlöparen eller avslutar själv. Mål direkt på inspel ger 2 poäng, annars 1. Direkt efter avslutet gör Mv2 utkast åt andra hållet till nästa löparpar. Fångar Mv2 avslutet gör hen utkastet direkt.",
+  "points": [
+   "Målvakten: utkast i ytan framför löparen",
+   "Löpare: full fart längs kanten",
+   "Spela in snett bakåt till medlöparen",
+   "Avsluta på första tillslaget"
+  ]
+ },
+ "svb35793": {
+  "name": "Futsal: spelvändning via jokrar på tre passningar",
+  "fmt": "Futsal 4 mot 4 + 4 jokrar",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 4,
+   "gk": 0,
+   "goals": 0,
+   "cones": 8,
+   "balls": 9,
+   "players": 12
+  },
+  "min": 10,
+  "max": 12,
+  "andring": "Jokrarna spelar bara direkt, och en spelvändning från en joker till jokern mittemot inom tre passningar ger 2 poäng.",
+  "org": "Tolv utespelare: två lag om fyra och fyra jokrar, en vid varje sida. Futsalyta cirka 20 × 20 m.",
+  "rules": "Lagen spelar 4 mot 4. En passning till en joker måste gå vidare till en annan spelare i samma lag, och jokern spelar direkt. Tar en spelare emot från en joker och passar till jokern på motsatt sida ger det 1 poäng – sker det inom tre passningar ger det 2 poäng.",
+  "points": [
+   "Titta upp innan du tar emot",
+   "Öppna kroppen mot motsatt sida",
+   "Snabba passningar längs marken",
+   "Jokrarna: rör er längs sidan för att vara spelbara"
+  ]
+ },
+ "svb35799": {
+  "name": "Futsal: screen och genombrott till port",
+  "fmt": "Futsal: screen, 8 spelare",
+  "kit": {
+   "a": 6,
+   "b": 2,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 6,
+   "balls": 6,
+   "players": 8
+  },
+  "min": 6,
+  "max": 10,
+  "andring": "Efter screenen blir försvararen aktiv och bollhållaren ska driva genom en konport – lyckas det ger det 1 poäng.",
+  "org": "Åtta spelare: två anfallsled och två försvarare. Yta cirka 10 × 20 m med en konport i bortre änden.",
+  "rules": "Bollhållaren passar till en medspelare och följer passningen för att screena försvararen. Den nya bollhållaren tar emot, går runt screenen och driver mot konporten medan försvararen försöker stoppa. Genom porten ger 1 poäng. Anfallarna byter led, försvararna byter efter fem försök.",
+  "points": [
+   "Screenen: stå still, bred och stabil – inget fasthållande",
+   "Bollhållaren: gå tätt runt screenen",
+   "Tajma passningen med screenen",
+   "Accelerera efter screenen"
+  ]
+ },
+ "svb35807": {
+  "name": "Futsal: dummy runs mot passiv försvarare",
+  "fmt": "Futsal: dummy runs, 6 spelare + försvarare",
+  "kit": {
+   "a": 6,
+   "b": 1,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 6,
+   "balls": 6,
+   "players": 7
+  },
+  "min": 5,
+  "max": 9,
+  "andring": "En passiv försvarare i mitten måste lockas med på dummy-löpningen – först då får passningen till medspelaren bakom gå.",
+  "org": "Sex spelare i två led och en försvarare. Yta cirka 5 × 20 m.",
+  "rules": "En spelare gör en dummy run och drar med sig försvararen. Bollhållaren passar till medspelaren bakom precis när dummy-löpningen är klar. Medspelaren tar emot och spelar vidare, och den tidigare bollhållaren ställer sig sist i ledet. Följer försvararen inte med får dummy-löparen själv bollen. Övningen fortsätter från andra sidan.",
+  "points": [
+   "Dummy run: sälj löpningen med fart",
+   "Bollhållaren: läs försvararen",
+   "Passa precis när ytan öppnas",
+   "Ta emot rättvänd och spela vidare"
+  ]
  }
 }
