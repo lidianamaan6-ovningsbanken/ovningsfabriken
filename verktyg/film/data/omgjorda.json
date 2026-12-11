@@ -3673,5 +3673,180 @@
    "Små hopp – kontroll före fart",
    "Andas och ta det lugnt"
   ]
+ },
+ "svb307": {
+  "name": "Lek: tafatt – fri med bollen vid foten",
+  "fmt": "Lek: alla barn",
+  "kit": {
+   "a": 6,
+   "b": 2,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 2,
+   "players": 8
+  },
+  "min": 6,
+  "max": 30,
+  "andring": "Fotbollarna passas med fötterna i stället för att kastas. Den som står med sulan på en fotboll kan inte bli kullad. Jägarna kullar genom att nudda.",
+  "org": "Obegränsat antal barn. Två jägare och två eller tre fotbollar. Yta cirka 20 × 20 m markerad med koner.",
+  "rules": "Två jägare försöker kulla de övriga genom att nudda dem. De övriga passar två eller tre fotbollar mellan sig längs marken. Den som har sulan på en fotboll kan inte bli kullad. Den som blir kullad blir ny jägare, och jägaren blir vanlig spelare. Avsluta med blandade rörelser: rulla bakåt, kullerbytta och twisthopp.",
+  "points": [
+   "Passa till den som är jagad",
+   "Ropa på bollen",
+   "Sulan på bollen – fri",
+   "Titta upp hela tiden"
+  ]
+ },
+ "svb314": {
+  "name": "Målvakt: fånga avslut – fem i rad",
+  "fmt": "Duell: målvakt två och två",
+  "kit": {
+   "a": 2,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 2,
+   "cones": 2,
+   "balls": 4,
+   "players": 2
+  },
+  "min": 2,
+  "max": 12,
+  "andring": "Varannan boll skjuts längs marken och varannan i midjehöjd. Fem fångade bollar i rad utan retur ger 1 poäng.",
+  "org": "Två barn och två mål på 5–8 meters avstånd. Bollar.",
+  "rules": "A skjuter till B, som fångar bollen. B skjuter tillbaka till A, som fångar, och så vidare. Varannan boll längs marken, varannan i midjehöjd. Fem i rad utan retur ger 1 poäng.",
+  "points": [
+   "Längs marken: händerna bakom bollen, fingrarna mot marken",
+   "Midjehöjd: korgen mot magen",
+   "Kroppen bakom bollen",
+   "Ingen retur – håll fast"
+  ]
+ },
+ "svb315": {
+  "name": "Målvakt: kasta sig från knä – höger eller vänster",
+  "fmt": "Duell: målvakt två och två",
+  "kit": {
+   "a": 2,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 2,
+   "cones": 2,
+   "balls": 4,
+   "players": 2
+  },
+  "min": 2,
+  "max": 12,
+  "andring": "Skytten väljer sida i slumpvis ordning. Målvakten räknar fångade bollar av sex och försöker slå sitt rekord.",
+  "org": "Två barn och två mål på 5–8 meters avstånd. Bollar.",
+  "rules": "A står på knä med 90 grader i knäleden och rak rygg. B skjuter bollen vid sidan om A, till höger eller vänster i slumpvis ordning. A böjer överkroppen åt sidan och fångar bollen. A räknar fångster av sex, sedan byter de uppgift. Progression: kasta sig från stående.",
+  "points": [
+   "Rak rygg – titta på bollen",
+   "Fall åt sidan – inte bakåt",
+   "Båda händerna på bollen",
+   "Upp snabbt igen"
+  ]
+ },
+ "svb316": {
+  "name": "Spel 3 mot 3 med målvakter – räddningar ger poäng",
+  "fmt": "Smålagsspel: 3 + MV mot 3 + MV",
+  "kit": {
+   "a": 3,
+   "b": 3,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 8,
+   "players": 8
+  },
+  "min": 8,
+  "max": 8,
+  "andring": "Målvakten får 1 poäng för varje räddning. Den målvakt som räddat flest under sin period vinner.",
+  "org": "Åtta barn. Spelplan 25 × 20 m med två mål. Gör flera planer om ni är många.",
+  "rules": "Spel 3 mot 3 med målvakter. Mål ger laget 1 poäng och en räddning ger målvakten 1 poäng. Målvakten sätter igång spelet med ett utkast till en medspelare. Byt målvakt efter några minuter.",
+  "points": [
+   "Målvakten: grundposition – stå på tå",
+   "Kroppen bakom bollen",
+   "Kasta ut snabbt till fri medspelare",
+   "Utespelare: skjut när du har läge"
+  ]
+ },
+ "svb317": {
+  "name": "Målvakt: skott och räddning – två tillslag",
+  "fmt": "Duell: målvakt två och två",
+  "kit": {
+   "a": 2,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 2,
+   "cones": 2,
+   "balls": 4,
+   "players": 2
+  },
+  "min": 2,
+  "max": 12,
+  "andring": "Skytten får bara två tillslag, ett för att spela fram bollen och ett för skottet. Räddning ger målvakten 1 poäng och mål ger skytten 1 poäng.",
+  "org": "Två barn och två mål mitt emot varandra på 14–18 meters avstånd. Bollar.",
+  "rules": "A spelar fram bollen och skjuter mot B, med högst två tillslag. B räddar och spelar sedan fram bollen och skjuter mot A. Räddning ger målvakten 1 poäng och mål ger skytten 1 poäng. Alternativ: A rullar bollen mot B, som skjuter direkt.",
+  "points": [
+   "Skytten: spela fram – titta – skjut",
+   "Målvakten: kliv fram och gör dig stor",
+   "Kroppen bakom bollen",
+   "Snabbt upp och till nästa"
+  ]
+ },
+ "svb318": {
+  "name": "Målvakt: fånga djupledspassningen i farten",
+  "fmt": "Lek: alla barn",
+  "kit": {
+   "a": 6,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 3,
+   "players": 6
+  },
+  "min": 6,
+  "max": 20,
+  "andring": "Den som har boll passar en djupledspassning framför en spelare utan boll. Spelaren springer ikapp och fångar bollen med händerna med målvaktsgrepp innan den stannar.",
+  "org": "Lika många bollar som halva antalet barn. Yta 15–20 × 25–30 meter markerad med koner.",
+  "rules": "Hälften av barnen driver runt med var sin boll. Plötsligt ropar de namnet på en spelare utan boll och passar en djupledspassning framför hen. Spelaren springer ikapp, fångar bollen med målvaktsgrepp, lägger ner den och driver vidare. Den som passade blir spelare utan boll.",
+  "points": [
+   "Ropa namnet först",
+   "Passa framför – i farten",
+   "Fånga med båda händerna",
+   "Lägg ner och driv vidare"
+  ]
+ },
+ "svb319": {
+  "name": "2 mot 1 med målvakt – väggpass ger dubbelt",
+  "fmt": "Smålagsspel: 2 mot 1 + MV",
+  "kit": {
+   "a": 2,
+   "b": 2,
+   "j": 0,
+   "gk": 0,
+   "goals": 2,
+   "cones": 4,
+   "balls": 6,
+   "players": 4
+  },
+  "min": 4,
+  "max": 8,
+  "andring": "Avslut och mål efter en väggpassning mellan anfallarna ger 2 poäng. Övriga mål ger 1 poäng.",
+  "org": "Fyra barn. Spelplan cirka 20 × 15 meter med två mål (eller konmål).",
+  "rules": "A och B anfaller mot C, och D är målvakt. A och B spelar sig fram till friläge för att avsluta. Mål efter väggpassning ger 2 poäng. Efter avslutat anfall eller brytning vänder övningen: C och D anfaller mot B, och A är målvakt.",
+  "points": [
+   "Väggpassning förbi försvararen",
+   "Spring direkt efter passningen",
+   "Avsluta tidigt i friläget",
+   "Målvakten: gå ut och möt"
+  ]
  }
 }
