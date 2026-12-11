@@ -1,37 +1,37 @@
 {
- "svb96635": {
-  "fil": "render_egen3.py",
-  "titel": "Uppbyggnad genom tre zoner Med sidojoker",
+ "svb96611": {
+  "fil": "render_egen4.py",
+  "titel": "3 mot 1 på varje halva Med returpoäng",
   "fel": []
  },
- "svb96685": {
-  "fil": "render_egen3.py",
-  "titel": "Långa eller korta hörnet Tränaren ropar",
+ "svb96613": {
+  "fil": "render_egen4.py",
+  "titel": "4 mot 4 + joker Med långskottspoäng",
   "fel": []
  },
- "svb96609": {
-  "fil": "render_egen3.py",
-  "titel": "Målvaktsmatch Skottzon och blockpoäng",
+ "svb96618": {
+  "fil": "render_egen4.py",
+  "titel": "Djupledsbollar Med utspel genom port",
   "fel": []
  },
- "svb96606": {
-  "fil": "render_egen3.py",
-  "titel": "Fånga och passa Med två bollar",
+ "svb96686": {
+  "fil": "render_egen4.py",
+  "titel": "Vägg och avslut Med utkast till nästa led",
   "fel": []
  },
- "svb89745": {
-  "fil": "render_egen3.py",
-  "titel": "4 mot 4 med kantjokrar Löpning in i anfallszonen",
+ "svb96687": {
+  "fil": "render_egen4.py",
+  "titel": "3 mot 3 med mittjokrar Snabb omställning",
   "fel": []
  },
- "svb89744": {
-  "fil": "render_egen3.py",
-  "titel": "Målvaktsmatch Tre passningar och nedräkning",
+ "svb89742": {
+  "fil": "render_egen4.py",
+  "titel": "Blockera eller bryt Dribbling mot två portar",
   "fel": []
  },
- "svb89743": {
-  "fil": "render_egen3.py",
-  "titel": "Blockera friläget Med jagande försvarare",
+ "svb89741": {
+  "fil": "render_egen4.py",
+  "titel": "Bryt djupledspassningen Tränaren ropar sida",
   "fel": []
  }
 }
