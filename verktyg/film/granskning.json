@@ -1,37 +1,37 @@
 {
- "svb164601": {
-  "fil": "render_egen15.py",
-  "titel": "Futsal: rotationer i 4-0 Mot två passiva försvarare",
+ "svb100866": {
+  "fil": "render_egen16.py",
+  "titel": "7 mot 7 + joker Speluppbyggnad från målvakten",
   "fel": []
  },
- "svb164600": {
-  "fil": "render_egen15.py",
-  "titel": "Futsal: avslut efter rotation i 3-1 Markerad pivot",
+ "svb100860": {
+  "fil": "render_egen16.py",
+  "titel": "2 mot 1 på varje planhalva Joker på mittlinjen",
   "fel": []
  },
- "svb164599": {
-  "fil": "render_egen15.py",
-  "titel": "Futsal: rotation på tre spelare Attackera ytan",
+ "svb140449": {
+  "fil": "render_egen16.py",
+  "titel": "Futsal: 3 mot 3 med fredad målvakt Snabbt anfall ger dubbelt",
   "fel": []
  },
- "svb164598": {
-  "fil": "render_egen15.py",
-  "titel": "Futsal: spelvändning Efter försvararens position",
+ "svb140072": {
+  "fil": "render_egen16.py",
+  "titel": "Futsal: distansskott i 2 mot 1 Skott från egen halva ger 2",
   "fel": []
  },
- "svb164596": {
-  "fil": "render_egen15.py",
-  "titel": "Futsal: passa och ta emot 30-sekundersutmaning",
+ "svb140062": {
+  "fil": "render_egen16.py",
+  "titel": "Futsal: spelbarhet Två bollar och en joker",
   "fel": []
  },
- "svb100857": {
-  "fil": "render_egen15.py",
-  "titel": "Pendelspel Genom tredjedelarna – på passningar",
+ "svb140440": {
+  "fil": "render_egen16.py",
+  "titel": "Futsal: spel mot fyra konmål Driv igenom och passa",
   "fel": []
  },
- "svb100858": {
-  "fil": "render_egen15.py",
-  "titel": "5 mot 3 med målvakter Passningspoäng och återerövring",
+ "svb140439": {
+  "fil": "render_egen16.py",
+  "titel": "Futsal: pendelspel genom tre zoner Fram och tillbaka",
   "fel": []
  }
 }

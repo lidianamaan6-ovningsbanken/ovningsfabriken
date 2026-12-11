@@ -2623,5 +2623,180 @@
    "Spelavstånd: inte för nära, inte för långt",
    "Ställ om direkt vid bolltapp"
   ]
+ },
+ "svb100866": {
+  "name": "7 mot 7 + joker – speluppbyggnad från målvakten",
+  "fmt": "Smålagsspel: 6 + 6 + joker + 2 MV",
+  "kit": {
+   "a": 6,
+   "b": 6,
+   "j": 1,
+   "gk": 2,
+   "goals": 2,
+   "cones": 8,
+   "balls": 10,
+   "players": 15
+  },
+  "min": 14,
+  "max": 16,
+  "andring": "En joker spelar med laget som bygger upp, så det blir 7 + 1 mot 7. En passning genom alla tre tredjedelar längs marken ger 1 poäng.",
+  "org": "Två målvakter, en joker och två lag om sex utespelare. Yta cirka 45 × 28 m med två mål och tredjedelar markerade med koner.",
+  "rules": "Spelet startar med att tränaren passar en back i lag X. Backen spelar till målvakten medan lag O går fram från retreatlinjen och pressar. Jokern spelar alltid med laget som har bollen. När bollen går ut startar tränaren med en passning till det andra laget. Mål ger 1 poäng, och en passning genom alla tre tredjedelar längs marken ger 1 poäng.",
+  "points": [
+   "Använd målvakten i trånga lägen",
+   "Spela från tredjedel till tredjedel, helst på marken",
+   "Jokern söker fri yta mellan motståndarna",
+   "Håll ihop laget – flytta upp tillsammans"
+  ]
+ },
+ "svb100860": {
+  "name": "2 mot 1 på varje planhalva + joker på mittlinjen",
+  "fmt": "Smålagsspel: 4 + joker + 2 MV mot 2",
+  "kit": {
+   "a": 4,
+   "b": 2,
+   "j": 1,
+   "gk": 2,
+   "goals": 2,
+   "cones": 6,
+   "balls": 8,
+   "players": 9
+  },
+  "min": 8,
+  "max": 10,
+  "andring": "En joker står på mittlinjen och spelar med laget som har bollen. Hen får röra sig längs linjen men inte gå in på någon planhalva.",
+  "org": "Två målvakter, en joker på mittlinjen, lag X med fyra spelare och lag O med två. Yta cirka 30 × 20 m med två mål och en mittlinje.",
+  "rules": "Tränaren spelar till X1 och O1 pressar. X1 passar Mv1, och sedan spelar lag X fram bollen till X3 och X4 på motståndarnas planhalva, direkt eller via jokern. X3 och X4 ska göra mål. Erövrar lag O bollen anfaller de mot Mv1. Spelarna byter uppgift så att alla får vara anfallare.",
+  "points": [
+   "Spelbarhet: sök fri yta",
+   "Speldjup: använd målvakten bakåt",
+   "Jokern: var spelbar mellan halvorna",
+   "Anfallarna: rör er isär för spelbredd"
+  ]
+ },
+ "svb140449": {
+  "name": "Futsal: 3 mot 3 med fredad målvakt – snabbt anfall ger dubbelt",
+  "fmt": "Futsal: 3 + MV mot 3 + MV",
+  "kit": {
+   "a": 3,
+   "b": 3,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 8,
+   "balls": 6,
+   "players": 8
+  },
+  "min": 8,
+  "max": 10,
+  "andring": "Mål inom tre passningar efter att målvakten satt igång spelet ger 2 poäng. Övriga mål ger 1 poäng.",
+  "org": "Två målvakter och två lag om tre utespelare. Yta cirka 20 × 12 m med en målvaktszon på 4 m framför varje mål.",
+  "rules": "Bara målvakten får vara i målvaktszonen, och hen får inte pressas. Det är tillåtet att passa till sin egen målvakt. Spelarna försöker komma till avslut, eller ta bollen och ställa om till anfall. Ett mål inom tre passningar efter målvaktens igångsättning ger 2 poäng.",
+  "points": [
+   "Möt bollen halvt rättvänd",
+   "Ta emot med sulan på liten yta",
+   "Använd målvakten som speldjup",
+   "Ställ om direkt vid bollvinst"
+  ]
+ },
+ "svb140072": {
+  "name": "Futsal: distansskott i 2 mot 1 – skott från egen halva ger 2",
+  "fmt": "Futsal: 3 + MV mot 3 + MV",
+  "kit": {
+   "a": 3,
+   "b": 3,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 6,
+   "balls": 10,
+   "players": 8
+  },
+  "min": 8,
+  "max": 10,
+  "andring": "Mål på skott från egen planhalva ger 2 poäng. Mål på retur av anfallaren på motståndarnas halva ger 1 poäng.",
+  "org": "Två målvakter och två lag om tre utespelare. Yta cirka 20 × 12 m med två mål och en mittlinje.",
+  "rules": "Spelet är 2 mot 1 på varje planhalva. Målvakten rullar ut till en av anfallarna på egen halva. Anfallarna och målvakten spelar sig fram till skottläge och skjuter från egen planhalva. Anfallaren på offensiv halva följer upp returer. Bryter försvararen bollen spelas den tillbaka till medspelarna, som anfaller från distans.",
+  "points": [
+   "Utnyttja 3 mot 1 med målvakten",
+   "Sulmottagning – ta bollen framåt",
+   "Skjut tidigt när skottläget finns",
+   "Följ upp returen"
+  ]
+ },
+ "svb140062": {
+  "name": "Futsal: spelbarhet med två bollar och en joker",
+  "fmt": "Futsal: 6 + joker mot 2",
+  "kit": {
+   "a": 6,
+   "b": 2,
+   "j": 1,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 2,
+   "players": 9
+  },
+  "min": 8,
+  "max": 10,
+  "andring": "En joker i mitten spelar med anfallarna. Var tredje passning ska gå via jokern, och försvararna får störa jokern.",
+  "org": "Sex anfallare, en joker och två passiva försvarare. Yta cirka 15 × 12 m med två bollar.",
+  "rules": "Anfallarna passar två bollar mellan sig. De två försvararna täcker bort spelare utan boll. Var tredje passning går via jokern. Byt försvarare efter en stund. Progression: försvararna pressar hårdare och får 1 poäng när de driver ut en boll.",
+  "points": [
+   "Sök lediga ytor för att bli spelbar",
+   "Ta emot med sulan bort från försvararen",
+   "Jokern: ständigt i rörelse",
+   "Kommunicera vem som har nästa boll"
+  ]
+ },
+ "svb140440": {
+  "name": "Futsal: spel mot fyra konmål – driv igenom och passa",
+  "fmt": "Futsal: 3 mot 3",
+  "kit": {
+   "a": 3,
+   "b": 3,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 8,
+   "balls": 6,
+   "players": 6
+  },
+  "min": 6,
+  "max": 8,
+  "andring": "Att driva igenom ett konmål ger 1 poäng. Driv igenom och passa direkt till en medspelare ger 2 poäng. Samma konmål två gånger i rad räknas inte.",
+  "org": "Två lag om tre spelare. Yta cirka 15 × 12 m med fyra konmål utspridda på ytan.",
+  "rules": "Uppvärmning: alla har en boll och driver genom så många konmål som möjligt. Sedan spelar lagen mot varandra. Mål görs genom att driva igenom valfritt konmål. Driv igenom och passa direkt till en medspelare ger 2 poäng.",
+  "points": [
+   "Driv, finta, ändra riktning",
+   "Titta upp – hitta tomt mål",
+   "Utan boll: gör dig spelbar på andra sidan målet",
+   "Försvar: bryt och ställ om direkt"
+  ]
+ },
+ "svb140439": {
+  "name": "Futsal: pendelspel genom tre zoner – fram och tillbaka",
+  "fmt": "Futsal: 3 mot 3 + 2 väggmålvakter",
+  "kit": {
+   "a": 3,
+   "b": 3,
+   "j": 2,
+   "gk": 0,
+   "goals": 0,
+   "cones": 8,
+   "balls": 4,
+   "players": 8
+  },
+  "min": 8,
+  "max": 10,
+  "andring": "Bollen ska gå från MV till MV och sedan tillbaka igen. Ett helt varv utan att motståndarna bryter ger 1 poäng.",
+  "org": "Två lag om tre och två målvakter (utespelare) som väggar på kortsidorna. Yta cirka 20 × 12 m delad i tre lika stora zoner med en spelare per lag i varje zon.",
+  "rules": "Lagen har en boll var och spelar från MV till MV via spelarna i zonerna och tillbaka. Ett helt varv ger 1 poäng. Progression: en boll – lagen spelar mot varandra och försöker spela sig från MV till MV utan att motspelarna bryter.",
+  "points": [
+   "Orientera dig åt alla håll",
+   "Möt bollen halvt rättvänd",
+   "Ta med bollen i rätt riktning",
+   "Kommunicera med zonspelarna"
+  ]
  }
 }
