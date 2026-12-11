@@ -348,5 +348,180 @@
    "Sök direkt brytpassning när du vinner bollen",
    "Jokern: spela på få tillslag"
   ]
+ },
+ "svb96635": {
+  "name": "Uppbyggnad genom tre zoner med sidojoker",
+  "fmt": "Tre zoner · 3 mot 2 + sidojoker + 3 målvakter",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 1,
+   "gk": 3,
+   "goals": 2,
+   "cones": 8,
+   "balls": 9,
+   "players": 12
+  },
+  "min": 10,
+  "max": 14,
+  "andring": "En sidojoker i mittzonen spelar med laget som bygger upp; spelvändning via jokern innan inspelet ger 1 extra poäng.",
+  "org": "Tre målvakter, åtta utespelare i två lag och en joker (12 spelare). Plan cirka 35 × 25 m med två mål, indelad i tre zoner. Jokern rör sig längs ena långsidan i mittzonen.",
+  "rules": "Tränaren spelar in bollen till X1 eller X2 i försvarszonen. O1 och O2 kommer från mittzonen och pressar. Mv1, X1 och X2 bygger upp och får använda sidojokern. Bollen ska spelas till Mv2 i mittzonen, som tar med sig bollen in i anfallszonen där det blir 3 mot 2 mot Mv3. Har bollen gått via jokern innan inspelet ger målet 2 poäng. Bryter lag O i sin försvarszon spelar de till Mv3 och övningen vänder. Vinner O:s forwards bollen i anfallszonen avslutar de direkt.",
+  "points": [
+   "Skapa passningsvinklar till bollhållaren",
+   "Använd jokern för att vända spelet när pressen kommer",
+   "Passningar med rätt fart – ett eller två tillslag",
+   "Mv2: ta emot rättvänd och driv in i zonen"
+  ]
+ },
+ "svb96685": {
+  "name": "Långa eller korta hörnet – tränaren ropar",
+  "fmt": "Tre målvakter, skott på rop",
+  "kit": {
+   "a": 2,
+   "b": 0,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 6,
+   "balls": 6,
+   "players": 3
+  },
+  "min": 3,
+  "max": 5,
+  "andring": "Tränaren ropar \"Långa!\" eller \"Korta!\" först när skytten är på väg mot bollen, så målvakten måste läsa skytten i stället för att gissa.",
+  "org": "Tre målvakter och tränaren. Yta cirka 15 × 15 m med ett mål och en kon vid varje stolpe.",
+  "rules": "Tränaren passar till X1 och målvakten flyttar i sidled. När X1 löper mot bollen ropar tränaren \"Långa!\" eller \"Korta!\" och X1 skjuter i det hörnet. Målvakten kastar sig och fångar. Därefter passar tränaren till X2 från andra sidan. Byt målvakt efter sex avslut.\nSvårare: skytten väljer hörn själv.",
+  "points": [
+   "Sidledsförflyttning så att du står bakom bollen",
+   "Kasta dig med frånskjut från foten närmast bollen",
+   "Landa på sidan med kroppen bakom bollen",
+   "Kan du inte fånga – palma ut mot långsidan"
+  ]
+ },
+ "svb96609": {
+  "name": "Målvaktsmatch med skottzon och blockpoäng",
+  "fmt": "Fyra målvakter i två par",
+  "kit": {
+   "a": 1,
+   "b": 1,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 8,
+   "balls": 6,
+   "players": 4
+  },
+  "min": 4,
+  "max": 6,
+  "andring": "Avslut får bara tas från mittzonen; fångad boll ger 2 poäng och ett block av medspelaren 1 poäng.",
+  "org": "Fyra målvakter i två par. Yta cirka 12 × 12 m med ett mål i var ände, indelad i tre zoner med fyra meters djup.",
+  "rules": "Mv1 rullar ut bollen till sin medspelare, som driver in i mittzonen och avslutar mot Mv2. Mv2:s medspelare står i egen zon och hjälper till att täcka en del av målet. Fångar Mv2 bollen får paret 2 poäng, blockerar medspelaren skottet får paret 1 poäng. Sedan rullar Mv2 ut och övningen vänder. Inom paret byter man uppgift efter varje avslut.",
+  "points": [
+   "Anpassa positionen efter medspelaren som täcker",
+   "Låga bollar: händerna under bollen",
+   "Höga bollar: möt bollen framför kroppen",
+   "Kommunicera – vem tar vilken del av målet?"
+  ]
+ },
+ "svb96606": {
+  "name": "Fånga och passa med två bollar",
+  "fmt": "Fyra målvakter, två bollar",
+  "kit": {
+   "a": 3,
+   "b": 0,
+   "j": 0,
+   "gk": 1,
+   "goals": 0,
+   "cones": 6,
+   "balls": 6,
+   "players": 4
+  },
+  "min": 4,
+  "max": 8,
+  "andring": "Två bollar i spel samtidigt, så alla målvakter måste orientera sig hela tiden; efter varje pass rundar man en kon som inte är närmast.",
+  "org": "Fyra målvakter (fler går bra med en boll per par). Yta cirka 18 × 12 m med sex koner utspridda.",
+  "rules": "Målvakterna rör sig fritt i ytan. Två bollar är i spel. Bollhållaren spelar till en annan målvakt, som fångar, lägger ner bollen och passar vidare. Efter varje pass rundar man en kon som inte är den närmaste. Variera höjden: längs marken, låga bollar i luften och höga bollar mot kroppen.",
+  "points": [
+   "Titta upp – var är båda bollarna?",
+   "Låga bollar: händerna under bollen och in mot kroppen",
+   "Höga bollar: möt bollen framför kroppen",
+   "Bollar vid sidan: flytta i sidled och kom bakom bollen"
+  ]
+ },
+ "svb89745": {
+  "name": "4 mot 4 med kantjokrar och löpning in i anfallszonen",
+  "fmt": "4 mot 4 + 2 kantjokrar + 2 målvakter",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 2,
+   "gk": 2,
+   "goals": 2,
+   "cones": 8,
+   "balls": 9,
+   "players": 12
+  },
+  "min": 10,
+  "max": 14,
+  "andring": "Två kantjokrar på långsidorna i mittzonen spelar med laget som har bollen; avslut på första tillslaget i anfallszonen ger 2 poäng.",
+  "org": "Två målvakter, åtta utespelare i två lag och två jokrar (12 spelare). Plan cirka 30 × 25 m med två mål, indelad i tre zoner.",
+  "rules": "Lagen spelar 4 mot 4 i mittzonen. Jokrarna rör sig längs varsin långsida och spelar med laget som har bollen. Bollhållaren passar till en medspelare som löper in i anfallszonen och avslutar. Ingen motspelare får följa med in i försvarszonen. Avslut på första tillslaget ger 2 poäng.\nSvårare: en motspelare får följa med in och försvara.",
+  "points": [
+   "Målvakten täcker ytan framför medspelarna",
+   "Fånga bollen i steget",
+   "Vid friläge: kom nära och blockera",
+   "Löparen: tajma löpningen med passningen"
+  ]
+ },
+ "svb89744": {
+  "name": "Målvaktsmatch med tre passningar och nedräkning",
+  "fmt": "Fyra målvakter i två par",
+  "kit": {
+   "a": 2,
+   "b": 0,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 6,
+   "balls": 6,
+   "players": 4
+  },
+  "min": 4,
+  "max": 6,
+  "andring": "Högst tre passningar på egen planhalva före djupledspassningen, och mottagaren har tre sekunder på sig att avsluta.",
+  "org": "Fyra målvakter i två par. Yta cirka 20 × 20 m med ett mål i var ände.",
+  "rules": "Paret med boll passar till varandra på egen planhalva, högst tre passningar. Sedan slår en av dem en djupledspassning in på motståndarnas planhalva. Medspelaren har tre sekunder på sig att avsluta eller dribbla förbi målvakten. Målvakten försöker förhindra eller rädda avslutet. Därefter vänder övningen och det andra paret anfaller. Inom paret byter man uppgift efter varje anfall.",
+  "points": [
+   "Starta några meter framför mållinjen",
+   "Läs passningen – kliv ut i rätt ögonblick",
+   "Blockera: kom nära, böj knäna, benen ihop",
+   "Fånga bollen i steget med ena benet framför"
+  ]
+ },
+ "svb89743": {
+  "name": "Blockera friläget med jagande försvarare",
+  "fmt": "Fyra målvakter, löpare och jagare",
+  "kit": {
+   "a": 2,
+   "b": 1,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 6,
+   "balls": 6,
+   "players": 4
+  },
+  "min": 4,
+  "max": 6,
+  "andring": "En jagande försvarare startar tre meter bakom löparen, så avslutet måste komma snabbt och målvakten läser ett stressat skott.",
+  "org": "Fyra målvakter och tränaren. Yta cirka 20 × 25 m med ett mål. Två startkoner tre meter isär.",
+  "rules": "Tränaren passar bollen i djupled mot mål. X1 löper efter och avslutar. X2 startar tre meter bakom och jagar X1. Målvakten kliver fram och blockerar. Sedan passar tränaren nästa boll och rollerna roterar: löpare blir jagare, jagare blir målvakt. Byt efter fyra upprepningar per målvakt.",
+  "points": [
+   "Starta några meter framför mållinjen",
+   "Kliv fram när löparen tittar ner på bollen",
+   "Blockteknik: nära, låg, benen ihop, armarna längs kroppen",
+   "Res dig snabbt efter blocket"
+  ]
  }
 }
