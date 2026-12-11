@@ -3498,5 +3498,180 @@
    "Små touch när du driver",
    "Ropa när bollen kommer"
   ]
+ },
+ "svb348": {
+  "name": "Lek: stafettormen – slalom runt tre koner",
+  "fmt": "Lek: lag om fyra",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 6,
+   "balls": 6,
+   "players": 8
+  },
+  "min": 8,
+  "max": 16,
+  "andring": "Ormen går slalom runt tre koner i stället för att runda en. Tappar laget en boll startar det om från senaste konen.",
+  "org": "Lag om fyra barn. Tre bollar per lag och tre koner i rad framför varje lag.",
+  "rules": "Barnen står på led och håller tre bollar mellan sig genom att trycka dem mot sin egen mage och den framförvarandes rygg. Händerna får inte användas. Ormen går slalom runt de tre konerna och tillbaka. Tappar laget en boll stannar det, sätter fast bollen igen och börjar om från senaste konen.",
+  "points": [
+   "Gå i samma takt",
+   "Prata med varandra",
+   "Korta steg i svängarna",
+   "Tryck lagom – inte för hårt"
+  ]
+ },
+ "svb351": {
+  "name": "Lek: röd och blå – dribbla hem",
+  "fmt": "Lek: två lag om fyra",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 8,
+   "balls": 4,
+   "players": 8
+  },
+  "min": 8,
+  "max": 16,
+  "andring": "Laget som ska fly dribblar en boll var hem till boet. Den som blir kullad eller tappar bollen ger jagarna 1 poäng.",
+  "org": "Två lag om fyra som står på två linjer med ansiktena mot varandra. Varje lag har ett bo bakom sig. Det flyende laget har en boll var.",
+  "rules": "Ropar tränaren röd dribblar det blåa laget hem till sitt bo, och det röda laget kullar så många som möjligt. Varje kullad eller tappad boll ger 1 poäng. Ny uppställning och nytt rop. Efter lika många löpningar för båda lagen summeras poängen.",
+  "points": [
+   "Reagera direkt på ropet",
+   "Bollen nära foten i full fart",
+   "Titta upp – var är jägarna?",
+   "Jägarna: välj en och följ hen"
+  ]
+ },
+ "svb352": {
+  "name": "Lek: alla bär alla – med bollen på magen",
+  "fmt": "Lek: lag om minst fem",
+  "kit": {
+   "a": 5,
+   "b": 5,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 2,
+   "balls": 2,
+   "players": 10
+  },
+  "min": 10,
+  "max": 20,
+  "andring": "Den som bärs håller en boll på magen. Tappas bollen stannar laget och lägger tillbaka den innan det går vidare.",
+  "org": "Lag om minst fem barn och en kon framför varje lag. En boll per lag.",
+  "rules": "Fyra barn bär det femte, rundar konen och tar sig tillbaka. Den som bärs ligger horisontellt med magen uppåt, är spänd och håller bollen på magen. Tappas bollen stannar laget och lägger tillbaka den. När alla har blivit burna är stafetten slut.",
+  "points": [
+   "Lyft tillsammans – räkna till tre",
+   "Gå i samma takt",
+   "Den som bärs: spänd kropp",
+   "Säkerhet före fart"
+  ]
+ },
+ "svb353": {
+  "name": "Lek: jägarboll på två fält – passa längs marken",
+  "fmt": "Lek: två lag",
+  "kit": {
+   "a": 5,
+   "b": 5,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 6,
+   "balls": 2,
+   "players": 10
+  },
+  "min": 8,
+  "max": 20,
+  "andring": "Bollen passas med insidan längs marken i stället för att kastas. Den som träffas på fötterna går till fängelset bakom motståndarnas fält och får fortsätta passa därifrån.",
+  "org": "Två lag. Spelplan delad med en mittlinje och ett fängelse bakom varje fält.",
+  "rules": "Lagen står på varsitt fält och passar bollen längs marken med insidan för att träffa motståndarnas fötter. Den som blir träffad går till fängelset bakom motståndarnas fält och kan träffa därifrån. Laget som först får alla motståndare i fängelset vinner.",
+  "points": [
+   "Insidan – sikta på fötterna",
+   "Titta upp innan passningen",
+   "Hoppa undan i tid",
+   "Samarbeta – passa till en lagkamrat"
+  ]
+ },
+ "svb322": {
+  "name": "Målvaktsmatch: friläge – gå ut och möt",
+  "fmt": "Duell: målvaktsmatch två och två",
+  "kit": {
+   "a": 2,
+   "b": 2,
+   "j": 0,
+   "gk": 0,
+   "goals": 2,
+   "cones": 4,
+   "balls": 6,
+   "players": 4
+  },
+  "min": 4,
+  "max": 8,
+  "andring": "Målvakten får gå ut och möta anfallaren. En räddning utanför målområdet ger målvakten 1 poäng.",
+  "org": "Fyra barn, två mål (eller konmål) på 15–20 meters avstånd. Bollar och koner.",
+  "rules": "Målvaktsmatch mellan A–B och C–D. A spelar bollen mot C. B följer bollen och måste avsluta innan bollen passerar mittlinjen. C går ut och möter, och en räddning utanför målområdet ger 1 poäng. Sedan spelar D bollen mot A och C avslutar. Variant: det är tillåtet att dribbla av målvakten före avslutet.",
+  "points": [
+   "Målvakten: gå ut i rätt ögonblick",
+   "Gör dig stor – stå på tå",
+   "Anfallaren: titta upp innan avslutet",
+   "Placera bollen"
+  ]
+ },
+ "svb334": {
+  "name": "Parfotboll – båda i paret rör bollen",
+  "fmt": "Smålagsspel: 3 par mot 3 par",
+  "kit": {
+   "a": 6,
+   "b": 6,
+   "j": 0,
+   "gk": 0,
+   "goals": 2,
+   "cones": 4,
+   "balls": 6,
+   "players": 12
+  },
+  "min": 12,
+  "max": 12,
+  "andring": "Mål där båda i paret har rört bollen i anfallet ger 2 poäng. Övriga mål ger 1 poäng.",
+  "org": "Tolv barn i par. Spelplan cirka 25 × 20 m med två små mål.",
+  "rules": "Spel 3 par mot 3 par där varje par håller varandra i händerna. Släpper paret händerna går bollen över till motståndarna. Mål där båda i paret rört bollen ger 2 poäng.",
+  "points": [
+   "Prata med din partner",
+   "Spring i samma takt",
+   "Passa till partnern",
+   "Titta upp – var är målet?"
+  ]
+ },
+ "svb231": {
+  "name": "Lek: sidleds hoppande apa – boll mellan fötterna",
+  "fmt": "Lek: alla barn",
+  "kit": {
+   "a": 4,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 4,
+   "players": 4
+  },
+  "min": 1,
+  "max": 30,
+  "andring": "Apan har en boll klämd mellan fötterna när hon hoppar. Fyra hopp åt ena hållet och fyra tillbaka. Tappar hon bollen börjar hon om från konen.",
+  "org": "Obegränsat antal barn. En boll per barn och två koner per rad.",
+  "rules": "Sitt på huk med händerna i marken och bollen klämd mellan fötterna. Sätt båda händerna vid sidan om ena benet, lyft benen med bollen och hoppa i sidled. Fyra hopp åt ena hållet, fyra tillbaka. Tappar du bollen börjar du om från konen.",
+  "points": [
+   "Händerna i marken först",
+   "Kläm bollen med fötterna",
+   "Små hopp – kontroll före fart",
+   "Andas och ta det lugnt"
+  ]
  }
 }
