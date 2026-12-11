@@ -1,37 +1,37 @@
 {
- "svb164719": {
-  "fil": "render_egen11.py",
-  "titel": "Futsal MV: fånga och kontra Poäng för räddningen",
+ "svb164711": {
+  "fil": "render_egen12.py",
+  "titel": "Futsal: pivotspel 2 mot 2 Avläggning ger 2",
   "fel": []
  },
- "svb164717": {
-  "fil": "render_egen11.py",
-  "titel": "Futsal MV: block och utkast Till målzon",
+ "svb164677": {
+  "fil": "render_egen12.py",
+  "titel": "Futsal: 2 mot 2 Ropa anfallsvapnet",
   "fel": []
  },
- "svb164716": {
-  "fil": "render_egen11.py",
-  "titel": "Futsal MV: split och palmning Sida på signal",
+ "svb164675": {
+  "fil": "render_egen12.py",
+  "titel": "Futsal: 2 mot 1 Som blir 2 mot 2",
   "fel": []
  },
- "svb164715": {
-  "fil": "render_egen11.py",
-  "titel": "Futsal: offensiva insparkar Direktmål ger 2",
+ "svb164674": {
+  "fil": "render_egen12.py",
+  "titel": "Futsal: possession Styrda tillslag och poängkedja",
   "fel": []
  },
- "svb164714": {
-  "fil": "render_egen11.py",
-  "titel": "Futsal: hörnor Med screen-variant",
+ "svb164673": {
+  "fil": "render_egen12.py",
+  "titel": "Futsal: 4 mot 3 Med återerövringspoäng",
   "fel": []
  },
- "svb164713": {
-  "fil": "render_egen11.py",
-  "titel": "Futsal: fasta situationer Poängjakt",
+ "svb164672": {
+  "fil": "render_egen12.py",
+  "titel": "Futsal: possession Med jokrar på sidorna",
   "fel": []
  },
- "svb164712": {
-  "fil": "render_egen11.py",
-  "titel": "Futsal: 3 mot 3 + väggar i 4-0 Anfallsvapen ger 2",
+ "svb164671": {
+  "fil": "render_egen12.py",
+  "titel": "Futsal: possession med småmål Byt mål",
   "fel": []
  }
 }

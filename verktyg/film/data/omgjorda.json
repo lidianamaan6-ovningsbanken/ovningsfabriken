@@ -1923,5 +1923,180 @@
    "Använd väggen för väggspel och parallell",
    "Ta yta i djupled efter passningen"
   ]
+ },
+ "svb164711": {
+  "name": "Futsal: pivotspel 2 mot 2 – avläggning ger 2",
+  "fmt": "Futsal: 2 mot 2 + 2 MV",
+  "kit": {
+   "a": 2,
+   "b": 2,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 4,
+   "players": 6
+  },
+  "min": 6,
+  "max": 8,
+  "andring": "Lägger pivoten av till den inlöpande medspelaren och det blir mål ger det 2 poäng. Mål på pivotens eget avslut ger 1 poäng.",
+  "org": "Två lag med två utespelare och en målvakt. Plan cirka 20 × 20 m med två mål, en spelare per lag på varje planhalva.",
+  "rules": "Bollen spelas upp till pivoten direkt från målvakten eller via medspelaren. Pivoten kontrollerar och väljer: vända upp och avsluta (1 poäng) eller lägga av till medspelaren som fintar sin försvarare och löper in (2 poäng). Försvararna stannar på sin planhalva så länge deras motståndare är där.",
+  "points": [
+   "Pivoten: ta emot med sulan, kroppen mellan boll och motspelare",
+   "Medspelaren: finta och löp in i rätt ögonblick",
+   "Avläggningen: kort och i löpriktningen",
+   "Försvararen: följ med när motståndaren går över"
+  ]
+ },
+ "svb164677": {
+  "name": "Futsal: 2 mot 2 – ropa anfallsvapnet",
+  "fmt": "Futsal: 2 mot 2 + 2 MV",
+  "kit": {
+   "a": 2,
+   "b": 2,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 4,
+   "players": 6
+  },
+  "min": 6,
+  "max": 8,
+  "andring": "Bollhållaren ropar vilket anfallsvapen laget ska använda – \"Screen!\", \"Parallell!\" eller \"Vägg!\". Mål efter det ropade vapnet ger 2 poäng.",
+  "org": "Två lag med två spelare och en målvakt. Plan cirka 20 × 20 m med två mål.",
+  "rules": "Lagen spelar 2 mot 2. Icke bollhållaren startar brett och trycker ner sin motspelare för att sedan möta bollen i mitten. Bollhållaren ropar anfallsvapnet. Mål efter det vapnet ger 2 poäng, annat mål 1 poäng.",
+  "points": [
+   "Starta brett – tryck ner motspelaren",
+   "Möt bollen i mitten",
+   "Tajma screen, parallell och vägg",
+   "Kommunicera tydligt – ropa tidigt"
+  ]
+ },
+ "svb164675": {
+  "name": "Futsal: 2 mot 1 som blir 2 mot 2",
+  "fmt": "Futsal: 2 mot 1 + återhämtare, 1 MV",
+  "kit": {
+   "a": 6,
+   "b": 0,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 4,
+   "balls": 6,
+   "players": 7
+  },
+  "min": 7,
+  "max": 13,
+  "andring": "Efter fyra sekunder startar en andra försvarare från mittlinjen. Anfallarna måste avsluta innan 2 mot 1 blir 2 mot 2.",
+  "org": "En målvakt och spelare i tre led vid mittlinjen. Plan cirka 20 × 20 m med ett mål.",
+  "rules": "Målvakten rullar ut till valfri spelare. Hen passar till någon av de andra och blir försvarare. Passningsmottagaren och tredje ledets första spelare anfaller 2 mot 1. Efter fyra sekunder startar nästa spelare från mittlinjen som andra försvarare. Mål innan dess ger 2 poäng, efter 1 poäng.",
+  "points": [
+   "Utmana försvararen direkt",
+   "Använd farten – avsluta tidigt",
+   "Öppna yta för medspelaren",
+   "Försvararen: fördröj tills hjälpen kommer"
+  ]
+ },
+ "svb164674": {
+  "name": "Futsal: possession med styrda tillslag och poängkedja",
+  "fmt": "Futsal: 4 mot 4",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 4,
+   "players": 8
+  },
+  "min": 8,
+  "max": 10,
+  "andring": "Laget får 1 poäng när sex passningar i rad följer tillslagsregeln. Bryts regeln börjar räkningen om.",
+  "org": "Åtta spelare i två lag. Plan cirka 20 × 13 m.",
+  "rules": "Varannan spelare i laget har ett tillslag och varannan två. Laget håller bollen och räknar passningarna. Sex passningar i rad med rätt antal tillslag ger 1 poäng. Fel antal tillslag nollar räkningen. Variant: varannan spelare fritt antal tillslag.",
+  "points": [
+   "Var i rörelse – öppna ytor",
+   "Vet hur många tillslag medspelaren har",
+   "Spela till tvåan när trycket är högt",
+   "Rättvänd mottagning"
+  ]
+ },
+ "svb164673": {
+  "name": "Futsal: 4 mot 3 med återerövringspoäng",
+  "fmt": "Futsal: 4 mot 3",
+  "kit": {
+   "a": 4,
+   "b": 3,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 4,
+   "players": 7
+  },
+  "min": 7,
+  "max": 9,
+  "andring": "Tar laget tillbaka bollen inom fem sekunder efter bolltapp ger det 1 poäng. Laget som bryter får 1 poäng för fyra passningar i rad.",
+  "org": "Sju spelare: fyra mot tre. Plan cirka 15 × 12 m.",
+  "rules": "Laget med fyra startar med bollen och håller den. Vid bolltapp har de fem sekunder att ta tillbaka den – lyckas det ger det 1 poäng. Laget som bryter försöker hålla bollen – fyra passningar i rad ger 1 poäng. Byt uppgifter efter en stund.",
+  "points": [
+   "Ställ om direkt vid bolltapp",
+   "Krymp ytorna – utnyttja övertalet",
+   "Bryt mellan tillslagen",
+   "Spela loss bollen till fri yta efter återerövring"
+  ]
+ },
+ "svb164672": {
+  "name": "Futsal: possession med jokrar på sidorna",
+  "fmt": "Futsal: 4 mot 4 + 2 jokrar",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 2,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 4,
+   "players": 10
+  },
+  "min": 10,
+  "max": 12,
+  "andring": "Jokrarna står på var sin sidlinje och spelar direkt. Passning från den ena jokern till den andra via minst en spelare ger 1 poäng.",
+  "org": "Tio spelare: två lag om fyra och två jokrar. Plan cirka 20 × 20 m.",
+  "rules": "Laget med bollen spelar med båda jokrarna. Jokrarna rör sig längs sin sidlinje och spelar bara direkt. Bollen från joker till joker via minst en spelare ger 1 poäng. Byt jokrar efter en stund. Variant: begränsat antal tillslag.",
+  "points": [
+   "Hitta lediga ytor – bli spelbar",
+   "Byt positioner för att öppna yta",
+   "Spelvänd via jokern",
+   "Ta emot rättvänd mot motsatt sida"
+  ]
+ },
+ "svb164671": {
+  "name": "Futsal: possession med småmål – byt mål",
+  "fmt": "Futsal: 4 mot 4, fyra småmål",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 8,
+   "balls": 4,
+   "players": 8
+  },
+  "min": 8,
+  "max": 10,
+  "andring": "Det finns fyra småmål. Samma småmål två gånger i rad räknas inte – laget måste byta mål för nästa poäng.",
+  "org": "Åtta spelare i två lag. Plan cirka 20 × 20 m med fyra konmål utspridda.",
+  "rules": "Laget håller bollen och gör poäng genom att passa genom ett småmål till en lagkamrat. Nästa poäng måste komma i ett annat småmål. Variant: två tillslag och en joker med laget som har bollen.",
+  "points": [
+   "Rör dig och gör dig spelbar",
+   "Driv bollen till fri yta",
+   "Överblick – vilket mål är öppet?",
+   "Kommunicera"
+  ]
  }
 }
