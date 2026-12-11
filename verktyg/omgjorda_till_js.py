@@ -17,7 +17,7 @@ js = ('/* Övningsfabrikens egna versioner av tidigare SvFF-övningar (genereras
       ' * Egen text, ändrat upplägg och egen film. Visas som Övningsfabrikens övningar. */\n'
       'const OF_EGNA = ' + json.dumps(ut, ensure_ascii=False, separators=(',', ':')) + ';\n'
       "BANK.forEach(b => { const e = OF_EGNA[b.id]; if (!e) return; Object.assign(b, e, { orig: e.fmt, style: 'of', src: 'of', url: '', egen: true }); delete ANIMS[b.id]; });\n"
-      '/* Uppställningen räknas från den egna versionen, inte från den gamla animationen */\n'
-      "{ const f0 = kitOf; kitOf = function (ex) { const b = ex && ex.fromBank && OF_EGNA[ex.basedOn]; return b ? Object.assign({}, b.kit) : f0(ex); }; }\n")
+      '/* Uppställningen räknas från den egna versionen, inte från den gamla animationen.\n * Gäller alla bankövningar med ett eget kit-fält (egna versioner och nya egna övningar). */\n'
+      "{ const f0 = kitOf; kitOf = function (ex) { const b = ex && ex.fromBank && bankById(ex.basedOn); return b && b.kit ? Object.assign({}, b.kit) : f0(ex); }; }\n")
 open(f'{R}/src/app/63-egna-versioner.js', 'w', encoding='utf-8').write(js)
 print('egna versioner:', len(ut))
