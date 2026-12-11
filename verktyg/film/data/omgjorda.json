@@ -1398,5 +1398,180 @@
    "3 mot 2: in centralt, sedan 2 mot 1 på kanten",
    "Försvaret: styr ut mot kanten, stäng passningen i sidled"
   ]
+ },
+ "svb140091": {
+  "name": "Futsal: 1 mot 1 med fart – olika poäng per mål",
+  "fmt": "Futsal: 1 mot 1 mot två mål",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 0,
+   "goals": 2,
+   "cones": 6,
+   "balls": 8,
+   "players": 8
+  },
+  "min": 4,
+  "max": 12,
+  "andring": "Målen ger olika poäng: hörnmålet 1 poäng, långsidesmålet 2 poäng. Vid bollvinst får försvararen 1 poäng om hen driver över motsatt kortsida.",
+  "org": "Två led i var sitt hörn och en tränare med bollar. Yta cirka 15 × 10 m med ett mål i hörnet av kortsidan och ett mitt på långsidan.",
+  "rules": "Tränaren passar till anfallaren och försvararen får samtidigt lämna sitt hörn. Anfallaren attackerar bollen och driver in den i ett av målen: hörnmålet 1 poäng, långsidesmålet 2 poäng. Bryter försvararen driver hen över motsatt kortsida för 1 poäng. Byt led efter varje försök.",
+  "points": [
+   "Ta fart redan i mottagningen",
+   "Finta försvararen ur balans",
+   "Försvararen: få ner farten, bryt vid rätt tillfälle",
+   "Välj mål efter hur försvararen står"
+  ]
+ },
+ "svb140282": {
+  "name": "Futsal: attackera med sulan – skott förbi passiv försvarare",
+  "fmt": "Futsal: avslut, 2 MV + passiv försvarare",
+  "kit": {
+   "a": 8,
+   "b": 1,
+   "j": 0,
+   "gk": 2,
+   "goals": 1,
+   "cones": 6,
+   "balls": 10,
+   "players": 11
+  },
+  "min": 8,
+  "max": 13,
+  "andring": "En passiv försvarare står centralt. Skytten ska ta emot och skjuta med foten längst bort från försvararen – mål med rätt fot ger 2 poäng.",
+  "org": "Två målvakter, två led med utespelare och en passiv försvarare. Yta cirka 15 × 20 m med ett mål.",
+  "rules": "Passaren spelar upp bollen. Skytten möter, attackerar bollen med sulan bort från försvararen och skjuter. Mål med foten längst bort från försvararen ger 2 poäng, annars 1 poäng. Spelarna byter led, målvakterna byts efter 3–4 avslut och försvararen byts varannan minut.",
+  "points": [
+   "Möt bollen och attackera den med sulan",
+   "Ta med bollen bort från försvararen",
+   "Stödjefoten bredvid bollen – balans i skottet",
+   "Skjut snabbt efter mottagningen"
+  ]
+ },
+ "svb140288": {
+  "name": "Futsal: 4 + MV mot 3 – snabbt till målzonen",
+  "fmt": "Futsal: 4 + MV mot 3",
+  "kit": {
+   "a": 4,
+   "b": 3,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 6,
+   "balls": 7,
+   "players": 8
+  },
+  "min": 8,
+  "max": 10,
+  "andring": "Kravet på fem passningar tas bort. I stället ger passning till målzonen inom åtta sekunder 2 poäng, senare 1 poäng.",
+  "org": "En målvakt och sju utespelare: fyra anfallare och tre försvarare. Plan cirka 12 × 20 m med en målzon i bortre änden och ett mål vid målvakten.",
+  "rules": "Målvakten gör utkast längs marken till valfri medspelare. Anfallarna ska nå medspelaren i målzonen: inom åtta sekunder 2 poäng, senare 1 poäng. Bryter försvararna ska de avsluta mot målet inom fem sekunder. Lagen byter uppgift efter tio anfall.",
+  "points": [
+   "Håll spelbredd",
+   "Dummy runs skapar yta",
+   "Ta emot med sulan in i fri yta",
+   "Rättvänd eller halvt rättvänd – se målzonen"
+  ]
+ },
+ "svb164624": {
+  "name": "Futsal: 3-1 mot hög press – vägg via pivoten",
+  "fmt": "Futsal: 4 + MV mot 3",
+  "kit": {
+   "a": 4,
+   "b": 3,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 8,
+   "balls": 7,
+   "players": 8
+  },
+  "min": 8,
+  "max": 10,
+  "andring": "Pivoten får bara spela med ett tillslag. Passning till pivoten och tillbakaläggning till en medspelare som driver in i målzonen ger 2 poäng.",
+  "org": "Fyra anfallare med målvakt mot tre försvarare. Plan cirka 25 × 20 m med en målzon för pivoten.",
+  "rules": "Målvakten rullar ut till valfri spelare. Passning till pivoten ger 1 poäng. Lägger pivoten tillbaka direkt till en medspelare som driver in i målzonen ger det 2 poäng. Försvararna täcker passningen till pivoten och avslutar inom fem sekunder vid brytning. Byt uppgift efter en stund.",
+  "points": [
+   "Rotera och gör er spelbara",
+   "Dummy runs och screen öppnar passningen till pivoten",
+   "Pivoten: visa dig och lägg tillbaka direkt",
+   "Löp på tillbakaläggningen"
+  ]
+ },
+ "svb164611": {
+  "name": "Futsal: 1 mot 1 på kanten med väggspelare",
+  "fmt": "Futsal: 1 mot 1 + vägg, 1 MV",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 1,
+   "gk": 1,
+   "goals": 1,
+   "cones": 6,
+   "balls": 8,
+   "players": 10
+  },
+  "min": 6,
+  "max": 12,
+  "andring": "En väggspelare står vid mittlinjen. Anfallaren kan välja väggspel – avslut efter dribbling förbi försvararen ger 2 poäng, efter väggspel 1 poäng.",
+  "org": "Två led, en väggspelare och en målvakt. Yta cirka 20 × 10 m på kanten med ett mål.",
+  "rules": "Bollen passas till anfallaren vid sidlinjen och försvararen kommer upp i press från straffområdeslinjen. Anfallaren utmanar och avslutar: förbi försvararen på dribbling 2 poäng, efter väggspel med väggspelaren 1 poäng. Försvararen styr ut mot sidlinjen. Byt led efter varje försök.",
+  "points": [
+   "Attackera bollen med sulan och ta fart",
+   "Finta försvararen ur balans",
+   "Använd väggen när försvararen stänger",
+   "Försvararen: styr ut mot sidlinjen"
+  ]
+ },
+ "svb164779": {
+  "name": "Futsal MV: blockräddning och slängning – läs avslutet",
+  "fmt": "Futsal MV: 3 målvakter",
+  "kit": {
+   "a": 0,
+   "b": 0,
+   "j": 0,
+   "gk": 3,
+   "goals": 1,
+   "cones": 2,
+   "balls": 8,
+   "players": 3
+  },
+  "min": 3,
+  "max": 6,
+  "andring": "Mv3 väljer att skjuta direkt eller passa tvärs till Mv2 som avslutar – målvakten måste läsa och förflytta sig efter bollen.",
+  "org": "Tre målvakter (eller målvakt och tränare). Yta cirka 8 × 8 m med ett mål.",
+  "rules": "Mv1 startar mitt i målet, går ut mot Mv2 och gör en blockräddning. Sedan tillbaka mot andra stolpen: Mv3 skjuter direkt eller passar tvärs till Mv2 som avslutar. Mv1 läser, förflyttar och räddar. Målvakterna turas om, byt sida efter en stund.",
+  "points": [
+   "Blockräddning: låg kroppsställning, nära bollhållaren",
+   "Knäet mot hälen – stäng i avslutsögonblicket",
+   "Upp snabbt efter blocket",
+   "Läs passningen och förflytta i sidled"
+  ]
+ },
+ "svb164778": {
+  "name": "Futsal MV: fotarbete och blockräddning på rop",
+  "fmt": "Futsal MV: 2 målvakter",
+  "kit": {
+   "a": 0,
+   "b": 0,
+   "j": 0,
+   "gk": 2,
+   "goals": 1,
+   "cones": 2,
+   "balls": 6,
+   "players": 2
+  },
+  "min": 2,
+  "max": 6,
+  "andring": "Mv2 ropar vilken sida målvakten ska flytta konan till – målvakten reagerar på ropet i stället för att veta i förväg.",
+  "org": "Två målvakter (eller målvakt och tränare). Yta cirka 8 × 6 m med ett mål och två koner.",
+  "rules": "Mv2 ropar \"Vänster!\" eller \"Höger!\". Mv1 tar upp konan, förflyttar sig i sidled och sätter ner den med andra handen. Tillbaka in i mitten för blockräddning när Mv2 skjuter längs marken. Två till tre repetitioner, sedan byte.",
+  "points": [
+   "Små korta steg i sidled",
+   "Reagera direkt på ropet",
+   "Blockposition när skottet kommer rakt",
+   "Tryck ner bollen mot golvet med handflatorna"
+  ]
  }
 }

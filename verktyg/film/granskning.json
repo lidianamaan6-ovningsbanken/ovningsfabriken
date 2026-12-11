@@ -1,37 +1,37 @@
 {
- "svb35673": {
-  "fil": "render_egen8.py",
-  "titel": "Futsal MV: tillbakaspel Förflyttning och dubbelräddning",
+ "svb140091": {
+  "fil": "render_egen9.py",
+  "titel": "Futsal: 1 mot 1 med fart Olika poäng per mål",
   "fel": []
  },
- "svb34246": {
-  "fil": "render_egen8.py",
-  "titel": "Futsal: hög press 4 mot 4 med joker bakåt",
+ "svb140282": {
+  "fil": "render_egen9.py",
+  "titel": "Futsal: attackera med sulan Skott förbi passiv försvarare",
   "fel": []
  },
- "svb35791": {
-  "fil": "render_egen8.py",
-  "titel": "Futsal: 3 mot 3 Jokrar på kortsidorna",
+ "svb140288": {
+  "fil": "render_egen9.py",
+  "titel": "Futsal: 4 + MV mot 3 Snabbt till målzonen",
   "fel": []
  },
- "svb140456": {
-  "fil": "render_egen8.py",
-  "titel": "Futsal: 1 mot 1 + MV Kontring till konport",
+ "svb164624": {
+  "fil": "render_egen9.py",
+  "titel": "Futsal: 3-1 mot hög press Vägg via pivoten",
   "fel": []
  },
- "svb140459": {
-  "fil": "render_egen8.py",
-  "titel": "Futsal: 3 mot 3 + joker Mot två mål",
+ "svb164611": {
+  "fil": "render_egen9.py",
+  "titel": "Futsal: 1 mot 1 på kanten Med väggspelare",
   "fel": []
  },
- "svb140060": {
-  "fil": "render_egen8.py",
-  "titel": "Futsal: ta bollen Med genombrottspoäng",
+ "svb164779": {
+  "fil": "render_egen9.py",
+  "titel": "Futsal MV: block och slängning Läs avslutet",
   "fel": []
  },
- "svb69880": {
-  "fil": "render_egen8.py",
-  "titel": "Futsal: vågor 1–2–3 Med kontring till konportar",
+ "svb164778": {
+  "fil": "render_egen9.py",
+  "titel": "Futsal MV: fotarbete och block På rop",
   "fel": []
  }
 }
