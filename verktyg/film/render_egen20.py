@@ -68,7 +68,7 @@ d.mv('b0', 0.2, 1.0, (22, 76)); t = d.pas(b, 0.4, rec(d, 'b0', 1.2)); d.mv('r0',
 d.mv('b1', t - 0.4, t + 0.4, (48, 82)); t = d.pas(b, t + 0.4, rec(d, 'b1', t + 1.2))
 d.mv('b2', t - 0.6, t + 0.4, (78, 72)); t = d.pas(b, t + 0.3, rec(d, 'b2', t + 1.3), 1.0); tv = t                        # kanten byts
 d.mv('b4', t - 0.6, t + 0.4, (72, 46)); d.mv('r3', t - 0.2, t + 0.8, (66, 34)); t = d.pas(b, t + 0.3, rec(d, 'b4', t + 1.1))
-d.mv('b4', t + 0.1, t + 1.5, (76, 8)); d.carry(b, 'b4', t + 0.1, t + 1.5); tl = t + 1.2; hide(d, b, t + 1.7)
+d.mv('b4', t + 0.1, t + 1.5, (76, 8)); d.carry(b, 'b4', t + 0.1, t + 1.5); tl = t + 1.2
 fp = [(0, 'Start hos målvakten', 'Överläge mot rött.'),
       (tv - 2.0, 'Locka till ena sidan', 'Målvakten som speldjup.'),
       (tv - 0.2, 'Byt kant – till den fria sidan', 'Försvaret hinner inte flytta över.'),

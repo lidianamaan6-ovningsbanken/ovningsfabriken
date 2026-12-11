@@ -1,37 +1,37 @@
 {
- "svb122273": {
-  "fil": "render_egen19.py",
-  "titel": "Passningsstjärnan Vänd till ny sida",
+ "svb50864": {
+  "fil": "render_egen20.py",
+  "titel": "Ta bollen framåt Djupledspassning över mittlinjen",
   "fel": []
  },
- "svb122267": {
-  "fil": "render_egen19.py",
-  "titel": "Spel med fokus på avslut Direktavslut ger dubbelt",
+ "svb48740": {
+  "fil": "render_egen20.py",
+  "titel": "Spel 5 mot 5 + MV Retreatlinje – snabbt till mitten",
   "fel": []
  },
- "svb122266": {
-  "fil": "render_egen19.py",
-  "titel": "Possessionspel med kontring Kontra på åtta sekunder",
+ "svb48738": {
+  "fil": "render_egen20.py",
+  "titel": "Ta bollen framåt Passa förbi pressaren",
   "fel": []
  },
- "svb122219": {
-  "fil": "render_egen19.py",
-  "titel": "Inläggsspel Rensning ger försvaret poäng",
+ "svb38518": {
+  "fil": "render_egen20.py",
+  "titel": "Uppspel från egen planhalva Byt kant först",
   "fel": []
  },
- "svb122218": {
-  "fil": "render_egen19.py",
-  "titel": "Avslut med återerövring Vinn tillbaka högt",
+ "svb343": {
+  "fil": "render_egen20.py",
+  "titel": "Lek: kompis kom och hjälp Med boll",
   "fel": []
  },
- "svb122210": {
-  "fil": "render_egen19.py",
-  "titel": "Possessionspel i överläge Via målvakten",
+ "svb344": {
+  "fil": "render_egen20.py",
+  "titel": "Lek: förstenad på tid Med boll",
   "fel": []
  },
- "svb48743": {
-  "fil": "render_egen19.py",
-  "titel": "Spel 7 mot 7 med offside Timad djupledslöpning",
+ "svb345": {
+  "fil": "render_egen20.py",
+  "titel": "Lek: bollstafett i sicksack Passa längs marken",
   "fel": []
  }
 }
