@@ -3148,5 +3148,180 @@
    "Täck bakom den som pressar",
    "Ingen passning mellan er"
   ]
+ },
+ "svb122273": {
+  "name": "Passningsstjärnan – vänd till ny sida",
+  "fmt": "Passningsövning: 3 i mitten + 4 ute",
+  "kit": {
+   "a": 7,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 2,
+   "players": 7
+  },
+  "min": 7,
+  "max": 11,
+  "andring": "Mittspelaren ska vända med sulan och spela ut till en annan sida än den bollen kom från.",
+  "org": "Tre spelare i mitten, två av dem med boll, och en spelare utanför varje sida. Yta cirka 15 × 15 m.",
+  "rules": "Bollarna spelas ut från ytan till valfri spelare och sedan in igen. Spelarna följer sin passning och byter plats. Det finns alltid minst en fri spelare i mitten. Passa in först när den spelaren är redo. Mittspelaren vänder med sulan och spelar till en ny sida.",
+  "points": [
+   "Passa när mottagaren är redo",
+   "Följ bollen efter passningen",
+   "Vänd med sulan – öppen kropp",
+   "Ny sida varje gång"
+  ]
+ },
+ "svb122267": {
+  "name": "Spel med fokus på avslut – direktavslut ger dubbelt",
+  "fmt": "Smålagsspel: 6 + MV mot 6 + MV",
+  "kit": {
+   "a": 6,
+   "b": 6,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 10,
+   "players": 14
+  },
+  "min": 14,
+  "max": 16,
+  "andring": "Mål på direktavslut, alltså avslut på första tillslaget, ger 2 poäng. Övriga mål ger 1 poäng.",
+  "org": "Två lag med lika många spelare och en målvakt var. Yta en planhalva med två mål.",
+  "rules": "Lagen spelar mot varandra med spelformens regler. Laget med boll ska göra mål och laget utan boll ska förhindra mål. Mål på direktavslut ger 2 poäng.",
+  "points": [
+   "Sök avslutsläget tidigt",
+   "Rätt timing in i ytan",
+   "Direktavslut – placera, inte bara hårt",
+   "Försvar: täck skottlinjen"
+  ]
+ },
+ "svb122266": {
+  "name": "Possessionspel med kontring – kontra på åtta sekunder",
+  "fmt": "Smålagsspel: 4 + 2 + 2 MV mot 4 + 2",
+  "kit": {
+   "a": 6,
+   "b": 6,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 8,
+   "balls": 8,
+   "players": 14
+  },
+  "min": 12,
+  "max": 16,
+  "andring": "Kontringen ska avslutas inom åtta sekunder efter bollvinsten. Mål inom tiden ger 2 poäng.",
+  "org": "Två lag om fyra i en mittzon på cirka 20 × 20 m. Det bollhållande laget har en spelare och en målvakt bakom båda kortsidorna, och det försvarande laget har en spelare bakom båda kortsidorna. Två mål.",
+  "rules": "Det anfallande laget behåller bollen i ytan och använder spelarna utanför som understöd. Det försvarande laget erövrar bollen och kontrar mot valfritt mål. De får lämna ytan och använda sina spelare utanför. Mål inom åtta sekunder ger 2 poäng. Efter avslutet vänder övningen.",
+  "points": [
+   "Första passningen framåt efter bollvinst",
+   "Spring i djupled direkt",
+   "Avsluta snabbt – innan försvaret är tillbaka",
+   "Bollhållande lag: återerövra direkt"
+  ]
+ },
+ "svb122219": {
+  "name": "Inläggsspel – rensning ger försvaret poäng",
+  "fmt": "Smålagsspel: lag mot lag + 2 jokrar",
+  "kit": {
+   "a": 7,
+   "b": 7,
+   "j": 2,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 10,
+   "players": 18
+  },
+  "min": 14,
+  "max": 18,
+  "andring": "Det försvarande laget får 1 poäng varje gång de rensar ett inlägg ut ur straffområdet.",
+  "org": "Två lag med lika många spelare och målvakter, och en joker på varje långsida. Yta dubbla straffområden.",
+  "rules": "Laget med boll ska göra mål, och det försvarande laget ska förhindra mål och erövra bollen. Lagen kan gå direkt på avslut eller spela till en joker, som inte får pressas och har högst två tillslag. En rensning av ett inlägg ut ur straffområdet ger försvaret 1 poäng. Byt jokrar efter en tid.",
+  "points": [
+   "Försvar: se både boll och motståndare",
+   "Attackera bollen i luften",
+   "Rensa högt, brett och långt",
+   "Målvakten styr – ropa tidigt"
+  ]
+ },
+ "svb122218": {
+  "name": "Avslut med återerövring – vinn tillbaka högt",
+  "fmt": "Smålagsspel: 3 + 2 per halva + 2 MV",
+  "kit": {
+   "a": 5,
+   "b": 5,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 10,
+   "players": 12
+  },
+  "min": 10,
+  "max": 16,
+  "andring": "Att vinna tillbaka bollen på motståndarnas planhalva inom fem sekunder efter avslutet ger 1 poäng.",
+  "org": "Två lag och två målvakter. Yta dubbla straffområden med två mål och en mittlinje. Båda lagen har numerärt överläge på sin egen halva.",
+  "rules": "Spelarna byter inte planhalva i uppställt spel. Det övertaliga laget avslutar från egen planhalva. Efter avslutet får de springa in på motståndarnas halva och återerövra bollen där, vilket ger 1 poäng om det sker inom fem sekunder. Det undertaliga laget bryter och gör mål. Målvakterna deltar i speluppbyggnaden.",
+  "points": [
+   "Följ upp avslutet direkt",
+   "Närmaste spelare pressar",
+   "Stäng passningsvägar bakåt",
+   "Målvakten: spela snabbt för att undvika pressen"
+  ]
+ },
+ "svb122210": {
+  "name": "Possessionspel i överläge – via målvakten",
+  "fmt": "Passningsövning: 6 + 2 MV mot 3",
+  "kit": {
+   "a": 6,
+   "b": 3,
+   "j": 0,
+   "gk": 2,
+   "goals": 0,
+   "cones": 4,
+   "balls": 6,
+   "players": 11
+  },
+  "min": 9,
+  "max": 12,
+  "andring": "Det övertaliga laget får 1 poäng på tio passningar i rad, varav minst en via en målvakt. Det undertaliga laget får 1 poäng när de driver ut bollen genom en kortsida.",
+  "org": "Ett lag om sex och ett om tre, plus en målvakt på varje kortsida. Yta cirka 20 × 15 m.",
+  "rules": "Det övertaliga laget behåller bollen och återerövrar den vid bollförlust. Tio passningar i rad med minst en via målvakt ger 1 poäng. Det undertaliga laget erövrar bollen och driver ut den genom en kortsida för 1 poäng. Progression: försvarande lag får pressa målvakterna.",
+  "points": [
+   "Använd målvakten som speldjup",
+   "Spelbredd – gör ytan stor",
+   "Snabb återerövring vid bolltapp",
+   "Undertaliga: samarbeta och styr"
+  ]
+ },
+ "svb48743": {
+  "name": "Spel 7 mot 7 med offside – timad djupledslöpning",
+  "fmt": "Smålagsspel: 6 + MV mot 6 + MV",
+  "kit": {
+   "a": 6,
+   "b": 6,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 6,
+   "balls": 10,
+   "players": 14
+  },
+  "min": 14,
+  "max": 16,
+  "andring": "En mottagning bakom backlinjen utan offside ger 1 poäng extra. Byt spelare varje minut om ni har avbytare.",
+  "org": "Två lag om sex utespelare och en målvakt var. Yta cirka 54 × 24 m med två mål.",
+  "rules": "Spel 7 mot 7 med offside. En timad djupledslöpning som ger mottagning bakom backlinjen utan offside ger 1 poäng extra. Mål ger 1 poäng. Byt spelare efter en minut om ni har avbytare.",
+  "points": [
+   "Löp på passningen – inte före",
+   "Böj löpningen längs backlinjen",
+   "Passa i ytan bakom",
+   "Backlinjen: håll linjen och kommunicera"
+  ]
  }
 }

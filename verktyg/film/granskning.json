@@ -1,37 +1,37 @@
 {
- "svb140292": {
-  "fil": "render_egen18.py",
-  "titel": "Futsal: possession 4 mot 4 + 2 Lång passning ger poäng",
+ "svb122273": {
+  "fil": "render_egen19.py",
+  "titel": "Passningsstjärnan Vänd till ny sida",
   "fel": []
  },
- "svb140323": {
-  "fil": "render_egen18.py",
-  "titel": "Futsal: två lag mot ett Passning mellan lagen räknas",
+ "svb122267": {
+  "fil": "render_egen19.py",
+  "titel": "Spel med fokus på avslut Direktavslut ger dubbelt",
   "fel": []
  },
- "svb122852": {
-  "fil": "render_egen18.py",
-  "titel": "Spel 8 mot 8 Överläge på kanten ger poäng",
+ "svb122266": {
+  "fil": "render_egen19.py",
+  "titel": "Possessionspel med kontring Kontra på åtta sekunder",
   "fel": []
  },
- "svb122831": {
-  "fil": "render_egen18.py",
-  "titel": "Rondo 7 mot 4 Spelvändning ger dubbelt",
+ "svb122219": {
+  "fil": "render_egen19.py",
+  "titel": "Inläggsspel Rensning ger försvaret poäng",
   "fel": []
  },
- "svb122846": {
-  "fil": "render_egen18.py",
-  "titel": "Anfall mot försvar + joker Djupledspassning ger dubbelt",
+ "svb122218": {
+  "fil": "render_egen19.py",
+  "titel": "Avslut med återerövring Vinn tillbaka högt",
   "fel": []
  },
- "svb122286": {
-  "fil": "render_egen18.py",
-  "titel": "Spel med olika försvarsspel Hög bollvinst ger dubbelt",
+ "svb122210": {
+  "fil": "render_egen19.py",
+  "titel": "Possessionspel i överläge Via målvakten",
   "fel": []
  },
- "svb122278": {
-  "fil": "render_egen18.py",
-  "titel": "Spel med understöd 2 mot 2 Snabb bollvinst ger dubbelt",
+ "svb48743": {
+  "fil": "render_egen19.py",
+  "titel": "Spel 7 mot 7 med offside Timad djupledslöpning",
   "fel": []
  }
 }
