@@ -1,0 +1,177 @@
+{
+ "svb96636": {
+  "name": "Kantjokrar i 6 mot 6",
+  "min": 12,
+  "max": 16,
+  "andring": "Två kantjokrar på långsidorna i stället för en central målvaktsjoker; bollvinst på egen halva spelas via kantjoker eller egen MV.",
+  "org": "Två lag med fem utespelare och en målvakt var, plus två jokrar på var sin långsida (14 spelare). Plan cirka 45 × 30 m med två mål och en mittlinje.",
+  "rules": "Spela 6 mot 6. Jokrarna rör sig längs sin långsida och spelar alltid med laget som har bollen. Vinner ni bollen på egen planhalva ska den först spelas via en kantjoker eller er egen målvakt innan ni får avsluta. Vinner ni den på motståndarnas halva får ni avsluta direkt. Tränaren startar med en passning till en målvakt efter mål och när bollen gått ut.",
+  "points": [
+   "Använd bredden – sök kantjokern",
+   "Spelbarhet och speldjup bakåt",
+   "Vänd spelet när det är stängt",
+   "Snabbt avslut efter högt bollvinst"
+  ],
+  "fmt": "6 mot 6 + 2 jokrar på kanterna",
+  "kit": {
+   "a": 5,
+   "b": 5,
+   "j": 2,
+   "gk": 2,
+   "goals": 2,
+   "cones": 8,
+   "balls": 11,
+   "players": 14
+  }
+ },
+ "svb96620": {
+  "name": "Blockera skott efter dribbling genom port",
+  "min": 3,
+  "max": 6,
+  "andring": "Skytten driver genom en av två konportar före avslut; skott kommer omväxlande från två håll.",
+  "org": "Tre målvakter. Yta cirka 15 × 10 m med ett konmål och två konportar en bit framför målet.",
+  "rules": "En målvakt står i målet, två är skyttar. Skytten driver bollen genom sin konport och avslutar. Målvakten kliver fram och försöker blockera skottet. Skyttarna turas om från vänster och höger port, så att målvakten måste flytta sig i sidled. Efter varje runda blir en skytt målvakt.",
+  "points": [
+   "Kliv fram och minska vinkeln",
+   "Låg tyngdpunkt, benen ihop",
+   "Armarna nära kroppen vid block",
+   "Snabb förflyttning i sidled"
+  ],
+  "fmt": "Tre målvakter, skott genom port",
+  "kit": {
+   "a": 2,
+   "b": 0,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 6,
+   "balls": 6,
+   "players": 3
+  }
+ },
+ "svb35765": {
+  "name": "Felvänd pivot med väggjoker",
+  "min": 9,
+  "max": 13,
+  "andring": "En joker vid sidan som pivoten får spela vägg med före avslutet.",
+  "org": "Två målvakter, åtta utespelare och en joker. Yta cirka 20 × 10 m med ett mål. Ett led i mitten, en ving på varje sida och en passiv försvarare bakom pivoten.",
+  "rules": "Vingen passar till första spelaren i ledet, som spelar in till pivoten. Pivoten tar emot halvt felvänd med försvararen i ryggen och väljer: vänd själv och avsluta, eller spela vägg med jokern och avsluta på returen. Pivoten ställer sig sist i ledet och passaren blir ny pivot. Vingarna turas om. Byt målvakt efter tre avslut.",
+  "points": [
+   "Ta emot med sulan och täck bollen",
+   "Läs försvararen – vänd eller vägg",
+   "Jokern spelar direkt tillbaka",
+   "Avsluta snabbt och lågt"
+  ],
+  "fmt": "8 utespelare + väggjoker + 2 målvakter",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 1,
+   "gk": 2,
+   "goals": 1,
+   "cones": 8,
+   "balls": 9,
+   "players": 11
+  }
+ },
+ "svb164776": {
+  "name": "Par-jage med frizoner",
+  "min": 8,
+  "max": 20,
+  "andring": "Två frizoner där man får vila högst tre sekunder.",
+  "org": "Alla spelare. Yta cirka 20 × 20 m beroende på antal, med två markerade frizoner (ringar).",
+  "rules": "Två jägare håller varandra i händerna och försöker ta de andra. Den som blir tagen, eller springer utanför ytan, tar jägarna i handen och jagar med. När jägarna är fyra delar de sig i två par. I frizonerna kan man inte bli tagen, men man får bara stå där i tre sekunder. Den som är kvar sist vinner.",
+  "points": [
+   "Rör dig mot fria ytor",
+   "Snabba riktningsförändringar",
+   "Jägarna samarbetar och pratar",
+   "Använd frizonen smart – max 3 sekunder"
+  ],
+  "fmt": "Par-jage med frizoner",
+  "kit": {
+   "a": 6,
+   "b": 6,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 12,
+   "balls": 9,
+   "players": 12
+  }
+ },
+ "svb48347": {
+  "name": "Målvakt till målvakt med mittjoker",
+  "min": 12,
+  "max": 16,
+  "andring": "En joker i mittcirkeln och dubbla poäng när bollen gått via jokern.",
+  "org": "Två lag om sex utespelare, en målvakt på varje kortsida och en joker i en mittcirkel (15 spelare). Yta cirka 35 × 20 m.",
+  "rules": "Först har lagen varsin boll: spela från ena målvakten till den andra, och alla i laget ska ha haft bollen innan passningen till målvakten. Sedan spelar lagen mot varandra med en boll. Når bollen från ena målvakten till den andra utan att motståndarna rört den blir det 1 poäng. Har bollen dessutom gått via jokern blir det 2 poäng. Jokern spelar alltid med laget som har bollen.",
+  "points": [
+   "Spelbarhet – sök fri yta",
+   "Rätt fart och riktning på passningen",
+   "Använd jokern för att spela igenom",
+   "Försvararna styr mot en sida"
+  ],
+  "fmt": "6 mot 6 + 1 mittjoker + 2 målvakter",
+  "kit": {
+   "a": 6,
+   "b": 6,
+   "j": 1,
+   "gk": 2,
+   "goals": 2,
+   "cones": 8,
+   "balls": 12,
+   "players": 15
+  }
+ },
+ "svb96632": {
+  "name": "Målvaktsuppbyggnad mot pressande tränare",
+  "min": 3,
+  "max": 4,
+  "andring": "Tränaren pressar mottagaren efter den långa passningen.",
+  "org": "Tre målvakter och tränaren. Yta cirka 20 × 50 m med ett mål.",
+  "rules": "Mv1 ger speldjup bakåt och tar emot en passning från tränaren, driver och vänder spelet till Mv2. Mv2 spelar tillbaka och Mv1 slår en lång passning till Mv3. Nu pressar tränaren Mv3, som måste spela snabbt tillbaka till Mv1 eller driva förbi. Därefter en ny vända. Byt position efter varje runda.",
+  "points": [
+   "Speldjup bakåt – öppen kroppsställning",
+   "Vänd spelet med rätt tillslag",
+   "Lång passning med kvalitet",
+   "Snabbt beslut under press"
+  ],
+  "fmt": "Tre målvakter mot pressande tränare",
+  "kit": {
+   "a": 2,
+   "b": 0,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 6,
+   "balls": 6,
+   "players": 3
+  }
+ },
+ "svb96633": {
+  "name": "3 mot 3 + joker med tre målvakter",
+  "min": 9,
+  "max": 12,
+  "andring": "En utejoker och poäng för fem passningar i rad.",
+  "org": "Tre målvakter, sex utespelare i två lag och en joker. Plan cirka 30 × 20 m med två mål. Två målvakter står vid målen och en centralt.",
+  "rules": "Lag X och lag O spelar 3 mot 3. Jokern och de tre målvakterna spelar med laget som har bollen. Fem passningar i rad ger 1 poäng. Laget som vinner bollen får göra mål i valfritt mål. Tränaren spelar in en ny boll efter mål eller när bollen går ut.",
+  "points": [
+   "Spelbarhet och speldjup",
+   "Använd målvakterna bakåt",
+   "Vänd spelet när det är stängt",
+   "Snabbt mot mål efter bollvinst"
+  ],
+  "fmt": "3 mot 3 + 1 joker + 3 målvakter",
+  "kit": {
+   "a": 3,
+   "b": 3,
+   "j": 1,
+   "gk": 3,
+   "goals": 3,
+   "cones": 8,
+   "balls": 8,
+   "players": 10
+  }
+ }
+}

@@ -1,52 +1,37 @@
 {
- "svb34246": {
-  "fil": "render_hand6.py",
-  "titel": "Futsal – Förhindra speluppbyggnad Med högt försvarsspel · U13+",
+ "svb96636": {
+  "fil": "render_egen1.py",
+  "titel": "Kantjokrar i 6 mot 6 Speluppbyggnad",
   "fel": []
  },
- "svb35791": {
-  "fil": "render_hand6.py",
-  "titel": "Futsal – Speluppbyggnad 3-1 U13+",
+ "svb96620": {
+  "fil": "render_egen1.py",
+  "titel": "Blockera skott Efter dribbling genom port",
   "fel": []
  },
- "svb140456": {
-  "fil": "render_hand6.py",
-  "titel": "Futsal – En mot en mot mål U9+",
+ "svb35765": {
+  "fil": "render_egen1.py",
+  "titel": "Felvänd pivot Med väggjoker · U11–U15",
   "fel": []
  },
- "svb140459": {
-  "fil": "render_hand6.py",
-  "titel": "Futsal – Spel mot två mål U9–U12",
+ "svb164776": {
+  "fil": "render_egen1.py",
+  "titel": "Par-jage Med frizoner · U16+",
   "fel": []
  },
- "svb140060": {
-  "fil": "render_hand6.py",
-  "titel": "Futsal – Ta bollen U11–U15",
+ "svb48347": {
+  "fil": "render_egen1.py",
+  "titel": "Målvakt till målvakt Med mittjoker",
   "fel": []
  },
- "svb69880": {
-  "fil": "render_hand6.py",
-  "titel": "Futsal – Avslut vid övertalighet U13+",
+ "svb96632": {
+  "fil": "render_egen1.py",
+  "titel": "Målvaktsuppbyggnad Mot pressande tränare",
   "fel": []
  },
- "svb140091": {
-  "fil": "render_hand6.py",
-  "titel": "Futsal – En mot en med fart Mot två mål · U9+",
-  "fel": []
- },
- "svb140282": {
-  "fil": "render_hand6.py",
-  "titel": "Futsal – Attackera med sulan Och skjut · U9+",
-  "fel": []
- },
- "svb140288": {
-  "fil": "render_hand6.py",
-  "titel": "Futsal – Speluppbyggnad Vid högt försvarsspel · U13–U15",
-  "fel": []
- },
- "svb164624": {
-  "fil": "render_hand6.py",
-  "titel": "Futsal – Speluppbyggnad 3-1 Vid högt försvarsspel · U16+",
+ "svb96633": {
+  "fil": "render_egen1.py",
+  "titel": "3 mot 3 + joker Med tre målvakter",
   "fel": []
  }
 }
