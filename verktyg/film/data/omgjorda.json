@@ -1748,5 +1748,180 @@
    "Split: sträck ut benet längs golvet",
    "Upp direkt efter splitten"
   ]
+ },
+ "svb164719": {
+  "name": "Futsal MV: fånga och kontra – poäng för räddningen",
+  "fmt": "Futsal MV: 3 målvakter",
+  "kit": {
+   "a": 0,
+   "b": 0,
+   "j": 0,
+   "gk": 3,
+   "goals": 1,
+   "cones": 6,
+   "balls": 6,
+   "players": 3
+  },
+  "min": 3,
+  "max": 6,
+  "andring": "Räddningen ger poäng: fångad boll 2 poäng, palmning eller split 1 poäng. Fångar målvakten och driver över mittlinjen före Mv2 blir det 1 poäng till.",
+  "org": "Tre målvakter (eller målvakt och två spelare). Yta cirka 20 × 12 m med ett mål, slalomkoner och en skottzon.",
+  "rules": "Mv2 driver slalom mellan konerna, passar Mv3 som spelar tillbaka direkt, och Mv2 avslutar från skottzonen. Mv1 räddar: fånga 2 poäng, palmning eller split 1 poäng. Fångar Mv1 bollen kontrar hen till mittlinjen medan Mv2 pressar bakifrån – hinner hen fram ger det 1 poäng till. Byt efter 3–4 repetitioner.",
+  "points": [
+   "Fånga när det går – det ger kontring",
+   "Palmning: sträckta fingrar, båda händerna",
+   "Split: benet parallellt med mållinjen",
+   "Kontringen: hög fart, blicken uppe"
+  ]
+ },
+ "svb164717": {
+  "name": "Futsal MV: block och utkast till målzon",
+  "fmt": "Futsal MV: 3 målvakter",
+  "kit": {
+   "a": 0,
+   "b": 0,
+   "j": 0,
+   "gk": 3,
+   "goals": 1,
+   "cones": 4,
+   "balls": 6,
+   "players": 3
+  },
+  "min": 3,
+  "max": 6,
+  "andring": "Utkastet ska landa hos Mv2 i en målzon på andra planhalvan – tar Mv2 emot och kontrollerar bollen i zonen ger det 1 poäng.",
+  "org": "Tre målvakter (eller målvakt och två spelare). Yta cirka 20 × 20 m med ett mål och en markerad målzon på andra planhalvan.",
+  "rules": "Mv1 rullar ut till Mv2 som driver mot mål och avslutar. Mv1 går snabbt ut och gör blockräddning. Mv2 tar ny position i målzonen. Mv3 skjuter, Mv1 fångar och gör utkast till Mv2 – kontroll i zonen ger 1 poäng. Byt efter två till tre repetitioner.",
+  "points": [
+   "Utrullning: bollen mot underarmen, böj främre knät",
+   "Block: låg kroppsställning, nära bollhållaren",
+   "Fånga med kroppen bakom bollen",
+   "Utkast: handbollspassning som avslutas med en stöt"
+  ]
+ },
+ "svb164716": {
+  "name": "Futsal MV: split och palmning – sida på signal",
+  "fmt": "Futsal MV: 3 målvakter",
+  "kit": {
+   "a": 0,
+   "b": 0,
+   "j": 0,
+   "gk": 3,
+   "goals": 1,
+   "cones": 2,
+   "balls": 6,
+   "players": 3
+  },
+  "min": 3,
+  "max": 6,
+  "andring": "Det finns en kon på var sida. Mv2 ropar \"Vänster!\" eller \"Höger!\" och målvakten förflyttar sig till den konen innan Mv3 avslutar.",
+  "org": "Tre målvakter (eller målvakt och två spelare). Yta cirka 8 × 10 m med ett mål och två koner.",
+  "rules": "Mv1 och Mv2 passar med insidan eller sulan. Mv2 ropar en sida – Mv1 förflyttar sig till konen och viker av mot närmaste stolpen. Mv3 avslutar: längs golvet split, i luften palmning. Byt efter fyra repetitioner.",
+  "points": [
+   "Passa med insidan eller sulan",
+   "Reagera direkt på ropet",
+   "Split: tårna pekar upp, armen över benet",
+   "Palmning: styr bollen bort med båda händerna"
+  ]
+ },
+ "svb164715": {
+  "name": "Futsal: offensiva insparkar – direktmål ger 2",
+  "fmt": "Futsal: 3 mot 3 + insparkare, 2 MV",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 8,
+   "players": 10
+  },
+  "min": 10,
+  "max": 12,
+  "andring": "Mål på första tillslaget efter insparken ger 2 poäng. Erövrar försvaret bollen och gör mål inom fem sekunder ger det också 2 poäng.",
+  "org": "Två målvakter och två lag om fyra: tre spelare inne på planen och en insparkare vid sidlinjen per lag. Yta cirka 20 × 20 m med två mål.",
+  "rules": "Övningen startar med inspark från ena sidan. Anfallarna tajmar löpningar och screens. Mål direkt efter insparken ger 2 poäng, annars 1. Erövrar försvaret bollen kontrar de – mål inom fem sekunder ger 2 poäng. Efter några insparkar byter lagen uppgift.",
+  "points": [
+   "Tajma löpning, screen och passning",
+   "Insparkaren läser vilken spelare som är fri",
+   "Avsluta direkt – ge inte försvaret tid",
+   "Ställ om direkt vid bollvinst"
+  ]
+ },
+ "svb164714": {
+  "name": "Futsal: hörnor med screen-variant",
+  "fmt": "Futsal: hörnor, 5 mot 4 + 2 MV",
+  "kit": {
+   "a": 5,
+   "b": 4,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 9,
+   "players": 11
+  },
+  "min": 11,
+  "max": 13,
+  "andring": "Anfallarna har en inövad screen-variant. Mål efter screen ger 2 poäng. Vinner försvaret bollen kontrar de mot det andra målet.",
+  "org": "Två målvakter, ett anfallande lag med två hörnläggare och tre spelare inne, ett försvarande lag med fyra spelare. Yta cirka 20 × 20 m med två mål.",
+  "rules": "Hörnläggaren slår hörnan. En anfallare screenar en försvarare så att en medspelare blir fri. Mål efter screen ger 2 poäng, annat mål 1 poäng. Erövrar försvaret bollen kontrar de mot det andra målet. Några hörnor från ena sidan, sedan andra sidan.",
+  "points": [
+   "Tajma screen och löpning",
+   "Hörnläggaren läser vem som blir fri",
+   "Screenen: stå still och bred",
+   "Försvaret: kommunicera och ställ om"
+  ]
+ },
+ "svb164713": {
+  "name": "Futsal: fasta situationer – poängjakt",
+  "fmt": "Futsal: 2 mot 2 + 4 igångsättare, 2 MV",
+  "kit": {
+   "a": 2,
+   "b": 2,
+   "j": 4,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 4,
+   "players": 10
+  },
+  "min": 8,
+  "max": 10,
+  "andring": "Poängen skiljer sig per situation: mål på hörna ger 2 poäng, mål på inspark 1 poäng. Räddning eller brytning blir alltid kontring – mål ger försvaret 1 poäng.",
+  "org": "Två lag om två spelare och en målvakt inne på planen, fyra igångsättare utanför. Yta cirka 20 × 20 m med två mål.",
+  "rules": "Ordningen är hörna, inspark, inspark och hörna från andra kanten. Anfallarna ska göra mål: hörna 2 poäng, inspark 1 poäng. Vid räddning eller brytning kontrar försvaret direkt för 1 poäng. Efter de fyra situationerna byter lagen uppgift.",
+  "points": [
+   "Skapa yta för dig själv och medspelaren",
+   "Tajma löpningen med igångsättningen",
+   "Igångsättaren: läs vem som är fri",
+   "Ställ om direkt vid bollvinst"
+  ]
+ },
+ "svb164712": {
+  "name": "Futsal: 3 mot 3 + väggar i 4-0 – anfallsvapen ger 2",
+  "fmt": "Futsal: 3 mot 3 + 4 väggar, 2 MV",
+  "kit": {
+   "a": 5,
+   "b": 5,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 10,
+   "players": 12
+  },
+  "min": 12,
+  "max": 14,
+  "andring": "Mål efter ett anfallsvapen – väggspel eller parallell med väggen – ger 2 poäng. Efter mål byter målskytten plats med sin vägg.",
+  "org": "Två lag med tre spelare och målvakt inne på planen och två väggar var på sidlinjerna. Plan cirka 28 × 20 m med två mål.",
+  "rules": "Lagen spelar 3 mot 3 i formationen 4-0 med mycket rörelse. Väggarna spelar med sitt lag, max två tillslag. Mål efter väggspel eller parallell ger 2 poäng, annat mål 1 poäng. Målskytten byter plats med sin vägg.",
+  "points": [
+   "Alla rör sig – var alltid spelbar",
+   "Skapa yta med dummy runs och screens",
+   "Använd väggen för väggspel och parallell",
+   "Ta yta i djupled efter passningen"
+  ]
  }
 }
