@@ -5598,5 +5598,180 @@
    "Spelbredd direkt",
    "Motståndarna: pressa tillsammans"
   ]
+ },
+ "svb59877": {
+  "name": "Spel i vinklar – högst två tillslag",
+  "fmt": "Passning: 5 spelare",
+  "kit": {
+   "a": 5,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 12,
+   "balls": 3,
+   "players": 5
+  },
+  "min": 4,
+  "max": 6,
+  "andring": "Varje spelare får högst två tillslag, och en passning tillbaka till den som just passade räknas inte.",
+  "org": "Yta cirka 25 × 15 meter indelad i små rutor 5 × 5 meter: tre korridorer i sidled. Fyra till sex spelare.",
+  "rules": "Laget behåller bollen genom passningar i vinkel. Passningar får inte gå i samma korridor utan snett framåt eller snett bakåt. Högst två tillslag. Räkna passningarna i följd.",
+  "points": [
+   "Byt korridor efter passningen",
+   "Ta emot halvt rättvänd",
+   "Spela snett – aldrig rakt",
+   "Tänk före – två tillslag"
+  ]
+ },
+ "svb59883": {
+  "name": "Spel i korridorer – två poäng efter överflyttning",
+  "fmt": "Anfall i överläge + MV",
+  "kit": {
+   "a": 6,
+   "b": 4,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 8,
+   "balls": 6,
+   "players": 11
+  },
+  "min": 11,
+  "max": 22,
+  "andring": "Mål efter att bollen flyttats från ena kantkorridoren till den andra ger två poäng.",
+  "org": "Yta cirka 70 × 65 meter med markerade korridorer och ett mål med målvakt. Anfallande lag i överläge.",
+  "rules": "Det övertaliga laget ska komma till avslut. Högst en passning i samma korridor. Försvararna rör sig fritt, bryter och kontrar. Vid bollförlust ställer anfallarna om till återerövring. Mål efter överflyttning mellan kantkorridorerna: två poäng.",
+  "points": [
+   "Flytta bollen mellan korridorerna",
+   "En passning per korridor",
+   "Bredd på båda kanterna",
+   "Återerövra direkt"
+  ]
+ },
+ "svb59884": {
+  "name": "Matchspel på stor plan – spelvändning ger dubbelt",
+  "fmt": "Matchspel, stor plan",
+  "kit": {
+   "a": 10,
+   "b": 10,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 6,
+   "players": 22
+  },
+  "min": 18,
+  "max": 22,
+  "andring": "Mål efter att laget har vänt spelet från ena kanten till den andra ger två poäng.",
+  "org": "Fullstor matchplan med två mål och målvakter. Två lag i olika färger.",
+  "rules": "Spel med vanliga matchregler. Mål: en poäng. Mål efter en spelvändning från ena kanten till den andra: två poäng. Varva gärna med spel med färre spelare på mindre yta.",
+  "points": [
+   "Bygg upp spelet bakifrån",
+   "Vänd spelet när en sida stängs",
+   "Bredd på båda kanterna",
+   "Tålamod i uppbyggnaden"
+  ]
+ },
+ "svb60098": {
+  "name": "Flytta över i korridorer – först till fem",
+  "fmt": "4 + 4 mot 3",
+  "kit": {
+   "a": 8,
+   "b": 3,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 12,
+   "balls": 4,
+   "players": 11
+  },
+  "min": 8,
+  "max": 12,
+  "andring": "Försvararna får en poäng för varje brytning och anfallarna en poäng för varje överspelning. Först till fem vinner, sedan byts försvararna.",
+  "org": "Yta 25 × 25 meter med fem korridorer, fem meter breda. Två anfallande lag i var sin ände och tre eller fyra försvarare i en lagdel i mitten.",
+  "rules": "Anfallande lag ska spela över bollen till det andra laget med en rak passning i samma korridor. Minst två tillslag. Försvararna flyttar över och bryter. Överspelning: poäng till anfallarna. Brytning: poäng till försvararna.",
+  "points": [
+   "Försvararna: flytta över tillsammans",
+   "Kort avstånd i lagdelen",
+   "Anfallarna: flytta bollen snabbt i sidled",
+   "Spela när korridoren öppnas"
+  ]
+ },
+ "svb60101": {
+  "name": "Korridorspel – en försvarare faller ner",
+  "fmt": "Anfall i zoner + MV",
+  "kit": {
+   "a": 6,
+   "b": 4,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 8,
+   "balls": 6,
+   "players": 11
+  },
+  "min": 11,
+  "max": 14,
+  "andring": "När bollen spelas till sista zonen får en försvarare från mittzonen falla ner, så avslutet blir under press.",
+  "org": "Planhalva indelad i korridorer i sidled och tre zoner i djupled. Anfallarna i överläge i de två första zonerna. I sista zonen bara målvakten.",
+  "rules": "Anfallande lag måste använda minst två tillslag och spela bollen genom mittzonen till sista zonen innan avslut. När bollen når sista zonen får en försvarare falla ner. Försvararna erövrar, kontrar och gör mål.",
+  "points": [
+   "Flytta bollen i sidled tills det öppnas",
+   "Spela genom mittzonen",
+   "Löp in i sista zonen i rätt ögonblick",
+   "Avsluta snabbt"
+  ]
+ },
+ "svb60132": {
+  "name": "Matchspel på stor plan – högt bollvinst ger dubbelt",
+  "fmt": "Matchspel, stor plan",
+  "kit": {
+   "a": 10,
+   "b": 10,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 6,
+   "players": 22
+  },
+  "min": 18,
+  "max": 22,
+  "andring": "Mål inom tre passningar efter bollvinst på motståndarnas planhalva ger två poäng.",
+  "org": "Fullstor matchplan med två mål och målvakter. Två lag i olika färger.",
+  "rules": "Spel med vanliga matchregler. Mål: en poäng. Vinner laget bollen på motståndarnas planhalva och gör mål inom tre passningar: två poäng.",
+  "points": [
+   "Pressa tillsammans",
+   "Styr motståndarna mot kanten",
+   "Vinn bollen – spela framåt direkt",
+   "Avsluta snabbt"
+  ]
+ },
+ "svb60488": {
+  "name": "Kontring med uppflyttning – avslut inom sex sekunder",
+  "fmt": "Kontring: lag + 2 MV",
+  "kit": {
+   "a": 6,
+   "b": 4,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 8,
+   "balls": 6,
+   "players": 12
+  },
+  "min": 10,
+  "max": 14,
+  "andring": "Efter uppspelet till forwarden ska laget avsluta inom sex sekunder. Tränaren räknar ner.",
+  "org": "Yta cirka 36 × 20 meter i tre zoner med en målvakt i varje ände. Två lag.",
+  "rules": "Laget håller bollen på sin planhalva. Efter tre passningar kontrar laget genom att spela upp bollen på en forward i mittzonen och ta sig över till nästa zon med fyra spelare. De två som inte kommer över flyttar upp till mittzonen. Avslut inom sex sekunder. Sedan spelas bollen ner till målvakten och övningen vänder.",
+  "points": [
+   "Tre passningar – sedan uppspel",
+   "Forwarden: vänd eller lägg av",
+   "Fyra spelare framåt i fart",
+   "Bakre: flytta upp"
+  ]
  }
 }

@@ -1,37 +1,37 @@
 {
- "svb38980": {
-  "fil": "render_egen32.py",
-  "titel": "Försvar i lagdelar Joker hos försvararna",
+ "svb59877": {
+  "fil": "render_egen33.py",
+  "titel": "Spel i vinklar Högst två tillslag",
   "fel": []
  },
- "svb40663": {
-  "fil": "render_egen32.py",
-  "titel": "Pendelspel med instick Ett tillslag för mottagaren",
+ "svb59883": {
+  "fil": "render_egen33.py",
+  "titel": "Spel i korridorer Två poäng efter överflyttning",
   "fel": []
  },
- "svb40666": {
-  "fil": "render_egen32.py",
-  "titel": "Anfall mot backlinje Två poäng för inspel bakom",
+ "svb59884": {
+  "fil": "render_egen33.py",
+  "titel": "Matchspel på stor plan Spelvändning ger dubbelt",
   "fel": []
  },
- "svb40930": {
-  "fil": "render_egen32.py",
-  "titel": "Matchspel 9 mot 9 Fem passningar ger dubbelt",
+ "svb60098": {
+  "fil": "render_egen33.py",
+  "titel": "Flytta över i korridorer Först till fem",
   "fel": []
  },
- "svb41004": {
-  "fil": "render_egen32.py",
-  "titel": "Skydda bakom Joker i bakre ytan",
+ "svb60101": {
+  "fil": "render_egen33.py",
+  "titel": "Korridorspel En försvarare faller ner",
   "fel": []
  },
- "svb41006": {
-  "fil": "render_egen32.py",
-  "titel": "Försvara i straffområdet En fri mittfältare",
+ "svb60132": {
+  "fil": "render_egen33.py",
+  "titel": "Matchspel på stor plan Hög bollvinst ger dubbelt",
   "fel": []
  },
- "svb41011": {
-  "fil": "render_egen32.py",
-  "titel": "Matchspel 9 mot 9 Kort utspel från målvakten",
+ "svb60488": {
+  "fil": "render_egen33.py",
+  "titel": "Kontring med uppflyttning Avslut inom sex sekunder",
   "fel": []
  }
 }
