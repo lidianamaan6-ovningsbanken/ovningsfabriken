@@ -4548,5 +4548,180 @@
    "Se både bollen och spelaren",
    "Anfallarna: hitta den fria"
   ]
+ },
+ "svb292": {
+  "name": "Passa och följ – sex barn i femhörning",
+  "fmt": "Färdighet: 6 barn",
+  "kit": {
+   "a": 6,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 5,
+   "balls": 2,
+   "players": 6
+  },
+  "min": 6,
+  "max": 8,
+  "andring": "Sex barn i stället för fem: ett extra barn väntar vid startkonen, så att det alltid står någon redo när bollen kommer tillbaka.",
+  "org": "Yta 15 × 15 meter med fem koner i en femhörning. Ett barn vid varje kon och två vid startkonen.",
+  "rules": "A passar till B och springer efter bollen till B:s kon. B tar emot, passar till C och följer efter, och så vidare runt femhörningen. Byt passningsriktning efter några minuter.",
+  "points": [
+   "Ta emot med foten längst bort",
+   "Följ bollen direkt efter passningen",
+   "Passa på rätt fot",
+   "Ropa när du är redo"
+  ]
+ },
+ "svb291": {
+  "name": "Markera 1 mot 1 med vägg på långsidan",
+  "fmt": "1 mot 1 + vägg + 2 MV",
+  "kit": {
+   "a": 2,
+   "b": 2,
+   "j": 1,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 6,
+   "players": 7
+  },
+  "min": 7,
+  "max": 10,
+  "andring": "En väggspelare på långsidan spelar med anfallaren. Försvararen ska markera så att väggspelet inte går, och bollvinst efter en väggpassning ger en extra poäng.",
+  "org": "Spelplan 25 × 15 meter med två mål och målvakter. Anfallare A, försvarare B och en väggspelare utanför långsidan.",
+  "rules": "Målvakt 1 rullar ut bollen till A, som markeras av B. A får spela vägg med väggspelaren. B försöker erövra bollen och göra mål. Bollvinst efter väggpassning: en extra poäng. Två nya kommer in och övningen vänder med utkast från målvakt 2.",
+  "points": [
+   "Mellan anfallaren och målet",
+   "Se både bollen och väggen",
+   "Kliv in när väggen passar tillbaka",
+   "Efter bollvinst – snabbt mot mål"
+  ]
+ },
+ "svb290": {
+  "name": "Markera – stoppa passningen till D",
+  "fmt": "Duell: 4 barn",
+  "kit": {
+   "a": 3,
+   "b": 1,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 2,
+   "players": 4
+  },
+  "min": 4,
+  "max": 8,
+  "andring": "D får röra sig längs bortre linjen. Lyckad passning till D ger B en poäng, bollvinst ger C en poäng.",
+  "org": "Yta 15 × 10 meter. A och D på var sin kortsida, B och C i ytan.",
+  "rules": "A passar till B. C markerar B och ska hindra passningen till D, som rör sig längs linjen. Sedan omvänt: D passar till C och B markerar. Byt uppgifter.",
+  "points": [
+   "Nära när B får bollen",
+   "Mellan B och D",
+   "Låg och på tå",
+   "B: vänd bort från markeringen"
+  ]
+ },
+ "svb287": {
+  "name": "Innelag passar – utelag driver i par",
+  "fmt": "Färdighet: 2 lag om 4",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 4,
+   "players": 8
+  },
+  "min": 8,
+  "max": 12,
+  "andring": "Utelaget driver två åt gången i stället för en, och innelaget räknar sina passningar högt.",
+  "org": "Yta 20 × 20 meter. Två lag om fyra, numrerade 1–4. Innelaget i ytan med en boll, utelaget utanför med bollar.",
+  "rules": "Innelaget passar i nummerordning med två tillslag och räknar högt. Utelaget driver två åt gången en boll var runt ytan. När alla i utelaget är klara räknas innelagets passningar. Byt uppgifter.",
+  "points": [
+   "Två tillslag: ta emot – passa",
+   "Rör dig till fri yta innan bollen kommer",
+   "Driv med fart runt hörnen",
+   "Titta upp"
+  ]
+ },
+ "svb286": {
+  "name": "Smålagsspel 4 mot 4 + joker – vänd med första touchen",
+  "fmt": "4 mot 4 + joker + 2 MV",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 1,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 6,
+   "players": 11
+  },
+  "min": 11,
+  "max": 12,
+  "andring": "En joker spelar med det bollhållande laget. Mål där målskytten vände framåt med första touchen ger två poäng.",
+  "org": "Spelplan 30 × 20 meter med två mål och målvakter. Spel 4 mot 4 och en joker.",
+  "rules": "Spel 4 mot 4 plus joker. Mål: en poäng. Mål efter att målskytten tog emot och vände framåt med första touchen: två poäng.",
+  "points": [
+   "Kolla över axeln före mottagningen",
+   "Halvt rättvänd",
+   "Första touchen framåt",
+   "Avsluta snabbt"
+  ]
+ },
+ "svb285": {
+  "name": "Ta emot och passa – två bollar per lag",
+  "fmt": "Färdighet: 2 lag om 4",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 4,
+   "players": 8
+  },
+  "min": 8,
+  "max": 12,
+  "andring": "Varje lag har två bollar i stället för en. Bollarna går i samma turordning, så ingen får två bollar samtidigt.",
+  "org": "Yta 20 × 15 meter. Två lag om fyra, numrerade 1–4, med två bollar per lag.",
+  "rules": "Lagen rör sig fritt i ytan och spelar bollarna i turordning 1–2–3–4 med två tillslag: ta emot och passa. Stegring: passa till en spelare i andra laget.",
+  "points": [
+   "Titta upp – var är nästa?",
+   "Ta emot ut från kroppen",
+   "Två tillslag",
+   "Gör dig spelbar igen direkt"
+  ]
+ },
+ "svb280": {
+  "name": "Ta bollen – två erövrare och poäng för genombrott",
+  "fmt": "Duell: 4 mot 2",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 8,
+   "balls": 8,
+   "players": 8
+  },
+  "min": 8,
+  "max": 12,
+  "andring": "Två röda erövrar åt gången i zon B medan de andra väntar i zon C. Blått lag får en poäng för varje boll som drivs hela vägen in i zon C.",
+  "org": "Yta 15 × 15 meter i tre zoner: A, B och C. Blått lag med bollar i zon A, två röda i zon B och två i zon C.",
+  "rules": "Blått driver in bollarna i zon B. De två röda erövrar och driver bollarna in i zon C. Blå som tar sig igenom till zon C får en poäng. Passningar är inte tillåtna. Byt erövrare efter varje runda och byt sedan uppgifter.",
+  "points": [
+   "Erövraren: rätt avstånd – sedan in",
+   "Blått: fart och fint",
+   "Skydda bollen med kroppen",
+   "Ingen passning – driv"
+  ]
  }
 }
