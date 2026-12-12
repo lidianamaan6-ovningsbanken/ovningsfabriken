@@ -4373,5 +4373,180 @@
    "Använd väggen",
    "Räkna passningarna högt"
   ]
+ },
+ "svb305": {
+  "name": "Spelbarhet 3 mot 1 – fem passningar i vinkel",
+  "fmt": "Färdighet: 3 mot 1",
+  "kit": {
+   "a": 3,
+   "b": 1,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 3,
+   "players": 4
+  },
+  "min": 4,
+  "max": 12,
+  "andring": "Fem passningar i rad ger en poäng. Den som tappar bollen blir försvarare direkt, så ingen står still och väntar på bytet.",
+  "org": "Fyra barn i en yta 12 × 8 meter. Tre anfallare och en försvarare.",
+  "rules": "Spel 3 mot 1. Anfallarna passar och gör sig spelbara i vinkel – inte rakt fram. Fem passningar i rad: en poäng. Bryter försvararen blir den som slog passningen ny försvarare.",
+  "points": [
+   "Spela i vinkel – inte i linje",
+   "Spelavstånd: inte för nära",
+   "Rör dig efter passningen",
+   "Försvararen: styr åt ett håll"
+  ]
+ },
+ "svb304": {
+  "name": "Spelbarhet 3 mot 3 + 2 – joker till joker",
+  "fmt": "3 mot 3 + 2 jokrar",
+  "kit": {
+   "a": 3,
+   "b": 3,
+   "j": 2,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 6,
+   "players": 8
+  },
+  "min": 8,
+  "max": 12,
+  "andring": "Jokrarna står på var sin kortsida. Laget får en poäng när bollen går från ena jokern, via laget, till den andra jokern.",
+  "org": "Spelplan 25 × 20 meter. Spel 3 mot 3 och två jokrar, en på varje kortsida, som alltid spelar med bollhållande lag.",
+  "rules": "Laget med bollen försöker spela från ena jokern till den andra via minst två lagkamrater: en poäng. Sedan spelar laget mot andra hållet. Bollvinst: andra laget börjar räkna. Byt jokrar efter några minuter.",
+  "points": [
+   "Gör dig spelbar – fri yta",
+   "Lagom spelavstånd",
+   "Vänd spelet framåt när det går",
+   "Jokern: ett eller två tillslag"
+  ]
+ },
+ "svb297": {
+  "name": "Spelbarhet och spelavstånd – försvarare som får bryta",
+  "fmt": "Färdighet: 6 + 2",
+  "kit": {
+   "a": 6,
+   "b": 2,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 3,
+   "players": 8
+  },
+  "min": 8,
+  "max": 12,
+  "andring": "Försvararna är inte längre passiva: de får bryta passningar. Den som får sin passning bruten byter plats med försvararen.",
+  "org": "Yta 20 × 15 meter. Sex anfallare med tre bollar och två försvarare.",
+  "rules": "Anfallarna passar de tre bollarna mellan sig och gör sig spelbara för en bollhållare. Försvararna täcker bort anfallare utan boll och får bryta passningar. Bruten passning: passaren och försvararen byter uppgift.",
+  "points": [
+   "Titta upp innan du tar emot",
+   "Gör dig fri från försvararen",
+   "Lagom spelavstånd",
+   "Passa till den som är fri"
+  ]
+ },
+ "svb296": {
+  "name": "Träffa bollen – skottlinje och egen bollhämtning",
+  "fmt": "Färdighet: 2 lag",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 8,
+   "balls": 9,
+   "players": 8
+  },
+  "min": 8,
+  "max": 16,
+  "andring": "Barnen skjuter bakom en skottlinje åtta meter från mitten. Den egna bollen hämtas och drivs tillbaka till linjen. När ett lag har två poäng läggs en avvikande boll till.",
+  "org": "Yta 20 × 20 meter med en skottlinje på varje sida, åtta meter från mitten. Två lag där alla har var sin boll. En avvikande boll i mitten.",
+  "rules": "Barnen passar sina bollar mot den avvikande bollen så att den rullar över motståndarnas mållinje: en poäng. Skjut bara bakom din skottlinje. Hämta din boll och driv tillbaka.",
+  "points": [
+   "Sikta med insidan",
+   "Stödfoten bredvid bollen",
+   "Titta upp innan du passar",
+   "Snabbt tillbaka till linjen"
+  ]
+ },
+ "svb295": {
+  "name": "Smålagsspel 4 mot 4 – markera och vinn poäng",
+  "fmt": "4 mot 4 + 2 MV",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 6,
+   "players": 10
+  },
+  "min": 10,
+  "max": 12,
+  "andring": "Bollvinst från den egna motspelaren ger laget en poäng. Mål ger två poäng.",
+  "org": "Spelplan 30 × 20 meter med två mål och målvakter. Spel 4 mot 4 där varje spelare markerar var sin motspelare.",
+  "rules": "Spel 4 mot 4. Varje spelare markerar sin motspelare när motståndarna har bollen. Vinner du bollen från din egen motspelare: en poäng till laget. Mål: två poäng.",
+  "points": [
+   "Mellan motspelaren och eget mål",
+   "Se både bollen och din spelare",
+   "Nära när han eller hon får bollen",
+   "Ställ om direkt efter bollvinst"
+  ]
+ },
+ "svb294": {
+  "name": "Smålagsspel 3 mot 3 + 2 – inspel från kortsidan",
+  "fmt": "3 mot 3 + 2 jokrar + 2 MV",
+  "kit": {
+   "a": 3,
+   "b": 3,
+   "j": 2,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 6,
+   "players": 10
+  },
+  "min": 10,
+  "max": 12,
+  "andring": "Jokrarna står vid kortsidorna bredvid målen och får bara spela med ett tillslag. Mål efter inspel från en joker ger två poäng.",
+  "org": "Spelplan 30 × 20 meter med två mål och målvakter. Spel 3 mot 3 och två jokrar vid kortsidorna som alltid spelar med bollhållande lag.",
+  "rules": "Spel 3 mot 3. Jokern vid kortsidan spelar med laget som har bollen, med ett tillslag. Mål efter inspel från jokern: två poäng. Annat mål: en poäng. Byt uppgifter och målvakter.",
+  "points": [
+   "Passa till fri spelare",
+   "Spring in mot mål när jokern får bollen",
+   "Jokern: ett tillslag",
+   "Avsluta direkt"
+  ]
+ },
+ "svb293": {
+  "name": "Markera 2 + 1 mot 2 – uppgivaren går in",
+  "fmt": "Duell: 3 mot 2 + MV",
+  "kit": {
+   "a": 3,
+   "b": 2,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 4,
+   "balls": 6,
+   "players": 6
+  },
+  "min": 6,
+  "max": 8,
+  "andring": "Uppgivaren går in i spelet efter sin passning, så att anfallet blir 3 mot 2. Försvararna måste prata om vem som tar den fria spelaren.",
+  "org": "Spelplan 25 × 20 meter med ett mål och målvakt. Uppgivaren A och anfallarna B och C mot försvararna D och E.",
+  "rules": "A passar till B eller C och går in i spelet. D och E markerar var sin anfallare och måste lösa den tredje tillsammans. Vinner försvararna bollen passar de till A. Byt uppgifter.",
+  "points": [
+   "Markera mellan motspelaren och målet",
+   "Prata – vem tar den fria?",
+   "Se både bollen och spelaren",
+   "Anfallarna: hitta den fria"
+  ]
  }
 }

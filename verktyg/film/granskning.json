@@ -1,37 +1,37 @@
 {
- "svb331": {
-  "fil": "render_egen25.py",
-  "titel": "Lek: skorpionvändning Med boll mellan konerna",
+ "svb305": {
+  "fil": "render_egen26.py",
+  "titel": "Spelbarhet 3 mot 1 Fem passningar i vinkel",
   "fel": []
  },
- "svb330": {
-  "fil": "render_egen25.py",
-  "titel": "Lek: bakåthoppande apa I par med boll",
+ "svb304": {
+  "fil": "render_egen26.py",
+  "titel": "Spelbarhet 3 mot 3 + 2 Joker till joker",
   "fel": []
  },
- "svb329": {
-  "fil": "render_egen25.py",
-  "titel": "Lek: framåthoppande apa Hämta bollen",
+ "svb297": {
+  "fil": "render_egen26.py",
+  "titel": "Spelbarhet och spelavstånd Försvararna får bryta",
   "fel": []
  },
- "svb327": {
-  "fil": "render_egen25.py",
-  "titel": "Lek: spegeln Med boll och frys",
+ "svb296": {
+  "fil": "render_egen26.py",
+  "titel": "Träffa bollen Skottlinje och bollhämtning",
   "fel": []
  },
- "svb325": {
-  "fil": "render_egen25.py",
-  "titel": "Spelbarhet och speldjup 3 mot 3 + 3 jokrar",
+ "svb295": {
+  "fil": "render_egen26.py",
+  "titel": "Smålagsspel 4 mot 4 Markera och vinn poäng",
   "fel": []
  },
- "svb324": {
-  "fil": "render_egen25.py",
-  "titel": "Smålagsspel 4 mot 4 + joker Passa genom målen",
+ "svb294": {
+  "fil": "render_egen26.py",
+  "titel": "Smålagsspel 3 mot 3 + 2 Inspel från kortsidan",
   "fel": []
  },
- "svb306": {
-  "fil": "render_egen25.py",
-  "titel": "Smålagsspel 3 mot 3 + väggar Tre passningar före mål",
+ "svb293": {
+  "fil": "render_egen26.py",
+  "titel": "Markera: 2 + 1 mot 2 Uppgivaren går in",
   "fel": []
  }
 }
