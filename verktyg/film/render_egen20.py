@@ -98,7 +98,7 @@ fp = [(0, 'Jägarna jagar – alla andra dribblar', 'Bollen nära foten.'),
       (tp - 0.8, 'Ta en kompis i handen', 'Ett par kan inte kullas.'),
       (T1 - 0.6, 'Ensam = kan kullas', 'Titta upp – var är jägarna?'),
       (T1 + 0.1, 'Kullad: lämna bollen – ny jägare', 'Fem slag på ryggen skiljer ett par.')]
-finish(d, 'svb343', 'lek-kompis-kom-och-hjalp-boll-of-svb343', ['Lek: kompis kom och hjälp', 'Med boll'], '2–3 jägare · övriga med boll · 20 × 20 m', fp, 'LEK',
+finish(d, 'svb343', 'lek-kompis-kom-och-hjalp-boll-b-of-svb343', ['Lek: kompis kom och hjälp', 'Med boll'], '2–3 jägare · övriga med boll · 20 × 20 m', fp, 'LEK',
        [('box', *BXQ)], [lab(tp, tp + 1.0, (50, 20), 'PAR'), lab(T1, T1 + 1.2, (18, 80), 'KULLAD')])
 fc = factor(fp); swap_rep(d, 'p2', T1 * fc, B, R)
 

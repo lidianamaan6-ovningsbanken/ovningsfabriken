@@ -26,7 +26,7 @@ fp = [(0, 'Jägarna nuddar – övriga passar', 'Två fotbollar längs marken.')
       (tf - 0.6, 'Passa till den som är jagad', 'Sulan på bollen – fri.'),
       (T1 - 0.5, 'Utan boll kan man kullas', 'Titta upp hela tiden.'),
       (T1 + 0.1, 'Kullad – ny jägare', 'Jägaren blir vanlig spelare.')]
-finish(d, 'svb307', 'lek-tafatt-fri-med-bollen-of-svb307', ['Lek: tafatt', 'Fri med bollen vid foten'], 'Alla barn · två jägare · två fotbollar', fp, 'LEK',
+finish(d, 'svb307', 'lek-tafatt-fri-med-bollen-b-of-svb307', ['Lek: tafatt', 'Fri med bollen vid foten'], 'Alla barn · två jägare · två fotbollar', fp, 'LEK',
        [('box', *BXQ)], [lab(tf, tf + 1.0, (72, 28), 'FRI!'), lab(T1, T1 + 1.2, (26, 80), 'KULLAD')])
 fc = factor(fp); swap_rep(d, 'p4', T1 * fc, B, R); swap_rep(d, 'h0', T1 * fc, R, B)
 
