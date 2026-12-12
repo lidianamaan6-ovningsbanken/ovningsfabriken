@@ -1,37 +1,37 @@
 {
- "svb228": {
-  "fil": "render_egen31.py",
-  "titel": "Lek: kullek med boll Befria med en passning",
+ "svb38980": {
+  "fil": "render_egen32.py",
+  "titel": "Försvar i lagdelar Joker hos försvararna",
   "fel": []
  },
- "svb227": {
-  "fil": "render_egen31.py",
-  "titel": "Smålagsspel 3 mot 3 Driv in i målet",
+ "svb40663": {
+  "fil": "render_egen32.py",
+  "titel": "Pendelspel med instick Ett tillslag för mottagaren",
   "fel": []
  },
- "svb225": {
-  "fil": "render_egen31.py",
-  "titel": "Driva och byta ruta Genom porten",
+ "svb40666": {
+  "fil": "render_egen32.py",
+  "titel": "Anfall mot backlinje Två poäng för inspel bakom",
   "fel": []
  },
- "svb224": {
-  "fil": "render_egen31.py",
-  "titel": "Smålagsspel 3 mot 3 Driv över linjen efter passning",
+ "svb40930": {
+  "fil": "render_egen32.py",
+  "titel": "Matchspel 9 mot 9 Fem passningar ger dubbelt",
   "fel": []
  },
- "svb69778": {
-  "fil": "render_egen31.py",
-  "titel": "Målvaktsträning: inlägg Två anfallare",
+ "svb41004": {
+  "fil": "render_egen32.py",
+  "titel": "Skydda bakom Joker i bakre ytan",
   "fel": []
  },
- "svb69779": {
-  "fil": "render_egen31.py",
-  "titel": "Målvaktsträning: djupled Målvakten från linjen",
+ "svb41006": {
+  "fil": "render_egen32.py",
+  "titel": "Försvara i straffområdet En fri mittfältare",
   "fel": []
  },
- "svb69807": {
-  "fil": "render_egen31.py",
-  "titel": "Målvaktsträning: igångsättning Till den fria",
+ "svb41011": {
+  "fil": "render_egen32.py",
+  "titel": "Matchspel 9 mot 9 Kort utspel från målvakten",
   "fel": []
  }
 }

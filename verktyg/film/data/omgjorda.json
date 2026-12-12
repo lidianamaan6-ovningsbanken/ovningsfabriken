@@ -5423,5 +5423,180 @@
    "Utkast kort – sidvolley långt",
    "Snabbt men exakt"
   ]
+ },
+ "svb38980": {
+  "name": "Försvar i lagdelar + joker",
+  "fmt": "4 mot 4 + joker + 2 MV",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 1,
+   "gk": 2,
+   "goals": 0,
+   "cones": 6,
+   "balls": 6,
+   "players": 11
+  },
+  "min": 11,
+  "max": 19,
+  "andring": "En joker spelar med det försvarande laget och får röra sig mellan båda ytorna. Försvararna blir alltså en fler när de ska vinna bollen.",
+  "org": "Yta 18 × 24 meter delad i två ytor. Två lag med lika många, två målvakter på kortsidorna som alltid spelar med anfallande lag och en joker hos försvararna.",
+  "rules": "Målvakten startar. Anfallarna ska spela från målvakt till målvakt, med minst tre passningar i varje yta. Försvararna har lika många i varje yta, och jokern hjälper till där bollen är. Försvararna vinner bollen och spelar till en målvakt. Byt uppgifter efter 1,5 minut.",
+  "points": [
+   "Försvara i lagdelar – håll din yta",
+   "Jokern: dubbla där bollen är",
+   "Stäng passningen framåt",
+   "Anfallarna: tre passningar – sedan vidare"
+  ]
+ },
+ "svb40663": {
+  "name": "Pendelspel med instick – ett tillslag för mottagaren",
+  "fmt": "2 lag + 2 MV",
+  "kit": {
+   "a": 6,
+   "b": 6,
+   "j": 0,
+   "gk": 2,
+   "goals": 0,
+   "cones": 8,
+   "balls": 4,
+   "players": 14
+  },
+  "min": 12,
+  "max": 18,
+  "andring": "Den som tar emot insticket bakom pinnlinjen spelar vidare till målvakten med ett tillslag.",
+  "org": "Yta cirka 50 × 24 meter med en målvakt på varje kortsida. Två lag med var sin boll, var sitt lag på en planhalva. Pinnar som fiktiv backlinje.",
+  "rules": "Målvakten startar bollen. Laget spelar över bollen till andra målvakten genom instick och djupledslöpning bakom pinnlinjen. Mottagaren spelar till målvakten med ett tillslag. Pinnarna är offsidelinje. Spela två minuter, en minut rörlighet.",
+  "points": [
+   "Löp när passaren är rättvänd",
+   "Vänta bakom pinnlinjen till rätt ögonblick",
+   "Instick framför löparen",
+   "Ett tillslag till målvakten"
+  ]
+ },
+ "svb40666": {
+  "name": "Anfall mot backlinje – två poäng för inspel bakom",
+  "fmt": "Anfall: 5 mot 4 + MV",
+  "kit": {
+   "a": 5,
+   "b": 4,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 4,
+   "balls": 6,
+   "players": 10
+  },
+  "min": 9,
+  "max": 16,
+  "andring": "Mål efter ett inspel bakom backlinjen ger två poäng. Annat mål ger en poäng.",
+  "org": "Planhalva med ett mål och målvakt. Anfallande lag i numerärt överläge mot en backlinje och en mittfältare. Tränare på mittlinjen.",
+  "rules": "Målvakten startar spelet till anfallande lag. Anfallarna ska göra mål. Försvararna skyddar ytan framför straffområdet och får gå ner först när bollen spelas in bakom straffområdeslinjen. Vinner försvararna bollen passar de till tränaren. Laget som tappat bollen kan återerövra tills bollen nått tränaren.",
+  "points": [
+   "Djupledslöpning bakom backlinjen",
+   "Inspel i rätt ögonblick",
+   "Backlinjen: håll höjden tillsammans",
+   "Återerövra direkt"
+  ]
+ },
+ "svb40930": {
+  "name": "Matchspel 9 mot 9 – fem passningar ger dubbelt",
+  "fmt": "9 mot 9",
+  "kit": {
+   "a": 8,
+   "b": 8,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 6,
+   "players": 18
+  },
+  "min": 14,
+  "max": 18,
+  "andring": "Mål efter minst fem passningar i följd ger två poäng.",
+  "org": "Matchplan för spel 9 mot 9 med två mål och målvakter. Två lag i olika färger.",
+  "rules": "Spel med vanliga matchregler. Mål: en poäng. Mål efter minst fem passningar i följd: två poäng. Varva gärna med spel med färre spelare på mindre yta.",
+  "points": [
+   "Gör planen stor med bollen",
+   "Räkna passningarna",
+   "Tålamod – vänta på läget",
+   "Kompakt utan boll"
+  ]
+ },
+ "svb41004": {
+  "name": "Skydda bakom – joker i bakre ytan",
+  "fmt": "3 mot 3 + FW + joker",
+  "kit": {
+   "a": 4,
+   "b": 3,
+   "j": 1,
+   "gk": 0,
+   "goals": 0,
+   "cones": 8,
+   "balls": 6,
+   "players": 8
+  },
+  "min": 8,
+  "max": 11,
+  "andring": "En joker står i den bakre ytan tillsammans med forwarden, så att anfallarna har två mottagare bakom försvararna.",
+  "org": "Yta 30 × 15 meter i tre ytor. Försvarare i den centrala ytan, anfallare i den främre och en forward plus en joker i den bakre.",
+  "rules": "Bollhållande lag försöker spela bollen förbi den centrala ytan till forwarden eller jokern. Alla stannar i sina ytor, men en försvarare åt gången får pressa i anfallarnas yta. Bryter försvararna spelas bollen tillbaka. Anfallarna har minst två tillslag. Byt uppgifter efter 1,5 minut.",
+  "points": [
+   "Försvararna: stäng passningsvägarna",
+   "Pressa en åt gången – täck bakom",
+   "Anfallarna: flytta bollen snabbt",
+   "Hitta luckan"
+  ]
+ },
+ "svb41006": {
+  "name": "Försvara i straffområdet – en fri mittfältare",
+  "fmt": "Lag mot lag + 2 MV",
+  "kit": {
+   "a": 6,
+   "b": 6,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 6,
+   "players": 14
+  },
+  "min": 12,
+  "max": 18,
+  "andring": "En mittfältare per lag får röra sig över hela planen. Backlinje och målvakt stannar på egen planhalva och forwards på offensiv planhalva.",
+  "org": "Planhalva för spel 9 mot 9, delad på mitten, med två mål och målvakter. Två lag med lika många.",
+  "rules": "Backlinje och målvakt får bara vara på egen planhalva och forwards bara på offensiv planhalva. Mittfältaren får vara överallt. I övrigt fritt spel. Spela tre minuter, en minut vila.",
+  "points": [
+   "Backlinjen: kompakt framför målet",
+   "Markera i straffområdet",
+   "Mittfältaren: koppla ihop lagdelarna",
+   "Forwards: gör er spelbara"
+  ]
+ },
+ "svb41011": {
+  "name": "Matchspel 9 mot 9 – kort utspel från målvakten",
+  "fmt": "9 mot 9",
+  "kit": {
+   "a": 8,
+   "b": 8,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 6,
+   "balls": 6,
+   "players": 18
+  },
+  "min": 14,
+  "max": 18,
+  "andring": "Varje start sker med bollen hos målvakten, som måste spela ut kort till en spelare som droppar ner från centrala tredjedelen.",
+  "org": "Matchplan för spel 9 mot 9 med två mål och målvakter. Planen delad i tredjedelar med koner.",
+  "rules": "Spel med vanliga matchregler. Vid varje start står alla utespelare i centrala tredjedelen och bollen är hos målvakten. Målvakten spelar ut kort till en spelare som droppar ner.",
+  "points": [
+   "Droppa i rätt ögonblick",
+   "Vinkel till målvakten",
+   "Spelbredd direkt",
+   "Motståndarna: pressa tillsammans"
+  ]
  }
 }
