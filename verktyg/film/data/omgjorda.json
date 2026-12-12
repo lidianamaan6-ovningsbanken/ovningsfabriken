@@ -4023,5 +4023,180 @@
    "Blått: titta upp och flytta dig",
    "Heja på laget"
   ]
+ },
+ "svb349": {
+  "name": "Lek: stafett över–under – med bollhämtning",
+  "fmt": "Lek: lag om fem",
+  "kit": {
+   "a": 5,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 2,
+   "balls": 1,
+   "players": 5
+  },
+  "min": 10,
+  "max": 25,
+  "andring": "Lag om fem i stället för sex. När barnet har krupit under och hoppat över alla får det en boll av tränaren vid konen framme, driver runt konen och passar tillbaka till tränaren. Först då startar nästa.",
+  "org": "Lag om fem barn på cirka två meters avstånd i led. Vartannat står bredbent, vartannat som bock. En kon och en tränare med boll fem meter framför ledet.",
+  "rules": "Den sista i ledet kryper under de bredbenta och hoppar över bockarna. Vid konen får barnet bollen av tränaren, driver runt konen och passar tillbaka. Sedan ställer det sig först i ledet och nästa startar. Laget är klart när alla har sina ursprungliga platser.",
+  "points": [
+   "Smidig under – spänst över",
+   "Bollen nära foten runt konen",
+   "Passa med insidan tillbaka",
+   "Heja på varandra"
+  ]
+ },
+ "svb339": {
+  "name": "Väggspel 1 mot 1 med vägg – målvakt i målen",
+  "fmt": "Färdighet: 8 barn + 2 MV",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 6,
+   "players": 10
+  },
+  "min": 8,
+  "max": 12,
+  "andring": "En målvakt i varje mål. Mål efter ett väggspel ger två poäng, mål utan väggspel ger en poäng.",
+  "org": "Två lag om fyra och två målvakter. Två mål på 30 meters avstånd. Lagen står i led vid var sin sida av mittlinjen.",
+  "rules": "Bollhållaren i lag A utmanar en försvarare från lag B och får hjälp av en väggspelare. Efter avslutat anfall startar lag B. Bollhållaren blir försvarare, väggen ställer sig sist i ledet och försvararen blir vägg. Flest poäng under viss tid vinner.",
+  "points": [
+   "Utmana försvararen först",
+   "Väggen: halvt rättvänd",
+   "Passa vid rätt tillfälle",
+   "Avsluta direkt efter väggen"
+  ]
+ },
+ "svb337": {
+  "name": "Väggspel genom två zoner",
+  "fmt": "Färdighet: 4 + 2 försvarare",
+  "kit": {
+   "a": 4,
+   "b": 2,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 8,
+   "balls": 2,
+   "players": 6
+  },
+  "min": 6,
+  "max": 12,
+  "andring": "Ytan delas i två zoner med en försvarare i varje. Bollhållaren ska ta sig igenom båda zonerna med ett väggspel i varje zon och driva över slutlinjen.",
+  "org": "Yta 30 × 20 meter delad i två zoner. Fyra anfallare med två bollar och två försvarare, en i varje zon. Väggspelarna står vid sidan av zonerna.",
+  "rules": "Bollhållaren utmanar försvararen i första zonen och spelar vägg med en medspelare vid sidan. Samma sak i andra zonen. Driv över slutlinjen för en poäng. Byt försvarare efter två minuter.",
+  "points": [
+   "Utmana – lura försvararen",
+   "Passa inte för tidigt, inte för sent",
+   "Väggen spelar framför bollhållaren",
+   "Fart efter väggen"
+  ]
+ },
+ "svb336": {
+  "name": "Smålagsspel 2 mot 2 + joker – väggspel med jokern",
+  "fmt": "2 mot 2 + joker + 2 MV",
+  "kit": {
+   "a": 2,
+   "b": 2,
+   "j": 1,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 6,
+   "players": 7
+  },
+  "min": 7,
+  "max": 9,
+  "andring": "Mål efter ett väggspel med jokern ger två poäng. Mål efter väggspel mellan två lagkamrater ger en poäng. Mål utan väggspel räknas inte.",
+  "org": "Spelplan 25 × 20 meter med två mål och målvakter. Spel 2 mot 2 och en joker som alltid tillhör det bollhållande laget.",
+  "rules": "Spel 2 mot 2 plus joker. För att mål ska räknas måste laget först göra ett väggspel. Väggspel med jokern ger dubbla poäng. Byt joker och målvakt efter varje period.",
+  "points": [
+   "Utmana motspelaren först",
+   "Jokern: gör dig spelbar",
+   "Passa vid rätt tillfälle",
+   "Avsluta direkt"
+  ]
+ },
+ "svb335": {
+  "name": "Väggspel förbi passiv försvarare – genom konport",
+  "fmt": "Färdighet: 8 barn",
+  "kit": {
+   "a": 6,
+   "b": 2,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 8,
+   "balls": 2,
+   "players": 8
+  },
+  "min": 8,
+  "max": 12,
+  "andring": "En passiv försvarare i stället för konen. Efter väggspelet driver bollhållaren genom en konport innan passningen vidare.",
+  "org": "Yta 30 × 20 meter med två banor. I varje bana: en bollhållare, en passiv försvarare, en väggspelare vid sidan, en konport och en mottagare i bortre änden.",
+  "rules": "A driver mot försvararen och passar till väggen C, som spelar direkt tillbaka framför A. A driver genom konporten och passar till E. E vänder och gör samma sak åt andra hållet. Byt uppgifter efter några minuter.",
+  "points": [
+   "Utmana försvararen",
+   "Väggen: ett tillslag",
+   "Driv genom porten med fart",
+   "Passa på rätt fot"
+  ]
+ },
+ "svb333": {
+  "name": "Smålagsspel 4 mot 4 + joker – tre mål att anfalla",
+  "fmt": "4 mot 4 + joker",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 1,
+   "gk": 0,
+   "goals": 0,
+   "cones": 14,
+   "balls": 6,
+   "players": 9
+  },
+  "min": 9,
+  "max": 12,
+  "andring": "Spel 4 mot 4 plus en joker som alltid spelar med bollhållande lag. Mål genom kortsidans konmål ger två poäng, mål genom långsidornas konmål ger en poäng.",
+  "org": "Spelplan 40 × 30 meter med sex konmål: ett på varje kortsida och två på varje långsida på offensiv planhalva.",
+  "rules": "Lagen gör mål genom att driva bollen genom ett av de tre målen på offensiv planhalva. Kortsidans mål: två poäng. Långsidornas mål: en poäng. Jokern spelar alltid med laget som har bollen.",
+  "points": [
+   "Ge speldjup framåt när bollhållaren är rättvänd",
+   "Ge speldjup bakåt från sidan",
+   "Trångt? Rör dig mot fri yta",
+   "Byt anfallsmål när det stängs"
+  ]
+ },
+ "svb332": {
+  "name": "Lek: grodhoppsstafett",
+  "fmt": "Lek: lag om tre",
+  "kit": {
+   "a": 3,
+   "b": 3,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 2,
+   "balls": 2,
+   "players": 6
+  },
+  "min": 6,
+  "max": 30,
+  "andring": "Grodhoppen görs som stafett i lag. Barnet hoppar grodhopp fram till konen, får en boll av tränaren, driver tillbaka och passar till nästa i laget.",
+  "org": "Lag om tre barn i led. En kon tio meter framför varje lag och en tränare med boll vid konerna.",
+  "rules": "Sitt på huk med händerna i marken. Flytta fram händerna och hoppa fram med fötterna. Vid konen får barnet en boll, driver tillbaka och passar till nästa, som lämnar bollen till tränaren och hoppar iväg. Laget är klart när alla har hoppat.",
+  "points": [
+   "Händerna först – sedan fötterna",
+   "Korta, snabba hopp",
+   "Bollen nära foten tillbaka",
+   "Passa med insidan"
+  ]
  }
 }
