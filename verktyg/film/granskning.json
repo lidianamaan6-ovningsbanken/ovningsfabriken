@@ -1,37 +1,37 @@
 {
- "svb292": {
-  "fil": "render_egen27.py",
-  "titel": "Passa och följ Sex barn i femhörning",
+ "svb279": {
+  "fil": "render_egen28.py",
+  "titel": "Smålagsspel 4 mot 4 Ta bollen – driv över mitten",
   "fel": []
  },
- "svb291": {
-  "fil": "render_egen27.py",
-  "titel": "Markera 1 mot 1 Vägg på långsidan",
+ "svb278": {
+  "fil": "render_egen28.py",
+  "titel": "Ta bollen Löpduell från sidan",
   "fel": []
  },
- "svb290": {
-  "fil": "render_egen27.py",
-  "titel": "Markera Stoppa passningen till D",
+ "svb277": {
+  "fil": "render_egen28.py",
+  "titel": "Smålagsspel 1 mot 1 Snabb bollvinst ger dubbelt",
   "fel": []
  },
- "svb287": {
-  "fil": "render_egen27.py",
-  "titel": "Innelaget passar Utelaget driver i par",
+ "svb276": {
+  "fil": "render_egen28.py",
+  "titel": "Ta bollen Tre bollar till fyra",
   "fel": []
  },
- "svb286": {
-  "fil": "render_egen27.py",
-  "titel": "Smålagsspel 4 mot 4 + joker Vänd med första touchen",
+ "svb266": {
+  "fil": "render_egen28.py",
+  "titel": "Ta emot 3 mot 3 + 2 Jokrarna ett tillslag",
   "fel": []
  },
- "svb285": {
-  "fil": "render_egen27.py",
-  "titel": "Ta emot och passa Två bollar per lag",
+ "svb265": {
+  "fil": "render_egen28.py",
+  "titel": "Ta emot Genom konporten",
   "fel": []
  },
- "svb280": {
-  "fil": "render_egen27.py",
-  "titel": "Ta bollen Två erövrare i zon B",
+ "svb262": {
+  "fil": "render_egen28.py",
+  "titel": "Smålagsspel 3 mot 3 Poäng för skott på mål",
   "fel": []
  }
 }

@@ -4723,5 +4723,180 @@
    "Skydda bollen med kroppen",
    "Ingen passning – driv"
   ]
+ },
+ "svb279": {
+  "name": "Smålagsspel 4 mot 4 – ta bollen och driv över mitten",
+  "fmt": "4 mot 4 + 2 MV",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 6,
+   "players": 10
+  },
+  "min": 10,
+  "max": 12,
+  "andring": "Det försvarande laget får en poäng när det vinner bollen och driver den över mittlinjen. Mål ger två poäng.",
+  "org": "Spelplan 25 × 20 meter med två mål, målvakter och en markerad mittlinje. Spel 4 mot 4.",
+  "rules": "Spel 4 mot 4. Det försvarande laget ska hindra motståndarna från att komma till avslut. Bollvinst och drivning över mittlinjen: en poäng. Mål: två poäng.",
+  "points": [
+   "Pressa bollhållaren – stäng skottet",
+   "Täck bakom pressen",
+   "Vinn bollen – titta framåt",
+   "Driv direkt mot mittlinjen"
+  ]
+ },
+ "svb278": {
+  "name": "Ta bollen – löpduell från sidan",
+  "fmt": "Duell: 4 barn",
+  "kit": {
+   "a": 2,
+   "b": 2,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 6,
+   "balls": 2,
+   "players": 4
+  },
+  "min": 4,
+  "max": 8,
+  "andring": "Försvararen startar från en kon på långsidan och kommer in snett, så att det blir en löpduell om bollen.",
+  "org": "Yta 20 × 10 meter. A och D på var sin kortsida, C i ytan och försvararen B vid en kon på långsidan.",
+  "rules": "A passar till C som driver mot motsatt mållinje. B springer in från sidan och försöker hindra C att passera linjen med bollen under kontroll. Vinner B bollen passar B till D, och sedan är det A som ska erövra. Byt uppgifter.",
+  "points": [
+   "Kom in snett – mellan bollen och linjen",
+   "Bromsa innan du tacklar",
+   "Bollhållaren: skydda med kroppen",
+   "Efter bollvinst – passa direkt"
+  ]
+ },
+ "svb277": {
+  "name": "Smålagsspel 1 mot 1 – snabb bollvinst ger dubbelt",
+  "fmt": "1 mot 1 + 2 MV",
+  "kit": {
+   "a": 2,
+   "b": 2,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 6,
+   "players": 6
+  },
+  "min": 6,
+  "max": 8,
+  "andring": "Avslut får bara tas på motståndarnas planhalva. Mål direkt efter bollvinst ger två poäng.",
+  "org": "Spelplan 20 × 15 meter med två mål, målvakter och en markerad mittlinje. Spel 1 mot 1.",
+  "rules": "Målvakten i lag A rullar ut bollen till sin medspelare. Därefter spel 1 mot 1. Mål: en poäng. Mål direkt efter bollvinst: två poäng. Byt utespelare och målvakter efter mål eller viss tid.",
+  "points": [
+   "Rätt avstånd – sedan in",
+   "Vinn bollen framåt",
+   "Avsluta snabbt efter bollvinst",
+   "Anfallaren: skydda bollen"
+  ]
+ },
+ "svb276": {
+  "name": "Ta bollen – tre bollar till fyra",
+  "fmt": "Duell: 2 lag om 4",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 3,
+   "players": 8
+  },
+  "min": 8,
+  "max": 12,
+  "andring": "Lag A har bara tre bollar till fyra spelare. Den som står utan boll hjälper till att återerövra direkt.",
+  "org": "Yta 15 × 15 meter. Två lag om fyra. Lag A har tre bollar.",
+  "rules": "Lag B ska erövra bollarna och lag A ska återerövra dem, och så vidare. Räkna hur många bollar varje lag har efter en minut. Byt uppgifter.",
+  "points": [
+   "Skydda bollen med kroppen",
+   "Erövra – titta efter fri yta",
+   "Tappad boll: återerövra direkt",
+   "Rätt avstånd innan du går in"
+  ]
+ },
+ "svb266": {
+  "name": "Ta emot 3 mot 3 + 2 – jokrarna ett tillslag",
+  "fmt": "3 mot 3 + 2 jokrar",
+  "kit": {
+   "a": 3,
+   "b": 3,
+   "j": 2,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 6,
+   "players": 8
+  },
+  "min": 8,
+  "max": 12,
+  "andring": "Lagets spelare ska ha minst två tillslag, men jokrarna får bara spela med ett tillslag.",
+  "org": "Spelplan 25 × 20 meter. Spel 3 mot 3 och två jokrar som alltid tillhör det bollhållande laget.",
+  "rules": "Laget med bollen håller bollen inom laget. Spelarna har minst två tillslag: ta emot och spela. Jokrarna spelar med ett tillslag. Byt uppgifter.",
+  "points": [
+   "Ta emot ut från kroppen",
+   "Första touchen mot fri yta",
+   "Jokrarna: tänk före",
+   "Gör dig spelbar igen"
+  ]
+ },
+ "svb265": {
+  "name": "Ta emot genom konporten",
+  "fmt": "Färdighet: par",
+  "kit": {
+   "a": 6,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 12,
+   "balls": 3,
+   "players": 6
+  },
+  "min": 2,
+  "max": 12,
+  "andring": "Mottagaren tar emot bollen genom en konport med första touchen och passar sedan tillbaka. Tre par samtidigt.",
+  "org": "Yta 10 × 6 meter per par. En konport, en meter bred, en bit framför mottagaren.",
+  "rules": "A passar bollen till B. B tar emot genom konporten med första touchen och passar tillbaka till A. Byt uppgift efter sex upprepningar.",
+  "points": [
+   "Möt bollen",
+   "Första touchen genom porten",
+   "Ta emot med insidan – mjukt",
+   "Passa tillbaka med andra touchen"
+  ]
+ },
+ "svb262": {
+  "name": "Smålagsspel 3 mot 3 – poäng för skott på mål",
+  "fmt": "3 mot 3 + 2 MV",
+  "kit": {
+   "a": 3,
+   "b": 3,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 6,
+   "players": 8
+  },
+  "min": 8,
+  "max": 10,
+  "andring": "Skott på mål som målvakten räddar ger en poäng. Mål ger tre poäng.",
+  "org": "Spelplan 25 × 20 meter med två mål och målvakter. Spel 3 mot 3.",
+  "rules": "Spel 3 mot 3. Lagen strävar efter att skjuta ofta. Skott på mål: en poäng. Mål: tre poäng. Byt målvakter efter några minuter.",
+  "points": [
+   "Skjut när du ser målet",
+   "Stödfoten bredvid bollen",
+   "Följ upp returen",
+   "Träffa målet – låga skott"
+  ]
  }
 }
