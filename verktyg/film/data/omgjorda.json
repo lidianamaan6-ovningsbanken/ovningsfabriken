@@ -4198,5 +4198,180 @@
    "Bollen nära foten tillbaka",
    "Passa med insidan"
   ]
+ },
+ "svb331": {
+  "name": "Lek: skorpionvändning med boll",
+  "fmt": "Lek: alla barn",
+  "kit": {
+   "a": 6,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 8,
+   "balls": 6,
+   "players": 6
+  },
+  "min": 4,
+  "max": 30,
+  "andring": "Varje barn har en boll. Efter varje skorpionvändning driver barnet bollen till en ny kon och gör nästa vändning där.",
+  "org": "Alla barn med var sin boll i en yta med utspridda koner.",
+  "rules": "Stå på alla fyra bredvid bollen. Lyft ena benet och sträck det uppåt-bakåt, lyft motsvarande arm och rotera så att magen vänds uppåt. Tillbaka och upprepa åt andra hållet. Driv sedan bollen till en ny kon och gör om vändningen där.",
+  "points": [
+   "Lugn rörelse – kontroll",
+   "Båda sidor",
+   "Bollen nära foten mellan konerna",
+   "Titta upp – var finns en ledig kon?"
+  ]
+ },
+ "svb330": {
+  "name": "Lek: bakåthoppande apa i par",
+  "fmt": "Lek: par",
+  "kit": {
+   "a": 3,
+   "b": 3,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 6,
+   "balls": 3,
+   "players": 6
+  },
+  "min": 4,
+  "max": 30,
+  "andring": "Leken görs i par med en boll. Den ena hoppar bakåt som en apa till konen, reser sig och tar emot en passning från kamraten och passar tillbaka. Sedan byter paret uppgift.",
+  "org": "Par med en boll. En kon fem meter bakom den som hoppar. Kamraten står med bollen tio meter bort.",
+  "rules": "Sitt på huk med händerna snett framför kroppen. Håll kvar händerna i marken och hoppa bakåt med fötterna, sätt händerna närmare fötterna och upprepa. Vid konen: res dig, ta emot passningen och passa tillbaka. Byt uppgift.",
+  "points": [
+   "Händerna kvar i marken",
+   "Små hopp bakåt",
+   "Res dig snabbt – redo för bollen",
+   "Passa med insidan"
+  ]
+ },
+ "svb329": {
+  "name": "Lek: framåthoppande apa – hämta bollen",
+  "fmt": "Lek: par",
+  "kit": {
+   "a": 3,
+   "b": 3,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 6,
+   "balls": 3,
+   "players": 6
+  },
+  "min": 4,
+  "max": 30,
+  "andring": "Leken görs i par. Den ena hoppar framåt som en apa fram till kamraten, får bollen och driver tillbaka till startkonen. Sedan byter paret uppgift.",
+  "org": "Par med en boll. Startkon och kamraten med bollen åtta meter bort.",
+  "rules": "Sitt på huk med fötterna nära varandra. Flytta fram händerna med axelbredds avstånd och hoppa jämfota framåt. Framme hos kamraten: res dig, ta emot bollen och driv tillbaka till konen. Byt uppgift.",
+  "points": [
+   "Händerna först – sedan fötterna",
+   "Jämfota hopp",
+   "Bollen nära foten tillbaka",
+   "Heja på kamraten"
+  ]
+ },
+ "svb327": {
+  "name": "Lek: spegeln med frys",
+  "fmt": "Lek: tre par",
+  "kit": {
+   "a": 3,
+   "b": 3,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 7,
+   "balls": 6,
+   "players": 6
+  },
+  "min": 6,
+  "max": 12,
+  "andring": "Alla har boll. När ledaren sätter sulan på bollen ska spegeln frysa samtidigt. Frös spegeln i tid får spegeln en poäng.",
+  "org": "Sex barn i tre par. Två kvadrater 5 × 5 meter med en gemensam sida. Ett par åt gången är aktivt, övriga väntar bakom.",
+  "rules": "Barnen står mitt emot varandra. Ledaren driver snabbt mellan konerna på sin halva och kamraten följer som en spegelbild. Sulan på bollen betyder frys. Byt par efter 10 sekunder. Nästa gång byter barnen uppgift.",
+  "points": [
+   "Titta på kamraten – inte bollen",
+   "Små touch – snabba riktningsbyten",
+   "Frys direkt",
+   "Ledaren: byt tempo"
+  ]
+ },
+ "svb325": {
+  "name": "Spelbarhet och speldjup: 3 mot 3 + 3 – tio passningar",
+  "fmt": "3 mot 3 + 3 jokrar",
+  "kit": {
+   "a": 3,
+   "b": 3,
+   "j": 3,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 6,
+   "players": 9
+  },
+  "min": 9,
+  "max": 12,
+  "andring": "Tio passningar i rad ger en poäng. Jokrarna får högst två tillslag och sidojokrarna får flytta längs hela sin sida.",
+  "org": "Yta 25 × 20 meter. Spel 3 mot 3 plus tre jokrar som alltid spelar med bollhållande lag: två längs sidorna och en fri inne i ytan.",
+  "rules": "Laget med bollen försöker göra tio passningar i rad. Jokrarna spelar med bollhållarna, högst två tillslag. Bollvinst: nu räknar andra laget från noll. Byt uppgifter efter några minuter.",
+  "points": [
+   "Gör dig spelbar – fri yta",
+   "Ge speldjup – inte i linje",
+   "Sidojokern: flytta med bollen",
+   "Två tillslag – tänk före"
+  ]
+ },
+ "svb324": {
+  "name": "Smålagsspel 4 mot 4 + joker – passa genom målen",
+  "fmt": "4 mot 4 + joker",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 1,
+   "gk": 0,
+   "goals": 0,
+   "cones": 8,
+   "balls": 6,
+   "players": 9
+  },
+  "min": 9,
+  "max": 12,
+  "andring": "Mål räknas bara när bollen passas genom konmålet till en lagkamrat – inte när den drivs igenom. Byte av anfallsmål efter en passning bakåt ger dubbla poäng.",
+  "org": "Spelplan 30 × 30 meter med fyra konmål. Varje lag försvarar två mål och anfaller två. En joker spelar med bollhållande lag.",
+  "rules": "Spel 4 mot 4 plus joker. Passa genom ett av motståndarnas mål till en lagkamrat för en poäng. Byt sida i anfallet via en passning bakåt och gör mål i andra målet: två poäng.",
+  "points": [
+   "Spelbredd – använd hela planen",
+   "Speldjup – någon bakom bollen",
+   "Byt anfallsmål när ett stängs",
+   "Passa genom målet på fötterna"
+  ]
+ },
+ "svb306": {
+  "name": "Smålagsspel 3 mot 3 + 2 väggar – tre passningar",
+  "fmt": "3 mot 3 + 2 väggar + 2 MV",
+  "kit": {
+   "a": 3,
+   "b": 3,
+   "j": 2,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 6,
+   "players": 10
+  },
+  "min": 10,
+  "max": 12,
+  "andring": "De två extra spelarna står som väggar utanför långsidorna. Mål efter minst tre passningar ger två poäng, annat mål ger en poäng.",
+  "org": "Spelplan 30 × 20 meter med två mål och målvakter. Spel 3 mot 3 och två väggspelare utanför långsidorna som alltid spelar med bollhållande lag.",
+  "rules": "Spel 3 mot 3. Väggspelarna rör sig längs sin långsida och spelar med laget som har bollen. Mål efter minst tre passningar: två poäng. Byt väggar efter några minuter.",
+  "points": [
+   "Spelavstånd – inte för nära",
+   "Gör dig spelbar för bollhållaren",
+   "Använd väggen",
+   "Räkna passningarna högt"
+  ]
  }
 }
