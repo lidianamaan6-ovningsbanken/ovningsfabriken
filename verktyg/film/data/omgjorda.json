@@ -5073,5 +5073,180 @@
    "Driv med fart genom målet",
    "Byt mål snabbt"
   ]
+ },
+ "svb249": {
+  "name": "Vända vid konerna – passiva försvarare",
+  "fmt": "Färdighet: 8 + 2",
+  "kit": {
+   "a": 8,
+   "b": 2,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 8,
+   "balls": 8,
+   "players": 10
+  },
+  "min": 8,
+  "max": 12,
+  "andring": "Två barn utan boll går runt som passiva försvarare. Möter du en försvarare eller en kon vänder du bort med bollen.",
+  "org": "Yta 25 × 20 meter med utspridda koner. Åtta barn med var sin boll och två passiva försvarare.",
+  "rules": "Barnen driver bollen mot olika koner och vänder. Kommer en försvarare emot dig vänder du bort från försvararen. Byt försvarare efter en minut.",
+  "points": [
+   "Bromsa före vändningen",
+   "Vänd med insida, utsida eller sula",
+   "Fart ut ur vändningen",
+   "Titta upp – var är det ledigt?"
+  ]
+ },
+ "svb246": {
+  "name": "Smålagsspel 3 mot 3 – poäng för dribbling",
+  "fmt": "3 mot 3 + 2 MV",
+  "kit": {
+   "a": 3,
+   "b": 3,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 6,
+   "players": 8
+  },
+  "min": 8,
+  "max": 10,
+  "andring": "En lyckad dribbling förbi en motspelare ger en poäng i sig. Mål efter dribbling ger tre poäng.",
+  "org": "Spelplan 25 × 20 meter med två mål och målvakter. Spel 3 mot 3.",
+  "rules": "Spel 3 mot 3. Någon i laget måste dribbla förbi en motspelare innan laget får göra mål. Dribbling förbi: en poäng. Mål efter dribbling: tre poäng.",
+  "points": [
+   "Utmana – fart mot motspelaren",
+   "Finta – få motspelaren att flytta vikten",
+   "Förbi – öka farten",
+   "Avsluta efter dribblingen"
+  ]
+ },
+ "svb245": {
+  "name": "Dribbla och avsluta – försvararen får hjälp vid bollvinst",
+  "fmt": "Avslut: 4 + 2 MV",
+  "kit": {
+   "a": 2,
+   "b": 2,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 6,
+   "players": 6
+  },
+  "min": 6,
+  "max": 8,
+  "andring": "Om försvararen vinner bollen får den hjälp av nästa spelare i ledet, så omställningen blir 2 mot 1 mot andra målet.",
+  "org": "Yta 20 × 10 meter med två mål och målvakter. Två led, ett vid varje mål.",
+  "rules": "A dribblar förbi B och avslutar mot målvakt 1. Vinner B bollen anfaller B mot målvakt 2 tillsammans med nästa i ledet, mot A. Byt sida efter avslutat anfall. Sedan dribblar C förbi D.",
+  "points": [
+   "Fart mot försvararen",
+   "Finta – sedan förbi",
+   "Avsluta direkt efter dribblingen",
+   "Försvararen: vinn bollen – spela med kamraten"
+  ]
+ },
+ "svb244": {
+  "name": "Smålagsspel 3 mot 3 – dribbla på motståndarnas halva",
+  "fmt": "3 mot 3, fyra små mål",
+  "kit": {
+   "a": 3,
+   "b": 3,
+   "j": 0,
+   "gk": 0,
+   "goals": 4,
+   "cones": 4,
+   "balls": 6,
+   "players": 6
+  },
+  "min": 6,
+  "max": 8,
+  "andring": "Dribblingen förbi en motspelare måste göras på motståndarnas planhalva för att målet ska räknas.",
+  "org": "Spelplan 20 × 25 meter med fyra små mål, två på varje kortsida, och en markerad mittlinje. Spel 3 mot 3.",
+  "rules": "Lagen anfaller mot två mål och försvarar två mål. Någon måste först dribbla förbi en motspelare på motståndarnas planhalva innan laget får göra mål.",
+  "points": [
+   "Utmana på motståndarnas halva",
+   "Finta åt ena hållet – gå åt andra",
+   "Använd båda målen",
+   "Avsluta snabbt efter dribblingen"
+  ]
+ },
+ "svb243": {
+  "name": "Lek: tusenfotingen med boll",
+  "fmt": "Lek: grupper om fem",
+  "kit": {
+   "a": 5,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 5,
+   "players": 5
+  },
+  "min": 5,
+  "max": 30,
+  "andring": "Alla har en boll. Ledaren driver och gör en rörelse med bollen, till exempel sulan eller en vändning, och de andra härmar.",
+  "org": "Grupper om fem barn med var sin boll. Ett barn i varje grupp är ledare.",
+  "rules": "Gruppen driver runt på ett led efter ledaren och härmar det ledaren gör med bollen. På tränarens signal ställer sig ledaren sist, och den nya ledaren hittar på en annan rörelse.",
+  "points": [
+   "Bollen nära foten",
+   "Lagom avstånd till den framför",
+   "Titta upp – följ ledaren",
+   "Ledaren: hitta på nytt"
+  ]
+ },
+ "svb230": {
+  "name": "Lek: krabbfotboll",
+  "fmt": "Lek: två lag",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 1,
+   "players": 8
+  },
+  "min": 6,
+  "max": 20,
+  "andring": "Krabbgången görs som en lek med boll: två lag i krabbgång försöker sparka bollen över motståndarnas linje.",
+  "org": "Yta cirka 15 × 15 meter med en linje på var sida. Två lag och en boll.",
+  "rules": "Stå på alla fyra med magen uppåt, raka armar och lätt böjda knän. Förflytta dig i krabbgång och sparka bollen mot motståndarnas linje. Bollen över linjen: en poäng. Händerna får inte röra bollen.",
+  "points": [
+   "Lyft bröstet – blicken uppåt",
+   "Höger hand och vänster fot",
+   "Sparka med foten – inte handen",
+   "Vila när du behöver"
+  ]
+ },
+ "svb229": {
+  "name": "Lek: björnstafett med boll",
+  "fmt": "Lek: lag om tre",
+  "kit": {
+   "a": 3,
+   "b": 3,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 2,
+   "balls": 2,
+   "players": 6
+  },
+  "min": 6,
+  "max": 30,
+  "andring": "Björngången görs som stafett. Barnet går björngång till konen, får bollen av tränaren, driver tillbaka och passar till nästa.",
+  "org": "Lag om tre i led. En kon och en tränare med boll åtta meter framför varje lag.",
+  "rules": "Stå på alla fyra med raka armar och knäna böjda cirka 90 grader. Gå björngång till konen, höger hand och vänster fot. Vid konen får du bollen, driver tillbaka och passar till nästa i laget.",
+  "points": [
+   "Raka armar – rumpan upp",
+   "Höger hand och vänster fot",
+   "Bollen nära foten tillbaka",
+   "Passa med insidan"
+  ]
  }
 }
