@@ -3848,5 +3848,180 @@
    "Avsluta tidigt i friläget",
    "Målvakten: gå ut och möt"
   ]
+ },
+ "svb320": {
+  "name": "Målvakt: avstyr dribblingen – ta bollen med händerna",
+  "fmt": "Duell: målvakt mot anfallare",
+  "kit": {
+   "a": 2,
+   "b": 2,
+   "j": 0,
+   "gk": 0,
+   "goals": 2,
+   "cones": 4,
+   "balls": 6,
+   "players": 4
+  },
+  "min": 4,
+  "max": 8,
+  "andring": "Målvakten får 1 poäng om hen tar bollen med händerna innan anfallaren kommit förbi. Dribbling förbi och mål ger anfallaren 2 poäng.",
+  "org": "Fyra barn och två mål på 10–15 meters avstånd. Bollar.",
+  "rules": "A försöker dribbla förbi B och göra mål. B möter A och försöker ta bollen med händerna. Tar B bollen får hen 1 poäng, och dribbling förbi med mål ger A 2 poäng. A backar tillbaka till sitt mål och B utmanar C, och så vidare.",
+  "points": [
+   "Gå ut i rätt ögonblick",
+   "Låg position – händerna nära marken",
+   "Kasta dig mot bollen, inte mot benen",
+   "Anfallaren: finta och ändra riktning"
+  ]
+ },
+ "svb321": {
+  "name": "Djupledsspel – målvakten först till bollen",
+  "fmt": "Smålagsspel: 4 + MV mot 4 + MV",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 8,
+   "balls": 8,
+   "players": 10
+  },
+  "min": 10,
+  "max": 10,
+  "andring": "Den som driver in i anfallszonen måste avsluta. Kommer målvakten först till bollen får hen 1 poäng.",
+  "org": "Tio barn. Spelplan 35 × 25 m med två mål, delad i försvarszon, mittzon och anfallszon.",
+  "rules": "Spel 4 mot 4 i mittzonen. Mål görs genom att bollhållaren driver in i anfallszonen och avslutar i friläge. Motståndarna får inte följa med in i försvarszonen. Kommer målvakten först till bollen får hen 1 poäng. Byt målvakt efter några minuter. Alternativ: bollen passas in i zonen till en löpande spelare, och en försvarare får följa med.",
+  "points": [
+   "Målvakten: läs när bollen släpps för långt",
+   "Gå ut snabbt och bestämt",
+   "Ta bollen med händerna",
+   "Anfallaren: bollen nära foten"
+  ]
+ },
+ "svb323": {
+  "name": "Spelbredd och speldjup – halvt rättvänd mottagning",
+  "fmt": "Passningsövning: 5 barn",
+  "kit": {
+   "a": 5,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 6,
+   "balls": 2,
+   "players": 5
+  },
+  "min": 5,
+  "max": 10,
+  "andring": "Varje mottagning ska ske halvt rättvänd med första touchen framåt. Räkna hela passningskedjor på två minuter och försök slå rekordet.",
+  "org": "Fem barn. Yta 30 × 20 meter, bollar och koner.",
+  "rules": "A passar B, som tar emot och passar C. C passar A, som passar D, och D passar E. Sedan vänder övningen med start från E. Alla mottagningar halvt rättvända med första touchen framåt. Räkna hela kedjor på två minuter. Stegring: A–B–A–D–A, eller C möter men A passar E och C ger understöd.",
+  "points": [
+   "Halvt rättvänd – se både bollen och nästa",
+   "Första touchen framåt",
+   "Passa på rätt fot",
+   "Spelbredd och speldjup"
+  ]
+ },
+ "svb338": {
+  "name": "Smålagsspel: väggspel med ett tillslag",
+  "fmt": "Smålagsspel: 3 + MV mot 3 + MV",
+  "kit": {
+   "a": 3,
+   "b": 3,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 8,
+   "players": 8
+  },
+  "min": 8,
+  "max": 8,
+  "andring": "Väggspelet räknas bara om väggen spelar med ett tillslag. Mål direkt efter ett sådant väggspel ger 3 poäng.",
+  "org": "Åtta barn. Spelplan 30 × 20 meter med två mål.",
+  "rules": "Spel 3 mot 3 med målvakter. Mål ger 1 poäng och väggspel med ett tillslag ger 1 poäng. Mål direkt efter ett väggspel med ett tillslag ger 3 poäng.",
+  "points": [
+   "Passa och spring direkt",
+   "Väggen: ett tillslag i farten",
+   "Avsluta direkt efter väggen",
+   "Prata – ropa på bollen"
+  ]
+ },
+ "svb341": {
+  "name": "Lek: vem är rädd för...? – kullade på mittlinjen",
+  "fmt": "Lek: alla barn",
+  "kit": {
+   "a": 6,
+   "b": 1,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 6,
+   "players": 7
+  },
+  "min": 6,
+  "max": 30,
+  "andring": "De som blir kullade lämnar sin boll och ställer sig på mittlinjen. Där får de bara röra sig i sidled längs linjen och kulla därifrån.",
+  "org": "Alla barn med var sin boll vid ena kortsidan av en rektangel. En jagare i mitten. Mittlinje markerad med koner.",
+  "rules": "Jagaren i mitten ropar \"Vem är rädd för mig?\" och gruppen svarar \"Inte jag!\". Barnen driver bollen över till andra kortsidan och jagaren kullar så många som möjligt. De kullade ställer sig på mittlinjen och kullar i sidled. Sist kullad vinner.",
+  "points": [
+   "Bollen nära foten",
+   "Titta upp – var finns luckan?",
+   "Ändra fart och riktning",
+   "Jagarna: samarbeta"
+  ]
+ },
+ "svb342": {
+  "name": "Lek: stafett zick-zack – alla med boll",
+  "fmt": "Lek: lag om sex",
+  "kit": {
+   "a": 6,
+   "b": 6,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 12,
+   "players": 12
+  },
+  "min": 12,
+  "max": 24,
+  "andring": "Alla har en boll. Den som springer zick-zack driver sin boll mellan kamraterna, och de som står i kön håller sulan på sin boll.",
+  "org": "Lag om sex barn med en boll var. Barnen står på armlängds avstånd i kö.",
+  "rules": "Det sista barnet driver sin boll zick-zack mellan kamraterna och ställer sig först i kön. Då startar nästa, och så vidare. De som står i kön har sulan på sin boll. Laget är klart när alla har sina ursprungliga positioner.",
+  "points": [
+   "Små touch runt kamraterna",
+   "Titta upp",
+   "Sulan på bollen i kön",
+   "Heja på varandra"
+  ]
+ },
+ "svb350": {
+  "name": "Lek: stafett-tafatt – kulla med passning",
+  "fmt": "Lek: två lag om fem",
+  "kit": {
+   "a": 5,
+   "b": 5,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 2,
+   "players": 10
+  },
+  "min": 10,
+  "max": 10,
+  "andring": "Kullaren dribblar en fotboll ut och kullar genom att passa bollen på en blå spelares fötter. Sedan dribblar hen tillbaka och lämnar över bollen.",
+  "org": "Två lag om fem. Röda laget står på led, blåa laget rör sig fritt i en yta bredvid. En fotboll.",
+  "rules": "Det första barnet i röda laget dribblar ut och kullar någon i blåa laget genom att träffa fötterna med en passning. Hen hämtar bollen, dribblar tillbaka och lämnar över till nästa. Tränaren tar tiden tills alla i röda laget har kullat. Sedan byter lagen uppgift. Snabbast vinner.",
+  "points": [
+   "Passa med insidan – sikta på fötterna",
+   "Bollen nära foten tillbaka",
+   "Blått: titta upp och flytta dig",
+   "Heja på laget"
+  ]
  }
 }

@@ -5,6 +5,13 @@ JK = WHITE
 BXF = (16, 4, 84, 96)
 BXQ = (14, 14, 86, 86)
 
+def swap_rep(d, pid, a, before, after):
+    """Färgbyte vid tiden a i båda repetitionerna av filmen."""
+    ph = C[-1]['phases']; i = [k for k, p in enumerate(ph) if p[1] == 'Ny repetition']
+    if not i: color_at(idx(d, pid), lambda tt: after if tt >= a else before); return
+    Lr = ph[i[0]][0]; O = ph[i[0] + 1][0]
+    color_at(idx(d, pid), lambda tt: after if (a <= tt < Lr or tt >= a + O) else before)
+
 # ============ svb50864 Ta bollen framåt – djupledspassning över mittlinjen ============
 d = Drill()
 d.p('m1', 'MV', MVC, (50, 96)); d.p('m2', 'MV', MVC, (50, 4))
@@ -93,7 +100,7 @@ fp = [(0, 'Jägarna jagar – alla andra dribblar', 'Bollen nära foten.'),
       (T1 + 0.1, 'Kullad: lämna bollen – ny jägare', 'Fem slag på ryggen skiljer ett par.')]
 finish(d, 'svb343', 'lek-kompis-kom-och-hjalp-boll-of-svb343', ['Lek: kompis kom och hjälp', 'Med boll'], '2–3 jägare · övriga med boll · 20 × 20 m', fp, 'LEK',
        [('box', *BXQ)], [lab(tp, tp + 1.0, (50, 20), 'PAR'), lab(T1, T1 + 1.2, (18, 80), 'KULLAD')])
-fc = factor(fp); color_at(idx(d, 'p2'), lambda tt, a=T1 * fc: R if tt >= a else B)
+fc = factor(fp); swap_rep(d, 'p2', T1 * fc, B, R)
 
 # ============ svb344 Lek: förstenad på tid – med boll ============
 d = Drill()

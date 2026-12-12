@@ -5,6 +5,13 @@ JK = WHITE
 BXF = (16, 4, 84, 96)
 BXQ = (14, 14, 86, 86)
 
+def swap_rep(d, pid, a, before, after):
+    """Färgbyte vid tiden a i båda repetitionerna av filmen."""
+    ph = C[-1]['phases']; i = [k for k, p in enumerate(ph) if p[1] == 'Ny repetition']
+    if not i: color_at(idx(d, pid), lambda tt: after if tt >= a else before); return
+    Lr = ph[i[0]][0]; O = ph[i[0] + 1][0]
+    color_at(idx(d, pid), lambda tt: after if (a <= tt < Lr or tt >= a + O) else before)
+
 # ============ svb307 Lek: tafatt – fri med bollen vid foten ============
 d = Drill()
 d.p('h0', '', R, (30, 28)); d.p('h1', '', R, (74, 74))
@@ -14,13 +21,14 @@ d.mv('h0', 0.4, 2.2, (54, 32)); t = d.pas(b1, 1.4, rec(d, 'p1', 2.3), 0.9); tf =
 d.mv('h0', t + 0.3, t + 1.8, (40, 60)); d.mv('p4', t + 0.5, t + 1.8, (40, 76)); d.mv('h0', t + 1.8, t + 2.4, (40, 70)); T1 = t + 2.4   # kullad
 u = d.pas(b2, 1.0, rec(d, 'p5', 1.9), 0.9); u = d.pas(b2, u + 0.4, rec(d, 'p2', u + 1.4))
 d.mv('h1', 0.6, 2.6, (66, 62)); d.mv('p4', T1 + 0.3, T1 + 1.6, (52, 70)); d.mv('h0', T1 + 0.3, T1 + 1.6, (30, 56))
+d.mv('p0', T1 - 0.4, T1 + 0.6, (44, 40)); d.pas(b1, T1 + 0.3, rec(d, 'p0', T1 + 1.2), 0.9)
 fp = [(0, 'Jägarna nuddar – övriga passar', 'Två fotbollar längs marken.'),
       (tf - 0.6, 'Passa till den som är jagad', 'Sulan på bollen – fri.'),
       (T1 - 0.5, 'Utan boll kan man kullas', 'Titta upp hela tiden.'),
       (T1 + 0.1, 'Kullad – ny jägare', 'Jägaren blir vanlig spelare.')]
 finish(d, 'svb307', 'lek-tafatt-fri-med-bollen-of-svb307', ['Lek: tafatt', 'Fri med bollen vid foten'], 'Alla barn · två jägare · två fotbollar', fp, 'LEK',
        [('box', *BXQ)], [lab(tf, tf + 1.0, (72, 28), 'FRI!'), lab(T1, T1 + 1.2, (26, 80), 'KULLAD')])
-fc = factor(fp); color_at(idx(d, 'p4'), lambda tt, a=T1 * fc: R if tt >= a else B); color_at(idx(d, 'h0'), lambda tt, a=T1 * fc: B if tt >= a else R)
+fc = factor(fp); swap_rep(d, 'p4', T1 * fc, B, R); swap_rep(d, 'h0', T1 * fc, R, B)
 
 # ============ svb314 Målvakt: fånga avslut – fem i rad ============
 d = Drill()
