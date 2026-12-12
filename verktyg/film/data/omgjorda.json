@@ -5248,5 +5248,180 @@
    "Bollen nära foten tillbaka",
    "Passa med insidan"
   ]
+ },
+ "svb228": {
+  "name": "Lek: kullek med boll – befria med en passning",
+  "fmt": "Lek: alla barn",
+  "kit": {
+   "a": 6,
+   "b": 1,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 6,
+   "players": 7
+  },
+  "min": 6,
+  "max": 30,
+  "andring": "Alla utom jägaren har en boll. Den kullade ställer sig bredbent med sulan på bollen och blir befriad när en kamrat passar sin boll mellan benen.",
+  "org": "Alla barn med var sin boll i en yta med koner i hörnen. En eller flera jägare utan boll i västar.",
+  "rules": "Jägarna kullar de som driver boll. Den kullade ställer sig bredbent. En kamrat befriar genom att passa sin boll mellan benen på den kullade och hämta den igen. Byt jägare efter en stund.",
+  "points": [
+   "Bollen nära foten",
+   "Titta upp – var är jägaren?",
+   "Passa lågt mellan benen",
+   "Hjälp kamraterna"
+  ]
+ },
+ "svb227": {
+  "name": "Smålagsspel 3 mot 3 – driv in i målet",
+  "fmt": "3 mot 3, fyra små mål",
+  "kit": {
+   "a": 3,
+   "b": 3,
+   "j": 0,
+   "gk": 0,
+   "goals": 4,
+   "cones": 4,
+   "balls": 6,
+   "players": 6
+  },
+  "min": 6,
+  "max": 8,
+  "andring": "Mål räknas bara när bollen drivs in genom målet, inte när den skjuts in.",
+  "org": "Spelplan 25 × 20 meter med fyra små mål, två på varje kortsida. Spel 3 mot 3.",
+  "rules": "Varje lag försvarar två mål och anfaller mot två mål. Mål görs genom att driva in bollen i målet.",
+  "points": [
+   "Driv in i fri yta",
+   "Bollen nära foten när det är trångt",
+   "Långa touch när det är fritt",
+   "Byt mål om det är stängt"
+  ]
+ },
+ "svb225": {
+  "name": "Driva och byta ruta genom porten",
+  "fmt": "Färdighet: 12 barn",
+  "kit": {
+   "a": 12,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 8,
+   "balls": 12,
+   "players": 12
+  },
+  "min": 8,
+  "max": 16,
+  "andring": "Vid signal byter barnen rektangel genom en konport i mittlinjen, så att alla måste driva genom samma smala passage.",
+  "org": "Yta 20 × 20 meter delad i två rektanglar. En konport i mittlinjen. Sex barn med boll i varje rektangel.",
+  "rules": "Barnen driver sina bollar i sin rektangel. Vid signal byter alla rektangel genom konporten och fortsätter driva. Stegring: fyra kvadrater med tre i varje.",
+  "points": [
+   "Titta upp – var är porten?",
+   "Små touch i trängseln",
+   "Vänta in din tur",
+   "Fart ut ur porten"
+  ]
+ },
+ "svb224": {
+  "name": "Smålagsspel 3 mot 3 – driv över linjen efter passning",
+  "fmt": "3 mot 3",
+  "kit": {
+   "a": 3,
+   "b": 3,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 6,
+   "players": 6
+  },
+  "min": 6,
+  "max": 8,
+  "andring": "Mål efter en passning inom laget ger två poäng. Mål utan passning ger en poäng.",
+  "org": "Spelplan 20 × 15 meter. Spel 3 mot 3. Lagen försvarar var sin mållinje.",
+  "rules": "Lagen gör mål genom att driva bollen över motståndarnas mållinje. Har laget passat innan: två poäng. Utan passning: en poäng.",
+  "points": [
+   "Driv in i fri yta",
+   "Passa när det stängs",
+   "Driv med fart över linjen",
+   "Försvara linjen tillsammans"
+  ]
+ },
+ "svb69778": {
+  "name": "Målvaktsträning: inlägg med två anfallare",
+  "fmt": "Målvakt: MV + 3",
+  "kit": {
+   "a": 3,
+   "b": 0,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 2,
+   "balls": 6,
+   "players": 4
+  },
+  "min": 4,
+  "max": 6,
+  "andring": "Två anfallare i straffområdet i stället för en: en mot främre och en mot bortre stolpen. Målvakten måste läsa var inlägget landar.",
+  "org": "Yta 50 × 60 meter med mål och målvakt. Tränare, en ytter och två anfallare.",
+  "rules": "Tränaren passar till yttern som driver i yttre korridoren och slår inlägg mot anfallarna. Målvakten försöker fånga eller boxa bollen. Fångar målvakten bollen görs en igångsättning med utkast eller sidvolley. Byt uppgifter efter fyra inlägg.",
+  "points": [
+   "Läs inläggets bana",
+   "Ta bollen på högsta punkt",
+   "Ropa \"Målvakt!\"",
+   "Snabb igångsättning efter fångst"
+  ]
+ },
+ "svb69779": {
+  "name": "Målvaktsträning: djupledsboll – målvakten från linjen",
+  "fmt": "Målvakt: MV + 3",
+  "kit": {
+   "a": 3,
+   "b": 0,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 2,
+   "balls": 6,
+   "players": 4
+  },
+  "min": 4,
+  "max": 6,
+  "andring": "Målvakten startar på mållinjen och anfallarna tre meter längre bort, så att målvakten måste avgöra snabbt om det går att komma först.",
+  "org": "Yta 40 × 30 meter med mål. Två anfallare utanför straffområdet, målvakten på mållinjen och tränaren med bollar.",
+  "rules": "Tränaren passar in i ytan mellan målvakten och en anfallare. Målvakten kommer ut och bryter om det går, annars räddar målvakten avslutet. Anfallaren försöker komma före och avsluta eller dribbla förbi. Den andra anfallaren tar position för retur.",
+  "points": [
+   "Bestäm dig tidigt",
+   "Gå hela vägen – eller stanna",
+   "Låg position nära anfallaren",
+   "Ta bollen med händerna"
+  ]
+ },
+ "svb69807": {
+  "name": "Målvaktsträning: igångsättning till den fria",
+  "fmt": "Målvakt: MV + 3 + 1",
+  "kit": {
+   "a": 3,
+   "b": 1,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 2,
+   "balls": 6,
+   "players": 5
+  },
+  "min": 5,
+  "max": 6,
+  "andring": "En passiv motståndare markerar en av de två medspelarna. Målvakten ska se vem som är fri och välja rätt avleverering.",
+  "org": "Yta 60 × 80 meter med mål och målvakt. Tränare, två medspelare och en passiv motståndare.",
+  "rules": "Tränaren slår ett inlägg eller inspel mot målvakten. Målvakten fångar, medspelarna gör sig spelbara och motståndaren markerar en av dem. Målvakten väljer den fria och rätt avleverering, utkast eller sidvolley. Byt uppgifter efter fyra avlevereringar.",
+  "points": [
+   "Titta upp direkt efter fångst",
+   "Välj den fria",
+   "Utkast kort – sidvolley långt",
+   "Snabbt men exakt"
+  ]
  }
 }
