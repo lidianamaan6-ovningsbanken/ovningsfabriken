@@ -4898,5 +4898,180 @@
    "Följ upp returen",
    "Träffa målet – låga skott"
   ]
+ },
+ "svb260": {
+  "name": "Skjuta efter snettpassning förbi passiv försvarare",
+  "fmt": "Avslut: 8 barn + 2 MV",
+  "kit": {
+   "a": 6,
+   "b": 2,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 8,
+   "players": 10
+  },
+  "min": 8,
+  "max": 12,
+  "andring": "En passiv försvarare i stället för konen. Anfallaren spelar bollen snett förbi försvararen och avslutar med första eller andra touchen.",
+  "org": "Två mål på 20 meters avstånd med målvakter. Två led med bollar, ett vid varje mål, och en passiv försvarare framför varje led.",
+  "rules": "A utmanar försvararen, spelar bollen snett framåt förbi och avslutar. Sedan gör B samma sak mot andra målet. Efter avslutet ställer sig anfallaren sist i det motsatta ledet. Byt försvarare och målvakt efter några minuter.",
+  "points": [
+   "Utmana – fart mot försvararen",
+   "Spela bollen snett förbi",
+   "Titta upp – var står målvakten?",
+   "Avsluta tidigt"
+  ]
+ },
+ "svb259": {
+  "name": "Snabbt avslut 3 mot 2 – sex sekunder",
+  "fmt": "3 mot 2 + MV",
+  "kit": {
+   "a": 3,
+   "b": 2,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 4,
+   "balls": 6,
+   "players": 6
+  },
+  "min": 6,
+  "max": 8,
+  "andring": "Anfallarna har sex sekunder på sig att komma till avslut. Tränaren räknar ner högt.",
+  "org": "Spelplan 20 × 20 meter med ett mål och målvakt på ena sidan och två konmål på den andra. Spel 3 mot 2.",
+  "rules": "Det anfallande laget ska komma till avslut inom sex sekunder. Vinner försvararna bollen ställer de om och gör snabbt mål i konmålen. Byt uppgifter.",
+  "points": [
+   "Fart framåt direkt",
+   "Utnyttja den fria spelaren",
+   "Avsluta när du ser målet",
+   "Försvararna: ställ om direkt"
+  ]
+ },
+ "svb258": {
+  "name": "Lek: rätt antal kroppsdelar – med boll",
+  "fmt": "Lek: alla barn",
+  "kit": {
+   "a": 6,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 6,
+   "players": 6
+  },
+  "min": 4,
+  "max": 30,
+  "andring": "Alla driver en boll. När tränaren ropar en siffra stannar barnen med sulan på bollen, och sulan räknas som en av kroppsdelarna.",
+  "org": "Alla barn med var sin boll i ett begränsat område med koner i hörnen.",
+  "rules": "Barnen driver runt i området. När tränaren ropar en siffra mellan ett och fem stannar barnen med sulan på bollen och har så många kroppsdelar i marken som siffran säger. Sulan på bollen räknas.",
+  "points": [
+   "Bollen nära foten",
+   "Titta upp – lyssna på siffran",
+   "Stanna snabbt med sulan",
+   "Hitta på egna lösningar"
+  ]
+ },
+ "svb257": {
+  "name": "Lek: rävarna i hönsgården – tåtouch för att komma tillbaka",
+  "fmt": "Lek: 8 rävar + 2 bönder",
+  "kit": {
+   "a": 8,
+   "b": 2,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 8,
+   "players": 10
+  },
+  "min": 8,
+  "max": 20,
+  "andring": "En bortjagad räv hämtar sin boll och gör tio tåtouchar vid sidan om hönsgården. Sedan är räven med igen. Bönderna byts efter två minuter.",
+  "org": "Yta 25 × 20 meter (hönsgården). Åtta rävar med var sin boll och två bönder utan boll.",
+  "rules": "Rävarna driver runt i hönsgården. Bönderna jagar bort rävarna genom att sparka ut bollarna. Bortjagad räv hämtar bollen, gör tio tåtouchar utanför och kommer tillbaka in. Byt bönder efter två minuter.",
+  "points": [
+   "Skydda bollen med kroppen",
+   "Titta upp – var är bönderna?",
+   "Vänd bort från bonden",
+   "Snabba tåtouchar"
+  ]
+ },
+ "svb256": {
+  "name": "Smålagsspel 3 mot 3 – vänd och byt anfallsmål",
+  "fmt": "3 mot 3, fyra små mål",
+  "kit": {
+   "a": 3,
+   "b": 3,
+   "j": 0,
+   "gk": 0,
+   "goals": 4,
+   "cones": 4,
+   "balls": 6,
+   "players": 6
+  },
+  "min": 6,
+  "max": 8,
+  "andring": "Mål efter att laget har vänt spelet och bytt anfallsmål ger två poäng. Annat mål ger en poäng.",
+  "org": "Spelplan 25 × 20 meter med fyra små mål, två på varje kortsida. Spel 3 mot 3.",
+  "rules": "Lagen anfaller mot två mål och försvarar två mål. Mål: en poäng. Mål efter att laget först gått mot ena målet och sedan vänt till det andra: två poäng.",
+  "points": [
+   "Vänd när det är stängt",
+   "Titta upp innan du vänder",
+   "Snabb vändning – fart ut",
+   "Försvara båda målen"
+  ]
+ },
+ "svb252": {
+  "name": "Vända vid mittkonen – passa sista biten",
+  "fmt": "Färdighet: 4 par",
+  "kit": {
+   "a": 8,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 8,
+   "balls": 4,
+   "players": 8
+  },
+  "min": 8,
+  "max": 12,
+  "andring": "Efter vändningen driver barnet halvvägs tillbaka och passar sista biten till kamraten, som tar emot och startar direkt.",
+  "org": "Yta 15 × 15 meter. Fyra par vid kvadratens hörn med en boll per par och fyra koner nära mitten.",
+  "rules": "A driver bollen till konen, vänder 180 grader och driver tillbaka halvvägs. Sedan passar A till B, som tar emot och upprepar. Vänd åt både höger och vänster.",
+  "points": [
+   "Bromsa före konen",
+   "Vänd med insida eller utsida",
+   "Fart ut ur vändningen",
+   "Passa på kamratens fot"
+  ]
+ },
+ "svb251": {
+  "name": "Smålagsspel 3 mot 3 – driv in i ett nytt mål",
+  "fmt": "3 mot 3, fyra konmål",
+  "kit": {
+   "a": 3,
+   "b": 3,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 8,
+   "balls": 6,
+   "players": 6
+  },
+  "min": 6,
+  "max": 8,
+  "andring": "Efter ett mål måste laget göra nästa mål i ett annat konmål. Samma mål två gånger i rad räknas inte.",
+  "org": "Spelplan 20 × 20 meter med fyra konmål, ett på varje sida. Spel 3 mot 3.",
+  "rules": "Lagen gör mål genom att driva in bollen i valfritt konmål. Laget som gjorde mål behåller bollen och ska nu göra mål i ett annat konmål.",
+  "points": [
+   "Vänd bort från pressen",
+   "Titta upp – vilket mål är öppet?",
+   "Driv med fart genom målet",
+   "Byt mål snabbt"
+  ]
  }
 }
