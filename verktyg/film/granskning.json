@@ -1,37 +1,37 @@
 {
- "svb59877": {
-  "fil": "render_egen33.py",
-  "titel": "Spel i vinklar Högst två tillslag",
+ "svb60647": {
+  "fil": "render_egen34.py",
+  "titel": "Kontring från mittredjedelen Avslut inom åtta sekunder",
   "fel": []
  },
- "svb59883": {
-  "fil": "render_egen33.py",
-  "titel": "Spel i korridorer Två poäng efter överflyttning",
+ "svb60651": {
+  "fil": "render_egen34.py",
+  "titel": "Matchspel på stor plan Snabb kontring ger dubbelt",
   "fel": []
  },
- "svb59884": {
-  "fil": "render_egen33.py",
-  "titel": "Matchspel på stor plan Spelvändning ger dubbelt",
+ "svb69165": {
+  "fil": "render_egen34.py",
+  "titel": "Målvaktsträning Djupledspassning – först till fem",
   "fel": []
  },
- "svb60098": {
-  "fil": "render_egen33.py",
-  "titel": "Flytta över i korridorer Först till fem",
+ "svb69457": {
+  "fil": "render_egen34.py",
+  "titel": "Målvaktsträning Igångsättning med markering",
   "fel": []
  },
- "svb60101": {
-  "fil": "render_egen33.py",
-  "titel": "Korridorspel En försvarare faller ner",
+ "svb69462": {
+  "fil": "render_egen34.py",
+  "titel": "Målvaktsträning Avslut efter förflyttning och retur",
   "fel": []
  },
- "svb60132": {
-  "fil": "render_egen33.py",
-  "titel": "Matchspel på stor plan Hög bollvinst ger dubbelt",
+ "svb69473": {
+  "fil": "render_egen34.py",
+  "titel": "Målvaktsträning Inlägg mot två anfallare",
   "fel": []
  },
- "svb60488": {
-  "fil": "render_egen33.py",
-  "titel": "Kontring med uppflyttning Avslut inom sex sekunder",
+ "svb69594": {
+  "fil": "render_egen34.py",
+  "titel": "Spel 5 mot 5 Dribbling ger dubbelt",
   "fel": []
  }
 }

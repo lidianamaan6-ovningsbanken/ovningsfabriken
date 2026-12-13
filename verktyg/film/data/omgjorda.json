@@ -5773,5 +5773,180 @@
    "Fyra spelare framåt i fart",
    "Bakre: flytta upp"
   ]
+ },
+ "svb60647": {
+  "name": "Kontring från mittredjedelen – avslut inom åtta sekunder",
+  "fmt": "Kontring: 8 mot 6 + MV",
+  "kit": {
+   "a": 8,
+   "b": 6,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 8,
+   "balls": 8,
+   "players": 15
+  },
+  "min": 15,
+  "max": 20,
+  "andring": "Efter bollvinst i mittredjedelen ska laget avsluta inom åtta sekunder. Tränaren räknar ner, och mål inom tiden ger två poäng.",
+  "org": "Yta cirka 65 × 65 meter i tre redjedelar med ett mål och målvakt. Lag 1 är övertaliga med mittfält och backar i mittredjedelen och forwards i sista tredjedelen. Lag 2 har målvakt, backlinje och mittfält.",
+  "rules": "Målvakten startar spelet med en passning till lag 2:s mittfält, som ska hålla bollen i mittredjedelen. Lag 1 erövrar bollen och kontrar mot sista tredjedelen. Avslut inom åtta sekunder efter bollvinst. Lag 2:s mittfält får bara vara i mittredjedelen. Vinner lag 2 bollen spelar de sig upp till mittredjedelen.",
+  "points": [
+   "Pressa tillsammans i mitten",
+   "Första passningen framåt",
+   "Forwards: rör er i djupled",
+   "Avsluta innan tiden är slut"
+  ]
+ },
+ "svb60651": {
+  "name": "Matchspel på stor plan – snabb kontring ger dubbelt",
+  "fmt": "Matchspel, stor plan",
+  "kit": {
+   "a": 10,
+   "b": 10,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 6,
+   "players": 22
+  },
+  "min": 18,
+  "max": 22,
+  "andring": "Mål inom tio sekunder efter bollvinst på egen planhalva ger två poäng.",
+  "org": "Fullstor matchplan med två mål och målvakter. Två lag i olika färger.",
+  "rules": "Spel med vanliga matchregler. Mål: en poäng. Vinner laget bollen på egen planhalva och gör mål inom tio sekunder: två poäng. Varva gärna med spel med färre spelare på mindre yta.",
+  "points": [
+   "Första passningen framåt",
+   "Spring i djupled direkt",
+   "Få spelare – högt tempo",
+   "Avsluta snabbt"
+  ]
+ },
+ "svb69165": {
+  "name": "Målvaktsträning – djupledspassning, först till fem",
+  "fmt": "Målvakt + 2 anfallare",
+  "kit": {
+   "a": 2,
+   "b": 0,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 4,
+   "balls": 8,
+   "players": 3
+  },
+  "min": 3,
+  "max": 4,
+  "andring": "Bryter målvakten passningen får målvakten en poäng; gör anfallaren mål får anfallarna en poäng. Först till fem.",
+  "org": "Förlängt straffområde, cirka 35 × 24 meter, med ett mål. En målvakt, två utespelare utanför straffområdet och en tränare med bollar.",
+  "rules": "Tränaren passar in i ytan mellan målvakten och en av utespelarna. Målvakten kommer ut och bryter om den hinner, annars räddar den avslutet. Spelaren som passningen går mot försöker göra mål, den andra löper in för retur. Tränaren varierar hårdheten i passningen.",
+  "points": [
+   "Läs passningens fart tidigt",
+   "Kom ut bestämt – eller stanna",
+   "Gör dig stor i frilägen",
+   "Snabbt upp efter räddning"
+  ]
+ },
+ "svb69457": {
+  "name": "Målvaktsträning – igångsättning med markering",
+  "fmt": "Målvakt + 2 + 1 markerare",
+  "kit": {
+   "a": 2,
+   "b": 1,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 6,
+   "balls": 6,
+   "players": 4
+  },
+  "min": 4,
+  "max": 5,
+  "andring": "En fjärde spelare markerar en av medspelarna. Målvakten ska hitta den fria medspelaren inom tre sekunder efter fångsten.",
+  "org": "Planhalva med ett mål och konportar en bit ut på planen. En målvakt, två medspelare, en markerare och en tränare med bollar.",
+  "rules": "Tränaren slår ett inlägg som målvakten fångar. Medspelarna gör sig spelbara mellan konportarna, markeraren går mot den ena. Målvakten kastar eller rullar till den fria inom tre sekunder. Byt uppgifter efter fyra igångsättningar.",
+  "points": [
+   "Titta upp direkt efter fångsten",
+   "Välj den fria medspelaren",
+   "Kasta eller rulla – lättmottagligt",
+   "Snabbt men rätt"
+  ]
+ },
+ "svb69462": {
+  "name": "Målvaktsträning – avslut efter förflyttning och retur",
+  "fmt": "Målvakt + 2 anfallare",
+  "kit": {
+   "a": 2,
+   "b": 0,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 2,
+   "balls": 8,
+   "players": 3
+  },
+  "min": 3,
+  "max": 4,
+  "andring": "Spelaren som inte avslutar följer upp på retur. Målvakten ska rädda och sedan direkt klara returen.",
+  "org": "Dubbla straffområden, cirka 18 × 24 meter, med ett mål. En målvakt, två anfallare och en tränare med bollar.",
+  "rules": "Tränaren passar snett framåt mot de två anfallarna, och en avslutar på ett tillslag. Målvakten justerar sin position efter vinkeln. Den andra anfallaren följer upp på retur. Tränaren kan också avsluta själv eller göra instick.",
+  "points": [
+   "Flytta med bollen – fötterna först",
+   "Var stilla när skottet går",
+   "Styr räddningen ut mot sidan",
+   "Upp snabbt till returen"
+  ]
+ },
+ "svb69473": {
+  "name": "Målvaktsträning – inlägg mot två anfallare",
+  "fmt": "Målvakt + 4 spelare",
+  "kit": {
+   "a": 4,
+   "b": 0,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 2,
+   "balls": 8,
+   "players": 5
+  },
+  "min": 5,
+  "max": 6,
+  "andring": "Två anfallare i straffområdet i stället för en, så målvakten måste välja mellan att fånga, boxa eller stanna kvar.",
+  "org": "Planhalva med ett mål. En målvakt, en bollhållare, en kantspelare och två anfallare.",
+  "rules": "Bollhållaren passar till kantspelaren som driver i yttre korridoren och slår inlägg. Två anfallare möter inlägget. Målvakten fångar, boxar eller stannar kvar. Byt uppgifter efter fyra inlägg. Gör anfallarna aktiva när det fungerar.",
+  "points": [
+   "Positionera efter inläggsläget",
+   "Bestäm dig tidigt",
+   "Fånga högt – boxa om det är trångt",
+   "Ropa \"Målvakt!\""
+  ]
+ },
+ "svb69594": {
+  "name": "Spel 5 mot 5 – dribbling ger dubbelt",
+  "fmt": "5 mot 5 med MV",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 4,
+   "players": 10
+  },
+  "min": 8,
+  "max": 12,
+  "andring": "Mål efter att en spelare dribblat förbi en motståndare ger två poäng.",
+  "org": "Yta cirka 30 × 20 meter med ett mål med målvakt i varje ände. Två lag i olika färger.",
+  "rules": "Spel enligt 5 mot 5-regler. Mål: en poäng. Mål efter att en spelare har dribblat förbi en motståndare i anfallet: två poäng. Varva gärna med spel med färre spelare på mindre yta.",
+  "points": [
+   "Utmana när du har yta framför dig",
+   "Finta – ändra fart och riktning",
+   "Försvarare: stå på tå, styr åt sidan",
+   "Bryt och spela vidare"
+  ]
  }
 }
