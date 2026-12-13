@@ -1,37 +1,37 @@
 {
- "svb40567": {
-  "fil": "render_egen37.py",
-  "titel": "Återerövring i överläge Åtta sekunder",
+ "svb60661": {
+  "fil": "render_egen38.py",
+  "titel": "Återerövring med bevakning bakom Sex sekunder",
   "fel": []
  },
- "svb40576": {
-  "fil": "render_egen37.py",
-  "titel": "Återerövring i sista tredjedelen Snabb vinst ger dubbelt",
+ "svb60662": {
+  "fil": "render_egen38.py",
+  "titel": "Matchspel på stor plan Återerövring ger poäng",
   "fel": []
  },
- "svb40600": {
-  "fil": "render_egen37.py",
-  "titel": "Matchspel lag mot lag Vinn tillbaka före mittlinjen",
+ "svb60761": {
+  "fil": "render_egen38.py",
+  "titel": "Matchspel på stor plan Mål på inlägg ger dubbelt",
   "fel": []
  },
- "svb40603": {
-  "fil": "render_egen37.py",
-  "titel": "Vinna yta efter bollvinst Sex sekunder",
+ "svb60782": {
+  "fil": "render_egen38.py",
+  "titel": "Pendelspel Försvara straffområdet och flytta upp",
   "fel": []
  },
- "svb58342": {
-  "fil": "render_egen37.py",
-  "titel": "Rävar och bönder Ta tillbaka bollen",
+ "svb60789": {
+  "fil": "render_egen38.py",
+  "titel": "Spelövning Försvara straffområdet – inlägg ger dubbelt",
   "fel": []
  },
- "svb58343": {
-  "fil": "render_egen37.py",
-  "titel": "1 mot 1 mot tre mål Med joker",
+ "svb60790": {
+  "fil": "render_egen38.py",
+  "titel": "Matchspel på stor plan Räddningar och blockar ger poäng",
   "fel": []
  },
- "svb60660": {
-  "fil": "render_egen37.py",
-  "titel": "Återerövring och skydda bakåt Två i mitten",
+ "svb69618": {
+  "fil": "render_egen38.py",
+  "titel": "Inte nudda boll Spring över med egen boll",
   "fel": []
  }
 }

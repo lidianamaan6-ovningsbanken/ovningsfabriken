@@ -6473,5 +6473,180 @@
    "Vinn bollen – passa över",
    "Stäng passningen tillbaka"
   ]
+ },
+ "svb60661": {
+  "name": "Återerövring med bevakning bakom – sex sekunder",
+  "fmt": "Lag mot lag + MV, zoner",
+  "kit": {
+   "a": 9,
+   "b": 9,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 8,
+   "balls": 6,
+   "players": 19
+  },
+  "min": 15,
+  "max": 22,
+  "andring": "Vinner laget tillbaka bollen i mittcirkeln inom sex sekunder får det en poäng. Når bollen spelyta 2 eller 3 får motståndarna en poäng.",
+  "org": "Yta cirka 70 × 65 meter med mittcirkel, en uppkonad spelyta 2 och spelyta 3 framför mål. Målvakt och två lag.",
+  "rules": "Målvakten spelar till lag 1 som passar till lag 2:s spelare i mittcirkeln. Lag 2 vill spela vidare till spelyta 2 och 3 och avsluta. Lag 1 pressar i mittcirkeln, vinner tillbaka bollen och stänger samtidigt passningarna framåt. Backlinjen i spelyta 2 bevakar bakom.",
+  "points": [
+   "Pressa direkt i mittcirkeln",
+   "Stäng passningen framåt",
+   "Backlinjen: bevaka bakom",
+   "Sex sekunder"
+  ]
+ },
+ "svb60662": {
+  "name": "Matchspel på stor plan – återerövring ger poäng",
+  "fmt": "Matchspel, stor plan",
+  "kit": {
+   "a": 10,
+   "b": 10,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 6,
+   "players": 22
+  },
+  "min": 18,
+  "max": 22,
+  "andring": "Vinner laget tillbaka bollen inom fem sekunder efter bollförlust får det en poäng, även utan mål.",
+  "org": "Fullstor matchplan med två mål och målvakter. Två lag i olika färger.",
+  "rules": "Spel med vanliga matchregler. Mål: en poäng. Återerövring inom fem sekunder efter bollförlust: en poäng. Varva gärna med spel med färre spelare på mindre yta.",
+  "points": [
+   "Reagera direkt vid bollförlust",
+   "Närmaste spelare pressar",
+   "Stäng passningsvägarna",
+   "Vinn – och anfall igen"
+  ]
+ },
+ "svb60761": {
+  "name": "Matchspel på stor plan – mål på inlägg ger dubbelt",
+  "fmt": "Matchspel, stor plan",
+  "kit": {
+   "a": 10,
+   "b": 10,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 6,
+   "players": 22
+  },
+  "min": 18,
+  "max": 22,
+  "andring": "Mål efter inlägg eller inspel från kanten ger två poäng.",
+  "org": "Fullstor matchplan med två mål och målvakter. Två lag i olika färger.",
+  "rules": "Spel med vanliga matchregler. Mål: en poäng. Mål efter inlägg eller inspel från kanten: två poäng. Varva gärna med spel med färre spelare på mindre yta.",
+  "points": [
+   "Bredd – hitta kanten",
+   "Fyll straffområdet",
+   "Första stolpe, andra stolpe, bakåt",
+   "Avsluta på ett tillslag"
+  ]
+ },
+ "svb60782": {
+  "name": "Pendelspel – försvara straffområdet och flytta upp",
+  "fmt": "Försvar mot inspel + jokrar",
+  "kit": {
+   "a": 8,
+   "b": 0,
+   "j": 2,
+   "gk": 2,
+   "goals": 2,
+   "cones": 8,
+   "balls": 8,
+   "players": 12
+  },
+  "min": 10,
+  "max": 18,
+  "andring": "Försvararna får en poäng om hela backlinjen har flyttat upp över konlinjen innan bollen spelas in på andra sidan.",
+  "org": "Planhalva i straffområdets bredd, cirka 52 × 65 meter, med ett mål i varje ände och en konlinje på varje planhalva. En backlinje på varje sida och två jokrar.",
+  "rules": "Bollen spelas in mot gyllene zonen. Försvararna kommer på plats, rensar eller vinner bollen och spelar upp till en joker. Sedan flyttar backlinjen upp över konlinjen. Jokern spelar vidare till andra planhalvan där inspelet sker mot andra backlinjen.",
+  "points": [
+   "Kom på plats före inspelet",
+   "Rensa eller vinn – spela till jokern",
+   "Flytta upp tillsammans",
+   "Kort avstånd i backlinjen"
+  ]
+ },
+ "svb60789": {
+  "name": "Spelövning – försvara straffområdet, inlägg ger dubbelt",
+  "fmt": "Lag mot lag + 2 MV, korridorer",
+  "kit": {
+   "a": 9,
+   "b": 9,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 8,
+   "balls": 6,
+   "players": 20
+  },
+  "min": 16,
+  "max": 22,
+  "andring": "Mål efter inlägg från ytterzonen ger två poäng.",
+  "org": "Planhalva cirka 52 × 65 meter med två mål och målvakter. Markerade ytterzoner och korridorer utanför straffområdeslinjen.",
+  "rules": "Båda lagen har fasta spelare i korridorerna. När bollen spelas ut i en ytterzon får en spelare från varje lag gå in. I mittzonen spelar backlinje mot forwards på varje planhalva, och mittfältarna rör sig fritt. Mål efter inlägg från ytterzonen: två poäng.",
+  "points": [
+   "Försvara straffområdet först",
+   "Följ med din spelare",
+   "Anfall: hitta ytterzonen",
+   "Fyll straffområdet vid inlägg"
+  ]
+ },
+ "svb60790": {
+  "name": "Matchspel på stor plan – räddningar och blockar ger poäng",
+  "fmt": "Matchspel, stor plan",
+  "kit": {
+   "a": 10,
+   "b": 10,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 6,
+   "players": 22
+  },
+  "min": 18,
+  "max": 22,
+  "andring": "När en försvarare blockar ett skott eller målvakten räddar ett skott får laget en poäng.",
+  "org": "Fullstor matchplan med två mål och målvakter. Två lag i olika färger.",
+  "rules": "Spel med vanliga matchregler. Mål: en poäng. Blockerat skott eller räddning: en poäng till det försvarande laget. Varva gärna med spel med färre spelare på mindre yta.",
+  "points": [
+   "Gå på skytten – täck skottet",
+   "Stå kvar på fötterna",
+   "Målvakt: rätt position före skottet",
+   "Rensa returen"
+  ]
+ },
+ "svb69618": {
+  "name": "Inte nudda boll – spring över med egen boll",
+  "fmt": "Lek: spelare + ledare",
+  "kit": {
+   "a": 6,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 10,
+   "players": 6
+  },
+  "min": 6,
+  "max": 20,
+  "andring": "Spelarna dribblar över med en egen boll i stället för att bara springa. Den som tappar bollen eller blir träffad går över till ledarna.",
+  "org": "Yta cirka 15 × 12 meter. Alla spelare med var sin boll på ena kortsidan. Ledare med bollar längs långsidorna.",
+  "rules": "På signal dribblar spelarna över till andra kortsidan utan att bli träffade. Ledarna passar med bredsidan och försöker träffa under knät. Den som blir träffad eller tappar bollen är med ledarna nästa omgång. Fortsätt tills alla blivit träffade.",
+  "points": [
+   "Titta upp när du dribblar",
+   "Ändra fart och riktning",
+   "Håll bollen nära",
+   "Ledare: bredsidan, under knät"
+  ]
  }
 }
