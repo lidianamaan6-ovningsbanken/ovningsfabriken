@@ -7173,5 +7173,180 @@
    "Få tillslag",
    "Avsluta snabbt"
   ]
+ },
+ "svb40608": {
+  "name": "Spelövning kontring – avslut inom tio sekunder",
+  "fmt": "Lag mot lag + 2 MV",
+  "kit": {
+   "a": 7,
+   "b": 7,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 6,
+   "balls": 6,
+   "players": 16
+  },
+  "min": 12,
+  "max": 18,
+  "andring": "Det kontrande laget har tio sekunder på sig från bollvinst till avslut. Mål inom tiden ger två poäng.",
+  "org": "Plan cirka 70 × 55 meter i tre tredjedelar med två mål och målvakter. Försvarande laget har en forward i mittredjedelen. Övriga spelare är i bollhållande lagets offensiva tredjedel.",
+  "rules": "Målvakten i anfallande laget startar. Anfallande laget får avsluta efter sju passningar. Försvarande laget bryter och kontrar genom att passa till forwarden och fylla på framåt. Forwarden måste passa minst en gång och hela laget måste flytta upp till mittredjedelen innan avslut. Mittlinjen är offsidelinje. Avslut inom tio sekunder efter bollvinst: dubbla poäng.",
+  "points": [
+   "Första passningen till forwarden",
+   "Fyll på med löpningar",
+   "Hela laget flyttar upp",
+   "Tio sekunder"
+  ]
+ },
+ "svb38510": {
+  "name": "Spel 7 mot 7 – blockar och räddningar ger poäng",
+  "fmt": "7 mot 7",
+  "kit": {
+   "a": 6,
+   "b": 6,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 6,
+   "players": 14
+  },
+  "min": 12,
+  "max": 16,
+  "andring": "När en försvarare blockar ett skott eller målvakten räddar ett skott får laget en poäng.",
+  "org": "Plan cirka 55 × 35 meter med två mål och målvakter. Två lag i olika färger.",
+  "rules": "Spel enligt 7 mot 7-regler. Mål: en poäng. Blockerat skott eller räddning: en poäng till det försvarande laget. Varva gärna med spel med färre spelare på mindre yta.",
+  "points": [
+   "Gå på skytten – täck skottet",
+   "Stå kvar på fötterna",
+   "Målvakt: rätt position före skottet",
+   "Rensa returen"
+  ]
+ },
+ "svb38504": {
+  "name": "Tre zoners spel – på försvarssida inom fem sekunder",
+  "fmt": "7 mot 5 + 2 MV",
+  "kit": {
+   "a": 7,
+   "b": 5,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 6,
+   "balls": 6,
+   "players": 14
+  },
+  "min": 14,
+  "max": 16,
+  "andring": "När anfallarna når sista tredjedelen har försvararna i mittredjedelen fem sekunder på sig att komma på försvarssida. Hinner de inte räknas målet dubbelt.",
+  "org": "Plan cirka 55 × 35 meter i tre tredjedelar med två mål och målvakter. Försvarande laget har två spelare och målvakt i första tredjedelen och två spelare i mittredjedelen.",
+  "rules": "Spel 7 mot 5. Anfallande laget ska göra mål och försvarande laget förhindra det. När anfallarna tar sig till sista tredjedelen ska försvararna i mittredjedelen komma på försvarssida och skydda målet inom fem sekunder. Vid bollvinst kontrar försvararna och anfallarna återerövrar.",
+  "points": [
+   "Spring hem på kortaste vägen",
+   "Mellan bollen och målet",
+   "Prata – vem tar vem",
+   "Fem sekunder"
+  ]
+ },
+ "svb38501": {
+  "name": "Komma på försvarssida om passerad – två poäng för brytning",
+  "fmt": "Anfall genom zoner",
+  "kit": {
+   "a": 5,
+   "b": 3,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 8,
+   "balls": 4,
+   "players": 8
+  },
+  "min": 8,
+  "max": 12,
+  "andring": "En försvarare som blivit passerad men hinner tillbaka och bryter i nästa zon ger försvararna två poäng.",
+  "org": "Yta cirka 21 × 12 meter i tre zoner, 7 × 12 meter vardera, med en försvarare och en anfallare i varje zon.",
+  "rules": "Två spelare med boll tar sig in i första zonen och anfaller 3 mot 1. När anfallarna tagit sig in i nästa zon får både anfallare och försvarare följa med. En passerad försvarare ska komma på försvarssida i nästa zon. Vinner försvararna bollen spelar de upp den till ytan bakom zonerna.",
+  "points": [
+   "Passerad? Spring hem direkt",
+   "Kortaste vägen – mellan bollen och mål",
+   "Hjälp kompisen i nästa zon",
+   "Bryt och spela upp"
+  ]
+ },
+ "svb38500": {
+  "name": "Spel 7 mot 7 – direktavslut ger dubbelt",
+  "fmt": "7 mot 7",
+  "kit": {
+   "a": 6,
+   "b": 6,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 6,
+   "players": 14
+  },
+  "min": 12,
+  "max": 16,
+  "andring": "Mål på skott på första tillslaget ger två poäng.",
+  "org": "Plan cirka 55 × 35 meter med två mål och målvakter. Två lag i olika färger.",
+  "rules": "Spel enligt 7 mot 7-regler. Mål: en poäng. Mål på direktavslut: två poäng. Varva gärna med spel med färre spelare på mindre yta.",
+  "points": [
+   "Rör dig in i skottläge",
+   "Kroppen över bollen",
+   "Träffa målet",
+   "Följ upp på retur"
+  ]
+ },
+ "svb38387": {
+  "name": "Spel 7 mot 7 – bollvinst högt ger poäng",
+  "fmt": "7 mot 7",
+  "kit": {
+   "a": 6,
+   "b": 6,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 6,
+   "players": 14
+  },
+  "min": 12,
+  "max": 16,
+  "andring": "Vinner laget bollen på motståndarnas planhalva får det en poäng direkt, även utan mål.",
+  "org": "Plan cirka 55 × 35 meter med två mål och målvakter. Två lag i olika färger.",
+  "rules": "Spel enligt 7 mot 7-regler. Mål: en poäng. Bollvinst på motståndarnas planhalva: en poäng. Varva gärna med spel med färre spelare på mindre yta.",
+  "points": [
+   "Pressa tillsammans",
+   "Stäng passningen till mitten",
+   "Styr mot kanten",
+   "Vinn bollen – avsluta snabbt"
+  ]
+ },
+ "svb38386": {
+  "name": "Spel målvakt till målvakt – sex passningar ger dubbelt",
+  "fmt": "6 mot 6 + 2 MV",
+  "kit": {
+   "a": 6,
+   "b": 6,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 6,
+   "balls": 6,
+   "players": 14
+  },
+  "min": 12,
+  "max": 14,
+  "andring": "Bollen hos andra målvakten ger en poäng, och två poäng om laget passerat alla tredjedelar på högst sex passningar.",
+  "org": "Plan cirka 55 × 35 meter i tre tredjedelar med en målvakt på varje kortsida.",
+  "rules": "Målvakten startar. Anfallande laget spelar bollen från egen målvakt till andra målvakten och passerar alla tredjedelar. Försvarande laget får pressa först i mittredjedelen. Vinner försvararna bollen försöker de göra mål, och laget som tappat bollen återerövrar. Byt försvarare efter en stund.",
+  "points": [
+   "Gör planen stor",
+   "Spela framåt när det går",
+   "Spelbar mellan motståndarna",
+   "Högst sex passningar"
+  ]
  }
 }

@@ -1,37 +1,37 @@
 {
- "svb58382": {
-  "fil": "render_egen41.py",
-  "titel": "Behålla bollen Rör en kona efter passningen",
+ "svb40608": {
+  "fil": "render_egen42.py",
+  "titel": "Spelövning kontring Avslut inom tio sekunder",
   "fel": []
  },
- "svb58330": {
-  "fil": "render_egen41.py",
-  "titel": "Stafett Driv och vänd med sulan",
+ "svb38510": {
+  "fil": "render_egen42.py",
+  "titel": "Spel 7 mot 7 Blockar och räddningar ger poäng",
   "fel": []
  },
- "svb58308": {
-  "fil": "render_egen41.py",
-  "titel": "Fyra hörn Tränaren visar riktningen",
+ "svb38504": {
+  "fil": "render_egen42.py",
+  "titel": "Tre zoners spel På försvarssida inom fem sekunder",
   "fel": []
  },
- "svb58299": {
-  "fil": "render_egen41.py",
-  "titel": "Driv över linjen Efter två passningar",
+ "svb38501": {
+  "fil": "render_egen42.py",
+  "titel": "Komma på försvarssida Två poäng för brytning",
   "fel": []
  },
- "svb58288": {
-  "fil": "render_egen41.py",
-  "titel": "Vem är rädd för? Med fristad",
+ "svb38500": {
+  "fil": "render_egen42.py",
+  "titel": "Spel 7 mot 7 Direktavslut ger dubbelt",
   "fel": []
  },
- "svb45164": {
-  "fil": "render_egen41.py",
-  "titel": "Skjuta, kasta och rulla Genom en port",
+ "svb38387": {
+  "fil": "render_egen42.py",
+  "titel": "Spel 7 mot 7 Bollvinst högt ger poäng",
   "fel": []
  },
- "svb40611": {
-  "fil": "render_egen41.py",
-  "titel": "Matchspel lag mot lag Kontring på fyra passningar",
+ "svb38386": {
+  "fil": "render_egen42.py",
+  "titel": "Spel målvakt till målvakt Sex passningar ger dubbelt",
   "fel": []
  }
 }
