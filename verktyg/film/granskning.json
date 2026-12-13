@@ -1,37 +1,37 @@
 {
- "svb40608": {
-  "fil": "render_egen42.py",
-  "titel": "Spelövning kontring Avslut inom tio sekunder",
+ "svb38383": {
+  "fil": "render_egen43.py",
+  "titel": "Tre zoners spel Joker i mittredjedelen",
   "fel": []
  },
- "svb38510": {
-  "fil": "render_egen42.py",
-  "titel": "Spel 7 mot 7 Blockar och räddningar ger poäng",
+ "svb38382": {
+  "fil": "render_egen43.py",
+  "titel": "Spel 7 mot 7 Uppbyggnad längs marken ger dubbelt",
   "fel": []
  },
- "svb38504": {
-  "fil": "render_egen42.py",
-  "titel": "Tre zoners spel På försvarssida inom fem sekunder",
+ "svb38380": {
+  "fil": "render_egen43.py",
+  "titel": "Pendelspel i överläge Högst två tillslag",
   "fel": []
  },
- "svb38501": {
-  "fil": "render_egen42.py",
-  "titel": "Komma på försvarssida Två poäng för brytning",
+ "svb38351": {
+  "fil": "render_egen43.py",
+  "titel": "Pendelspel Alla ska ha rört bollen",
   "fel": []
  },
- "svb38500": {
-  "fil": "render_egen42.py",
-  "titel": "Spel 7 mot 7 Direktavslut ger dubbelt",
+ "svb67657": {
+  "fil": "render_egen43.py",
+  "titel": "Målvakt – distansskott Först till fem räddningar",
   "fel": []
  },
- "svb38387": {
-  "fil": "render_egen42.py",
-  "titel": "Spel 7 mot 7 Bollvinst högt ger poäng",
+ "svb167": {
+  "fil": "render_egen43.py",
+  "titel": "Målvakt – närskott Rulla eller kasta ut",
   "fel": []
  },
- "svb38386": {
-  "fil": "render_egen42.py",
-  "titel": "Spel målvakt till målvakt Sex passningar ger dubbelt",
+ "svb1986": {
+  "fil": "render_egen43.py",
+  "titel": "Bollstafett för målvakter Fånga i W-grepp",
   "fel": []
  }
 }

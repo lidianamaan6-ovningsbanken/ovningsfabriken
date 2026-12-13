@@ -7348,5 +7348,180 @@
    "Spelbar mellan motståndarna",
    "Högst sex passningar"
   ]
+ },
+ "svb38383": {
+  "name": "Tre zoners spel – joker i mitten",
+  "fmt": "8 + joker mot 4 + 2 MV",
+  "kit": {
+   "a": 8,
+   "b": 4,
+   "j": 1,
+   "gk": 2,
+   "goals": 0,
+   "cones": 6,
+   "balls": 4,
+   "players": 15
+  },
+  "min": 13,
+  "max": 16,
+  "andring": "En joker i mittredjedelen spelar med anfallarna och hjälper bollen genom mitten.",
+  "org": "Yta cirka 25 × 15 meter i tre tredjedelar med en målvakt på varje kortsida. Tre lag: anfallare i första och sista tredjedelen, försvarare och en joker i mitten.",
+  "rules": "Fyra anfallare och målvakt i första och sista tredjedelen. Bollen ska spelas från första till sista tredjedelen. Två försvarare pressar när målvakten startar, två försvarar mittredjedelen. Jokern spelar med anfallarna. Vid bollvinst ska försvararna nå en målvakt med passning och anfallarna återerövra. Byt uppgifter efter en stund.",
+  "points": [
+   "Gör planen stor",
+   "Spela via jokern",
+   "Passa förbi – inte till – försvararen",
+   "Återerövra direkt"
+  ]
+ },
+ "svb38382": {
+  "name": "Spel 7 mot 7 – uppbyggnad längs marken ger dubbelt",
+  "fmt": "7 mot 7",
+  "kit": {
+   "a": 6,
+   "b": 6,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 6,
+   "players": 14
+  },
+  "min": 12,
+  "max": 16,
+  "andring": "Mål efter att målvakten startat med en passning längs marken och bollen passerat alla lagdelar ger två poäng.",
+  "org": "Plan cirka 55 × 35 meter med två mål och målvakter. Två lag i olika färger.",
+  "rules": "Fritt spel enligt 7 mot 7-regler. Mål: en poäng. Mål efter uppbyggnad längs marken från målvakten genom alla lagdelar: två poäng. Varva gärna med spel med färre spelare på mindre yta.",
+  "points": [
+   "Gör planen stor när MV har bollen",
+   "Spelbar mellan motståndarna",
+   "Spela framåt när det går",
+   "Tålamod"
+  ]
+ },
+ "svb38380": {
+  "name": "Pendelspel i överläge – högst två tillslag",
+  "fmt": "6 mot 4 + 2 MV",
+  "kit": {
+   "a": 6,
+   "b": 4,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 6,
+   "balls": 4,
+   "players": 12
+  },
+  "min": 12,
+  "max": 14,
+  "andring": "Anfallarna får högst två tillslag var.",
+  "org": "Plan cirka 55 × 35 meter i tre tredjedelar med en målvakt i varje ände. Sex anfallare och fyra försvarare.",
+  "rules": "Anfallarna spelar bollen från målvakt till målvakt och passerar alla tredjedelar. De startar två i varje tredjedel men rör sig sedan fritt. Försvararna startar bakom retreatlinjen och får pressa i mittredjedelen. Två pressar när målvakten startar. Poäng om bollen går från målvakt till målvakt utan att försvararna rör den. Vinner försvararna bollen försöker de göra mål.",
+  "points": [
+   "Tänk före – två tillslag",
+   "Spelbar innan bollen kommer",
+   "Spela förbi pressen",
+   "Flytta bollen snabbt"
+  ]
+ },
+ "svb38351": {
+  "name": "Pendelspel – alla ska ha rört bollen",
+  "fmt": "Lag mot lag + 2 neutrala MV",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 2,
+   "goals": 0,
+   "cones": 4,
+   "balls": 4,
+   "players": 10
+  },
+  "min": 8,
+  "max": 12,
+  "andring": "Laget får en extra poäng om alla spelare har rört bollen innan den når målvakten.",
+  "org": "Yta cirka 25 × 15 meter i tre tredjedelar med en målvakt på varje kortsida. Målvakterna spelar med båda lagen.",
+  "rules": "Laget spelar bollen från målvakt till målvakt. Minst en spelare ska ha bollen under kontroll i varje tredjedel innan passningen till målvakten. Passning till målvakten: en poäng. Har alla i laget rört bollen: en extra poäng. Intervall: två minuter spel, en minut rörlighet.",
+  "points": [
+   "Gör dig spelbar",
+   "Kontroll i varje tredjedel",
+   "Hitta den som inte rört bollen",
+   "Prata med varandra"
+  ]
+ },
+ "svb67657": {
+  "name": "Målvakt – distansskott, först till fem räddningar",
+  "fmt": "2 MV + 2 skyttar",
+  "kit": {
+   "a": 2,
+   "b": 0,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 0,
+   "balls": 10,
+   "players": 4
+  },
+  "min": 4,
+  "max": 4,
+  "andring": "Skytten ska skjuta inom två tillslag efter vändningen. Målvakten får en poäng för varje räddning, först till fem.",
+  "org": "Två mål 20–25 meter från varandra. Två målvakter och två skyttar. Bollar.",
+  "rules": "Målvakt A rullar ut bollen till B, som vänder och skjuter mot målvakt C inom två tillslag. Målvakt C rullar sedan ut till D, som skjuter mot målvakt A. Räkna räddningar. Byt uppgifter efter tio skott.",
+  "points": [
+   "Grundposition före skottet",
+   "Fånga – eller styr ut till sidan",
+   "Rulla ut lätt och rakt",
+   "Skytt: vänd och skjut direkt"
+  ]
+ },
+ "svb167": {
+  "name": "Målvakt – närskott, rulla eller kasta ut",
+  "fmt": "2 mot 2 i zoner + 2 MV",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 6,
+   "balls": 6,
+   "players": 10
+  },
+  "min": 10,
+  "max": 10,
+  "andring": "Målvakten får inte sparka ut. Efter en räddning rullar eller kastar målvakten bollen till en medspelare i försvarszonen.",
+  "org": "Spelplan cirka 35 × 25 meter i två zoner med ett mål i varje ände. Två målvakter och åtta utespelare.",
+  "rules": "Spel 2 mot 2 i varje zon. Målvakten spelar till en medspelare i försvarszonen, som spelar in bollen i anfallszonen. En spelare följer med in och det blir 3 mot 2. Efter räddning rullar eller kastar målvakten ut.",
+  "points": [
+   "Gör dig stor i närskott",
+   "Var stilla när skottet går",
+   "Rulla eller kasta direkt",
+   "Hitta den fria medspelaren"
+  ]
+ },
+ "svb1986": {
+  "name": "Bollstafett för målvakter – fånga i W-grepp",
+  "fmt": "Lek: lag om 4–6",
+  "kit": {
+   "a": 10,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 2,
+   "players": 10
+  },
+  "min": 8,
+  "max": 12,
+  "andring": "Bollen kastas med två händer från bröstet och fångas med händerna i W-grepp framför ansiktet.",
+  "org": "Lag med fyra till sex spelare. Varje lag har en boll.",
+  "rules": "Spelare A står framför laget och kastar till lagkamraterna i tur och ordning, som kastar tillbaka. Den sista tar bollen och springer fram till A:s plats, A ställer sig först i ledet och alla flyttar ett steg bakåt. Stafetten är klar när alla står på sina ursprungliga platser. Variant: volley eller passning längs marken.",
+  "points": [
+   "Kasta från bröstet med två händer",
+   "Fånga i W-grepp",
+   "Titta på bollen hela vägen",
+   "Snabbt men säkert"
+  ]
  }
 }
