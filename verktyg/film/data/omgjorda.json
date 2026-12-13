@@ -7873,5 +7873,180 @@
    "Titta upp",
    "Rör dig utan boll"
   ]
+ },
+ "svb163": {
+  "name": "Distansskott – låga skott och korgen",
+  "fmt": "2 MV + 2 skyttar",
+  "kit": {
+   "a": 2,
+   "b": 0,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 0,
+   "balls": 10,
+   "players": 4
+  },
+  "min": 4,
+  "max": 4,
+  "andring": "Alla skott ska gå längs marken. Målvakten räddar med låg teknik: benen nära varandra och händerna som en korg.",
+  "org": "Fyra barn och två mål 20–25 meter isär. Bollar.",
+  "rules": "Målvakt A rullar ut bollen till B, som vänder och skjuter längs marken mot målvakt C. Målvakt C rullar ut till D, som skjuter mot målvakt A. Byt uppgifter efter tio skott.",
+  "points": [
+   "Gå ner bakom bollen",
+   "Händerna som en korg",
+   "Benen nära varandra",
+   "Rulla ut lätt och rakt"
+  ]
+ },
+ "svb164": {
+  "name": "Distansskott – direktskott",
+  "fmt": "2 MV + 6 skyttar",
+  "kit": {
+   "a": 6,
+   "b": 0,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 10,
+   "players": 8
+  },
+  "min": 8,
+  "max": 8,
+  "andring": "Skytten ska skjuta direkt på passningen, utan mottagning. Målvakterna räknar sina räddningar.",
+  "org": "Åtta barn och två mål 20–25 meter isär. Spelarna står i köer enligt bilden. Bollar.",
+  "rules": "Spelare A passar till B som skjuter direkt mot målvakt 1. B ställer sig sist i kön bakom E. D passar till A som skjuter direkt mot målvakt 2, och A ställer sig bakom F. Byt så att alla får vara målvakt.",
+  "points": [
+   "Grundposition före skottet",
+   "Fånga eller styr ut till sidan",
+   "Skytt: träffa bollen rent",
+   "Snabbt tillbaka i kön"
+  ]
+ },
+ "svb165": {
+  "name": "Vinkelskott – flytta till rätt vinkel",
+  "fmt": "2 MV + 6 utespelare",
+  "kit": {
+   "a": 6,
+   "b": 0,
+   "j": 0,
+   "gk": 2,
+   "goals": 1,
+   "cones": 6,
+   "balls": 10,
+   "players": 8
+  },
+  "min": 8,
+  "max": 8,
+  "andring": "Målvakten startar mitt på mållinjen och ska hinna flytta till rätt vinkel – mitt mellan bollen och målet – medan mottagaren vänder.",
+  "org": "Ett mål, två målvakter och sex utespelare. Koner och bollar. Skyttarna står snett framför målet på båda sidor.",
+  "rules": "A passar till B som vänder och skjuter mot målvakt 1. B ställer sig bakom F och A tar B:s plats. C passar till D på andra sidan, som vänder och skjuter. Byt målvakt efter sex skott.",
+  "points": [
+   "Flytta med bollen",
+   "Stå mitt mellan bollen och målet",
+   "Stilla när skottet går",
+   "Fånga eller styr ut"
+  ]
+ },
+ "svb166": {
+  "name": "Skott från olika avstånd – långskott ger dubbelt",
+  "fmt": "2 mot 1 på varje planhalva + 2 MV",
+  "kit": {
+   "a": 3,
+   "b": 3,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 6,
+   "balls": 6,
+   "players": 8
+  },
+  "min": 8,
+  "max": 8,
+  "andring": "Avslut från egen planhalva ger två poäng, närskott en poäng.",
+  "org": "Spelplan cirka 25 × 20 meter med ett mål i varje ände och en mittlinje. Åtta barn, koner och västar.",
+  "rules": "Spel 2 mot 1 på varje planhalva. Målvakt 1 spelar ut till A eller B, som avslutar mot målvakt 2. C tar returer på andra planhalvan. Bryter D spelas bollen till E eller F, som avslutar mot målvakt 1. Variant: A eller B passar till C som avslutar med närskott.",
+  "points": [
+   "Målvakt: grundposition",
+   "Långskott: fånga",
+   "Returer: snabbt upp",
+   "Skytt: våga skjuta"
+  ]
+ },
+ "svb168": {
+  "name": "Friläge – avslut inom fem sekunder",
+  "fmt": "1 mot 1 + 2 MV",
+  "kit": {
+   "a": 3,
+   "b": 3,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 0,
+   "balls": 6,
+   "players": 8
+  },
+  "min": 8,
+  "max": 8,
+  "andring": "Anfallaren ska avsluta inom fem sekunder. Försvararen får starta först när anfallaren rört bollen.",
+  "org": "Sex utespelare, två målvakter och två mål 20–25 meter isär. Bollar.",
+  "rules": "Målvakt 1 spelar bollen framför spelare A. B startar bredvid A som försvarare när A har rört bollen. A avslutar mot målvakt 2 i friläge. Målvakt 2 spelar sedan bollen framför C, och D försvarar. Byt så att alla får vara målvakt.",
+  "points": [
+   "Målvakt: gå ut och minska vinkeln",
+   "Gör dig stor",
+   "Vänta ut anfallaren",
+   "Anfallare: avsluta i tid"
+  ]
+ },
+ "svb189": {
+  "name": "Friläge – målvakten spelar med ute",
+  "fmt": "2 mot 1 + 2 MV",
+  "kit": {
+   "a": 3,
+   "b": 3,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 6,
+   "balls": 6,
+   "players": 8
+  },
+  "min": 8,
+  "max": 8,
+  "andring": "Målvakten får gå ut och spela med som försvarare. En räddning eller brytning utanför målområdet ger två poäng.",
+  "org": "Spelplan cirka 25 × 18 meter med ett mål i varje ände. Två målvakter, sex utespelare, koner och västar.",
+  "rules": "Målvakt 1 rullar ut till A eller B, som anfaller mot D och målvakt 2. Målvakt 2 rullar sedan ut till D eller E, som anfaller mot A och målvakt 1. B backar ur och vilar.",
+  "points": [
+   "Läs passningen",
+   "Gå ut i rätt läge",
+   "Gör dig stor",
+   "Prata med försvararen"
+  ]
+ },
+ "svb240": {
+  "name": "Skott mot varandra – tillbaka på tre sekunder",
+  "fmt": "1 mot 1 med två mål",
+  "kit": {
+   "a": 2,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 2,
+   "cones": 4,
+   "balls": 4,
+   "players": 2
+  },
+  "min": 2,
+  "max": 2,
+  "andring": "Efter sitt skott har spelaren tre sekunder på sig att ta sig tillbaka till sitt eget mål innan motståndaren skjuter.",
+  "org": "Två barn och två mål, eller konmål, mitt emot varandra 14–18 meter isär. Bollar.",
+  "rules": "A spelar fram bollen och skjuter mot B. B räddar, spelar fram bollen och skjuter mot A, som hunnit tillbaka till sitt mål. Variant: A rullar bollen mot B som skjuter mot A.",
+  "points": [
+   "Snabbt tillbaka i målet",
+   "Grundposition innan skottet",
+   "Fånga eller styr ut",
+   "Skjut med vristen"
+  ]
  }
 }
