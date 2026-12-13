@@ -6648,5 +6648,180 @@
    "Håll bollen nära",
    "Ledare: bredsidan, under knät"
   ]
+ },
+ "svb69614": {
+  "name": "Spel 5 mot 5 – fyra passningar ger dubbelt",
+  "fmt": "5 mot 5 med MV",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 4,
+   "players": 10
+  },
+  "min": 8,
+  "max": 12,
+  "andring": "Mål efter minst fyra passningar i följd inom laget ger två poäng.",
+  "org": "Yta cirka 30 × 20 meter med ett mål med målvakt i varje ände. Två lag i olika färger.",
+  "rules": "Spel enligt 5 mot 5-regler. Mål: en poäng. Mål efter minst fyra passningar i följd: två poäng. Försvararna markerar varsin spelare. Varva gärna med spel med färre spelare på mindre yta.",
+  "points": [
+   "Gör dig spelbar bort från din markering",
+   "Ta emot åt rätt håll",
+   "Försvarare: tätt när bollen kommer",
+   "Räkna passningarna"
+  ]
+ },
+ "svb69504": {
+  "name": "Spel 5 mot 5 – vändning ger dubbelt",
+  "fmt": "5 mot 5 med MV",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 4,
+   "players": 10
+  },
+  "min": 8,
+  "max": 12,
+  "andring": "Mål efter att en spelare tagit emot med ryggen mot mål, vänt upp och drivit framåt ger två poäng.",
+  "org": "Yta cirka 30 × 20 meter med ett mål med målvakt i varje ände. Två lag i olika färger.",
+  "rules": "Spel enligt 5 mot 5-regler. Mål: en poäng. Mål efter en vändning med bollen och en dribbling framåt: två poäng. Försvararna pressar direkt för att stoppa vändningen.",
+  "points": [
+   "Kolla över axeln före mottagningen",
+   "Vänd bort från pressen",
+   "Driv in i ytan framför dig",
+   "Försvarare: pressa i ryggen"
+  ]
+ },
+ "svb69135": {
+  "name": "Målvaktsträning – bryta djupled eller rädda skott",
+  "fmt": "MV + 2 utespelare + tränare",
+  "kit": {
+   "a": 2,
+   "b": 0,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 2,
+   "balls": 8,
+   "players": 3
+  },
+  "min": 3,
+  "max": 4,
+  "andring": "Medspelaren väljer själv mellan djupledspassning och skott direkt, så målvakten vet inte vad som kommer.",
+  "org": "Yta cirka 40 × 20 meter med ett mål. En målvakt, en bollhållare, en eller två utespelare och en tränare.",
+  "rules": "Bollhållaren passar till medspelaren som antingen spelar bollen i ytan mellan målvakten och utespelaren eller skjuter direkt. Målvakten följer bollen i sidled, springer ut och fångar djupledsbollen eller räddar skottet, och kastar sedan bollen till tränaren. Byt uppgifter efter tre försök.",
+  "points": [
+   "Följ bollen i sidled",
+   "Läs kroppen hos passaren",
+   "Ut snabbt – fånga högt",
+   "Snabbt kast till tränaren"
+  ]
+ },
+ "svb69132": {
+  "name": "Målvaktsträning – fånga efter förflyttning, två skyttar",
+  "fmt": "MV + 3 spelare + tränare",
+  "kit": {
+   "a": 3,
+   "b": 0,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 2,
+   "balls": 8,
+   "players": 4
+  },
+  "min": 4,
+  "max": 5,
+  "andring": "Två skyttar står i olika vinklar, och bollhållaren väljer vem som får passningen.",
+  "org": "Yta cirka 40 × 20 meter med ett mål. En målvakt, en bollhållare, en eller två utespelare och en tränare.",
+  "rules": "Bollhållaren passar till en av två skyttar som skjuter på ett tillslag. Målvakten följer bollen i sidled, sätter sig i position efter vinkeln, fångar och rullar bollen till tränaren. Byt uppgifter efter tre skott.",
+  "points": [
+   "Flytta med passningen",
+   "Stå still när skottet går",
+   "Fånga med händerna framför kroppen",
+   "Rulla snabbt till tränaren"
+  ]
+ },
+ "svb69128": {
+  "name": "Målvaktsträning – fånga och starta inom två sekunder",
+  "fmt": "MV + 2 spelare + tränare",
+  "kit": {
+   "a": 2,
+   "b": 0,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 4,
+   "balls": 8,
+   "players": 3
+  },
+  "min": 3,
+  "max": 4,
+  "andring": "Efter fångsten ska målvakten rulla bollen genom en av två konportar inom två sekunder.",
+  "org": "Yta cirka 40 × 20 meter med ett mål. En målvakt, en bollhållare, en eller två utespelare och en tränare. Två konportar en bit ut på planen.",
+  "rules": "Bollhållaren passar till medspelaren som spelar tillbaka för avslut, eller vänder upp och skjuter själv. Målvakten fångar och rullar sedan bollen genom en konport inom två sekunder. Byt uppgifter efter tre skott.",
+  "points": [
+   "Rätt position före skottet",
+   "Fånga säkert",
+   "Titta upp direkt",
+   "Rulla lätt och rakt"
+  ]
+ },
+ "svb67868": {
+  "name": "Vem är rädd för? – tagare hand i hand",
+  "fmt": "Lek: spelare + 2 tagare",
+  "kit": {
+   "a": 6,
+   "b": 2,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 0,
+   "players": 8
+  },
+  "min": 6,
+  "max": 12,
+  "andring": "Två tagare håller varandra i handen och måste samarbeta för att ta svansarna.",
+  "org": "Yta cirka 15 × 12 meter. Alla spelare har en väst som svans på ena kortsidan. Två tagare i mitten.",
+  "rules": "Tagarna ropar \"Vem är rädd för …?\" och spelarna svarar \"Inte jag!\" och springer till andra kortsidan. Tagarna håller varandra i handen och försöker ta svansarna. Den som blir av med svansen blir tagare nästa omgång.",
+  "points": [
+   "Titta upp – var är tagarna?",
+   "Ändra fart och riktning",
+   "Tagare: prata med varandra",
+   "Stäng vägen tillsammans"
+  ]
+ },
+ "svb60757": {
+  "name": "Inläggsspel – mål på inspel bakåt ger dubbelt",
+  "fmt": "Lag mot lag + 2 MV, ytterzoner",
+  "kit": {
+   "a": 9,
+   "b": 9,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 8,
+   "balls": 6,
+   "players": 20
+  },
+  "min": 16,
+  "max": 22,
+  "andring": "Mål på inspel bakåt från kortlinjen, en cut back, ger två poäng.",
+  "org": "Planhalva cirka 52 × 65 meter med två mål och målvakter och en ytterzon på varje kant. Båda lagen har en spelare i varje ytterzon.",
+  "rules": "Fritt spel i mitten. I ytterzonen får försvarare inte pressa. Bollen spelas ut i ytterzonen för överlapp och inlägg eller inspel bakåt. Spelaren som var i ytterzonen går in i spelytan och den som överlappat stannar kvar. Alla utespelare över mittlinjen när mål görs. Mål på inspel bakåt: två poäng.",
+  "points": [
+   "Överlappa i fart",
+   "Ända ner till kortlinjen",
+   "Inspel bakåt till straffpunkten",
+   "Skytten: kom sent"
+  ]
  }
 }

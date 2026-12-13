@@ -20,3 +20,9 @@ def tva_mal(): C[-1]['goals'] = [(50, 0), (50, 100)]; C[-1]['keep_goals'] = True
 def ett_mal(y=0): C[-1]['goals'] = [(50, y)]; C[-1]['keep_goals'] = True
 def plan(): return [('box', *BXF), ('line', [(16, 50), (84, 50)])]
 def tredjedelar(): return [('box', *BXF), ('line', [(16, 34), (84, 34)]), ('line', [(16, 66), (84, 66)])]
+
+FEMBX = (30, 4, 70, 96)
+def fem(d, bp, rp):
+    """5 mot 5: MV i varje ände, blå anfaller uppåt."""
+    d.p('m1', 'MV', MVC, (50, 94)); d.p('m2', 'MV', MVC, (50, 6)); team(d, 'b', B, bp, [''] * len(bp)); team(d, 'r', R, rp, [''] * len(rp))
+def femplan(): return [('box', *FEMBX), ('line', [(30, 50), (70, 50)])] + straff(38, 62, 4, 18) + straff(38, 62, 96, 82)
