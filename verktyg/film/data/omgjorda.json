@@ -7523,5 +7523,180 @@
    "Titta på bollen hela vägen",
    "Snabbt men säkert"
   ]
+ },
+ "svb1987": {
+  "name": "Tågstafett – fånga för att koppla på",
+  "fmt": "Lek: lag om 4–6",
+  "kit": {
+   "a": 10,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 2,
+   "balls": 2,
+   "players": 10
+  },
+  "min": 8,
+  "max": 12,
+  "andring": "Innan nästa spelare kopplas på kastar den främsta i tåget en boll till henne eller honom, som fångar och kastar tillbaka. Tappad boll: kasta igen.",
+  "org": "Lag med fyra till sex spelare i led. En kon framför varje lag. En boll per lag.",
+  "rules": "Första spelaren springer runt konen och tillbaka till laget, kastar bollen till nästa, som fångar, kastar tillbaka och tar handen. Tåget rundar konen och hämtar nästa på samma sätt. När alla är kopplade släpper den första och stannar, nästa varv släpper den andra och så vidare. Laget som blir klart först vinner.",
+  "points": [
+   "Kasta från bröstet",
+   "Fånga med båda händer",
+   "Titta på bollen",
+   "Håll ihop tåget"
+  ]
+ },
+ "svb1988": {
+  "name": "Bilda kedja – bollen gör dig fri",
+  "fmt": "Lek: hela gruppen",
+  "kit": {
+   "a": 10,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 2,
+   "players": 10
+  },
+  "min": 8,
+  "max": 16,
+  "andring": "De jagade har två bollar som de kastar mellan sig. Den som håller en boll kan inte bli kullad, men får hålla den högst tre sekunder.",
+  "org": "Yta cirka 20 × 20 meter med koner i hörnen. Två bollar.",
+  "rules": "En jägare kullar de andra. Den som blir kullad tar jägaren i handen och de jagar vidare tillsammans. När kedjan är fyra delar den sig i två par. De jagade räddar varandra genom att kasta en boll till den som är hotad. Leken slutar när alla utom en är med i ett par.",
+  "points": [
+   "Kasta till den som är hotad",
+   "Fånga med båda händer",
+   "Titta upp",
+   "Kedjan: samarbeta"
+  ]
+ },
+ "svb1989": {
+  "name": "Killerball – fånga och rädda en kompis",
+  "fmt": "Lek: hela gruppen",
+  "kit": {
+   "a": 10,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 3,
+   "players": 10
+  },
+  "min": 8,
+  "max": 16,
+  "andring": "Bara träffar under knähöjd räknas. Den som fångar en boll får också resa upp en valfri sittande spelare.",
+  "org": "Yta cirka 20 × 20 meter med koner i hörnen. Tre mjuka bollar.",
+  "rules": "Alla får kulla vem som helst genom att kasta en boll som träffar under knähöjd. Den som blir kullad sätter sig och får resa sig när den som kullade själv blir kullad. Fångas bollen blir kastaren kullad – och den som fångade räddar en sittande.",
+  "points": [
+   "Kasta lågt och hårt",
+   "Fånga – gå ner med kroppen",
+   "Ha bollen i blicken",
+   "Rör dig hela tiden"
+  ]
+ },
+ "svb1990": {
+  "name": "Kängurustafett – kasta och fånga vid konen",
+  "fmt": "Lek: lag om 4",
+  "kit": {
+   "a": 8,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 2,
+   "balls": 4,
+   "players": 8
+  },
+  "min": 8,
+  "max": 12,
+  "andring": "Vid konen kastar spelaren bollen från händerna rakt upp och fångar den innan hoppet tillbaka.",
+  "org": "Lag med fyra spelare. Två bollar och en kon per lag.",
+  "rules": "Den första har en boll mellan knäna och en i händerna och hoppar som en känguru till konen. Där kastar hon eller han bollen rakt upp, fångar och hoppar tillbaka. Tappas en boll tar spelaren upp den och fortsätter. Gör hellre många lag med få spelare.",
+  "points": [
+   "Kasta rakt upp",
+   "Fånga högt med båda händer",
+   "Små snabba hopp",
+   "Ta upp och fortsätt"
+  ]
+ },
+ "svb384": {
+  "name": "Speldjup bakåt – vänd bort från pressen",
+  "fmt": "3 MV + tränare",
+  "kit": {
+   "a": 0,
+   "b": 0,
+   "j": 0,
+   "gk": 3,
+   "goals": 1,
+   "cones": 4,
+   "balls": 10,
+   "players": 3
+  },
+  "min": 3,
+  "max": 3,
+  "andring": "Tränaren springer mot mottagaren efter varje passning. Mottagaren tar emot med fotens insida bort från pressen och spelar vidare.",
+  "org": "Tre målvakter vid ett mål. Målvakterna har sin utgångsposition nära målområdeslinjen. Bollar och en tränare.",
+  "rules": "A passar till B som tar emot och passar tillbaka till A medan tränaren pressar. B får sedan en ny passning från C och så vidare. Variant: B vänder spelet till C.",
+  "points": [
+   "Titta på pressen före mottagningen",
+   "Ta emot bort från pressen",
+   "Passa med fotens insida",
+   "Byt plats efter en stund"
+  ]
+ },
+ "svb385": {
+  "name": "Speldjup bakåt – långa passningar mot målzon",
+  "fmt": "3 MV",
+  "kit": {
+   "a": 0,
+   "b": 0,
+   "j": 0,
+   "gk": 3,
+   "goals": 2,
+   "cones": 8,
+   "balls": 10,
+   "players": 3
+  },
+  "min": 3,
+  "max": 3,
+  "andring": "Den långa passningen ska landa i en målzon (koner, cirka 10 × 10 meter) framför målet. Träff i zonen ger en poäng.",
+  "org": "Två mål 40–60 meter isär, något snedställda mot varandra. En målzon med koner framför varje mål. Tre målvakter och bollar.",
+  "rules": "A passar till B som tar emot och slår en lång passning till C. C tar emot och passar till A. A passar till C som slår en lång passning till B. Räkna träffar i målzonen. Variant: direktpassning efter tillbakaspel eller skruvad passning.",
+  "points": [
+   "Stödfoten bredvid bollen",
+   "Träffa med vristen",
+   "Följ med i rörelsen",
+   "Sikta på zonen"
+  ]
+ },
+ "svb386": {
+  "name": "Speldjup bakåt – C ska vara med",
+  "fmt": "4 mot 2 med 3 MV",
+  "kit": {
+   "a": 1,
+   "b": 2,
+   "j": 0,
+   "gk": 3,
+   "goals": 2,
+   "cones": 6,
+   "balls": 6,
+   "players": 6
+  },
+  "min": 6,
+  "max": 6,
+  "andring": "En poängserie räknas bara om målvakten C har rört bollen. Passningen till A eller B ska gå längs marken.",
+  "org": "Spelplan cirka 25 × 20 meter med ett mål i varje ände. Tre målvakter, A, B och C, samt tre utespelare. Koner och västar.",
+  "rules": "Målvakten C spelar som utespelare. A, B, C och X1 håller bollen inom laget. Fem passningar i rad som avslutas med en passning längs marken till A eller B ger en poäng, om C har varit med. Vinner lag O bollen gör de mål i valfritt mål. Målvakterna byter uppgift efter tre minuter.",
+  "points": [
+   "Gör planen stor",
+   "Spelbar för C",
+   "Passa längs marken till målvakten",
+   "Snabb omställning vid bollförlust"
+  ]
  }
 }
