@@ -1,37 +1,37 @@
 {
- "svb69614": {
-  "fil": "render_egen39.py",
-  "titel": "Spel 5 mot 5 Fyra passningar ger dubbelt",
+ "svb60753": {
+  "fil": "render_egen40.py",
+  "titel": "Pendelspel med löpningar In i gyllene zonen på tre passningar",
   "fel": []
  },
- "svb69504": {
-  "fil": "render_egen39.py",
-  "titel": "Spel 5 mot 5 Vändning ger dubbelt",
+ "svb58510": {
+  "fil": "render_egen40.py",
+  "titel": "Doppboll Med joker",
   "fel": []
  },
- "svb69135": {
-  "fil": "render_egen39.py",
-  "titel": "Målvaktsträning Bryta djupled eller rädda skott",
+ "svb58429": {
+  "fil": "render_egen40.py",
+  "titel": "Isolerade skott Målvakten ropar foten",
   "fel": []
  },
- "svb69132": {
-  "fil": "render_egen39.py",
-  "titel": "Målvaktsträning Fånga efter förflyttning – två skyttar",
+ "svb58423": {
+  "fil": "render_egen40.py",
+  "titel": "Distansskott i överläge Direktskott ger dubbelt",
   "fel": []
  },
- "svb69128": {
-  "fil": "render_egen39.py",
-  "titel": "Målvaktsträning Fånga och starta inom två sekunder",
+ "svb58419": {
+  "fil": "render_egen40.py",
+  "titel": "Nummerboll för målvakter Två bollar",
   "fel": []
  },
- "svb67868": {
-  "fil": "render_egen39.py",
-  "titel": "Vem är rädd för? Tagare hand i hand",
+ "svb58388": {
+  "fil": "render_egen40.py",
+  "titel": "Pendelspel Med joker mot två försvarare",
   "fel": []
  },
- "svb60757": {
-  "fil": "render_egen39.py",
-  "titel": "Inläggsspel Mål på inspel bakåt ger dubbelt",
+ "svb58384": {
+  "fil": "render_egen40.py",
+  "titel": "3 mot 3 med målvakter Spel via målvakten ger dubbelt",
   "fel": []
  }
 }

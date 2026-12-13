@@ -6823,5 +6823,180 @@
    "Inspel bakåt till straffpunkten",
    "Skytten: kom sent"
   ]
+ },
+ "svb60753": {
+  "name": "Pendelspel med löpningar – in i gyllene zonen på tre passningar",
+  "fmt": "Lag + 2 MV",
+  "kit": {
+   "a": 8,
+   "b": 0,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 8,
+   "balls": 4,
+   "players": 10
+  },
+  "min": 8,
+  "max": 12,
+  "andring": "Efter mittlinjen ska bollen in i gyllene zonen på högst tre passningar.",
+  "org": "Planhalva i straffområdets bredd, cirka 52 × 40 meter, med ett mål och en målvakt i varje ände och en gyllene zon framför varje mål.",
+  "rules": "Laget spelar bollen från målvakt till målvakt. Mittlinjen är offsidelinje. På offensiv planhalva fyller spelarna på med löpningar in i gyllene zonen, och passningen dit slås utifrån. Bollen spelas sedan till målvakten. Högst tre passningar efter mittlinjen. Övningen vänder och går åt andra hållet.",
+  "points": [
+   "Fyll på med löpningar i djupled",
+   "Passa in i zonen utifrån",
+   "Tajma löpningen – inte för tidigt",
+   "Tre passningar efter mittlinjen"
+  ]
+ },
+ "svb58510": {
+  "name": "Doppboll med joker",
+  "fmt": "Lek: 4 + joker mot 4",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 1,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 1,
+   "players": 9
+  },
+  "min": 8,
+  "max": 12,
+  "andring": "En joker i annan färg spelar med laget som har bollen, så det blir lättare att spela sig fram.",
+  "org": "Yta cirka 20 × 15 meter. Två lag och en joker.",
+  "rules": "Laget gör mål genom att fånga bollen och doppa den i marken bakom motståndarnas kortlinje. Spelarna får inte springa med bollen och måste doppa bollen i marken varje gång de fångat den innan de kastar vidare. Jokern spelar med laget som har bollen.",
+  "points": [
+   "Gör dig spelbar – röra dig utan boll",
+   "Doppa – titta upp – kasta",
+   "Använd jokern",
+   "Löp bakom linjen i rätt ögonblick"
+  ]
+ },
+ "svb58429": {
+  "name": "Isolerade skott – målvakten ropar foten",
+  "fmt": "Avslut: 2 led + 2 MV",
+  "kit": {
+   "a": 8,
+   "b": 0,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 10,
+   "players": 10
+  },
+  "min": 6,
+  "max": 12,
+  "andring": "Målvakten ropar \"Höger!\" eller \"Vänster!\" när spelaren når konen, och skottet tas med den foten.",
+  "org": "Yta cirka 15 × 15 meter med ett mål med målvakt i varje ände och en kona i mitten. Ett led vid varje mål.",
+  "rules": "En spelare åt gången driver fram till konan, ändrar riktning och skjuter mot målet. Målvakten ropar vilken fot skottet ska tas med. Efter skottet ställer sig spelaren sist i ledet bakom målet den skjutit mot. Byt sida så att spelarna driver från andra stolpen.",
+  "points": [
+   "Driv med blicken uppe",
+   "Riktningsförändring nära konan",
+   "Lyssna på målvakten",
+   "Skjut med rätt fot"
+  ]
+ },
+ "svb58423": {
+  "name": "Distansskott i överläge – direktskott ger dubbelt",
+  "fmt": "3 + MV mot 1 på varje planhalva",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 0,
+   "balls": 6,
+   "players": 10
+  },
+  "min": 10,
+  "max": 12,
+  "andring": "Mål på direktskott – skott på första tillslaget efter en passning – ger två poäng.",
+  "org": "Yta cirka 20 × 15 meter med ett mål med målvakt i varje ände. Två lag: tre spelare och målvakt på egen planhalva och en spelare på motståndarnas.",
+  "rules": "Lagen spelar 3 + MV mot 1 på egen planhalva och skjuter därifrån. Spelaren på offensiv planhalva bryter och avslutar eller spelar tillbaka, och får göra mål på returer. Mål: en poäng. Mål på direktskott: två poäng.",
+  "points": [
+   "Flytta bollen tills skottläget öppnas",
+   "Skjut på första tillslaget",
+   "Träffa målet",
+   "Spelaren framme: följ upp på retur"
+  ]
+ },
+ "svb58419": {
+  "name": "Nummerboll för målvakter – två bollar",
+  "fmt": "Målvaktsgrupp 4–6",
+  "kit": {
+   "a": 0,
+   "b": 0,
+   "j": 0,
+   "gk": 5,
+   "goals": 0,
+   "cones": 0,
+   "balls": 2,
+   "players": 5
+  },
+  "min": 4,
+  "max": 8,
+  "andring": "Två bollar i gruppen samtidigt. Den andra bollen startar hos nummer 3.",
+  "org": "Yta cirka 20 × 15 meter. Målvakter med varsitt nummer, två bollar.",
+  "rules": "Målvakterna rör sig i ytan och spelar bollen i nummerordning, ett till två, två till tre och så vidare. Två bollar är i gång samtidigt. Börja med att rulla, sedan kasta, sedan kasta strax framför så att mottagaren får kasta sig.",
+  "points": [
+   "Titta efter nästa nummer",
+   "Rulla och kasta så det går att fånga",
+   "Fånga med händerna framför",
+   "Kasta dig och res dig snabbt"
+  ]
+ },
+ "svb58388": {
+  "name": "Pendelspel med joker mot två försvarare",
+  "fmt": "3 + joker mot 2 + 2 MV",
+  "kit": {
+   "a": 3,
+   "b": 2,
+   "j": 1,
+   "gk": 2,
+   "goals": 0,
+   "cones": 4,
+   "balls": 4,
+   "players": 8
+  },
+  "min": 8,
+  "max": 12,
+  "andring": "En joker spelar med anfallslaget mot två försvarare. Anfallarna får en poäng när bollen når andra målvakten utan att försvararna rört den.",
+  "org": "Yta cirka 30 × 20 meter med en målvakt på varje kortsida. Tre anfallare, en joker och två försvarare.",
+  "rules": "Anfallslaget spelar bollen från målvakt till målvakt med jokerns hjälp. Två försvarare försöker bryta och spela bollen till valfri målvakt, vilket ger dem två poäng. Når bollen andra målvakten utan att försvararna rört den: en poäng till anfallarna. Sedan vänder övningen.",
+  "points": [
+   "Gör ytan stor",
+   "Spela via jokern",
+   "Passa förbi försvararen – inte till",
+   "Försvarare: stäng tillsammans"
+  ]
+ },
+ "svb58384": {
+  "name": "3 mot 3 med målvakter – spel via målvakten ger dubbelt",
+  "fmt": "3 mot 3 + 2 MV",
+  "kit": {
+   "a": 3,
+   "b": 3,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 0,
+   "balls": 4,
+   "players": 8
+  },
+  "min": 8,
+  "max": 10,
+  "andring": "Mål efter att laget spelat via egen målvakt i anfallet ger två poäng.",
+  "org": "Yta cirka 30 × 15 meter med ett mål i varje ände och en linje framför varje mål där bara målvakten får vara.",
+  "rules": "Spel 3 mot 3. Målvakterna får inte pressas och laget får passa till egen målvakt. Mål: en poäng. Mål efter att bollen gått via egen målvakt i anfallet: två poäng. Ha gärna en avbytare per lag och byt efter cirka 30 sekunder.",
+  "points": [
+   "Använd målvakten när det är trångt",
+   "Gör planen stor",
+   "Spela framåt direkt efter målvakten",
+   "Avsluta snabbt"
+  ]
  }
 }
