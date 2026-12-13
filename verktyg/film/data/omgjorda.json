@@ -7698,5 +7698,180 @@
    "Passa längs marken till målvakten",
    "Snabb omställning vid bollförlust"
   ]
+ },
+ "svb387": {
+  "name": "Speldjup bakåt – linjespelare med ett tillslag",
+  "fmt": "Possession med 3 MV + linjespelare",
+  "kit": {
+   "a": 6,
+   "b": 4,
+   "j": 0,
+   "gk": 3,
+   "goals": 2,
+   "cones": 8,
+   "balls": 6,
+   "players": 13
+  },
+  "min": 14,
+  "max": 14,
+  "andring": "Lag X på linjerna får bara spela med ett tillslag. Fem passningar i rad inom laget ger en poäng.",
+  "org": "Spelplan cirka 30 × 20 meter med ett mål i varje ände. Tre målvakter (A, B och C), elva utespelare, koner och västar.",
+  "rules": "Lag X rör sig bara längs planens linjer och samspelar med A, B, C och D. Lag O pressar inne på planen. Erövrar lag O bollen blir det 4 mot 2 mot C och D, och lag O får göra mål i valfritt mål. Byt uppgifter efter en stund.",
+  "points": [
+   "Gör planen stor",
+   "Spelbar för linjespelarna",
+   "Ett tillslag: tänk före",
+   "Omställning vid bollförlust"
+  ]
+ },
+ "svb388": {
+  "name": "Speldjup bakåt – första tillslaget åt sidan",
+  "fmt": "Grupper om 4",
+  "kit": {
+   "a": 12,
+   "b": 0,
+   "j": 0,
+   "gk": 3,
+   "goals": 0,
+   "cones": 12,
+   "balls": 3,
+   "players": 15
+  },
+  "min": 12,
+  "max": 12,
+  "andring": "Mottagaren har två tillslag, och det första ska föra bollen åt sidan – bort från passningslinjen.",
+  "org": "Tre lag med fyra spelare, varav en målvakt i varje lag. Varje lag har en egen yta markerad med koner. Bollar.",
+  "rules": "A passar till B som tar emot åt sidan och passar tillbaka. A passar till C som gör likadant. När D får passningen tar hon eller han emot och driver bollen till A:s utgångsposition. A flyttar till B:s plats, B till C:s och så vidare. D fortsätter med passningar till A, B och C.",
+  "points": [
+   "Första tillslaget åt sidan",
+   "Passa med fotens insida",
+   "Titta upp före passningen",
+   "Flytta snabbt till nästa plats"
+  ]
+ },
+ "svb381": {
+  "name": "Inlägg – fånga i luften ger poäng",
+  "fmt": "3 mot 3 + kantspelare + 3 MV",
+  "kit": {
+   "a": 5,
+   "b": 5,
+   "j": 0,
+   "gk": 3,
+   "goals": 2,
+   "cones": 6,
+   "balls": 6,
+   "players": 13
+  },
+  "min": 13,
+  "max": 13,
+  "andring": "Målvakten får en poäng till sitt lag för varje inlägg som fångas i luften. Mål på direktavslut efter inlägg ger två poäng.",
+  "org": "Spelplan cirka 30 × 60 meter med ett mål i varje ände. Tre målvakter, tio utespelare, västar och bollar. Kantzoner längs långsidorna.",
+  "rules": "Lagen spelar 3 mot 3 plus två kantspelare i varje lag. Målvakt 1 slår ett inlägg mot målvakt 2, som gör ett utkast till en kantspelare. Kantspelaren slår ett inlägg och bollen är i spel. Fångar målvakt 3 bollen startar hon eller han med ett nytt utkast, annars slår målvakt 1 ett inlägg mot målvakt 3. Variant: 5 mot 5 utan fasta kantspelare.",
+  "points": [
+   "Målvakt: ta bollen i högsta punkten",
+   "Ropa \"Målvakt!\"",
+   "Kantspelare: inlägg bakom backlinjen",
+   "Avslut direkt på inlägget"
+  ]
+ },
+ "svb383": {
+  "name": "Speldjup bakåt – passa genom porten",
+  "fmt": "3 MV",
+  "kit": {
+   "a": 0,
+   "b": 0,
+   "j": 0,
+   "gk": 3,
+   "goals": 2,
+   "cones": 4,
+   "balls": 6,
+   "players": 3
+  },
+  "min": 3,
+  "max": 3,
+  "andring": "Passningen mellan målen ska gå genom en konport (cirka 2 meter) mitt på planen. Passning utanför: gör om.",
+  "org": "Två mål 20–25 meter isär med en konport mitt emellan. Tre målvakter och bollar.",
+  "rules": "A passar till B som tar emot och passar genom porten till C. A och B byter plats. C passar till B som tar emot och passar tillbaka till C. C passar till A, och B och C byter plats. Variant: passning med ett tillslag.",
+  "points": [
+   "Ta emot med fotens insida",
+   "Titta på porten",
+   "Stödfoten bredvid bollen",
+   "Byt plats snabbt"
+  ]
+ },
+ "svb1983": {
+  "name": "Bilda ringar – bollen runt ringen",
+  "fmt": "Lek: hela gruppen",
+  "kit": {
+   "a": 12,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 4,
+   "players": 12
+  },
+  "min": 8,
+  "max": 16,
+  "andring": "Varje ring ska skicka en boll ett varv runt ringen, från hand till hand, innan alla sätter sig.",
+  "org": "Yta cirka 20 × 20 meter med koner i hörnen. Några bollar på marken.",
+  "rules": "Alla springer fritt i ytan. Tränaren ropar en siffra, till exempel \"tre\", eller visar fingrar. Barnen bildar snabbt ringar med så många i varje, tar en boll och skickar den ett varv runt ringen. Första ringen som sitter med bollen i händerna vinner.",
+  "points": [
+   "Lyssna och titta på tränaren",
+   "Hitta kompisar snabbt",
+   "Ge bollen med två händer",
+   "Sitt ner när ringen är klar"
+  ]
+ },
+ "svb1984": {
+  "name": "Stopp – med boll i händerna",
+  "fmt": "Lek: hela gruppen",
+  "kit": {
+   "a": 10,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 10,
+   "players": 10
+  },
+  "min": 8,
+  "max": 16,
+  "andring": "Varje barn springer med en boll i händerna. Etta: stå på ett ben med bollen över huvudet. Trea: hoppa jämfota och håll bollen mot bröstet.",
+  "org": "Yta cirka 20 × 20 meter med koner i hörnen. En boll per barn.",
+  "rules": "Alla springer inom ytan med en boll. Tränaren ropar en siffra: 1 – stanna på ett ben med bollen över huvudet, 2 – spring vidare, 3 – hoppa jämfota med bollen mot bröstet, 4 – lägg dig på rygg med bollen på magen. Variant: tränaren visar färger i stället.",
+  "points": [
+   "Lyssna noga",
+   "Håll bollen med båda händer",
+   "Balans på ett ben",
+   "Snabbt upp igen"
+  ]
+ },
+ "svb1985": {
+  "name": "Färgkull – kulla med bollen",
+  "fmt": "Lek: tre färger",
+  "kit": {
+   "a": 12,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 1,
+   "players": 12
+  },
+  "min": 9,
+  "max": 18,
+  "andring": "Jägarna har en boll. Den som håller bollen får inte springa, men kullar genom att nudda med bollen. Jägarna kastar bollen mellan sig.",
+  "org": "Yta cirka 20 × 20 meter med koner i hörnen. Tre grupper i olika färger på västarna och en boll.",
+  "rules": "Tränaren ropar en färg, till exempel \"röd\". Alla röda jagar och försöker kulla de övriga genom att kasta bollen till en lagkamrat som nuddar. Den som blir kullad sätter sig. Tränaren ropar en ny färg – nya jägare får bollen och alla kullade är med igen.",
+  "points": [
+   "Kasta till den som är nära",
+   "Fånga med båda händer",
+   "Titta upp",
+   "Rör dig utan boll"
+  ]
  }
 }
