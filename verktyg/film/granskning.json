@@ -1,37 +1,37 @@
 {
- "svb60647": {
-  "fil": "render_egen34.py",
-  "titel": "Kontring från mittredjedelen Avslut inom åtta sekunder",
+ "svb69623": {
+  "fil": "render_egen35.py",
+  "titel": "Spel 5 mot 5 Långskott ger dubbelt",
   "fel": []
  },
- "svb60651": {
-  "fil": "render_egen34.py",
-  "titel": "Matchspel på stor plan Snabb kontring ger dubbelt",
+ "svb70635": {
+  "fil": "render_egen35.py",
+  "titel": "Målvaktsträning Skott, försvarare och två anfallare",
   "fel": []
  },
- "svb69165": {
-  "fil": "render_egen34.py",
-  "titel": "Målvaktsträning Djupledspassning – först till fem",
+ "svb70639": {
+  "fil": "render_egen35.py",
+  "titel": "Målvaktsträning Speldjup bakåt på tre sekunder",
   "fel": []
  },
- "svb69457": {
-  "fil": "render_egen34.py",
-  "titel": "Målvaktsträning Igångsättning med markering",
+ "svb38392": {
+  "fil": "render_egen35.py",
+  "titel": "Possessionsspel Spelbarhet mot en försvarare",
   "fel": []
  },
- "svb69462": {
-  "fil": "render_egen34.py",
-  "titel": "Målvaktsträning Avslut efter förflyttning och retur",
+ "svb38403": {
+  "fil": "render_egen35.py",
+  "titel": "Spel i mittredjedelen med joker Kontra i undertal",
   "fel": []
  },
- "svb69473": {
-  "fil": "render_egen34.py",
-  "titel": "Målvaktsträning Inlägg mot två anfallare",
+ "svb38406": {
+  "fil": "render_egen35.py",
+  "titel": "Spel 7 mot 7 Kontring med högst tre passningar",
   "fel": []
  },
- "svb69594": {
-  "fil": "render_egen34.py",
-  "titel": "Spel 5 mot 5 Dribbling ger dubbelt",
+ "svb38475": {
+  "fil": "render_egen35.py",
+  "titel": "Trelagsspel Återerövra inom fem sekunder",
   "fel": []
  }
 }

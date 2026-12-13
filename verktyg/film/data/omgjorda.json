@@ -5948,5 +5948,180 @@
    "Försvarare: stå på tå, styr åt sidan",
    "Bryt och spela vidare"
   ]
+ },
+ "svb69623": {
+  "name": "Spel 5 mot 5 – långskott ger dubbelt",
+  "fmt": "5 mot 5 med MV",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 8,
+   "balls": 6,
+   "players": 10
+  },
+  "min": 8,
+  "max": 12,
+  "andring": "Mål på skott utanför straffområdet ger två poäng. Det ger fler skott – och fler lägen där målvakten får kasta sig och fånga.",
+  "org": "Yta cirka 30 × 20 meter med markerade straffområden och ett mål med målvakt i varje ände. Två lag i olika färger.",
+  "rules": "Spel enligt 5 mot 5-regler. Mål: en poäng. Mål på skott utanför straffområdet: två poäng. Fångar målvakten bollen startar den spelet snabbt med kast eller rull.",
+  "points": [
+   "Skjut när du får läge",
+   "Målvakt: kasta dig och fånga",
+   "Starta snabbt efter räddning",
+   "Följ upp på retur"
+  ]
+ },
+ "svb70635": {
+  "name": "Målvaktsträning – skott, försvarare och två anfallare",
+  "fmt": "MV + försvarare + 2 anfallare",
+  "kit": {
+   "a": 2,
+   "b": 1,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 2,
+   "balls": 8,
+   "players": 4
+  },
+  "min": 4,
+  "max": 5,
+  "andring": "En andra anfallare följer med och kan få en passning, så målvakt och försvarare måste prata om vem som täcker vad.",
+  "org": "Yta cirka 25 × 60 meter med ett mål. En målvakt, en försvarare, två anfallare och en tränare med bollar.",
+  "rules": "Tränaren passar in i den gyllene zonen mellan anfallarna och försvararen. Anfallaren avslutar på så få tillslag som möjligt eller passar den andra anfallaren. Försvararen täcker en del av målet och försöker blocka, målvakten täcker den andra delen och styr försvararen med rösten.",
+  "points": [
+   "Målvakt: styr försvararen med rösten",
+   "Försvarare: täck en del av målet",
+   "Flytta med när bollen flyttas",
+   "Var stilla när skottet går"
+  ]
+ },
+ "svb70639": {
+  "name": "Målvaktsträning – speldjup bakåt på tre sekunder",
+  "fmt": "MV + 2 anfallare",
+  "kit": {
+   "a": 0,
+   "b": 2,
+   "j": 0,
+   "gk": 1,
+   "goals": 3,
+   "cones": 4,
+   "balls": 8,
+   "players": 3
+  },
+  "min": 3,
+  "max": 4,
+  "andring": "Målvakten har tre sekunder på sig att spela ut. Hinner den inte, eller vinner anfallarna bollen, får anfallarna en poäng.",
+  "org": "Yta cirka 60 × 60 meter med ett stort mål, två mindre mål längre ut och halvhöga konor som mål på kanterna. En målvakt, två anfallare och en tränare med bollar.",
+  "rules": "Tränaren passar till målvakten. Två anfallare pressar, ibland tillsammans och ibland från olika håll. Målvakten passar till en fri kona eller slår en längre passning i luften mot något av de mindre målen, inom tre sekunder.",
+  "points": [
+   "Titta innan bollen kommer",
+   "Spela bort från pressen",
+   "Långt i luften när det är stängt",
+   "Snabbt men säkert"
+  ]
+ },
+ "svb38392": {
+  "name": "Possessionsspel – spelbarhet och speldjup mot en försvarare",
+  "fmt": "6 mot 1 + 2 MV",
+  "kit": {
+   "a": 6,
+   "b": 1,
+   "j": 0,
+   "gk": 2,
+   "goals": 0,
+   "cones": 4,
+   "balls": 4,
+   "players": 9
+  },
+  "min": 7,
+  "max": 9,
+  "andring": "En försvarare är med från start. Efter minst tre passningar ger en passning till en målvakt på kortsidan en poäng.",
+  "org": "Yta cirka 25 × 15 meter med en målvakt på varje kortsida. Sex spelare med boll och en försvarare.",
+  "rules": "Laget håller bollen. Varje gång en spelare får bollen ska medspelarna bli spelbara både framåt och bakåt. Efter minst tre passningar: passning till en målvakt ger en poäng. Bryter försvararen passar den till valfri målvakt och den som tappade bollen blir försvarare. Intervall: två minuter spel, en minut rörlighet.",
+  "points": [
+   "Bli spelbar framåt och bakåt",
+   "Vinkla dig bort från försvararen",
+   "Speldjup – inte alla i samma linje",
+   "Spela till målvakten när det öppnas"
+  ]
+ },
+ "svb38403": {
+  "name": "Spel i mittredjedelen med joker – kontra i undertal",
+  "fmt": "6 + joker mot 6 + 2 MV",
+  "kit": {
+   "a": 6,
+   "b": 6,
+   "j": 1,
+   "gk": 2,
+   "goals": 2,
+   "cones": 6,
+   "balls": 6,
+   "players": 15
+  },
+  "min": 13,
+  "max": 16,
+  "andring": "Laget med boll får en joker som spelar med dem i mittredjedelen. Det andra laget måste vinna bollen i undertal innan det kan kontra.",
+  "org": "Plan cirka 55 × 35 meter i tre tredjedelar med två mål och målvakter. Två lag och en joker.",
+  "rules": "Laget med boll börjar från målvakten och håller bollen i mittredjedelen med jokerns hjälp. Målvakten är spelbar bakåt. Det andra laget erövrar bollen och kontrar genom att bli spelbara framåt och bakåt. De får lämna mittredjedelen för att pressa målvakten och efter bollvinst.",
+  "points": [
+   "Pressa tillsammans trots undertal",
+   "Styr spelet mot kanten",
+   "Efter bollvinst: spelbar framåt och bakåt",
+   "Kontra snabbt"
+  ]
+ },
+ "svb38406": {
+  "name": "Spel 7 mot 7 – kontring med högst tre passningar",
+  "fmt": "7 mot 7",
+  "kit": {
+   "a": 6,
+   "b": 6,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 6,
+   "players": 14
+  },
+  "min": 12,
+  "max": 16,
+  "andring": "Mål efter bollvinst med högst tre passningar ger två poäng.",
+  "org": "Plan cirka 55 × 35 meter med två mål och målvakter. Två lag i olika färger.",
+  "rules": "Spel enligt 7 mot 7-regler. Mål: en poäng. Vinner laget bollen och gör mål med högst tre passningar: två poäng. Varva gärna med spel med färre spelare på mindre yta.",
+  "points": [
+   "Första passningen framåt",
+   "Spring i djupled direkt",
+   "Få tillslag i kontringen",
+   "Avsluta snabbt"
+  ]
+ },
+ "svb38475": {
+  "name": "Trelagsspel – återerövra inom fem sekunder",
+  "fmt": "3 + 3 mot 3",
+  "kit": {
+   "a": 6,
+   "b": 3,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 3,
+   "players": 9
+  },
+  "min": 6,
+  "max": 10,
+  "andring": "När det undertaliga laget vinner bollen har det övertaliga laget fem sekunder på sig att ta tillbaka den. Lyckas de får de en poäng, annars får det undertaliga laget en poäng.",
+  "org": "Yta cirka 14 × 12 meter. Tre lag med lika många i varje.",
+  "rules": "Två lag spelar ihop mot ett och håller bollen inom ytan. Vinner det undertaliga laget bollen ska de behålla den. Det övertaliga laget återerövrar inom fem sekunder. Byt försvarande lag efter en minut. Intervall: tre minuter spel, en minut rörlighet.",
+  "points": [
+   "Reagera direkt vid bollförlust",
+   "Närmaste spelare pressar",
+   "Stäng passningsvägarna",
+   "Fem sekunder – full fart"
+  ]
  }
 }
