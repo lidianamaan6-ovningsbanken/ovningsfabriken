@@ -1,37 +1,37 @@
 {
- "svb38491": {
-  "fil": "render_egen36.py",
-  "titel": "Fylla på framåt Genom tre zoner på tio sekunder",
+ "svb40567": {
+  "fil": "render_egen37.py",
+  "titel": "Återerövring i överläge Åtta sekunder",
   "fel": []
  },
- "svb38480": {
-  "fil": "render_egen36.py",
-  "titel": "Spel 7 mot 7 Återerövring ger poäng",
+ "svb40576": {
+  "fil": "render_egen37.py",
+  "titel": "Återerövring i sista tredjedelen Snabb vinst ger dubbelt",
   "fel": []
  },
- "svb38498": {
-  "fil": "render_egen36.py",
-  "titel": "Tre zoners spel Fyll på mot en extra försvarare",
+ "svb40600": {
+  "fil": "render_egen37.py",
+  "titel": "Matchspel lag mot lag Vinn tillbaka före mittlinjen",
   "fel": []
  },
- "svb38516": {
-  "fil": "render_egen36.py",
-  "titel": "Spel genom lagdelar Högst åtta passningar",
+ "svb40603": {
+  "fil": "render_egen37.py",
+  "titel": "Vinna yta efter bollvinst Sex sekunder",
   "fel": []
  },
- "svb38520": {
-  "fil": "render_egen36.py",
-  "titel": "Matchspel lag mot lag Speluppbyggnad ger poäng",
+ "svb58342": {
+  "fil": "render_egen37.py",
+  "titel": "Rävar och bönder Ta tillbaka bollen",
   "fel": []
  },
- "svb40563": {
-  "fil": "render_egen36.py",
-  "titel": "Anfall mot försvar Tränaren ropar höjden",
+ "svb58343": {
+  "fil": "render_egen37.py",
+  "titel": "1 mot 1 mot tre mål Med joker",
   "fel": []
  },
- "svb40565": {
-  "fil": "render_egen36.py",
-  "titel": "Matchspel lag mot lag Bollvinst högt ger poäng",
+ "svb60660": {
+  "fil": "render_egen37.py",
+  "titel": "Återerövring och skydda bakåt Två i mitten",
   "fel": []
  }
 }

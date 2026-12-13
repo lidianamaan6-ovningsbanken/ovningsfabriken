@@ -6298,5 +6298,180 @@
    "Styr mot kanten",
    "Vinn bollen – avsluta snabbt"
   ]
+ },
+ "svb40567": {
+  "name": "Återerövring i överläge – åtta sekunder",
+  "fmt": "4 + 4 + mittspelare",
+  "kit": {
+   "a": 4,
+   "b": 5,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 8,
+   "balls": 3,
+   "players": 9
+  },
+  "min": 9,
+  "max": 14,
+  "andring": "Laget har åtta sekunder på sig att vinna tillbaka bollen från mittspelaren och passa över till andra sidan. Hinner de inte får mittspelaren en poäng.",
+  "org": "Yta cirka 36 × 15 meter i tre zoner. Ett lag i var sin ytterzon och en motståndare i mittzonen.",
+  "rules": "Laget med boll slår fem passningar och spelar sedan bollen till motståndaren i mittzonen. Laget vinner tillbaka bollen så snabbt som möjligt och passar till laget på andra sidan, inom åtta sekunder. Då vänder övningen. Intervall: tre minuter spel, en minut rörlighet.",
+  "points": [
+   "Pressa i överläge – två på bollen",
+   "Stäng vägen ut",
+   "Vinn bollen – passa över direkt",
+   "Åtta sekunder"
+  ]
+ },
+ "svb40576": {
+  "name": "Återerövring i sista tredjedelen – snabb vinst ger dubbelt",
+  "fmt": "6 mot 6 + MV",
+  "kit": {
+   "a": 6,
+   "b": 6,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 6,
+   "balls": 6,
+   "players": 13
+  },
+  "min": 13,
+  "max": 18,
+  "andring": "Vinner lag 1 tillbaka bollen inom tre sekunder efter bollförlust ger ett mål två poäng.",
+  "org": "Planhalva med ett mål och målvakt. Lag 1 anfaller och lag 2 försvarar. Alla spelare i sista tredjedelen.",
+  "rules": "Målvakten spelar till lag 1 som håller bollen. Vid brytning återerövrar lag 1 och har sedan sju sekunder på sig att avsluta. Återerövring inom tre sekunder och mål: två poäng. Lag 2 ska efter bollvinst slå fem passningar och sedan spela bollen ur tredjedelen.",
+  "points": [
+   "Reagera direkt vid bollförlust",
+   "Pressa tillsammans",
+   "Avsluta inom sju sekunder",
+   "Lag 2: lugnt – fem passningar"
+  ]
+ },
+ "svb40600": {
+  "name": "Matchspel lag mot lag – vinn tillbaka före mittlinjen",
+  "fmt": "Matchspel, mellanstor plan",
+  "kit": {
+   "a": 8,
+   "b": 8,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 6,
+   "players": 18
+  },
+  "min": 16,
+  "max": 18,
+  "andring": "Tappar laget bollen på motståndarnas planhalva och vinner tillbaka den innan den passerat mittlinjen får det en poäng.",
+  "org": "Plan cirka 70 × 55 meter med två mål och målvakter. Två lag i olika färger.",
+  "rules": "Spel med vanliga regler för spelformen. Mål: en poäng. Återerövring på motståndarnas planhalva innan bollen passerat mittlinjen: en poäng. Varva gärna med spel med färre spelare på mindre yta.",
+  "points": [
+   "Reagera direkt vid bollförlust",
+   "Pressa framåt – inte bakåt",
+   "Stäng passningen framåt",
+   "Vinn och anfall igen"
+  ]
+ },
+ "svb40603": {
+  "name": "Vinna yta efter bollvinst – sex sekunder",
+  "fmt": "Anfall mot försvar + 2 kortsidesspelare",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 8,
+   "balls": 3,
+   "players": 8
+  },
+  "min": 9,
+  "max": 12,
+  "andring": "Efter bollvinst har försvarande laget sex sekunder på sig att driva bollen genom ett konmål. Hinner de får de två poäng, annars en.",
+  "org": "Yta cirka 20 × 15 meter med ett konmål på varje kortsida. Två lag. Försvarande lag har en spelare bakom varje kortsida.",
+  "rules": "Anfallande lag håller bollen. Vinner försvarande lag bollen spelar de snabbt till en spelare bakom kortsidan, som spelar tillbaka till en medspelare som driver genom konmålet. Spelaren på kortsidan får inte göra mål själv. Anfallande lag försvarar bara innanför ytan efter bollförlust.",
+  "points": [
+   "Spela ut till kortsidan direkt",
+   "Löp i djupled efter passningen",
+   "Driv genom konmålet i fart",
+   "Sex sekunder"
+  ]
+ },
+ "svb58342": {
+  "name": "Rävar och bönder – ta tillbaka bollen",
+  "fmt": "Bönder med boll + 1–2 rävar",
+  "kit": {
+   "a": 8,
+   "b": 2,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 8,
+   "players": 10
+  },
+  "min": 8,
+  "max": 12,
+  "andring": "En bonde som tar tillbaka sin boll innan räven har drivit ut den får en poäng.",
+  "org": "Yta cirka 20 × 15 meter. Varje bonde har en boll. En eller två rävar utan boll.",
+  "rules": "Rävarna tar böndernas bollar och driver ut dem ur ytan under kontroll. Bonden som förlorat bollen får ta tillbaka den tills den är ute: en poäng. Bonde vars boll drivits ut blir räv.",
+  "points": [
+   "Skydda bollen med kroppen",
+   "Titta upp – var är räven?",
+   "Tappar du: jaga direkt",
+   "Räv: driv ut under kontroll"
+  ]
+ },
+ "svb58343": {
+  "name": "1 mot 1 mot tre mål – med joker",
+  "fmt": "1 mot 1 + joker",
+  "kit": {
+   "a": 1,
+   "b": 1,
+   "j": 1,
+   "gk": 0,
+   "goals": 0,
+   "cones": 12,
+   "balls": 4,
+   "players": 3
+  },
+  "min": 3,
+  "max": 6,
+  "andring": "En joker spelar med den som har bollen, så det blir 2 mot 1 i anfall. Jokern får inte göra mål.",
+  "org": "Yta cirka 10 × 15 meter med tre små konmål på varje kortsida. Två spelare och en joker.",
+  "rules": "Spel 1 mot 1 med en joker som alltid spelar med bollhållaren. Mål görs i något av de tre konmålen på motståndarens linje. Jokern får inte göra mål.",
+  "points": [
+   "Använd jokern för att komma förbi",
+   "Utmana när försvararen är nära",
+   "Välj det öppna målet",
+   "Försvarare: styr mot ett mål"
+  ]
+ },
+ "svb60660": {
+  "name": "Återerövring och skydda bakåt – två i mitten",
+  "fmt": "Lag mot lag + 2 i mittzonen",
+  "kit": {
+   "a": 4,
+   "b": 6,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 8,
+   "balls": 3,
+   "players": 10
+  },
+  "min": 10,
+  "max": 16,
+  "andring": "Två motståndare väntar i mittzonen i stället för en, så laget måste pressa i överläge och samtidigt lämna en spelare som skyddar bakåt.",
+  "org": "Yta cirka 36 × 15 meter i tre zoner. Ett lag i var sin ytterzon och två motståndare i mittzonen.",
+  "rules": "Laget med boll slår fem passningar och spelar sedan till motståndarna i mittzonen. Laget vinner tillbaka bollen och passar till laget på andra sidan, samtidigt som en spelare stänger vägen tillbaka till egen zon. Lyckas mittspelarna spela in i den egna zonen och driva över kortlinjen får de en poäng. Intervall: tre minuter spel, en minut rörlighet.",
+  "points": [
+   "Pressa i överläge",
+   "En spelare skyddar bakåt",
+   "Vinn bollen – passa över",
+   "Stäng passningen tillbaka"
+  ]
  }
 }
