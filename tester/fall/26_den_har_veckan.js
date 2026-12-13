@@ -9,16 +9,18 @@ module.exports = {
       ST.seWeeks = 4; ST.seLen = 2; ST.seDays = { dagar: [d.getDay(), new Date(imorgon + 'T12:00').getDay()], min: 75, n: 14, gk: 1, lov: false, start: todayStr() }; persist();
       seMake(); ST.view = 'today'; render(); return todayStr();
     });
+    /* På söndagar hamnar morgondagens pass i nästa vecka – då har veckan bara ett pass */
+    const son = await pg.evaluate(() => new Date().getDay() === 0); const nV = son ? 1 : 2;
     await pg.waitForTimeout(300);
     await pg.evaluate(() => A.view({ dataset: { v: 'plan' } })); await pg.waitForTimeout(500);
     const v = await pg.evaluate(() => ({ sub: ST.planSub, hash: location.hash, mal: !!document.querySelector('.vk-mal h3'), rader: document.querySelectorAll('.vk-rad').length, nasta: (document.querySelector('.vk-nasta') || {}).innerText || '' }));
     ok('Planering öppnar på Den här veckan', v.sub === 'vecka' && /#planering\/veckan/.test(v.hash), v);
-    ok('veckans mål och veckans pass med datum syns', v.mal && v.rader === 2 && /Nästa pass/.test(v.nasta), v);
+    ok('veckans mål och veckans pass med datum syns', v.mal && v.rader === nV && /Nästa pass/.test(v.nasta), v);
     /* Dagens pass genomförs med en observation – den kan tas med till nästa pass */
     await pg.evaluate(idag => { const s = sessList().find(x => x.date === idag && x.seAuto); s.completedAt = Date.now(); s.blocks[1].obs = 'Spelare två stängde inte passningen'; saveSess(s); render(); }, idag);
     await pg.waitForTimeout(400);
     const sum = await pg.locator('.vk-pass .spread').innerText();
-    ok('veckan visar vad som är genomfört', /1 av 2/.test(sum) && /75 av 150 min/.test(sum), sum);
+    ok('veckan visar vad som är genomfört', (son ? /1 av 1/.test(sum) && /75 av 75 min/.test(sum) : /1 av 2/.test(sum) && /75 av 150 min/.test(sum)), sum);
     await pg.locator('[data-a=vkTaMed]').first().click(); await pg.waitForTimeout(300);
     const med = await pg.evaluate(idag => { const n = sessList().find(x => x.date === addDays(idag, 1)); return n && n.obsFokus && n.obsFokus.text; }, idag);
     ok('observationen tas med till nästa pass', med === 'Spelare två stängde inte passningen', med);
