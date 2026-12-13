@@ -8223,5 +8223,180 @@
    "Fånga med båda händer",
    "Lägg ner och driv vidare"
   ]
+ },
+ "svb370": {
+  "name": "Friläge 2 mot 1 – avslut inne i zonen",
+  "fmt": "2 mot 1 + MV",
+  "kit": {
+   "a": 2,
+   "b": 1,
+   "j": 0,
+   "gk": 1,
+   "goals": 2,
+   "cones": 8,
+   "balls": 4,
+   "players": 4
+  },
+  "min": 4,
+  "max": 4,
+  "andring": "Avslut får bara ske inne i en avslutszon, cirka fem meter framför målet. Anfallarna måste spela sig dit i friläge.",
+  "org": "Spelplan cirka 20 × 15 meter med ett mål, eller konmål, i varje ände. En avslutszon markerad med koner framför varje mål. Fyra barn, bollar och västar.",
+  "rules": "A och B anfaller mot C, och D står i mål. Anfallarna spelar sig fram till ett friläge och avslutar inifrån zonen. Efter avslut eller brytning från C vänder övningen: C och D anfaller mot B, och A står i mål.",
+  "points": [
+   "Spela dig fri – passa i rätt läge",
+   "In i zonen med bollen",
+   "Målvakt: gå ut och minska vinkeln",
+   "Vänd snabbt"
+  ]
+ },
+ "svb371": {
+  "name": "Fånga djupledspassningen – rulla ut",
+  "fmt": "4 barn i två par",
+  "kit": {
+   "a": 0,
+   "b": 0,
+   "j": 0,
+   "gk": 4,
+   "goals": 0,
+   "cones": 8,
+   "balls": 2,
+   "players": 4
+  },
+  "min": 4,
+  "max": 4,
+  "andring": "B ska fånga bollen före konmålet och sedan rulla ut den till C, inte sparka.",
+  "org": "Fyra barn i två par med cirka 15–20 meter mellan paren. Ett konmål framför varje par. Koner och bollar.",
+  "rules": "A spelar bollen längs marken mot B. B springer fram och fångar bollen innan den passerar konmålet, vänder och rullar ut den till C, som fångar. B springer tillbaka. C spelar bollen längs marken mot A:s par och övningen upprepas åt andra hållet. Variant: helvolley som ska fångas innan den studsar.",
+  "points": [
+   "Spring fram mot bollen",
+   "Ner bakom bollen",
+   "Fånga – händerna som en korg",
+   "Rulla ut lätt och rakt"
+  ]
+ },
+ "svb372": {
+  "name": "Avstyra dribbling – poäng till målvakten",
+  "fmt": "1 mot 1 med två mål",
+  "kit": {
+   "a": 0,
+   "b": 0,
+   "j": 0,
+   "gk": 4,
+   "goals": 2,
+   "cones": 4,
+   "balls": 4,
+   "players": 4
+  },
+  "min": 4,
+  "max": 4,
+  "andring": "Målvakten får en poäng för varje avstyrd dribbling. Anfallaren får en poäng för mål.",
+  "org": "Fyra barn och två mål, eller konmål, 10–15 meter isär. Bollar.",
+  "rules": "A försöker dribbla förbi B för att göra mål. B möter A och försöker avstyra genom att gå ner och blocka vid bollen. A backar tillbaka till sitt mål, och B utmanar sedan C, och så vidare.",
+  "points": [
+   "Gå mot anfallaren",
+   "Vänta ut – gå ner i rätt läge",
+   "Blocka med kroppen på sidan",
+   "Händerna mot bollen"
+  ]
+ },
+ "svb373": {
+  "name": "Friläge – högst två tillslag",
+  "fmt": "2 MV + 2 anfallare",
+  "kit": {
+   "a": 2,
+   "b": 0,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 6,
+   "players": 4
+  },
+  "min": 4,
+  "max": 4,
+  "andring": "Anfallaren får högst två tillslag innan avslutet, och ska fortfarande avsluta innan bollen passerat mittlinjen.",
+  "org": "Fyra barn, två mål (eller konmål) 15–20 meter isär, bollar och koner för mittlinjen.",
+  "rules": "A spelar bollen mot C. B följer bollen och avslutar med högst två tillslag innan bollen passerar mittlinjen. Sedan spelar D bollen mot A och C avslutar. Variant: det är tillåtet att dribbla av målvakten före avslut.",
+  "points": [
+   "Målvakt: gå ut i rätt läge",
+   "Gör dig stor",
+   "Anfallare: två tillslag",
+   "Avsluta i tid"
+  ]
+ },
+ "svb374": {
+  "name": "Först till bollen – joker i mittzonen",
+  "fmt": "4 mot 4 + joker + 2 MV",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 1,
+   "gk": 2,
+   "goals": 2,
+   "cones": 8,
+   "balls": 6,
+   "players": 11
+  },
+  "min": 11,
+  "max": 11,
+  "andring": "En joker i mittzonen spelar med laget som har bollen. Det blir 5 mot 4 i mittzonen.",
+  "org": "Spelplan cirka 25–35 × 15 meter i tre zoner med ett mål i varje ände. Elva barn, bollar, koner och västar.",
+  "rules": "Lagen spelar 4 mot 4 plus joker i mittzonen. Mål görs genom att bollhållaren driver in i anfallszonen och skapar ett friläge mot målvakten. Motståndarna får inte följa med in. Byt målvakt efter några minuter. Variant: passning in i anfallszonen till en spelare som löper efter bollen – då får en motståndare följa med.",
+  "points": [
+   "Spela via jokern",
+   "Driv in i zonen",
+   "Målvakt: gå ut och minska vinkeln",
+   "Vänta ut anfallaren"
+  ]
+ },
+ "svb375": {
+  "name": "Fånga volleyn – ovanför huvudet",
+  "fmt": "1 mot 1",
+  "kit": {
+   "a": 0,
+   "b": 0,
+   "j": 0,
+   "gk": 2,
+   "goals": 0,
+   "cones": 6,
+   "balls": 2,
+   "players": 2
+  },
+  "min": 2,
+  "max": 2,
+  "andring": "Bollen ska fångas ovanför huvudet i W-grepp för att räknas. Annars får A poäng.",
+  "org": "Två barn. Spelplan cirka 15 × 5 meter med mittlinje, markerad med koner. Bollar.",
+  "rules": "Barnen står på var sin baslinje. A spelar bollen på volley mot B:s planhalva. B springer fram och fångar bollen ovanför huvudet innan den studsar. Studsar bollen, tappas den eller fångas den för lågt får A poäng. Skjuter A utanför planen får B poäng. Byt efter varje skott.",
+  "points": [
+   "Bedöm bollbanan tidigt",
+   "Spring fram – möt bollen",
+   "Fånga högt i W-grepp",
+   "Titta på bollen hela vägen"
+  ]
+ },
+ "svb377": {
+  "name": "Fånga höga bollar – titta på tränaren",
+  "fmt": "3 MV med boll",
+  "kit": {
+   "a": 0,
+   "b": 0,
+   "j": 0,
+   "gk": 3,
+   "goals": 0,
+   "cones": 4,
+   "balls": 3,
+   "players": 3
+  },
+  "min": 3,
+  "max": 3,
+  "andring": "Tränaren visar kommandot med en färgad kon i stället för att ropa. Målvakterna måste titta upp.",
+  "org": "Tre målvakter med var sin boll och en tränare med koner i olika färger.",
+  "rules": "Målvakterna springer med bollen i händerna. Tränaren lyfter en kon: gul – stanna och håll bollen så högt som möjligt; röd – jämfota upphopp med bollen högt; blå – upphopp på ett ben; grön – kasta upp bollen, hoppa och fånga den i högsta punkten.",
+  "points": [
+   "Titta upp – hela tiden",
+   "Bollen högt i W-grepp",
+   "Hoppa från ett eller två ben",
+   "Fånga i högsta punkten"
+  ]
  }
 }

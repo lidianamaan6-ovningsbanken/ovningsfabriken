@@ -1,37 +1,37 @@
 {
- "svb241": {
-  "fil": "render_egen47.py",
-  "titel": "Tunnelkull Jägarna dribblar också",
+ "svb370": {
+  "fil": "render_egen48.py",
+  "titel": "Friläge 2 mot 1 Avslut inne i zonen",
   "fel": []
  },
- "svb364": {
-  "fil": "render_egen47.py",
-  "titel": "Fallteknik Upp och vänd på två sekunder",
+ "svb371": {
+  "fil": "render_egen48.py",
+  "titel": "Fånga djupledspassningen Rulla ut",
   "fel": []
  },
- "svb365": {
-  "fil": "render_egen47.py",
-  "titel": "Spel 4 mot 4 Målskytten går i mål",
+ "svb372": {
+  "fil": "render_egen48.py",
+  "titel": "Avstyra dribbling Poäng till målvakten",
   "fel": []
  },
- "svb366": {
-  "fil": "render_egen47.py",
-  "titel": "Fånga och bli fri Skicka vidare på tre sekunder",
+ "svb373": {
+  "fil": "render_egen48.py",
+  "titel": "Friläge Högst två tillslag",
   "fel": []
  },
- "svb367": {
-  "fil": "render_egen47.py",
-  "titel": "Plocka bollen Gå ner bakom den",
+ "svb374": {
+  "fil": "render_egen48.py",
+  "titel": "Först till bollen Joker i mittzonen",
   "fel": []
  },
- "svb368": {
-  "fil": "render_egen47.py",
-  "titel": "Ropa och rulla ut Plocka upp som en målvakt",
+ "svb375": {
+  "fil": "render_egen48.py",
+  "titel": "Fånga volleyn Ovanför huvudet",
   "fel": []
  },
- "svb369": {
-  "fil": "render_egen47.py",
-  "titel": "Passa framför Fånga innan den stannar",
+ "svb377": {
+  "fil": "render_egen48.py",
+  "titel": "Fånga höga bollar Titta på tränaren",
   "fel": []
  }
 }
