@@ -1,37 +1,37 @@
 {
- "svb163": {
-  "fil": "render_egen46.py",
-  "titel": "Distansskott Låga skott och korgen",
+ "svb241": {
+  "fil": "render_egen47.py",
+  "titel": "Tunnelkull Jägarna dribblar också",
   "fel": []
  },
- "svb164": {
-  "fil": "render_egen46.py",
-  "titel": "Distansskott Direktskott",
+ "svb364": {
+  "fil": "render_egen47.py",
+  "titel": "Fallteknik Upp och vänd på två sekunder",
   "fel": []
  },
- "svb165": {
-  "fil": "render_egen46.py",
-  "titel": "Vinkelskott Flytta till rätt vinkel",
+ "svb365": {
+  "fil": "render_egen47.py",
+  "titel": "Spel 4 mot 4 Målskytten går i mål",
   "fel": []
  },
- "svb166": {
-  "fil": "render_egen46.py",
-  "titel": "Skott från olika avstånd Långskott ger dubbelt",
+ "svb366": {
+  "fil": "render_egen47.py",
+  "titel": "Fånga och bli fri Skicka vidare på tre sekunder",
   "fel": []
  },
- "svb168": {
-  "fil": "render_egen46.py",
-  "titel": "Friläge Avslut inom fem sekunder",
+ "svb367": {
+  "fil": "render_egen47.py",
+  "titel": "Plocka bollen Gå ner bakom den",
   "fel": []
  },
- "svb189": {
-  "fil": "render_egen46.py",
-  "titel": "Friläge Målvakten spelar med ute",
+ "svb368": {
+  "fil": "render_egen47.py",
+  "titel": "Ropa och rulla ut Plocka upp som en målvakt",
   "fel": []
  },
- "svb240": {
-  "fil": "render_egen46.py",
-  "titel": "Skott mot varandra Tillbaka på tre sekunder",
+ "svb369": {
+  "fil": "render_egen47.py",
+  "titel": "Passa framför Fånga innan den stannar",
   "fel": []
  }
 }

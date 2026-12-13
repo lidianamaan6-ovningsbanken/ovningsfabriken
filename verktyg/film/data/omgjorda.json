@@ -8048,5 +8048,180 @@
    "Fånga eller styr ut",
    "Skjut med vristen"
   ]
+ },
+ "svb241": {
+  "name": "Tunnelkull – jägarna dribblar också",
+  "fmt": "Lek: alla med boll",
+  "kit": {
+   "a": 10,
+   "b": 2,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 12,
+   "players": 12
+  },
+  "min": 8,
+  "max": 16,
+  "andring": "Jägarna har också var sin boll och måste dribbla den medan de jagar.",
+  "org": "Yta cirka 20 × 15 meter med koner i hörnen. En boll per barn och västar till jägarna.",
+  "rules": "Alla driver runt sina bollar. Ett till tre barn är jägare och dribblar också. Den som blir kullad ställer sig bredbent och kastar och fångar sin egen boll. Kompisarna befriar den kullade genom att spela bollen mellan benen – en tunnel. Byt jägare efter en stund.",
+  "points": [
+   "Titta upp när du dribblar",
+   "Små touchar nära foten",
+   "Kasta och fånga högt",
+   "Befria kompisen snabbt"
+  ]
+ },
+ "svb364": {
+  "name": "Fallteknik – upp och vänd på två sekunder",
+  "fmt": "3 barn med konmål",
+  "kit": {
+   "a": 0,
+   "b": 0,
+   "j": 0,
+   "gk": 3,
+   "goals": 0,
+   "cones": 6,
+   "balls": 4,
+   "players": 3
+  },
+  "min": 3,
+  "max": 3,
+  "andring": "Efter varje räddning ska målvakten i mitten resa sig och vända sig mot nästa skytt inom två sekunder.",
+  "org": "Tre barn och tre konmål på rad, cirka tio meter mellan de yttre målen. Bollar.",
+  "rules": "A skjuter bollen längs marken till höger om B, som kastar sig och fångar den. B reser sig, vänder och skjuter till vänster om C, som kastar sig och fångar. C skjuter tillbaka till B och så vidare. Byt målvakt i mitten efter några minuter.",
+  "points": [
+   "Fall på sidan – inte på magen",
+   "Fånga med båda händerna",
+   "Upp snabbt",
+   "Vänd mot nästa skytt"
+  ]
+ },
+ "svb365": {
+  "name": "Spel 4 mot 4 – målskytten går i mål",
+  "fmt": "4 mot 4 + 2 MV",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 6,
+   "players": 10
+  },
+  "min": 10,
+  "max": 10,
+  "andring": "Den som gör mål byter direkt plats med sitt eget lags målvakt.",
+  "org": "Spelplan cirka 25 × 20 meter med ett mål i varje ände. Tio barn, bollar, koner och västar.",
+  "rules": "Spel 4 mot 4 med målvakter enligt vanliga regler. Efter varje mål går målskytten i mål och målvakten kommer ut som utespelare. På så sätt får alla prova att stå i mål.",
+  "points": [
+   "Målvakt: grundposition",
+   "Ropa och styr laget",
+   "Utespelare: våga skjuta",
+   "Byt snabbt efter mål"
+  ]
+ },
+ "svb366": {
+  "name": "Fånga och bli fri – skicka vidare på tre sekunder",
+  "fmt": "Lek: 12 barn",
+  "kit": {
+   "a": 10,
+   "b": 2,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 5,
+   "players": 12
+  },
+  "min": 12,
+  "max": 16,
+  "andring": "Den som fångar en fotboll måste kasta den vidare till en annan kompis inom tre sekunder.",
+  "org": "Yta cirka 30 × 20 meter med koner i hörnen. Tre fotbollar och två skumgummibollar.",
+  "rules": "Två jägare har var sin skumgummiboll. Tre barn har var sin fotboll i händerna. Jägarna försöker kulla någon utan fotboll. Den hotade kan bli fri genom att fånga en fotboll som kastas av en bollhållare – men måste skicka den vidare inom tre sekunder. Den som blir kullad blir ny jägare.",
+  "points": [
+   "Kasta till den som är hotad",
+   "Fånga med båda händer",
+   "Titta upp",
+   "Snabbt vidare"
+  ]
+ },
+ "svb367": {
+  "name": "Plocka bollen – gå ner bakom den",
+  "fmt": "Lek: en boll per barn",
+  "kit": {
+   "a": 8,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 8,
+   "players": 8
+  },
+  "min": 8,
+  "max": 16,
+  "andring": "Innan barnet plockar upp en boll ska det gå ner på ett knä bakom bollen, som när en målvakt tar en djupledspassning.",
+  "org": "Yta cirka 15–20 × 25–30 meter med koner. Lika många bollar som barn.",
+  "rules": "Bollarna ligger utspridda på planen. Barnen rör sig runt, går ner bakom en boll och plockar upp den med händerna. Sedan springer de till en annan plats, lägger bollen och plockar upp en annan.",
+  "points": [
+   "Ner på knä bakom bollen",
+   "Händerna som en korg",
+   "Upp snabbt",
+   "Titta efter nästa boll"
+  ]
+ },
+ "svb368": {
+  "name": "Ropa och rulla ut",
+  "fmt": "Lek: hälften med boll",
+  "kit": {
+   "a": 8,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 4,
+   "players": 8
+  },
+  "min": 8,
+  "max": 16,
+  "andring": "Den som ropas fram plockar upp bollen och rullar ut den som en målvakt till någon annan utan boll.",
+  "org": "Yta cirka 15–20 × 25–30 meter med koner. Bollar till hälften av barnen.",
+  "rules": "Hälften av barnen driver en boll. Plötsligt stannar de och ropar namnet på någon utan boll. Den ropade springer dit, plockar upp bollen och rullar ut den till en tredje kompis, som tar emot och driver vidare.",
+  "points": [
+   "Ropa tydligt",
+   "Plocka upp med båda händer",
+   "Rulla ut lätt och rakt",
+   "Titta upp"
+  ]
+ },
+ "svb369": {
+  "name": "Passa framför – fånga innan den stannar",
+  "fmt": "Lek: hälften med boll",
+  "kit": {
+   "a": 8,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 4,
+   "players": 8
+  },
+  "min": 8,
+  "max": 16,
+  "andring": "Passningen ska spelas framför mottagaren, som springer på bollen och fångar den med händerna innan den hunnit stanna.",
+  "org": "Yta cirka 15–20 × 25–30 meter med koner. Bollar till hälften av barnen.",
+  "rules": "Hälften av barnen driver en boll. Den som har boll passar framför någon utan boll. Mottagaren springer på bollen, fångar den med händerna, lägger ner den och driver vidare.",
+  "points": [
+   "Passa i djupled",
+   "Spring på bollen",
+   "Fånga med båda händer",
+   "Lägg ner och driv vidare"
+  ]
  }
 }
