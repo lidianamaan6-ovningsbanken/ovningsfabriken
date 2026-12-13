@@ -6998,5 +6998,180 @@
    "Spela framåt direkt efter målvakten",
    "Avsluta snabbt"
   ]
+ },
+ "svb58382": {
+  "name": "Behålla bollen – rör en kona efter passningen",
+  "fmt": "2 lag med var sin boll",
+  "kit": {
+   "a": 5,
+   "b": 5,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 2,
+   "players": 10
+  },
+  "min": 8,
+  "max": 12,
+  "andring": "Efter passningen ska passaren springa och röra en kona på ytterlinjen innan den får bollen igen.",
+  "org": "Yta cirka 20 × 15 meter med en kona mitt på varje sida. Två lag med var sin boll.",
+  "rules": "Lagen håller bollen inom laget samtidigt i samma yta. Efter passningen springer passaren och rör en kona på ytterlinjen och gör sig sedan spelbar igen. Räkna passningar i följd. Progression: två försvarare som försöker bryta, ungefär 8 mot 2 med en boll.",
+  "points": [
+   "Titta upp – två bollar i ytan",
+   "Passa och spring",
+   "Gör dig spelbar igen",
+   "Räkna högt"
+  ]
+ },
+ "svb58330": {
+  "name": "Stafett – driv och vänd med sulan",
+  "fmt": "Lek: lag i led",
+  "kit": {
+   "a": 8,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 2,
+   "players": 8
+  },
+  "min": 6,
+  "max": 16,
+  "andring": "Vid vändlinjen ska spelaren stoppa bollen med sulan och vända, inte svänga runt i en båge.",
+  "org": "Yta cirka 15 × 15 meter med en startlinje och en vändlinje. Lagen står i var sitt led.",
+  "rules": "Den första i ledet driver bollen till vändlinjen, stoppar med sulan, vänder och driver tillbaka. Där tar nästa över. När alla har kört är laget klart. Övningen körs på tid och laget försöker slå sin förra tid.",
+  "points": [
+   "Små tillslag i fart",
+   "Sulan på bollen vid linjen",
+   "Vänd snabbt – blicken framåt",
+   "Lämna över nära ledet"
+  ]
+ },
+ "svb58308": {
+  "name": "Fyra hörn – tränaren visar riktningen",
+  "fmt": "Spelare med boll + 4 försvarare",
+  "kit": {
+   "a": 8,
+   "b": 4,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 8,
+   "players": 12
+  },
+  "min": 8,
+  "max": 14,
+  "andring": "Tränaren visar riktningen med armen i stället för att ropa, så spelarna måste titta upp medan de driver.",
+  "org": "Yta cirka 30 × 20 meter. Spelarna startar på ytans fyra linjer med var sin boll. En försvarare bakom varje linje.",
+  "rules": "Spelarna driver bollen i den riktning tränaren visar: framåt, bakåt, höger eller vänster, sett från där de startade. Tränaren kan också visa \"pressa\", och då springer försvararna in och försöker ta bollarna.",
+  "points": [
+   "Titta upp – var är tränaren?",
+   "Byt riktning snabbt",
+   "Håll bollen nära",
+   "Skydda bollen vid press"
+  ]
+ },
+ "svb58299": {
+  "name": "Spel – driv över linjen efter två passningar",
+  "fmt": "2 mot 2 eller 3 mot 3",
+  "kit": {
+   "a": 3,
+   "b": 3,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 2,
+   "players": 6
+  },
+  "min": 4,
+  "max": 7,
+  "andring": "Driver laget över linjen efter minst två passningar ger det två poäng, annars en.",
+  "org": "Yta cirka 20 × 15 meter. Två lag med två eller tre spelare.",
+  "rules": "Fritt spel. Mål görs genom att driva bollen över motståndarnas kortlinje. Mål efter minst två passningar: två poäng. Byt gärna spelriktning så att linjerna blir längre.",
+  "points": [
+   "Passa när du blir pressad",
+   "Driv in i ytan",
+   "Vänd bort från försvararen",
+   "Försvarare: stäng vägen till linjen"
+  ]
+ },
+ "svb58288": {
+  "name": "Vem är rädd för? – med fristad",
+  "fmt": "Spelare med boll + försvarare",
+  "kit": {
+   "a": 6,
+   "b": 2,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 8,
+   "balls": 4,
+   "players": 8
+  },
+  "min": 6,
+  "max": 11,
+  "andring": "En konruta i mitten är fristad. Där får en anfallare stå i högst tre sekunder utan att bli attackerad.",
+  "org": "Yta cirka 20 × 15 meter med en liten konruta i mitten. En boll per varannan spelare.",
+  "rules": "Anfallarna tar bollen från ena kortsidan till den andra. Försvararna bryter och driver bollen över andra kortsidan. Fristaden i mitten får användas i högst tre sekunder. Bollen är i spel tills den passerat en kortsida.",
+  "points": [
+   "Titta upp – var är försvararna?",
+   "Använd fristaden – men bara kort",
+   "Ändra fart ut ur fristaden",
+   "Försvarare: bryt och driv över"
+  ]
+ },
+ "svb45164": {
+  "name": "Skjuta, kasta och rulla genom en port",
+  "fmt": "2 spelare",
+  "kit": {
+   "a": 2,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 2,
+   "balls": 1,
+   "players": 2
+  },
+  "min": 2,
+  "max": 2,
+  "andring": "En konport står mellan spelarna. Bollen ska gå genom porten. Träff ger en poäng, och först till tio vinner.",
+  "org": "Två spelare mitt emot varandra med en konport mellan sig. En boll.",
+  "rules": "Spelaren skjuter bollen genom porten till kompisen, som stoppar och skjuter tillbaka. Variera sedan med att rulla och kasta med höger och vänster hand. Räkna träffar genom porten.",
+  "points": [
+   "Sikta på porten",
+   "Stoppa bollen först",
+   "Höger och vänster",
+   "Räkna träffarna"
+  ]
+ },
+ "svb40611": {
+  "name": "Matchspel lag mot lag – kontring på fyra passningar",
+  "fmt": "Matchspel, mellanstor plan",
+  "kit": {
+   "a": 8,
+   "b": 8,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 6,
+   "players": 18
+  },
+  "min": 16,
+  "max": 18,
+  "andring": "Mål efter bollvinst med högst fyra passningar ger två poäng.",
+  "org": "Plan cirka 70 × 55 meter med två mål och målvakter. Två lag i olika färger.",
+  "rules": "Spel med vanliga regler för spelformen. Mål: en poäng. Mål efter bollvinst med högst fyra passningar: två poäng. Varva gärna med spel med färre spelare på mindre yta.",
+  "points": [
+   "Första passningen framåt",
+   "Spring i djupled direkt",
+   "Få tillslag",
+   "Avsluta snabbt"
+  ]
  }
 }
