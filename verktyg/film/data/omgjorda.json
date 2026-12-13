@@ -6123,5 +6123,180 @@
    "Stäng passningsvägarna",
    "Fem sekunder – full fart"
   ]
+ },
+ "svb38491": {
+  "name": "Fylla på framåt – genom tre zoner på tio sekunder",
+  "fmt": "Anfall genom zoner + 1 försvarare",
+  "kit": {
+   "a": 5,
+   "b": 1,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 8,
+   "balls": 4,
+   "players": 6
+  },
+  "min": 6,
+  "max": 12,
+  "andring": "En försvarare står i mittzonen från start. Laget får en poäng om bollen når anfallaren i sista zonen inom tio sekunder.",
+  "org": "Yta cirka 21 × 12 meter i tre zoner, 7 × 12 meter vardera. En anfallare i varje zon, två startspelare med boll och en försvarare i mittzonen.",
+  "rules": "De två startspelarna tar sig in i första zonen och spelar sig framåt genom zonerna tillsammans med anfallarna och fyller på med löpningar. Försvararen i mittzonen bryter och spelar då bollen tillbaka till start. Bollen hos sista anfallaren inom tio sekunder: en poäng.",
+  "points": [
+   "Spela och följ med",
+   "Fyll på i nästa zon",
+   "Gör dig spelbar bort från försvararen",
+   "Tempo – tio sekunder"
+  ]
+ },
+ "svb38480": {
+  "name": "Spel 7 mot 7 – återerövring ger poäng",
+  "fmt": "7 mot 7",
+  "kit": {
+   "a": 6,
+   "b": 6,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 6,
+   "players": 14
+  },
+  "min": 12,
+  "max": 16,
+  "andring": "Vinner laget tillbaka bollen inom fem sekunder efter bollförlust får det en poäng, även utan mål.",
+  "org": "Plan cirka 55 × 35 meter med två mål och målvakter. Två lag i olika färger.",
+  "rules": "Spel enligt 7 mot 7-regler. Mål: en poäng. Återerövring inom fem sekunder efter bollförlust: en poäng. Varva gärna med spel med färre spelare på mindre yta.",
+  "points": [
+   "Reagera direkt vid bollförlust",
+   "Närmaste spelare pressar",
+   "Stäng passningsvägarna",
+   "Vinn – och spela vidare"
+  ]
+ },
+ "svb38498": {
+  "name": "Tre zoners spel – fyll på mot en extra försvarare",
+  "fmt": "6 + MV mot 7 + MV",
+  "kit": {
+   "a": 6,
+   "b": 7,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 6,
+   "balls": 6,
+   "players": 15
+  },
+  "min": 14,
+  "max": 16,
+  "andring": "Lag 2 har en tredje spelare i mittredjedelen, så lag 1 måste fylla på med fler spelare där för att ta sig igenom.",
+  "org": "Plan cirka 55 × 35 meter i tre tredjedelar med två mål och målvakter. Lag 2 har två spelare i första och sista tredjedelen och tre i mittredjedelen.",
+  "rules": "Målvakten i lag 1 startar spelet. Lag 1 rör sig fritt och ska ta sig in i sista tredjedelen och göra mål. Lag 2 får inte lämna sin tredjedel eller pressa bollhållaren, men får bryta passningar och försöker då göra mål. Byt roller efter en stund.",
+  "points": [
+   "Fyll på framåt i mitten",
+   "Skapa överläge i varje tredjedel",
+   "Spela mellan försvararna",
+   "In i sista tredjedelen – avsluta"
+  ]
+ },
+ "svb38516": {
+  "name": "Spel genom lagdelar – högst åtta passningar",
+  "fmt": "Passningsspel: 2 lag + 2 MV",
+  "kit": {
+   "a": 6,
+   "b": 6,
+   "j": 0,
+   "gk": 2,
+   "goals": 0,
+   "cones": 12,
+   "balls": 4,
+   "players": 14
+  },
+  "min": 12,
+  "max": 18,
+  "andring": "Laget ska ta sig från målvakt till målvakt på högst åtta passningar, och varje spelare får högst två tillslag.",
+  "org": "Yta cirka 50 × 24 meter mellan två straffområden med en målvakt i varje ände. Koner visar motståndare och spelytor. Två lag med var sin boll.",
+  "rules": "Laget spelar bollen från målvakten till målvakten i andra änden och passerar alla spelytor. Högst åtta passningar och två tillslag. När bollen når målvakten startar laget igen från samma målvakt. Variera hur bollen spelas till målvakten. Offside gäller. Intervall: två minuter spel, en minut rörlighet.",
+  "points": [
+   "Spelbar mellan konerna",
+   "Passa framåt när det går",
+   "Två tillslag – tänk före",
+   "Räkna passningarna"
+  ]
+ },
+ "svb38520": {
+  "name": "Matchspel lag mot lag – speluppbyggnad ger poäng",
+  "fmt": "Matchspel, mellanstor plan",
+  "kit": {
+   "a": 8,
+   "b": 8,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 6,
+   "players": 18
+  },
+  "min": 16,
+  "max": 18,
+  "andring": "Spelar laget upp bollen från målvakten till mittlinjen på högst fem passningar får det en poäng, även utan mål.",
+  "org": "Plan cirka 70 × 55 meter med två mål och målvakter. Två lag i olika färger.",
+  "rules": "Spel med vanliga regler för spelformen. Mål: en poäng. Från målvakten till mittlinjen på högst fem passningar: en poäng. Varva gärna med spel med färre spelare på mindre yta.",
+  "points": [
+   "Gör planen stor när MV har bollen",
+   "Spelbar mellan motståndarna",
+   "Spela framåt när det går",
+   "Tålamod – men högst fem"
+  ]
+ },
+ "svb40563": {
+  "name": "Anfall mot försvar – tränaren ropar höjden",
+  "fmt": "Lag mot lag + MV",
+  "kit": {
+   "a": 7,
+   "b": 7,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 6,
+   "balls": 6,
+   "players": 15
+  },
+  "min": 14,
+  "max": 18,
+  "andring": "Tränaren ropar \"Hög!\", \"Mitten!\" eller \"Låg!\" när målvakten får bollen, och det försvarande laget samlas på den höjden.",
+  "org": "Plan cirka 70 × 55 meter med ett mål och målvakt. Två lag med lika många i varje.",
+  "rules": "Målvakten börjar med bollen och anfallande laget försöker spela upp bollen på offensiv planhalva. Försvarande laget samlas i lagdelar och försvarar på den höjd tränaren ropar. Vinner de bollen kontrar de och avslutar.",
+  "points": [
+   "Samlas snabbt på rätt höjd",
+   "Kort avstånd mellan lagdelarna",
+   "Pressa när det finns ett läge",
+   "Kontra direkt efter bollvinst"
+  ]
+ },
+ "svb40565": {
+  "name": "Matchspel lag mot lag – bollvinst högt ger poäng",
+  "fmt": "Matchspel, mellanstor plan",
+  "kit": {
+   "a": 8,
+   "b": 8,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 6,
+   "players": 18
+  },
+  "min": 16,
+  "max": 18,
+  "andring": "Vinner laget bollen i motståndarnas försvarstredjedel får det en poäng direkt, även utan mål.",
+  "org": "Plan cirka 70 × 55 meter i tre tredjedelar med två mål och målvakter. Två lag i olika färger.",
+  "rules": "Spel med vanliga regler för spelformen. Mål: en poäng. Bollvinst i motståndarnas försvarstredjedel: en poäng. Varva gärna med spel med färre spelare på mindre yta.",
+  "points": [
+   "Pressa tillsammans",
+   "Stäng passningen till mitten",
+   "Styr mot kanten",
+   "Vinn bollen – avsluta snabbt"
+  ]
  }
 }

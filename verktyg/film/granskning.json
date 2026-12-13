@@ -1,37 +1,37 @@
 {
- "svb69623": {
-  "fil": "render_egen35.py",
-  "titel": "Spel 5 mot 5 Långskott ger dubbelt",
+ "svb38491": {
+  "fil": "render_egen36.py",
+  "titel": "Fylla på framåt Genom tre zoner på tio sekunder",
   "fel": []
  },
- "svb70635": {
-  "fil": "render_egen35.py",
-  "titel": "Målvaktsträning Skott, försvarare och två anfallare",
+ "svb38480": {
+  "fil": "render_egen36.py",
+  "titel": "Spel 7 mot 7 Återerövring ger poäng",
   "fel": []
  },
- "svb70639": {
-  "fil": "render_egen35.py",
-  "titel": "Målvaktsträning Speldjup bakåt på tre sekunder",
+ "svb38498": {
+  "fil": "render_egen36.py",
+  "titel": "Tre zoners spel Fyll på mot en extra försvarare",
   "fel": []
  },
- "svb38392": {
-  "fil": "render_egen35.py",
-  "titel": "Possessionsspel Spelbarhet mot en försvarare",
+ "svb38516": {
+  "fil": "render_egen36.py",
+  "titel": "Spel genom lagdelar Högst åtta passningar",
   "fel": []
  },
- "svb38403": {
-  "fil": "render_egen35.py",
-  "titel": "Spel i mittredjedelen med joker Kontra i undertal",
+ "svb38520": {
+  "fil": "render_egen36.py",
+  "titel": "Matchspel lag mot lag Speluppbyggnad ger poäng",
   "fel": []
  },
- "svb38406": {
-  "fil": "render_egen35.py",
-  "titel": "Spel 7 mot 7 Kontring med högst tre passningar",
+ "svb40563": {
+  "fil": "render_egen36.py",
+  "titel": "Anfall mot försvar Tränaren ropar höjden",
   "fel": []
  },
- "svb38475": {
-  "fil": "render_egen35.py",
-  "titel": "Trelagsspel Återerövra inom fem sekunder",
+ "svb40565": {
+  "fil": "render_egen36.py",
+  "titel": "Matchspel lag mot lag Bollvinst högt ger poäng",
   "fel": []
  }
 }
