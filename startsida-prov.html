@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Övningsfabriken – tränarens verktyg för hela säsongen</title>
+<script src="app/assets/sprak.js?v=f2656a16"></script>
+<meta name="description" content="Övningsfabriken är appen för fotbollstränare: bygg träningspass på minuter, läroplan med ålderskort enligt spelarutbildningsplanen, säsongsplanering, matchanalys och över 1 400 övningar, med nya varje vecka. Licens för tränare eller hela klubben.">
+<meta property="og:title" content="Övningsfabriken – övningsbanken för fotbollstränare">
+<meta property="og:description" content="Färdiga fotbollsövningar med animerad video. För tränare och klubbar.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ovningsfabriken.se/">
+<link rel="canonical" href="https://ovningsfabriken.se/">
+<meta property="og:image" content="https://ovningsfabriken.se/bilder/og-bild.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Övningsfabriken – planera träningen, utveckla spelarna">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0E3123">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"Övningsfabriken","url":"https://ovningsfabriken.se/","logo":"https://ovningsfabriken.se/ovningsfabriken-logo.svg"},{"@type":"SoftwareApplication","name":"Övningsfabriken","applicationCategory":"SportsApplication","operatingSystem":"Webb, iOS, Android","url":"https://ovningsfabriken.se/app/app.html","inLanguage":"sv"}]}</script>
+<link rel="icon" href="ovningsfabriken-mark.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://fwgvfmkdmrpmgririxpt.supabase.co" crossorigin>
+<style>
+/* Riktning: kvällsträning på konstgräs. Gräsgröna ytor med kritlinjer som en taktiktavla,
+   kritvita partier däremellan. Lagfärgerna från övningsvideorna bär betydelse:
+   orange = det du gör (knappar, tränare), blå = klubben. Archivo smal i rubriker, normal i text. */
+@font-face{font-family:"Archivo";src:url(fonts/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+/* tokens:start */
+:root{
+--gras:#14402E;--gras2:#0E3123;--gras3:#1B4D38;
+--krita:#F1F3EC;--krita2:#E5E9DF;--vit:#FFFFFF;
+--blak:#13241B;--grabla:#56645B;--linje:#D3D9CD;
+--kritlinje:rgba(241,243,236,.82);--kritsvag:rgba(241,243,236,.16);--dtext:#EEF1E8;--dmuted:#A9B8AD;
+--orange:#EE6A24;--orange2:#B04310;--knapp:#C44D16;--knapp2:#A93F0E;
+--bla:#2F6BDF;--bla2:#5A8BEA;--fel:#B3261E;--gul:#E0A100;--neutral:#7A8A80;
+--typsnitt:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;
+--smal:70%;--halvsmal:86%;
+--r-kort:20px;--r-ruta:14px;--r-knapp:999px}
+/* tokens:slut */
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{background:var(--gras2);scroll-padding-top:80px;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--krita);color:var(--blak);font:400 18px/1.6 "Archivo",system-ui,sans-serif;font-stretch:100%;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+main{overflow-x:clip}
+img,video{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{margin:0;font-weight:800;font-stretch:var(--smal);line-height:.95;letter-spacing:-.005em;text-wrap:balance}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1200px,100% - 48px);margin-inline:auto}
+@media (max-width:560px){.wrap{width:calc(100% - 32px)}}
+.skip{position:absolute;left:16px;top:-60px;z-index:60;background:var(--vit);color:var(--blak);padding:10px 14px;border-radius:8px}
+.skip:focus{top:12px}
+
+/* knappar */
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 24px;border-radius:999px;border:2px solid var(--knapp);background:var(--knapp);color:#fff;font:700 17px/1 "Archivo";font-stretch:var(--halvsmal);text-decoration:none;cursor:pointer;transition:background .15s,border-color .15s,color .15s}
+.btn:hover{background:var(--knapp2);border-color:var(--knapp2)}
+.btn.ghost{background:transparent;border-color:currentColor;color:inherit}
+.btn.ghost:hover{background:rgba(255,255,255,.08)}
+.ljus .btn.ghost:hover{background:var(--krita2)}
+.btn.bla{background:var(--bla);border-color:var(--bla)}
+.btn.bla:hover{background:#2459C2;border-color:#2459C2}
+.act{display:flex;flex-wrap:wrap;gap:12px}
+
+/* meny */
+body>header{position:fixed;inset:0 0 auto;z-index:50;color:var(--dtext);border-bottom:1px solid transparent;transition:background .25s,border-color .25s,backdrop-filter .25s}
+body>header.fast,body>header.oppen{background:rgba(10,36,25,.86);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);border-bottom-color:rgba(255,255,255,.1)}
+@supports not (backdrop-filter:blur(1px)){body>header.fast,body>header.oppen{background:var(--gras2)}}
+.nav{width:min(1200px,100% - 48px);margin-inline:auto;display:flex;align-items:center;gap:22px;height:68px}
+@media (max-width:560px){.nav{width:calc(100% - 32px);gap:10px}}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-stretch:var(--halvsmal);font-size:20px;text-decoration:none;margin-right:auto;white-space:nowrap}
+.brand .mark{color:var(--orange)}
+.links{display:flex;gap:24px}
+.links a{text-decoration:none;font-size:16px;color:var(--dmuted);font-weight:500}
+.links a:hover{color:var(--dtext)}
+.lang-btn{display:inline-flex;align-items:center;gap:6px;height:40px;padding:0 12px;border-radius:999px;border:1px solid var(--kritsvag);background:transparent;color:var(--dtext);font:600 14px "Archivo";cursor:pointer}
+.nav .btn{min-height:42px;padding:0 18px;font-size:15px}
+.nav>*{flex:none;white-space:nowrap}
+.nav .brand{flex:0 1 auto}
+.nav .login{border-color:var(--kritsvag);background:transparent;color:var(--dtext)}
+.nav .login:hover{border-color:var(--dtext);background:transparent}
+.menu-btn{display:none;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--kritsvag);background:transparent;color:var(--dtext);font:600 15px "Archivo";cursor:pointer}
+.menu-btn i{width:16px;height:10px;border-block:2px solid currentColor}
+.mnav{display:grid;background:transparent;padding:8px 24px 20px;border-top:1px solid var(--kritsvag)}
+.mnav a{padding:14px 0;text-decoration:none;font-size:19px;font-weight:600;border-bottom:1px solid var(--kritsvag)}
+@media (max-width:960px){.links{display:none}.menu-btn{display:inline-flex}}
+@media (max-width:560px){.nav .start{display:none}.nav .login{padding:0 14px;min-height:40px}.brand{font-size:18px;gap:8px}.lang-btn{padding:0 10px}.lang-btn span{display:none}.menu-btn{width:42px;padding:0;justify-content:center}.menu-btn span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.nav{gap:8px}.brand{font-size:17px}}
+@media (max-width:370px){.nav .login{display:none}}
+
+/* hero: kvällsträning under strålkastarna */
+.hero{position:relative;color:var(--dtext);overflow:hidden;isolation:isolate;background:#08180F;min-height:min(100svh,1000px);display:flex;flex-direction:column;justify-content:flex-end;padding-top:68px}
+.foto{position:absolute;inset:0;z-index:-1}
+.foto img{width:100%;height:100%;object-fit:cover;object-position:62% 40%}
+.foto::after{content:"";position:absolute;inset:0;background:
+ linear-gradient(90deg,rgba(6,22,14,.94) 0%,rgba(6,22,14,.78) 34%,rgba(6,22,14,.25) 70%,rgba(6,22,14,.35) 100%),
+ linear-gradient(0deg,rgba(6,22,14,.97) 0%,rgba(6,22,14,.4) 34%,rgba(6,22,14,0) 60%)}
+.hero-in{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:64px;align-items:end;padding:96px 0 64px}
+.hero h1{font-size:clamp(54px,8.2vw,128px);font-stretch:66%;font-weight:850;line-height:.88;letter-spacing:-.01em;max-width:10.5ch}
+.hero .lead{font-size:clamp(18px,1.5vw,21px);line-height:1.55;color:#C3CFC6;max-width:31em;margin:30px 0 36px}
+.hero .lead b{color:#fff;font-weight:600}
+.btn.stor{min-height:56px;padding:0 28px;font-size:18px}
+.hero .btn.ghost{border-color:rgba(255,255,255,.5)}
+.hero .btn.ghost:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+.tavla{margin:0;background:rgba(8,26,17,.72);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.16);border-radius:20px;padding:10px;box-shadow:0 40px 80px -30px rgba(0,0,0,.8)}
+.tavla video{width:100%;aspect-ratio:1;border-radius:12px;background:#0b2219}
+.tavla figcaption{display:grid;gap:2px;padding:12px 8px 4px;font-size:14px;color:var(--dmuted);line-height:1.4}
+.tavla figcaption b{color:var(--dtext);font-weight:700;font-size:15px}
+.hero .wrap.facts{border-top:1px solid rgba(255,255,255,.14);padding:0}
+.facts ul{display:grid;grid-template-columns:repeat(3,1fr)}
+.facts li{padding:26px 28px 34px 0;display:grid;gap:4px;align-content:start}
+.facts li+li{padding-left:28px;border-left:1px solid rgba(255,255,255,.14)}
+.facts b{font-size:21px;font-stretch:var(--smal);font-weight:800;letter-spacing:.005em}
+.facts span{font-size:15.5px;color:var(--dmuted);line-height:1.5}
+@media (prefers-reduced-motion:no-preference){
+ .hero h1,.hero .lead,.hero .act,.tavla{animation:upp .9s cubic-bezier(.2,.7,.2,1) both}
+ .hero .lead{animation-delay:.12s}.hero .act{animation-delay:.22s}.tavla{animation-delay:.32s}
+ @keyframes upp{from{opacity:0;transform:translateY(22px)}}
+}
+@media (max-width:900px){
+ .hero{min-height:0}
+ .foto img{object-position:92% 30%}
+ .foto::after{background:linear-gradient(0deg,rgba(6,22,14,.98) 0%,rgba(6,22,14,.86) 40%,rgba(6,22,14,.3) 75%,rgba(6,22,14,.15) 100%)}
+ .hero-in{padding-top:44vh!important}
+ .hero-in{grid-template-columns:1fr;gap:40px;padding:120px 0 48px}
+ .tavla{max-width:420px}
+ .facts ul{grid-template-columns:1fr}
+ .facts li,.facts li+li{padding:18px 0;border-left:0}
+ .facts li+li{border-top:1px solid rgba(255,255,255,.14)}
+}
+
+/* sektioner */
+.band{padding:112px 0}
+.band.gron{background:var(--gras);color:var(--dtext)}
+.band.mork{background:var(--gras2);color:var(--dtext)}
+.band.vit{background:var(--vit)}
+@media (max-width:700px){.band{padding:72px 0}}
+.head{display:grid;grid-template-columns:1fr 1fr;gap:24px 64px;align-items:end;margin-bottom:64px}
+.head h2,h2.solo{font-size:clamp(40px,5.4vw,76px)}
+.sub{font-size:19px;color:var(--grabla);max-width:32em}
+.gron .sub,.mork .sub{color:var(--dmuted)}
+@media (max-width:800px){.head{grid-template-columns:1fr;margin-bottom:44px}}
+
+/* så går det till: en kritlinje med koner */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;position:relative;counter-reset:s}
+.steps::before{content:"";position:absolute;left:0;right:0;top:15px;border-top:3px dashed var(--linje)}
+.steps li{position:relative;padding-top:52px}
+.kon{position:absolute;top:0;left:0;width:30px;height:32px}
+.steps h3{font-size:28px;font-stretch:var(--smal);margin-bottom:10px}
+.steps p{color:var(--grabla);font-size:17px;max-width:22em}
+@media (max-width:800px){
+ .steps{grid-template-columns:1fr;gap:0}
+ .steps::before{left:14px;right:auto;top:8px;bottom:8px;border-top:0;border-left:3px dashed var(--linje)}
+ .steps li{padding:0 0 34px 56px}
+}
+
+
+/* prova själv: passbyggaren */
+.produktfilm{margin:0 auto 64px;max-width:960px}
+.produktfilm video{display:block;width:100%;height:auto;aspect-ratio:1280/660;border-radius:16px;background:#0b2219;box-shadow:0 30px 60px -30px rgba(10,30,20,.45)}
+.produktfilm figcaption{margin-top:14px;text-align:center;font-size:15px;line-height:1.5}
+.byggare{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px;align-items:start;margin-bottom:112px}
+.val{display:grid;gap:30px;position:sticky;top:100px}
+.prova{font-size:16px;font-weight:600;color:var(--orange2);display:flex;align-items:center;gap:10px}
+.prova::before{content:"";width:28px;height:2px;background:currentColor}
+.val fieldset{border:0;margin:0;padding:0;display:grid;gap:12px}
+.val legend{font-size:22px;font-weight:800;font-stretch:var(--smal);padding:0;margin-bottom:12px}
+.chips,.seg{display:flex;flex-wrap:wrap;gap:8px}
+.chips label,.seg label{position:relative;cursor:pointer}
+.chips input,.seg input{position:absolute;opacity:0;inset:0;cursor:pointer;margin:0}
+.chips span,.seg span{display:inline-flex;align-items:center;height:46px;padding:0 20px;border-radius:999px;border:1.5px solid var(--linje);background:var(--vit);font-weight:600;font-size:16px;transition:background .15s,border-color .15s,color .15s}
+.chips label:hover span,.seg label:hover span{border-color:var(--grabla)}
+.chips input:checked+span,.seg input:checked+span{background:var(--gras);border-color:var(--gras);color:#fff}
+.chips input:focus-visible+span,.seg input:focus-visible+span{outline:3px solid var(--orange);outline-offset:2px}
+.stepper{display:inline-flex;align-items:center;gap:4px;background:var(--vit);border:1.5px solid var(--linje);border-radius:999px;padding:4px;width:max-content}
+.stepper button{width:44px;height:44px;border-radius:50%;border:0;background:var(--krita);font:600 22px/1 "Archivo";color:var(--blak);cursor:pointer}
+.stepper button:hover{background:var(--krita2)}
+.stepper button:disabled{opacity:.35;cursor:default}
+.stepper output{min-width:64px;text-align:center;font-size:24px;font-weight:800;font-stretch:var(--smal);font-variant-numeric:tabular-nums}
+.not{font-size:15px;color:var(--grabla);max-width:28em}
+.passkort{background:var(--vit);border-radius:22px;box-shadow:0 1px 0 var(--linje),0 30px 60px -36px rgba(19,36,27,.45);overflow:hidden}
+.passkort header{position:static;background:var(--gras);color:var(--dtext);padding:28px 32px 26px;border:0;backdrop-filter:none}
+.pk-dag{font-size:14px;color:var(--dmuted)}
+.passkort h3{font-size:clamp(34px,3.4vw,46px);margin:6px 0 8px}
+.pk-meta{font-size:16px;color:#C9D5CC;font-variant-numeric:tabular-nums}
+.tidslinje{display:flex;gap:4px;padding:18px 32px 0}
+.tidslinje i{display:block;height:8px;border-radius:4px;background:var(--gras3);transition:flex-grow .5s cubic-bezier(.3,.7,.2,1)}
+.tidslinje i:first-child{background:var(--orange)}
+.tidslinje i:last-child{background:var(--bla)}
+.block{padding:10px 32px 24px}
+.block li{display:grid;grid-template-columns:132px 1fr auto;gap:6px 20px;align-items:center;padding:18px 0;border-bottom:1px solid var(--krita2)}
+.block li:last-child{border-bottom:0}
+.block svg{grid-row:span 3;width:132px;height:84px;border-radius:10px;display:block}
+.block .fas{font-size:13.5px;color:var(--grabla);font-variant-numeric:tabular-nums}
+.block b{font-size:19px;font-weight:700;line-height:1.25;font-stretch:var(--halvsmal)}
+.block .fmt{font-size:15px;color:var(--grabla)}
+.block .min{grid-column:3;grid-row:1/span 3;font-size:20px;font-weight:800;font-stretch:var(--smal);font-variant-numeric:tabular-nums;white-space:nowrap}
+.block li.ny{animation:in .45s cubic-bezier(.2,.7,.2,1) both}
+.block li.ny:nth-child(2){animation-delay:.05s}.block li.ny:nth-child(3){animation-delay:.1s}.block li.ny:nth-child(4){animation-delay:.15s}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}
+@media (prefers-reduced-motion:reduce){.block li.ny{animation:none}.tidslinje i{transition:none}}
+@media (max-width:900px){.byggare{grid-template-columns:1fr;gap:36px;margin-bottom:72px}.val{position:static}}
+@media (max-width:560px){
+ .passkort header{padding:22px 20px}.tidslinje{padding:16px 20px 0}.block{padding:4px 20px 16px}
+ .block li{grid-template-columns:96px 1fr;gap:4px 14px}
+ .block svg{width:96px;height:62px}
+ .block .min{grid-column:2;grid-row:auto;font-size:16px}
+}
+
+/* sidfot: ordmärket */
+.ordmarke{display:block;margin-top:64px;font-size:clamp(56px,15.2vw,214px);font-weight:900;font-stretch:62%;line-height:.8;letter-spacing:-.015em;color:transparent;-webkit-text-stroke:1.5px rgba(241,243,236,.22);white-space:nowrap;user-select:none}
+
+/* hela appen */
+.appen{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:56px;align-items:start}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:36px}
+.tabs button{font:600 16px "Archivo";font-stretch:var(--halvsmal);height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--kritsvag);background:transparent;color:var(--dmuted);cursor:pointer}
+.tabs button:hover{color:var(--dtext);border-color:var(--dmuted)}
+.tabs button[aria-selected=true]{background:var(--krita);border-color:var(--krita);color:var(--gras2)}
+.tabpanel h3{font-size:clamp(32px,3.6vw,46px);margin-bottom:16px;max-width:14ch}
+.tabpanel p{color:var(--dmuted);font-size:18px;max-width:30em}
+.tabpanel ul{margin-top:24px;display:grid;gap:12px}
+.tabpanel li{position:relative;padding-left:30px;font-size:17px}
+.tabpanel li::before{content:"";position:absolute;left:2px;top:.45em;width:14px;height:8px;border-left:2.5px solid var(--orange);border-bottom:2.5px solid var(--orange);transform:rotate(-45deg)}
+.tabpanel .num{display:block;font-size:15px;color:var(--dmuted);margin-bottom:14px;font-variant-numeric:tabular-nums}
+.ex{margin-top:28px;font-size:14px;color:var(--dmuted)}
+.stage{position:relative;height:620px;touch-action:pan-y;user-select:none;cursor:grab}
+.stage.drag{cursor:grabbing}
+.phone{position:absolute;left:50%;top:0;width:280px;margin-left:-140px;border-radius:40px;padding:9px;background:#0a1912;border:1px solid rgba(255,255,255,.14);box-shadow:0 40px 70px -30px rgba(0,0,0,.7);transition:transform .45s cubic-bezier(.3,.7,.2,1),opacity .45s;opacity:0;pointer-events:none}
+.phone .scr{border-radius:32px;overflow:hidden;background:#fff;aspect-ratio:780/1688}
+.phone .scr img{width:100%;height:100%;object-fit:cover}
+.phone[data-pos="0"]{opacity:1;transform:none;z-index:3;pointer-events:auto}
+.phone[data-pos="1"]{opacity:.45;transform:translateX(62%) scale(.84);z-index:2;pointer-events:auto}
+.phone[data-pos="-1"]{opacity:.45;transform:translateX(-62%) scale(.84);z-index:2;pointer-events:auto}
+.phone[data-pos="2"]{transform:translateX(110%) scale(.7)}
+.phone[data-pos="-2"]{transform:translateX(-110%) scale(.7)}
+.phone[data-pos="3"],.phone[data-pos="-3"]{transform:scale(.6)}
+.hint-drag{position:absolute;left:0;right:0;bottom:-6px;text-align:center;font-size:14px;color:var(--dmuted)}
+@media (prefers-reduced-motion:reduce){.phone{transition:none}}
+@media (max-width:900px){
+ .appen{grid-template-columns:1fr;gap:28px}
+ .tabs{flex-wrap:nowrap;overflow-x:auto;margin-inline:-24px;padding-inline:24px;scrollbar-width:none}
+ .tabs::-webkit-scrollbar{display:none}
+ .tabs button{flex:none}
+ .stage{height:520px;order:-1}
+ .phone{width:230px;margin-left:-115px;border-radius:34px}
+ .phone .scr{border-radius:27px}
+}
+@media (max-width:560px){.tabs{margin-inline:-16px;padding-inline:16px}}
+.included{margin-top:96px;padding-top:48px;border-top:1px solid var(--kritsvag);display:grid;grid-template-columns:1fr 2.4fr;gap:40px}
+.included h3{font-size:34px;max-width:9ch}
+.included ul{columns:2;column-gap:40px}
+.included li{break-inside:avoid;padding:11px 0 11px 30px;position:relative;border-bottom:1px solid var(--kritsvag);font-size:16.5px}
+.included li::before{content:"";position:absolute;left:2px;top:1.05em;width:14px;height:8px;border-left:2.5px solid var(--dmuted);border-bottom:2.5px solid var(--dmuted);transform:rotate(-45deg)}
+@media (max-width:900px){.included{grid-template-columns:1fr;margin-top:64px}.included ul{columns:1}}
+
+/* övningar från banken */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.filters button{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 16px;border-radius:999px;border:1px solid var(--linje);background:var(--vit);color:var(--blak);font:600 15px "Archivo";cursor:pointer}
+.filters button small{font-size:13px;color:var(--grabla)}
+.filters button[aria-pressed=true]{background:var(--gras);border-color:var(--gras);color:var(--dtext)}
+.filters button[aria-pressed=true] small{color:var(--dmuted)}
+.drills{display:grid;grid-template-columns:repeat(3,1fr);gap:40px 28px}
+@media (max-width:960px){.drills{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.drills{grid-template-columns:1fr}}
+.drill .vid{position:relative;border-radius:14px;overflow:hidden;background:var(--gras2);margin-bottom:18px}
+.drill video{width:100%;aspect-ratio:1;object-fit:cover;cursor:pointer}
+.play{position:absolute;inset:0;margin:auto;width:68px;height:68px;border-radius:50%;border:0;background:var(--orange);color:#fff;display:grid;place-items:center;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.play svg{width:24px;height:24px;fill:currentColor;margin-left:4px}
+.vid.playing .play{opacity:0;pointer-events:none}
+.cat{display:flex;justify-content:space-between;gap:10px;font-size:14px;color:var(--grabla);margin-bottom:8px}
+.cat>span:first-child{display:inline-flex;align-items:center;gap:8px}
+.dot{width:10px;height:10px;border-radius:2px;display:inline-block}
+.new{color:var(--orange2);font-weight:600}
+.drill h3{font-size:26px;margin-bottom:8px}
+.drill .sum{font-size:16px;color:var(--grabla);line-height:1.55}
+.drill .setup{margin-top:10px;font-size:14px;color:var(--grabla)}
+.skel{aspect-ratio:1;border-radius:14px;background:linear-gradient(90deg,var(--krita2),#eef1ea,var(--krita2));background-size:200% 100%;animation:sk 1.4s linear infinite}
+@keyframes sk{to{background-position:-200% 0}}
+@media (prefers-reduced-motion:reduce){.skel{animation:none}}
+.state{grid-column:1/-1;color:var(--grabla)}
+.state button{font:inherit;color:var(--orange2);background:none;border:0;text-decoration:underline;cursor:pointer}
+.hint{margin-top:32px;color:var(--grabla);font-size:16px}
+.bank{margin-top:72px;padding-top:40px;border-top:2px solid var(--blak);display:grid;grid-template-columns:1fr 2.4fr;gap:8px 40px}
+.bank .label{font-size:16px;color:var(--grabla);grid-column:1}
+.bank .total{grid-column:1;font-size:clamp(40px,5vw,64px);font-weight:850;font-stretch:var(--smal);line-height:1}
+.bank ul{grid-column:2;grid-row:1/span 2;columns:2;column-gap:40px}
+.bank li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--linje);font-size:16px;break-inside:avoid}
+.bank li b{font-variant-numeric:tabular-nums;font-weight:600}
+@media (max-width:800px){.bank{grid-template-columns:1fr}.bank ul{grid-column:1;grid-row:auto;columns:1;margin-top:20px}}
+
+/* tränare och klubb: två lag, två färger */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:56px}
+.lag{border-radius:20px;padding:40px;background:var(--gras3);border-top:10px solid var(--orange);display:flex;flex-direction:column}
+.lag.klubb{border-top-color:var(--bla)}
+.lag .vem{display:inline-flex;align-items:center;gap:10px;font-size:17px;font-weight:600;color:var(--dmuted)}
+.lag .vem::before{content:"";width:14px;height:14px;border-radius:3px;background:var(--orange)}
+.lag.klubb .vem::before{background:var(--bla)}
+.lag .big{font-size:clamp(56px,6vw,84px);font-weight:850;font-stretch:var(--smal);line-height:1;margin:18px 0 6px}
+.lag>p{color:var(--dmuted);font-size:18px;max-width:26em}
+.feat{margin:32px 0 36px;display:grid;gap:22px}
+.feat li{display:grid;grid-template-columns:28px 1fr;column-gap:14px;row-gap:2px}
+.feat svg{grid-row:span 2;width:24px;height:24px;color:var(--orange);margin-top:2px}
+.lag.klubb .feat svg{color:var(--bla2)}
+.feat b{font-size:19px;font-weight:700}
+.feat span{color:var(--dmuted);font-size:16px}
+.lag .act{margin-top:auto}
+@media (max-width:860px){.duo{grid-template-columns:1fr}.lag{padding:30px 24px}}
+
+/* licenser */
+.plans{width:100%;border-collapse:collapse;font-size:17px}
+.plans th,.plans td{text-align:left;padding:22px 16px 22px 0;border-bottom:1px solid var(--linje);vertical-align:top}
+.plans thead th{font-size:15px;font-weight:600;color:var(--grabla);padding-bottom:14px;border-bottom:2px solid var(--blak)}
+.plans tbody th{font-size:24px;font-weight:800;font-stretch:var(--smal);line-height:1.1}
+.plans small{display:block;font:400 15px/1.4 "Archivo";font-stretch:100%;color:var(--grabla);margin-top:4px}
+.plans td:last-child{text-align:right;padding-right:0}
+.plans td a{font-weight:700;color:var(--orange2);text-decoration:none;white-space:nowrap}
+.plans td a:hover{text-decoration:underline}
+.hp{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.pnote{margin-top:24px;font-size:16px;color:var(--grabla)}
+@media (max-width:700px){
+ .plans thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ .plans tr{display:grid;grid-template-columns:1fr auto;gap:4px 16px;padding:20px 0;border-bottom:1px solid var(--linje)}
+ .plans th,.plans td{padding:0;border:0}
+ .plans tbody th{grid-column:1/-1}
+ .plans td:nth-child(2),.plans td:nth-child(3){grid-column:1;color:var(--grabla);font-size:16px}
+ .plans td:last-child{grid-column:2;grid-row:2/span 2;align-self:center}
+}
+
+/* om Sam */
+.om{display:grid;grid-template-columns:1.2fr 1fr;gap:64px;align-items:start}
+.om blockquote{margin:0;font-size:clamp(36px,4.4vw,60px);font-weight:800;font-stretch:var(--smal);line-height:1;text-wrap:balance}
+.om .by{margin-top:28px;color:var(--dmuted);font-size:17px}
+.om .by b{color:var(--dtext)}
+.om .txt{display:grid;gap:18px;color:var(--dmuted);font-size:18px;padding-top:8px}
+.readmore{display:inline-block;margin-top:10px;font-weight:700;color:var(--dtext);text-underline-offset:5px;text-decoration-thickness:2px;text-decoration-color:var(--orange)}
+@media (max-width:860px){.om{grid-template-columns:1fr;gap:32px}}
+
+/* frågor */
+.qa{display:grid;grid-template-columns:1fr 1.6fr;gap:48px}
+.faq details{border-bottom:1px solid var(--linje)}
+.faq details:first-child{border-top:2px solid var(--blak)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:22px 0;font-size:21px;font-weight:700;font-stretch:var(--halvsmal)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";flex:none;width:12px;height:12px;border-right:2.5px solid var(--blak);border-bottom:2.5px solid var(--blak);transform:rotate(45deg) translate(-3px,-3px);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(225deg)}
+.faq details p{padding:0 0 24px;color:var(--grabla);max-width:36em}
+@media (max-width:800px){.qa{grid-template-columns:1fr;gap:28px}}
+
+/* kontakt */
+#kontakt{position:relative;overflow:hidden;isolation:isolate}
+.kvall{position:absolute;inset:0;z-index:-1}
+.kvall img{width:100%;height:100%;object-fit:cover;opacity:.28}
+.kvall::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,var(--gras2) 0%,rgba(14,49,35,.7) 40%,var(--gras2) 100%)}
+.kontakt{display:grid;grid-template-columns:1fr 1.15fr;gap:64px;align-items:start}
+.kontakt h2{font-size:clamp(40px,5.4vw,76px)}
+.kontakt .lead{margin:22px 0 28px}
+.dots{display:grid;gap:10px}
+.dots li{position:relative;padding-left:30px}
+.dots li::before{content:"";position:absolute;left:2px;top:.45em;width:14px;height:8px;border-left:2.5px solid var(--orange);border-bottom:2.5px solid var(--orange);transform:rotate(-45deg)}
+.svar{margin-top:20px;font-size:16px;color:var(--dmuted)}
+.form{background:var(--krita);color:var(--blak);border-radius:20px;padding:36px}
+form{display:grid;gap:18px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+label{display:grid;gap:6px;font-size:15px;font-weight:600}
+.opt{font-weight:400;color:var(--grabla)}
+input,select,textarea{font:400 17px "Archivo";color:var(--blak);background:var(--vit);border:1.5px solid var(--linje);border-radius:10px;padding:12px 14px;width:100%}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gras);box-shadow:0 0 0 3px rgba(20,64,46,.2)}
+textarea{min-height:110px;resize:vertical}
+.check{grid-template-columns:22px 1fr;align-items:start;gap:10px;font-weight:400;font-size:15px;color:var(--grabla)}
+.check input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--gras)}
+.err{color:var(--fel);font-size:15px;font-weight:600;min-height:0}
+.err:empty{display:none}
+.form .btn{width:100%;justify-content:center}
+.done h3{font-size:34px;margin-bottom:10px}
+.done p{color:var(--grabla)}
+@media (max-width:860px){.kontakt{grid-template-columns:1fr;gap:40px}.form{padding:24px 20px}}
+@media (max-width:520px){.two{grid-template-columns:1fr}}
+
+/* sidfot */
+footer{background:var(--gras2);color:var(--dmuted);padding:72px 0 40px;border-top:1px solid var(--kritsvag)}
+.fgrid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:32px}
+footer .brand{color:var(--dtext);margin-bottom:12px}
+footer p{font-size:15px;max-width:22em}
+footer h2{font-size:15px;font-weight:700;font-stretch:100%;color:var(--dtext);margin-bottom:14px;line-height:1.3}
+footer ul{display:grid;gap:8px;font-size:15px}
+footer a{text-decoration:none}
+footer a:hover{color:var(--dtext)}
+.copy{margin-top:56px;padding-top:24px;border-top:1px solid var(--kritsvag);font-size:14px}
+@media (max-width:760px){.fgrid{grid-template-columns:1fr 1fr}.fgrid>div:first-child{grid-column:1/-1}}
+/* Pekskärm: tryckytor minst 44 × 44 px */
+@media (pointer:coarse){.lang-btn,.nav .login,.menu-btn{min-height:44px!important;min-width:44px}.filters button,.drills-filter button,[data-filter]{min-height:44px}.readmore{padding-block:8px}}
+.tavla.film video{aspect-ratio:1280/660}
+</style>
+
+</head>
+<body>
+<a class="skip" href="#top">Till innehållet</a>
+<header><nav class="nav" aria-label="Huvudmeny">
+<a class="brand" href="#top"><svg class="mark" viewBox="0 0 104 132" width="20" height="26" aria-hidden="true"><g transform="translate(10 10) scale(1.10526)"><g fill="none" stroke="currentColor" stroke-width="5"><rect x="4" y="4" width="68" height="92" rx="6"/><line x1="4" y1="50" x2="72" y2="50"/><circle cx="38" cy="50" r="13"/><rect x="22" y="4" width="32" height="13"/><rect x="22" y="83" width="32" height="13"/></g><circle cx="31" cy="29" r="4.5" fill="currentColor"/><circle cx="45" cy="29" r="4.5" fill="currentColor"/></g></svg>Övningsfabriken</a>
+<div class="links"><a href="#appen">Appen</a><a href="#ovningar">Övningar</a><a href="#foreningar">För föreningar</a><a href="#licenser">Licenser</a><a href="#fragor">Frågor</a></div>
+<button class="lang-btn" type="button" data-sprak-open aria-label="Språk / Language"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span translate="no" data-sprak-kod>SV</span></button>
+<a class="btn login" href="app/" data-app>Logga in</a>
+<a class="btn start" href="#kontakt">Kom igång</a>
+<button class="menu-btn" type="button" aria-label="Meny" aria-expanded="false" aria-controls="mnav"><span>Meny</span><i aria-hidden="true"></i></button>
+</nav>
+<div class="mnav" id="mnav" hidden><a href="#appen">Appen</a><a href="#ovningar">Övningar</a><a href="#foreningar">För föreningar</a><a href="#licenser">Licenser</a><a href="om-sam.html">Om Sam</a><a href="#fragor">Frågor</a><a href="#kontakt">Kontakt</a></div></header>
+
+<main id="top">
+<section class="hero">
+<div class="foto" aria-hidden="true"><img src="bilder/kvallsplan.webp" srcset="bilder/kvallsplan-900.webp 900w, bilder/kvallsplan.webp 1800w" sizes="100vw" width="1800" height="1200" alt="" fetchpriority="high" decoding="async"></div>
+<div class="wrap hero-in">
+<div class="hero-txt">
+<h1>Passet klart innan du kliver ut på planen.</h1>
+<p class="lead">Bygg passet på några minuter. Övningsbanken, säsongen och uppföljningen finns på samma ställe.</p>
+<div class="act"><a class="btn stor" href="app/" data-app>Prova appen</a><a class="btn ghost stor" href="#licenser">Licens för hela klubben</a></div>
+</div>
+<figure class="tavla clip film">
+<video src="video/produkt-film.mp4" poster="video/produkt-film.jpg" autoplay muted loop playsinline controls preload="auto" width="1280" height="660" aria-label="Film: ett pass byggs i Övningsfabriken, från tom kväll till färdigt pass"></video>
+<figcaption><b>Från tom kväll till färdigt pass</b><span>Så ser det ut i appen</span></figcaption>
+</figure>
+</div>
+<div class="wrap facts" aria-label="Kort om appen">
+<ul>
+<li><b>Över 1&nbsp;400 övningar</b><span>Nya varje vecka. Klubben kan också ladda upp egna, som stannar i laget.</span></li>
+<li><b>Läroplan per ålder</b><span>Ålderskort från 8 till 17 år enligt spelarutbildningsplanen, och lek för 6–7 år.</span></li>
+<li><b>Inga spelaruppgifter</b><span>Inga namn på barn eller vuxna. Aldrig.</span></li>
+</ul>
+</div>
+</section>
+
+<section class="band" id="sa-funkar-det">
+<div class="wrap">
+<div class="head">
+<h2>Från tom kväll till färdigt pass.</h2>
+<p class="sub">Skriv vad ni ska träna, hur många spelare och målvakter ni har och hur lång träningen är. Resten sköter appen.</p>
+</div>
+<div class="byggare">
+<form class="val" id="byggVal" aria-label="Prova att bygga ett pass">
+<p class="prova">Prova själv</p>
+<fieldset><legend>Vad tränar ni?</legend><div class="chips">
+<label><input type="radio" name="tema" value="uppbyggnad" checked><span>Speluppbyggnad</span></label>
+<label><input type="radio" name="tema" value="press"><span>Press</span></label>
+<label><input type="radio" name="tema" value="avslut"><span>Avslut</span></label>
+<label><input type="radio" name="tema" value="omstallning"><span>Omställning</span></label>
+</div></fieldset>
+<fieldset><legend>Hur många spelare kommer?</legend><div class="stepper">
+<button type="button" data-steg="-1" aria-label="Färre spelare">−</button><output id="byggN" aria-live="polite">12</output><button type="button" data-steg="1" aria-label="Fler spelare">+</button>
+</div></fieldset>
+<fieldset><legend>Hur lång är träningen?</legend><div class="seg">
+<label><input type="radio" name="tid" value="60"><span>60 min</span></label>
+<label><input type="radio" name="tid" value="75" checked><span>75 min</span></label>
+<label><input type="radio" name="tid" value="90"><span>90 min</span></label>
+</div></fieldset>
+<p class="not">Ett exempel på hur appen sätter ihop passet. I appen väljer du bland över 1&nbsp;400 övningar och byter fritt i varje block.</p>
+</form>
+<article class="passkort" aria-live="polite">
+<header><p class="pk-dag">Tisdag 18.00</p><h3 id="pkTitel">Speluppbyggnad</h3><p class="pk-meta" id="pkMeta">12 spelare · 75 min · 4 block</p></header>
+<div class="tidslinje" id="pkLinje" aria-hidden="true"></div>
+<ol class="block" id="pkBlock"></ol>
+</article>
+</div>
+<ol class="steps">
+<li><svg class="kon" viewBox="0 0 30 32" aria-hidden="true"><path d="M15 2 27 28H3z" fill="#EE6A24"/><path d="M10.3 12.2h9.4l2.1 4.6H8.2z" fill="#fff"/><rect x="1" y="27" width="28" height="4" rx="1.5" fill="#D4561A"/></svg><h3>Välj vad ni tränar</h3><p>Ett tema, till exempel press, speluppbyggnad eller avslut.</p></li>
+<li><svg class="kon" viewBox="0 0 30 32" aria-hidden="true"><path d="M15 2 27 28H3z" fill="#EE6A24"/><path d="M10.3 12.2h9.4l2.1 4.6H8.2z" fill="#fff"/><rect x="1" y="27" width="28" height="4" rx="1.5" fill="#D4561A"/></svg><h3>Få ett färdigt pass</h3><p>Uppvärmning, huvudövningar och spel, med bild på varje block.</p></li>
+<li><svg class="kon" viewBox="0 0 30 32" aria-hidden="true"><path d="M15 2 27 28H3z" fill="#EE6A24"/><path d="M10.3 12.2h9.4l2.1 4.6H8.2z" fill="#fff"/><rect x="1" y="27" width="28" height="4" rx="1.5" fill="#D4561A"/></svg><h3>Kör det på planen</h3><p>Timer i mobilen och en lista över vad du ska ta med.</p></li>
+<li><svg class="kon" viewBox="0 0 30 32" aria-hidden="true"><path d="M15 2 27 28H3z" fill="#EE6A24"/><path d="M10.3 12.2h9.4l2.1 4.6H8.2z" fill="#fff"/><rect x="1" y="27" width="28" height="4" rx="1.5" fill="#D4561A"/></svg><h3>Följ upp</h3><p>Planerat, genomfört och observerat sparas till nästa pass.</p></li>
+</ol>
+</div>
+</section>
+
+<section class="band mork" id="appen">
+<div class="wrap">
+<div class="head">
+<h2>Hela säsongen.<br>På ett ställe.</h2>
+<p class="sub">Från säsongsplanen i augusti till matchdagen i oktober. Allt hänger ihop: läroplanen styr säsongen, säsongen styr passen, matchanalysen styr träningsveckan, och det ni lär er efter matchen sparas till nästa gång.</p>
+</div>
+<div class="appen">
+<div>
+<div class="tabs" role="tablist" aria-label="Delar av appen"><button type="button" role="tab" id="tab-idag" aria-controls="p-idag" aria-selected="true" tabindex="0">Idag</button><button type="button" role="tab" id="tab-pass" aria-controls="p-pass" aria-selected="false" tabindex="-1">Träningspass</button><button type="button" role="tab" id="tab-bank" aria-controls="p-bank" aria-selected="false" tabindex="-1">Övningsbank</button><button type="button" role="tab" id="tab-laroplan" aria-controls="p-laroplan" aria-selected="false" tabindex="-1">Läroplan</button><button type="button" role="tab" id="tab-sasong" aria-controls="p-sasong" aria-selected="false" tabindex="-1">Säsong</button><button type="button" role="tab" id="tab-spelide" aria-controls="p-spelide" aria-selected="false" tabindex="-1">Spelidé</button><button type="button" role="tab" id="tab-match" aria-controls="p-match" aria-selected="false" tabindex="-1">Matchförberedelse</button><button type="button" role="tab" id="tab-matchdag" aria-controls="p-matchdag" aria-selected="false" tabindex="-1">Matchdag</button></div>
+<div class="tabpanel" role="tabpanel" id="p-idag" aria-labelledby="tab-idag"><span class="num">01 / 08</span><h3>Dagen och veckan på en skärm.</h3><p>Appen öppnar på idag: vilken vecka det är, vad som är planerat och vad som är nästa steg. Inget planerat? Bygg dagens pass med ett tryck.</p><ul><li>Bygg dagens pass eller planera veckan</li><li>Snabbt pass, tomt pass eller från övningsbanken</li><li>Ditt lag och er spelform är redan valda</li></ul></div><div class="tabpanel" role="tabpanel" id="p-pass" aria-labelledby="tab-pass" hidden><span class="num">02 / 08</span><h3>Ett färdigt pass, block för block.</h3><p>Skriv vad ni ska träna, hur många spelare och målvakter ni har och hur lång träningen är. Du får ett pass med uppvärmning, huvudövningar och spel, där varje block har en bild av övningen.</p><ul><li>Ändra minuter och byt övning i varje block</li><li>Kör passet med timer ute på planen</li><li>Återbud? Passet anpassas efter antalet spelare</li><li>Dela passet eller spara det som PDF</li></ul></div><div class="tabpanel" role="tabpanel" id="p-bank" aria-labelledby="tab-bank" hidden><span class="num">03 / 08</span><h3>Över 1 400 övningar, sorterade och sökbara.</h3><p>Sök på det ni behöver träna och filtrera på spelskede, kategori och antal spelare. Varje övning har en bild, och många har animerad video.</p><ul><li>Visar direkt om övningen passar ert antal spelare</li><li>Film och animation på hundratals övningar</li><li>Lägg övningen direkt i ett pass</li><li>Nya övningar varje vecka, och klubbens egna stannar i laget</li></ul></div><div class="tabpanel" role="tabpanel" id="p-laroplan" aria-labelledby="tab-laroplan" hidden><span class="num">04 / 08</span><h3>Ålderskort för varje årskull.</h3><p>Från 6–7 år och 3 mot 3 till 17 år och 11 mot 11, enligt spelarutbildningsplanen. Varje ålderskort visar spelform, passlängd och hur mycket färdighet och spel det ska vara.</p><ul><li>Spelform, passlängd och antal pass i veckan per ålder</li><li>Fördelning mellan färdighet och spel</li><li>Skapa en säsongsplan direkt från ålderskortet</li></ul></div><div class="tabpanel" role="tabpanel" id="p-sasong" aria-labelledby="tab-sasong" hidden><span class="num">05 / 08</span><h3>Säsongen planerad vecka för vecka.</h3><p>Välj lag, antal spelare, vilka dagar ni tränar och hur länge passen är. Du får en plan där varje vecka har ett tema från läroplanen.</p><ul><li>Bygger på klubbens egen läroplan</li><li>Träningsdagar och passlängd</li><li>Lägg till egna perioder</li></ul></div><div class="tabpanel" role="tabpanel" id="p-spelide" aria-labelledby="tab-spelide" hidden><span class="num">06 / 08</span><h3>Lagets spelidé och egna ord.</h3><p>Skriv in lagets principer för varje spelskede och lagets egna ord och begrepp. Pass och matchplaner utgår sedan från dem, så att spelarna hör samma språk hela säsongen.</p><ul><li>Principer för varje spelskede</li><li>Lagets ord och begrepp med förklaring</li><li>Principerna syns i passen</li></ul></div><div class="tabpanel" role="tabpanel" id="p-match" aria-labelledby="tab-match" hidden><span class="num">07 / 08</span><h3>Före, under och efter matchen.</h3><p>Lägg in nästa match och läs av motståndaren. Motståndaren sparas som lagprofil, och träningsveckan byggs mot matchen.</p><ul><li>Lagprofil för varje motståndare</li><li>Träningsveckan byggs mot matchen</li><li>Uppföljning efter matchen sparas till nästa möte</li></ul></div><div class="tabpanel" role="tabpanel" id="p-matchdag" aria-labelledby="tab-matchdag" hidden><span class="num">08 / 08</span><h3>Matchdagen i mobilen.</h3><p>Ställ upp laget, starta klockan och byt spelare med ett tryck. Appen räknar speltiden för varje spelare, så att alla får spela lika mycket.</p><ul><li>Klocka, perioder och resultat</li><li>Formation och byten direkt på planen</li><li>Rättvis speltid, räknad för varje spelare</li></ul></div>
+<p class="ex">Bilder från appen med exempeldata.</p>
+</div>
+<div class="stage" aria-label="Skärmar från appen. Dra åt sidan för att byta."><div class="phone" data-i="0"><div class="scr"><img src="bilder/tel-idag.webp" width="780" height="1688" decoding="async" draggable="false" alt="Skärmbild från appen: Idag"></div></div><div class="phone" data-i="1"><div class="scr"><img src="bilder/tel-pass.webp" width="780" height="1688" decoding="async" draggable="false" alt="Skärmbild från appen: Träningspass"></div></div><div class="phone" data-i="2"><div class="scr"><img src="bilder/tel-bank.webp" width="780" height="1688" decoding="async" draggable="false" alt="Skärmbild från appen: Övningsbank"></div></div><div class="phone" data-i="3"><div class="scr"><img src="bilder/tel-laroplan.webp" width="780" height="1688" loading="lazy" decoding="async" draggable="false" alt="Skärmbild från appen: Läroplan"></div></div><div class="phone" data-i="4"><div class="scr"><img src="bilder/tel-sasong.webp" width="780" height="1688" loading="lazy" decoding="async" draggable="false" alt="Skärmbild från appen: Säsong"></div></div><div class="phone" data-i="5"><div class="scr"><img src="bilder/tel-spelide.webp" width="780" height="1688" loading="lazy" decoding="async" draggable="false" alt="Skärmbild från appen: Spelidé"></div></div><div class="phone" data-i="6"><div class="scr"><img src="bilder/tel-match.webp" width="780" height="1688" loading="lazy" decoding="async" draggable="false" alt="Skärmbild från appen: Matchförberedelse"></div></div><div class="phone" data-i="7"><div class="scr"><img src="bilder/tel-matchdag.webp" width="780" height="1688" loading="lazy" decoding="async" draggable="false" alt="Skärmbild från appen: Matchdag"></div></div><span class="hint-drag" aria-hidden="true">← Dra för att byta →</span></div>
+</div>
+<div class="included">
+<h3>Det här ingår i licensen</h3>
+<ul>
+<li>Träningspass block för block, med timer</li>
+<li>Utrustningslista till varje pass</li>
+<li>Över 1 400 övningar med bild och filter, nya varje vecka</li>
+<li>Animerade videor till många övningar</li>
+<li>Läroplan med ålderskort 8–17 år (och lek för 6–7 år)</li>
+<li>Säsongsplan från klubbens läroplan</li>
+<li>Lagets spelidé, principer och begrepp</li>
+<li>Motståndaranalys och lagprofiler</li>
+<li>Träningsveckan mot nästa match</li>
+<li>Matchdag med klocka, byten och rättvis speltid</li>
+<li>Snabbanteckningar och röst under matchen</li>
+<li>Uppföljning efter matchen</li>
+<li>Rita eller ladda upp egna övningar, som stannar i laget</li>
+<li>Sparade övningar och favoriter</li>
+<li>Progressioner i flera steg</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="band" id="ovningar">
+<div class="wrap">
+<div class="head">
+<h2>Se övningen innan du ställer ut konerna.</h2>
+<p class="sub">Här är ett urval ur banken, de senaste först. Varje video går igenom övningen moment för moment: var spelarna står, vart bollen går och vad som händer när den tappas.</p>
+</div>
+<div class="filters" id="filters" role="group" aria-label="Filtrera på tema" hidden></div>
+<div class="drills" id="drills" aria-live="polite">
+<div class="skel"></div><div class="skel"></div><div class="skel"></div>
+</div>
+<p class="hint" id="hint" hidden>Över 1&nbsp;400 övningar finns i appen, och nya kommer varje vecka.</p>
+<div class="bank" id="bank" hidden>
+<p class="label">Det här finns i banken just nu</p>
+<span class="total" id="bankTotal"></span>
+<ul id="bankList"></ul>
+</div>
+</div>
+</section>
+
+<section class="band gron" id="foreningar">
+<div class="wrap">
+<h2 class="solo">En tränare eller<br>hela klubben.</h2>
+<div class="duo">
+<article class="lag">
+<span class="vem">Tränare</span>
+<div class="big">1&nbsp;400+</div>
+<p>färdiga övningar, de flesta med bild och många med animerad video</p>
+<ul class="feat">
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg><b>Passet på minuter</b><span>Uppvärmning, huvudövningar och spel, block för block.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 3l14 9-14 9z"/></svg><b>Timer på planen</b><span>Kör passet i mobilen och se nästa övning direkt.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 19V5M4 19h16M8 15l4-4 3 3 5-6"/></svg><b>Läroplan per ålder</b><span>Ålderskort 8–17 år enligt spelarutbildningsplanen.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M12 4v16M3 12h18"/></svg><b>Matchdag i mobilen</b><span>Klocka, byten och rättvis speltid för alla.</span></li>
+</ul>
+<div class="act"><a class="btn" href="#kontakt" data-plan="Tränarlicens">Licens för tränare</a></div>
+</article>
+<article class="lag klubb">
+<span class="vem">Klubb och förening</span>
+<div class="big">Alla lag</div>
+<p>tränar med samma övningsbank, från de yngsta lagen till juniorerna</p>
+<ul class="feat">
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5M16 4.5a3.5 3.5 0 010 7M18 14.8c1.9.8 3.1 2.5 3.5 5.2"/></svg><b>Nya ledare igång direkt</b><span>Videon visar hur övningen går till och vad den tränar.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 3l8 4-8 4-8-4zM4 12l8 4 8-4M4 17l8 4 8-4"/></svg><b>En gemensam grund</b><span>Spelarna känner igen övningarna när de flyttas upp.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 7h16v13H4zM9 7V4h6v3"/></svg><b>Klubbens egna övningar</b><span>Ladda upp era egna övningar. De stannar i laget när tränare kommer och går.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg><b>Inga uppgifter om barn</b><span>Eget konto för varje tränare. Fungerar i alla mobiler.</span></li>
+</ul>
+<div class="act"><a class="btn bla" href="#kontakt" data-plan="Licens för hela klubben">Licens för hela klubben</a><a class="btn ghost" href="#licenser">Se licenser</a></div>
+</article>
+</div>
+</div>
+</section>
+
+<section class="band vit" id="licenser">
+<div class="wrap">
+<div class="head">
+<h2>En licens som passar er.</h2>
+<p class="sub">Alla licenser ger tillgång till alla övningar och videor. Klubblicenser betalas månadsvis, och varje tränare får ett eget konto.</p>
+</div>
+<table class="plans">
+<thead><tr><th scope="col">Licens</th><th scope="col">Konton</th><th scope="col">Betalning</th><th scope="col"><span class="hp">Pris</span></th></tr></thead>
+<tbody>
+<tr><th scope="row">Tränare<small>För dig som tränar ett lag</small></th><td>1 konto, inloggning med e-post</td><td>Hör av dig</td><td><a href="#kontakt" data-plan="Tränarlicens">Fråga om pris</a></td></tr>
+<tr><th scope="row">5–6 tränare<small>Mindre klubb eller några lag</small></th><td>Ett konto per tränare</td><td>Månadsvis</td><td><a href="#kontakt" data-plan="Klubblicens 5–6 tränare">Fråga om pris</a></td></tr>
+<tr><th scope="row">7 tränare<small>Större grupp</small></th><td>Ett konto per tränare</td><td>Månadsvis</td><td><a href="#kontakt" data-plan="Klubblicens 7 tränare">Fråga om pris</a></td></tr>
+<tr><th scope="row">Hela klubben<small>Alla lag, alla tränare</small></th><td>Alla klubbens tränare</td><td>Månadsvis</td><td><a href="#kontakt" data-plan="Licens för hela klubben">Fråga om pris</a></td></tr>
+</tbody>
+</table>
+<p class="pnote">Övningarna och videorna får användas i hela klubbens verksamhet, men inte spridas utanför klubben.</p>
+</div>
+</section>
+
+<section class="band mork" id="om">
+<div class="wrap om">
+<div>
+<blockquote>”Varför ska varje tränare behöva leta och rita sina övningar själv?”</blockquote>
+<p class="by"><b>Sam Nouman</b>, UEFA C-tränare och grundare av Övningsfabriken</p>
+</div>
+<div class="txt">
+<p>Övningsfabriken började med den frågan. Kvällar gick åt till att leta övningar på nätet och rita upplägg på papper som spelarna ändå inte förstod. Varje tränare i klubben gjorde samma jobb, var för sig.</p>
+<p>Appen samlar färdiga övningar med tydliga beskrivningar och animerade videor, så att tiden går till spelarna i stället. Den är byggd av en tränare som har tränat ungdomslag i sju klubbar runt Stockholm, från Hammarby IF till Järfälla Football Academy.</p>
+<p><a class="readmore" href="om-sam.html">Läs mer om Sam</a></p>
+</div>
+</div>
+</section>
+
+<section class="band" id="fragor">
+<div class="wrap qa">
+<div><h2>Bra att veta.</h2></div>
+<div class="faq">
+<details><summary>Vad kostar det?</summary><p>Det beror på om du är en enskild tränare eller vill ha licens för flera tränare eller hela klubben. Klubblicenser betalas månadsvis. Hör av dig, så får du pris och upplägg.</p></details>
+<details><summary>Hur loggar jag in?</summary><p>Varje tränare har en egen inloggning med sin e-postadress. Med en klubblicens får varje tränare i klubben ett eget konto.</p></details>
+<details><summary>Behöver jag lägga in spelare?</summary><p>Nej. Appen behöver inga uppgifter om spelarna, och sådana uppgifter ska inte heller skrivas in. Det skyddar barnens integritet och gör appen enkel att använda.</p></details>
+<details><summary>Kan hela klubben använda övningarna?</summary><p>Ja, med en klubblicens kan alla klubbens tränare använda övningarna i klubbens verksamhet. Övningarna och videorna får däremot inte spridas vidare utanför klubben.</p></details>
+<details><summary>Fungerar den i mobilen?</summary><p>Ja. Övningsfabriken är en webbapp som fungerar i mobilen, surfplattan och datorn. Du behöver inte ladda ner något från App Store eller Google Play.</p></details>
+<details><summary>Vilka åldrar passar övningarna för?</summary><p>Det står i varje övning vilken ålder den passar från och vad den tränar. Det är tränaren som anpassar övningen efter spelarnas ålder och nivå.</p></details>
+</div>
+</div>
+</section>
+
+<section class="band mork" id="kontakt">
+<div class="kvall" aria-hidden="true"><img src="bilder/kvallsplan.webp" srcset="bilder/kvallsplan-900.webp 900w, bilder/kvallsplan.webp 1800w" sizes="100vw" width="1800" height="1200" alt="" loading="lazy" decoding="async"></div>
+<div class="wrap kontakt">
+<div>
+<h2>Vill din klubb komma igång?</h2>
+<p class="lead">Berätta om klubben eller laget, så hör vi av oss med pris och upplägg.</p>
+<ul class="dots"><li>Licens för en tränare eller hela klubben</li><li>Hjälp att komma igång</li><li>Inga förpliktelser</li></ul>
+<p class="svar">Vi svarar oftast inom ett par vardagar.</p>
+</div>
+<div class="form">
+<form id="f" novalidate>
+<div class="two"><label>Namn<input name="name" autocomplete="name" required maxlength="120"></label><label><span>Klubb <span class="opt">(valfritt)</span></span><input name="club" autocomplete="organization" maxlength="160"></label></div>
+<div class="two"><label>E-post<input type="email" name="email" autocomplete="email" required maxlength="254"></label><label><span>Antal tränare <span class="opt">(valfritt)</span></span><input name="coaches_count" inputmode="numeric" pattern="[0-9]*" maxlength="3"></label></div>
+<label>Vad är du intresserad av?<select name="interest" id="interest"><option>Tränarlicens</option><option>Klubblicens 5–6 tränare</option><option>Klubblicens 7 tränare</option><option>Licens för hela klubben</option><option>Annat</option></select></label>
+<label><span>Meddelande <span class="opt">(valfritt)</span></span><textarea name="message" maxlength="2000" placeholder="Skriv inga uppgifter om spelare här."></textarea></label>
+<label class="hp" aria-hidden="true">Lämna tomt<input name="website" tabindex="-1" autocomplete="off"></label>
+<label class="check"><input type="checkbox" name="consent" required><span>Jag har läst <a href="integritet.html">integritetspolicyn</a> och förstår hur mina uppgifter används.</span></label>
+<p class="err" id="err" role="alert"></p>
+<div><button class="btn" type="submit" id="send">Skicka förfrågan</button></div>
+</form>
+<div class="done" id="done" hidden tabindex="-1"><h3>Tack, vi har fått din förfrågan.</h3><p>Vi hör av oss till <b id="doneMail"></b> så snart vi kan, oftast inom ett par vardagar.</p></div>
+</div>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap">
+<div class="fgrid">
+<div><a class="brand" href="#top"><svg class="mark" viewBox="0 0 104 132" width="20" height="26" aria-hidden="true"><g transform="translate(10 10) scale(1.10526)"><g fill="none" stroke="currentColor" stroke-width="5"><rect x="4" y="4" width="68" height="92" rx="6"/><line x1="4" y1="50" x2="72" y2="50"/><circle cx="38" cy="50" r="13"/><rect x="22" y="4" width="32" height="13"/><rect x="22" y="83" width="32" height="13"/></g><circle cx="31" cy="29" r="4.5" fill="currentColor"/><circle cx="45" cy="29" r="4.5" fill="currentColor"/></g></svg>Övningsfabriken</a><p>Tränarens verktyg för hela säsongen. Planera träningen, utveckla spelarna.</p></div>
+<div><h2>Appen</h2><ul><li><a href="#appen">Funktioner</a></li><li><a href="#ovningar">Övningar</a></li><li><a href="app/" data-app>Logga in</a></li></ul></div>
+<div><h2>Föreningar</h2><ul><li><a href="#foreningar">För föreningar</a></li><li><a href="#licenser">Licenser</a></li><li><a href="#kontakt">Kontakt</a></li></ul></div>
+<div><h2>Om oss</h2><ul><li><a href="om-sam.html">Om Sam</a></li><li><a href="#fragor">Frågor</a></li><li><a href="integritet.html">Integritetspolicy</a></li><li><a href="villkor.html">Användarvillkor</a></li></ul></div>
+</div>
+<span class="ordmarke" aria-hidden="true">Övningsfabriken</span>
+<p class="copy">© <span id="yr">2026</span> Övningsfabriken · Skapad av Sam Nouman</p>
+</div></footer>
+
+<script>
+(()=>{
+/* ====== Inställningar ====== */
+const APP='app/';
+const SUPABASE_URL='https://fwgvfmkdmrpmgririxpt.supabase.co';
+const SUPABASE_KEY='sb_publishable_Gi3qXYCia2WPxGIXcT8spQ_0ck6NMiT'; // publik nyckel, får synas
+/* =========================== */
+
+const api=(path,opt={})=>fetch(`${SUPABASE_URL}/rest/v1/${path}`,{...opt,headers:{apikey:SUPABASE_KEY,'Content-Type':'application/json',...(opt.headers||{})}});
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+
+document.querySelectorAll('[data-app]').forEach(a=>{a.href=APP;a.target='_blank';a.rel='noopener'});
+$('yr').textContent=new Date().getFullYear();
+document.querySelectorAll('[data-plan]').forEach(a=>a.addEventListener('click',()=>{$('interest').value=a.dataset.plan}));
+const pf=document.querySelector('.produktfilm video');
+if(pf&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){pf.play().catch(()=>{})}else{pf.pause()}}),{threshold:.5}).observe(pf)}
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){const h=document.querySelector('.clip video');h.removeAttribute('autoplay');h.pause();h.controls=true}
+
+/* ---------- Övningar från databasen ---------- */
+const COLORS={atererovring:'var(--blue)',avslut:'var(--red)'};
+const fmtDate=d=>new Date(d).toLocaleDateString('sv-SE',{day:'numeric',month:'short'});
+const isNew=d=>Date.now()-new Date(d)<21*864e5;
+let all=[],active='alla';
+
+function players(e){
+ if(e.players_min&&e.players_max) return `${e.players_min}–${e.players_max} spelare`;
+ if(e.players_min) return `${e.players_min}+ spelare`;
+ return '';
+}
+function render(){
+ $('drills').innerHTML=all.map(e=>{
+  const meta=[e.setup,players(e),e.age_min?`Från ${e.age_min} år`:''].filter(Boolean).join(' · ');
+  return `<article class="drill" data-cat="${esc(e.category_slug)}">
+${e.video_path?`<div class="vid"><video src="${esc(e.video_path)}" poster="${esc(e.poster_path)}" muted loop playsinline preload="none" width="720" height="720" aria-label="Video: ${esc(e.title)}"></video><button class="play" type="button" aria-label="Spela videon: ${esc(e.title)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l15 8-15 8z"/></svg></button></div>`:''}
+<p class="cat"><span><span class="dot" style="background:${COLORS[e.category_slug]||'var(--lime)'}"></span>${esc(e.categories?.name)}</span>${isNew(e.published_at)?`<span class="new">Ny ${fmtDate(e.published_at)}</span>`:''}</p>
+<h3>${esc(e.title)}</h3>
+<p class="sum">${esc(e.summary)}</p>
+${meta?`<p class="setup">${esc(meta)}</p>`:''}
+</article>`}).join('');
+ bindVideos();
+}
+function renderFilters(){
+ const cats=[...new Map(all.map(e=>[e.category_slug,e.categories?.name])).entries()];
+ if(cats.length<2) return;
+ const btn=(slug,name,n)=>`<button type="button" data-cat="${esc(slug)}" aria-pressed="${slug===active}">${esc(name)}<small>${n}</small></button>`;
+ $('filters').innerHTML=btn('alla','Alla',all.length)+cats.map(([s,n])=>btn(s,n,all.filter(e=>e.category_slug===s).length)).join('');
+ $('filters').hidden=false;
+ $('filters').onclick=ev=>{const b=ev.target.closest('button');if(!b)return;active=b.dataset.cat;
+  $('filters').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));applyFilter()};
+}
+function applyFilter(){
+ document.querySelectorAll('#drills .drill').forEach(d=>{const show=active==='alla'||d.dataset.cat===active;d.hidden=!show;if(!show){const v=d.querySelector('video');if(v)v.pause()}});
+}
+function bindVideos(){
+ const vids=[...document.querySelectorAll('.drill video')];
+ const toggle=v=>{if(v.paused){vids.forEach(o=>{if(o!==v)o.pause()});v.play()}else v.pause()};
+ vids.forEach(v=>{
+  const box=v.parentElement,btn=box.querySelector('.play');
+  v.onclick=()=>toggle(v);btn.onclick=()=>toggle(v);
+  v.onplay=()=>box.classList.add('playing');
+  v.onpause=()=>{box.classList.remove('playing');btn.focus({preventScroll:true})};
+ });
+}
+async function loadExercises(){
+ $('drills').innerHTML='<div class="skel"></div><div class="skel"></div><div class="skel"></div>';
+ try{
+  const r=await api('exercises?select=slug,title,summary,setup,players_min,players_max,age_min,video_path,poster_path,published_at,category_slug,categories(name)&order=published_at.desc&limit=9');
+  if(!r.ok) throw new Error(r.status);
+  all=await r.json();
+  if(!all.length){$('drills').innerHTML='<p class="state">Övningarna visas här snart.</p>';return}
+  renderFilters();render();$('hint').hidden=false;
+ }catch(err){
+  $('drills').innerHTML='<p class="state">Vi kunde inte hämta övningarna just nu. <button type="button" id="retry">Försök igen</button></p>';
+  $('retry').onclick=loadExercises;
+ }
+}
+loadExercises();
+
+/* ---------- Bredden i banken: antal per tema ---------- */
+const MIN_TO_SHOW=50; // visas först när hela banken ligger i databasen
+async function loadStats(){
+ try{
+  const r=await api('rpc/exercise_stats',{method:'POST',body:'{}'});
+  if(!r.ok) return;
+  const rows=(await r.json()).filter(x=>x.count>0);
+  const total=rows.reduce((a,x)=>a+x.count,0);
+  if(total<MIN_TO_SHOW) return;
+  const nf=new Intl.NumberFormat('sv-SE');
+  $('bankTotal').textContent=nf.format(total)+' övningar';
+  $('bankList').innerHTML=rows.map(x=>`<li><span>${esc(x.name)}</span><b>${nf.format(x.count)}</b></li>`).join('');
+  $('bank').hidden=false;
+ }catch(_){}
+}
+loadStats();
+
+/* ---------- Kontaktformuläret sparar i databasen ---------- */
+const f=$('f');
+f.addEventListener('submit',async e=>{
+ e.preventDefault();
+ const err=$('err');err.textContent='';
+ if(f.website.value) return;                       // fälla för spamrobotar
+ const name=f.name.value.trim(),email=f.email.value.trim();
+ if(!name){err.textContent='Skriv ditt namn.';f.name.focus();return}
+ if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){err.textContent='Skriv en giltig e-postadress.';f.email.focus();return}
+ const n=f.coaches_count.value.trim();
+ if(n&&!/^\d{1,3}$/.test(n)){err.textContent='Antal tränare ska vara en siffra.';f.coaches_count.focus();return}
+ if(!f.consent.checked){err.textContent='Bekräfta att du har läst integritetspolicyn.';f.consent.focus();return}
+ const body={name,email,club:f.club.value.trim()||null,coaches_count:n?+n:null,interest:f.interest.value,message:f.message.value.trim()||null,consent:true};
+ const b=$('send');b.disabled=true;b.textContent='Skickar …';
+ try{
+  const r=await api('leads',{method:'POST',headers:{Prefer:'return=minimal'},body:JSON.stringify(body)});
+  if(!r.ok) throw new Error(r.status);
+  f.hidden=true;$('doneMail').textContent=email;$('done').hidden=false;$('done').focus();
+ }catch(_){
+  err.textContent='Något gick fel och förfrågan skickades inte. Försök igen om en stund.';
+  b.disabled=false;b.textContent='Skicka förfrågan';
+ }
+});
+})();
+
+/* mobilmeny */
+(()=>{const b=document.querySelector('.menu-btn'),m=document.getElementById('mnav');if(!b||!m)return;
+ const set=o=>{b.setAttribute('aria-expanded',o);b.querySelector('span').textContent=o?'Stäng':'Meny';m.hidden=!o};
+ b.addEventListener('click',()=>set(m.hidden));
+ m.addEventListener('click',e=>{if(e.target.closest('a'))set(false)});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!m.hidden){set(false);b.focus()}});
+ matchMedia('(min-width:821px)').addEventListener('change',e=>{if(e.matches)set(false)});
+})();
+
+/* flikar + telefoner i "Hela appen": klicka, piltangenter eller dra */
+(()=>{const list=document.querySelector('#appen [role=tablist]');if(!list)return;
+ const tabs=[...list.querySelectorAll('[role=tab]')],stage=document.querySelector('#appen .stage'),phones=[...stage.querySelectorAll('.phone')];
+ let cur=0;
+ const show=(i,fokus)=>{i=(i+tabs.length)%tabs.length;cur=i;
+  tabs.forEach((x,j)=>{const on=j===i;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on});
+  phones.forEach((p,j)=>{let d=j-i;if(d>tabs.length/2)d-=tabs.length;if(d<-tabs.length/2)d+=tabs.length;p.dataset.pos=Math.max(-3,Math.min(3,d));
+   if(Math.abs(d)<=1){const im=p.querySelector('img');im.loading='eager'}});
+  if(fokus)tabs[i].focus();
+  const r=list.getBoundingClientRect(),t=tabs[i].getBoundingClientRect();if(t.left<r.left||t.right>r.right)list.scrollBy({left:t.left-r.left-24,behavior:'smooth'})};
+ list.addEventListener('click',e=>{const t=e.target.closest('[role=tab]');if(t)show(tabs.indexOf(t))});
+ list.addEventListener('keydown',e=>{const i=tabs.indexOf(document.activeElement);if(i<0)return;
+  let j=null;if(e.key==='ArrowRight')j=i+1;if(e.key==='ArrowLeft')j=i-1;if(e.key==='Home')j=0;if(e.key==='End')j=tabs.length-1;
+  if(j!==null){e.preventDefault();show(j,true)}});
+ phones.forEach((p,j)=>p.addEventListener('click',()=>{if(!moved&&j!==cur)show(j)}));
+ let x0=null,moved=false;
+ stage.addEventListener('pointerdown',e=>{x0=e.clientX;moved=false;stage.classList.add('drag')});
+ stage.addEventListener('pointermove',e=>{if(x0!==null&&Math.abs(e.clientX-x0)>8)moved=true});
+ const slut=e=>{if(x0===null)return;const dx=e.clientX-x0;x0=null;stage.classList.remove('drag');if(Math.abs(dx)>40)show(cur+(dx<0?1:-1));setTimeout(()=>moved=false,0)};
+ stage.addEventListener('pointerup',slut);stage.addEventListener('pointercancel',()=>{x0=null;stage.classList.remove('drag')});stage.addEventListener('pointerleave',slut);
+ show(0);
+})();
+</script>
+<script>
+/* sidhuvudet blir fast när man scrollar förbi toppen, och när mobilmenyn är öppen */
+(()=>{const h=document.querySelector('body>header'),m=document.getElementById('mnav');if(!h)return;
+ const s=()=>h.classList.toggle('fast',scrollY>24);s();addEventListener('scroll',s,{passive:true});
+ if(m)new MutationObserver(()=>h.classList.toggle('oppen',!m.hidden)).observe(m,{attributes:true,attributeFilter:['hidden']});
+})();
+
+/* Prova själv: bygg ett exempelpass */
+(()=>{const f=document.getElementById('byggVal');if(!f)return;
+ const TEMA={
+  uppbyggnad:{namn:'Speluppbyggnad',b:[['rondo','Rondo 4 mot 1 med tre tillslag'],['kvadrat','Possession med jokrar på kanterna'],['uppspel','Spela ut från målvakten'],['match','Matchspel: mål efter uppspel bakifrån räknas dubbelt']]},
+  press:{namn:'Press',b:[['rondo','Rondo med direkt återerövring'],['duell','Press och täckning två mot två'],['zoner','Press för poäng i tredjedelar'],['match','Matchspel: bollvinst på deras planhalva ger dubbla mål']]},
+  avslut:{namn:'Avslut',b:[['kvadrat','Passningsfyrkant med avslut'],['duell','Avslut efter väggspel'],['uppspel','Två mot en mot mål'],['match','Matchspel på stora mål']]},
+  omstallning:{namn:'Omställning',b:[['rondo','Rondo där bollvinnaren spelar ut'],['kvadrat','Kontrapress efter bollförlust'],['uppspel','Kontring tre mot två'],['match','Matchspel: mål inom åtta sekunder räknas dubbelt']]}
+ };
+ const FAS=['Uppvärmning','Huvudövning','Huvudövning','Spel'];
+ const MIN={60:[12,16,16,16],75:[15,20,20,20],90:[15,25,25,25]};
+ const O='#EE6A24',B='#2F6BDF',K='rgba(255,255,255,.78)';
+ const p=(x,y,c)=>`<circle cx="${x}" cy="${y}" r="5" fill="${c}" stroke="#fff" stroke-width="1.4"/>`;
+ const kon=(x,y)=>`<path d="M${x} ${y-5}l4 8h-8z" fill="${O}"/>`;
+ const plan=inner=>`<svg viewBox="0 0 160 100" aria-hidden="true"><rect width="160" height="100" fill="#1B4D38"/><path d="M0 0h20v100H0zM40 0h20v100H40zM80 0h20v100H80zM120 0h20v100h-20z" fill="#1F543D"/>${inner}</svg>`;
+ const RIT={
+  rondo:()=>plan(`<circle cx="80" cy="50" r="34" fill="none" stroke="${K}" stroke-width="1.5" stroke-dasharray="4 4"/>`+[[80,16],[114,50],[80,84],[46,50]].map(a=>p(a[0],a[1],O)).join('')+p(80,50,B)+`<path d="M80 16 114 50" stroke="#FDE047" stroke-width="1.8"/>`),
+  kvadrat:()=>plan(`<rect x="34" y="14" width="92" height="72" fill="none" stroke="${K}" stroke-width="1.5"/>`+kon(34,14)+kon(126,14)+kon(34,86)+kon(126,86)+[[52,30],[100,26],[64,64],[108,70]].map(a=>p(a[0],a[1],O)).join('')+[[80,46],[90,60],[60,46]].map(a=>p(a[0],a[1],B)).join('')+p(80,10,'#F1F3EC')+p(80,92,'#F1F3EC')),
+  duell:()=>plan(`<path d="M10 8h140v84H10z" fill="none" stroke="${K}" stroke-width="1.5"/><path d="M62 8v-4h36v4" fill="none" stroke="#fff" stroke-width="2"/>`+p(66,58,O)+p(94,62,O)+p(72,40,B)+p(90,44,B)+`<path d="M66 58 94 62" stroke="#FDE047" stroke-width="1.8"/>`),
+  uppspel:()=>plan(`<path d="M10 8h140v84H10zM10 50h140" fill="none" stroke="${K}" stroke-width="1.5"/><path d="M62 92v4h36v-4" fill="none" stroke="#fff" stroke-width="2"/>`+p(80,84,'#FACC15')+[[44,70],[116,70],[60,56],[100,56],[80,40],[80,24]].map(a=>p(a[0],a[1],O)).join('')+[[66,36],[94,36],[80,58],[50,44]].map(a=>p(a[0],a[1],B)).join('')+`<path d="M80 84 44 70" stroke="#FDE047" stroke-width="1.8"/>`),
+  zoner:()=>plan(`<path d="M10 8h140v84H10z" fill="none" stroke="${K}" stroke-width="1.5"/><path d="M10 36h140M10 64h140" stroke="${K}" stroke-width="1.3" stroke-dasharray="4 4"/>`+[[40,22],[70,18],[110,26],[56,50],[100,48]].map(a=>p(a[0],a[1],O)).join('')+[[60,26],[96,20],[120,52],[80,78]].map(a=>p(a[0],a[1],B)).join('')),
+  match:()=>plan(`<path d="M10 8h140v84H10zM80 8v84" fill="none" stroke="${K}" stroke-width="1.5"/><circle cx="80" cy="50" r="13" fill="none" stroke="${K}" stroke-width="1.5"/><path d="M10 38h-4v24h4M150 38h4v24h-4" fill="none" stroke="#fff" stroke-width="2"/>`+[[34,30],[34,70],[58,50],[96,34],[104,64]].map(a=>p(a[0],a[1],O)).join('')+[[124,30],[124,70],[100,50],[62,26],[56,74]].map(a=>p(a[0],a[1],B)).join(''))
+ };
+ const fmt=(typ,n,i)=>{
+  const h=Math.floor(n/2),j=n%2,jk=x=>x?(x===1?' och en joker':` och ${x} jokrar`):'';
+  if(i===0) return n>=10?`Två grupper parallellt: ${h} + ${n-h} spelare`:`En grupp med ${n} spelare`;
+  if(i===3){if(n>=12){const r=n-2;return `2 målvakter och två lag om ${Math.floor(r/2)}${jk(r%2)}`}return `Två lag om ${h}${jk(j)} på små mål`}
+  if(typ==='duell') return n>=8?`Två mot två på ${Math.floor(n/4)} banor samtidigt`:`Två mot två, övriga byter in`;
+  if(typ==='uppspel'){const r=n-1;return `Målvakt, ${Math.ceil(r/2)} anfallare och ${Math.floor(r/2)} försvarare`}
+  if(typ==='zoner') return `Två lag om ${h}${jk(j)} i tre zoner`;
+  const J=n>=10?2+j:j;return `Två lag om ${(n-J)/2}${jk(J)}`;
+ };
+ let n=12;
+ const nEl=document.getElementById('byggN'),dn=f.querySelector('[data-steg="-1"]'),up=f.querySelector('[data-steg="1"]');
+ const linje=document.getElementById('pkLinje'),lista=document.getElementById('pkBlock');
+ linje.innerHTML='<i></i><i></i><i></i><i></i>';
+ const visa=(ny)=>{
+  const t=f.tema.value,tid=+f.tid.value,T=TEMA[t],m=MIN[tid];
+  nEl.textContent=n;dn.disabled=n<=6;up.disabled=n>=22;
+  document.getElementById('pkTitel').textContent=T.namn;
+  document.getElementById('pkMeta').textContent=`${n} spelare · ${tid} min · 4 block`;
+  [...linje.children].forEach((e,i)=>e.style.flexGrow=m[i]);
+  let s=0;
+  lista.innerHTML=T.b.map(([typ,namn],i)=>{const a=s;s+=m[i];return `<li${ny?' class="ny"':''}>${RIT[typ]()}<span class="fas">${FAS[i]} · ${a}–${s} min</span><b>${namn}</b><span class="fmt">${fmt(typ,n,i)}</span><span class="min">${m[i]} min</span></li>`}).join('');
+ };
+ f.addEventListener('change',e=>visa(e.target.name==='tema'));
+ f.addEventListener('click',e=>{const b=e.target.closest('[data-steg]');if(!b)return;n=Math.max(6,Math.min(22,n+ +b.dataset.steg));visa(false)});
+ f.addEventListener('submit',e=>e.preventDefault());
+ visa(false);
+})();
+</script>
+<script>
+/* hemsidan visar några ord ur övningsbanken (kategorier och övningsnamn) – engelska här, resten av bankens ordlista behövs bara i appen */
+(()=>{const s=window.OF_SPRAK;if(s&&s.lang==='en'&&s.klar)s.klar.then(()=>s.addBank({t:{"Press för poäng i tredjedelar": "Pressing for points in thirds", "Speluppbyggnad": "Build-up play", "Omställning": "Transition", "Förberedelse": "Preparation", "Förhindra och rädda avslut": "Prevent and save shots", "Förhindra speluppbyggnad": "Prevent build-up play", "Återerövring": "Regaining possession", "Kontring": "Counter-attack", "Omställning till försvar": "Transition to defense", "Omställning till anfall": "Transition to attack", "Skadeförebyggande": "Injury prevention", "Kontrapress efter bollförlust": "Counter-pressing after losing the ball", "Alla": "All", "Från 6–7 år och 3 mot 3 till 17 år och 11 mot 11, enligt spelarutbildningsplanen. Varje ålderskort visar spelform, passlängd och hur mycket färdighet och spel det ska vara.": "From age 6–7 and 3 v 3 up to age 17 and 11 v 11, following the player development plan. Each age card shows the game format, session length and how much skill work and play there should be."}}))})();
+</script>
+
+</body>
+</html>
