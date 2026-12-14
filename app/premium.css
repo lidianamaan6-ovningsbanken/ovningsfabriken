@@ -186,3 +186,15 @@ header.top .brand b { color:var(--ink); }
 .wrap > .of-top .of-mobile-title svg, .of-workspace > .of-top .of-mobile-title svg { stroke:#fff; }
 .wrap > .of-top .of-mobile-title img, .of-workspace > .of-top .of-mobile-title img,
 .wrap > .of-top .of-mobile-title .of-brand-mark, .of-workspace > .of-top .of-mobile-title > * { filter:brightness(0) invert(1); }
+
+/* ===== Diagram (dataviz-granskning) ===== */
+/* Läroplan: varje grupp står i eget kort med rubrik – staplarna visar prioritet med längden, en färg räcker.
+   Tunna staplar med 4 px rundade ändar. */
+.lp-track { height:8px; border-radius:4px; }
+.lp-track i { background:var(--gras) !important; border-radius:4px; }
+:root[data-theme="dark"] .lp-track i { background:#5DBA84 !important; }
+/* Träningshistorik: skedena behåller sina färger (anfall, försvar, omställning) men omställning blir
+   grönare så att de tre går att skilja åt även med färgsvaghet. Validerat: alla kontroller godkända. */
+.bar-t { height:8px; border-radius:4px; }
+.bar-f { border-radius:4px; }
+.bar-f.tra, .dev-dot.tra { background:#23855A; }
