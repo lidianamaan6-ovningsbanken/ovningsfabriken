@@ -1,37 +1,37 @@
 {
- "svb22908": {
-  "fil": "render_egen63.py",
-  "titel": "Rädd om fötterna Rädda med en passning",
+ "svb65532": {
+  "fil": "render_egen64.py",
+  "titel": "Målvakter: inlägg och duell Inlägg före konlinjen",
   "fel": []
  },
- "svb22904": {
-  "fil": "render_egen63.py",
-  "titel": "Knock out Poäng med egen boll kvar",
+ "svb65530": {
+  "fil": "render_egen64.py",
+  "titel": "Speldjup bakåt och inspark Y har två touch",
   "fel": []
  },
- "svb10615": {
-  "fil": "render_egen63.py",
-  "titel": "Parfotboll Båda i paret ska röra bollen",
+ "svb65529": {
+  "fil": "render_egen64.py",
+  "titel": "Målvakter: speldjup bakåt Passa och flytta",
   "fel": []
  },
- "svb10590": {
-  "fil": "render_egen63.py",
-  "titel": "Spelbarhet Passa och byt plats",
+ "svb65527": {
+  "fil": "render_egen64.py",
+  "titel": "Djupledsspel och frilägen Högst fyra passningar",
   "fel": []
  },
- "svb10583": {
-  "fil": "render_egen63.py",
-  "titel": "Markera Tre sekunder på sig",
+ "svb65525": {
+  "fil": "render_egen64.py",
+  "titel": "Målvakter: skydda konerna Högst tre passningar",
   "fel": []
  },
- "svb65534": {
-  "fil": "render_egen63.py",
-  "titel": "Inlägg på mellanstor plan Målvakten ropar",
+ "svb65521": {
+  "fil": "render_egen64.py",
+  "titel": "Skott i smålagsspel X4 skjuter direkt",
   "fel": []
  },
- "svb65533": {
-  "fil": "render_egen63.py",
-  "titel": "Inlägg i smålagsspel Snabb igångsättning",
+ "svb65520": {
+  "fil": "render_egen64.py",
+  "titel": "Målvakter: skott MvB har tre touch",
   "fel": []
  }
 }

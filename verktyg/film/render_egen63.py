@@ -121,7 +121,7 @@ fp = [(0, 'X1 till X2, ut till kanten', 'Kantspelaren väljer inlägg.'),
 finish(d, 'svb65534', 'inlagg-mellanstor-malvakten-ropar-of-svb65534', ['Inlägg på mellanstor plan', 'Målvakten ropar'], 'MV + 5 mot 3 + MV · 30 × 65 m', fp, 'MÅLVAKT',
        [('box', *BXF), ('line', [(28, 4), (28, 96)]), ('line', [(72, 4), (72, 96)]), ('cone', 30, 92), ('cone', 38, 92), ('cone', 62, 92), ('cone', 70, 92)],
        [lab(tc - 0.2, tc + 1.0, (72, 10), 'MIN!')])
-ett_mal(0)
+tva_mal()
 
 # ============ svb65533 Inlägg i smålagsspel – snabb igångsättning ============
 d = Drill()

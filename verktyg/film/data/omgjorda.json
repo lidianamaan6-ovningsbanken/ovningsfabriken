@@ -10673,5 +10673,180 @@
    "Försiktigt",
    "Heja på laget"
   ]
+ },
+ "svb10669": {
+  "name": "Rädda avslut – skytten följer upp returen",
+  "fmt": "6 + 2 MV",
+  "kit": {
+   "a": 6,
+   "b": 0,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 8,
+   "players": 8
+  },
+  "min": 8,
+  "max": 10,
+  "andring": "Efter skottet följer skytten upp. Om målvakten släpper bollen får skytten skjuta en gång till.",
+  "org": "Två mål cirka 20–25 meter från varandra. Sex utespelare och två målvakter. Bollar.",
+  "rules": "A passar till B som tar emot och skjuter mot målvakt 1, och följer sedan upp en eventuell retur. B ställer sig sist bakom E. D passar till A som skjuter mot målvakt 2. Spelarna byter uppgift så att alla får vara målvakt.",
+  "points": [
+   "Målvakt: fånga eller slå bort",
+   "Skytt: träffa målet",
+   "Följ upp returen",
+   "Snabbt nästa"
+  ]
+ },
+ "svb10761": {
+  "name": "Rädda och skjuta – målvakten pekar",
+  "fmt": "4 barn",
+  "kit": {
+   "a": 2,
+   "b": 0,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 6,
+   "players": 4
+  },
+  "min": 4,
+  "max": 4,
+  "andring": "Målvakten som rullar ut pekar åt vilket håll skytten ska vända innan skottet.",
+  "org": "Två mål cirka 20–25 meter från varandra. Fyra barn och bollar.",
+  "rules": "Målvakt A rullar ut till B och pekar åt vänster eller höger. B vänder åt det hållet och skjuter mot målvakt C. Sedan rullar C ut till D på samma sätt, och D skjuter mot A. Byt uppgifter efter tio skott.",
+  "points": [
+   "Titta på målvakten",
+   "Vänd åt rätt håll",
+   "Skjut direkt",
+   "Målvakt: grundposition"
+  ]
+ },
+ "svb10768": {
+  "name": "Bollstafett 2 – sitt ner efter passningen",
+  "fmt": "Lag om 4–6",
+  "kit": {
+   "a": 10,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 2,
+   "players": 10
+  },
+  "min": 8,
+  "max": 12,
+  "andring": "Bollen passas längs marken. Den som har passat tillbaka sätter sig ner, och när alla sitter springer sista barnet fram.",
+  "org": "Lag om fyra till sex barn. Spelare A står några meter framför sitt lag. En boll per lag.",
+  "rules": "A passar till sina lagkamrater i tur och ordning och de passar tillbaka. Efter sin passning sätter sig barnet ner. När alla sitter tar sista barnet bollen och springer fram till A:s plats, och A ställer sig först i ledet. Klart när alla står på sina ursprungliga platser. Variant: volleyspark.",
+  "points": [
+   "Passa med insidan",
+   "Ta emot med foten",
+   "Sitt ner snabbt",
+   "Heja på laget"
+  ]
+ },
+ "svb22863": {
+  "name": "Inte passa framåt – bonus för dribbling",
+  "fmt": "Två lag",
+  "kit": {
+   "a": 3,
+   "b": 3,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 2,
+   "players": 6
+  },
+  "min": 6,
+  "max": 10,
+  "andring": "Bakåtpassningar är tillåtna, och den som dribblar förbi en motståndare på väg över linjen ger laget en extra poäng.",
+  "org": "Yta cirka 15 × 12 meter med en mållinje i varje ände. Två lag med lika många spelare. Bollar, koner och västar.",
+  "rules": "Lagen gör poäng genom att driva bollen över motståndarnas linje. Det är inte tillåtet att passa framåt eller i sidled, men bakåt går bra. Dribblar spelaren förbi en motståndare på vägen ger det en extra poäng.",
+  "points": [
+   "Våga utmana",
+   "Finta",
+   "Spela bakåt om det är stängt",
+   "Fart förbi"
+  ]
+ },
+ "svb22963": {
+  "name": "Prickboll – två stora bollar i mitten",
+  "fmt": "Två lag",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 10,
+   "players": 8
+  },
+  "min": 6,
+  "max": 12,
+  "andring": "Två stora bollar ligger i mitten. Laget som får båda över motståndarnas linje vinner omgången.",
+  "org": "Yta cirka 15 × 12 meter. Två lag på varsin sida med bollar. Två stora bollar i mitten.",
+  "rules": "Lagen skjuter sina bollar på de stora bollarna i mitten så att de rullar över motståndarnas linje. När båda är över startar en ny omgång. Stegring: spelarna rullar bollarna med händerna.",
+  "points": [
+   "Sikta noga",
+   "Träffa mitt på",
+   "Hämta din boll snabbt",
+   "Samarbeta"
+  ]
+ },
+ "svb22979": {
+  "name": "Nummerboll målvakt – två bollar samtidigt",
+  "fmt": "6 spelare",
+  "kit": {
+   "a": 6,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 2,
+   "players": 6
+  },
+  "min": 4,
+  "max": 10,
+  "andring": "Två bollar är i gång samtidigt. Nummer 1 och nummer 4 startar.",
+  "org": "Yta cirka 15 × 12 meter. Spelarna har varsitt nummer. Två bollar.",
+  "rules": "Nummer 1 rullar till nummer 2 som tar bollen med händerna och rullar till nummer 3, och så vidare. Samtidigt startar nummer 4 med en andra boll. Variationer: kasta så att bollen studsar snett framför, kasta på olika höjder, volleyspark eller passning längs marken följt av kullerbytta.",
+  "points": [
+   "Titta på bollen",
+   "Händerna fram",
+   "Vet vem du ska rulla till",
+   "Två bollar – var redo"
+  ]
+ },
+ "svb22967": {
+  "name": "Pendelspel grund – via båda mittspelarna",
+  "fmt": "2 + 2",
+  "kit": {
+   "a": 4,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 1,
+   "players": 4
+  },
+  "min": 4,
+  "max": 8,
+  "andring": "Det finns två mittspelare, och bollen ska gå via båda innan den når andra kortsidan.",
+  "org": "Yta cirka 15 × 12 meter. En spelare på varje kortsida och två i mitten. Bollar.",
+  "rules": "Bollen spelas från kortsida till kortsida via de två mittspelarna. Stegring: den som har passat till kortsidan byter plats med kortsidesspelaren.",
+  "points": [
+   "Spelbar i vinkel",
+   "Öppna kroppen",
+   "Passa med insidan",
+   "Byt plats snabbt"
+  ]
  }
 }
