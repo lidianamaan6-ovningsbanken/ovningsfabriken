@@ -11198,5 +11198,180 @@
    "Fånga eller styr ut",
    "Var redo för returen"
   ]
+ },
+ "svb65518": {
+  "name": "Målvakter: skott i rotation – tre höjder",
+  "fmt": "4 målvakter",
+  "kit": {
+   "a": 0,
+   "b": 0,
+   "j": 0,
+   "gk": 4,
+   "goals": 1,
+   "cones": 4,
+   "balls": 4,
+   "players": 4
+  },
+  "min": 4,
+  "max": 4,
+  "andring": "Skotten kommer i bestämd ordning: längs marken, i midjehöjd och sedan högt.",
+  "org": "Yta cirka 20 × 20 meter med ett mål. Fyra målvakter. Bollar och koner.",
+  "rules": "MvA passar till MvB, som tar emot och skjuter mot MvC i mål. MvC fångar och rullar ut till MvD. Alla följer bollen vid passning, skott och utkast. MvD passar till MvA, som skjuter mot MvB, och så vidare. Skotten följer ordningen mark, midja, högt. Avsluta med kort återkoppling: vad, varför och hur.",
+  "points": [
+   "Grundposition före skottet",
+   "Fånga med händerna framför kroppen",
+   "Följ bollen",
+   "Rulla ut längs marken"
+  ]
+ },
+ "svb109": {
+  "name": "Igångsättning – kontra med högst två touch",
+  "fmt": "MV + 7 mot 7 + MV",
+  "kit": {
+   "a": 7,
+   "b": 7,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 10,
+   "balls": 6,
+   "players": 16
+  },
+  "min": 16,
+  "max": 16,
+  "andring": "Kontringsspelaren får röra bollen högst två gånger innan passningen till den djupledslöpande medspelaren.",
+  "org": "Spelplan cirka 75 × 60 meter med två mål. Två målvakter och fjorton utespelare. Bollar, koner och västar.",
+  "rules": "Mv1 spelar ut bollen till motsatt planhalva, där det blir spel 7 mot 6. En försvarare stannar vid mittlinjen som kontringsspelare. Fångar Mv2 bollen kontrar laget med en lång utspark till kontringsspelaren. Kontringsspelaren får inte göra mål själv utan passar till en medspelare som löper i djupled. Försvararna får springa hem när kontringsspelaren tagit emot bollen.",
+  "points": [
+   "Långt och träffsäkert utspark",
+   "Snabb omställning",
+   "Löp i djupled",
+   "Två touch"
+  ]
+ },
+ "svb108": {
+  "name": "Igångsättning – volley till kanten, in inom tre sekunder",
+  "fmt": "MV + 7 mot 7 + MV",
+  "kit": {
+   "a": 7,
+   "b": 7,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 10,
+   "balls": 6,
+   "players": 16
+  },
+  "min": 16,
+  "max": 16,
+  "andring": "X1 har tre sekunder på sig att ta bollen in i anfallszonen.",
+  "org": "Spelplan cirka 70 × 60 meter med två mål och kantzoner. Två målvakter och fjorton utespelare. Bollar, koner och västar.",
+  "rules": "Mv1 spelar bollen på volley till X1, som är fri i kantzonen. X1 tar in bollen i anfallszonen inom tre sekunder och spelar med X2–X4 mot O1, O2 och Mv2. Efter avslutat anfall eller brytning spelar Mv2 på volley till O3, och lag O anfaller åt andra hållet. Variant: alla anfall startar med utspark och sedan fritt spel tills anfallet är slut.",
+  "points": [
+   "Träffa medspelaren",
+   "Snabbt in i planen",
+   "Bredd i anfallet",
+   "Målvakten styr igångsättningen"
+  ]
+ },
+ "svb107": {
+  "name": "Målvakter: igångsättning i triangel – utan studs",
+  "fmt": "3 målvakter",
+  "kit": {
+   "a": 0,
+   "b": 0,
+   "j": 0,
+   "gk": 3,
+   "goals": 1,
+   "cones": 4,
+   "balls": 4,
+   "players": 3
+  },
+  "min": 3,
+  "max": 3,
+  "andring": "Mv3:s sidvolley ska nå Mv1 utan att bollen studsar.",
+  "org": "Yta cirka 25 × 50 meter med ett mål. Tre målvakter. Bollar och koner.",
+  "rules": "Mv1 skjuter längs marken mot Mv2 i mål. Mv2 fångar och rullar ut längs marken till Mv3. Mv3 fångar och slår en sidvolley till Mv1. Upprepa och byt uppgifter.",
+  "points": [
+   "Fånga säkert",
+   "Rulla ut mjukt",
+   "Träffa med sidvolleyn",
+   "Titta på målet för bollen"
+  ]
+ },
+ "svb106": {
+  "name": "Målvakter: utspark och mottagning – ett touch",
+  "fmt": "3 målvakter",
+  "kit": {
+   "a": 0,
+   "b": 0,
+   "j": 0,
+   "gk": 3,
+   "goals": 1,
+   "cones": 4,
+   "balls": 4,
+   "players": 3
+  },
+  "min": 3,
+  "max": 3,
+  "andring": "Mv3 tar emot med ett touch och passar tillbaka med nästa.",
+  "org": "Yta cirka 50 × 60 meter med ett mål. Tre målvakter. Bollar och koner.",
+  "rules": "Mv1 skjuter mot Mv2 i mål. Mv2 fångar och sparkar ut till Mv3. Mv3 tar emot med fötterna och passar tillbaka till Mv1. Sedan flyttar Mv3 till en ny plats. Byt uppgifter.",
+  "points": [
+   "Fånga och sparka direkt",
+   "Sikta på medspelaren",
+   "Ta emot med fötterna",
+   "Flytta efter passningen"
+  ]
+ },
+ "svb105": {
+  "name": "Speldjup bakåt – högst tre touch",
+  "fmt": "MV + 3 + 3 mot 4 + MV",
+  "kit": {
+   "a": 3,
+   "b": 4,
+   "j": 3,
+   "gk": 2,
+   "goals": 2,
+   "cones": 8,
+   "balls": 6,
+   "players": 12
+  },
+  "min": 12,
+  "max": 12,
+  "andring": "Alla utespelare får röra bollen högst tre gånger.",
+  "org": "Spelplan cirka 50 × 40 meter med två mål. Två målvakter och tio utespelare. Bollar, västar och koner.",
+  "rules": "X, Y och de två målvakterna håller bollen inom laget mot O. Passning till en målvakt följt av ett lyckat uppspel ger en poäng. Erövrar O bollen får laget Y och målvakterna som medspelare. Variant: erövrar O bollen får laget göra mål i valfritt mål.",
+  "points": [
+   "Använd målvakten",
+   "Skapa en vinkel",
+   "Målvakten spelar upp direkt",
+   "Gör planen stor"
+  ]
+ },
+ "svb104": {
+  "name": "Speldjup bakåt under press – tre sekunder",
+  "fmt": "3 MV + 2 mot 2",
+  "kit": {
+   "a": 2,
+   "b": 2,
+   "j": 0,
+   "gk": 3,
+   "goals": 2,
+   "cones": 8,
+   "balls": 6,
+   "players": 7
+  },
+  "min": 7,
+  "max": 7,
+  "andring": "Mv2 har tre sekunder på sig från att bollen kommer tills uppspelet går.",
+  "org": "Spelplan cirka 60 × 60 meter med två mål. Tre målvakter och fyra utespelare. Bollar och koner.",
+  "rules": "Mv1 passar till Mv2. Samtidigt pressar A och B Mv2. Mv2 läser pressen och spelar upp till C eller D inom tre sekunder. Den som får bollen slår ett inlägg mot Mv3, och den andra anfaller. Övningen vänder när Mv1 passar till Mv3 och C och D pressar.",
+  "points": [
+   "Läs pressen",
+   "Titta upp före bollen kommer",
+   "Spela bort från pressen",
+   "Snabbt uppspel"
+  ]
  }
 }
