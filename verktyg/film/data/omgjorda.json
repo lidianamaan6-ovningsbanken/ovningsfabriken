@@ -10498,5 +10498,180 @@
    "Inlägg i fart",
    "Avsluta direkt"
   ]
+ },
+ "svb10560": {
+  "name": "Tjuv och polis – byt roll utan att stanna",
+  "fmt": "Par med boll",
+  "kit": {
+   "a": 10,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 10,
+   "players": 10
+  },
+  "min": 6,
+  "max": 12,
+  "andring": "Vid signal byter paren roller direkt, utan att stanna – polisen blir tjuv och springer ifrån.",
+  "org": "Yta cirka 20 × 20 meter. Barnen i par, alla med var sin boll. Koner och västar.",
+  "rules": "Tjuven driver fritt och polisen skuggar så nära som möjligt. Tjuven fintar och försöker komma ifrån. På tränarens signal byter paren roller direkt. På signalen 'stopp' stannar alla, och polisen vinner om den är inom armlängds avstånd.",
+  "points": [
+   "Finta",
+   "Byt riktning",
+   "Titta upp",
+   "Lyssna på signalen"
+  ]
+ },
+ "svb11336": {
+  "name": "Rävar och bönder – tillbaka via konen",
+  "fmt": "8 rävar + 2 bönder",
+  "kit": {
+   "a": 8,
+   "b": 2,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 8,
+   "balls": 8,
+   "players": 10
+  },
+  "min": 10,
+  "max": 12,
+  "andring": "En räv vars boll sparkas ut får komma tillbaka in genom att driva bollen runt en kon utanför hönsgården.",
+  "org": "Yta cirka 25 × 20 meter (hönsgården) med några koner utanför. Åtta rävar med var sin boll och två bönder utan boll.",
+  "rules": "Rävarna driver fritt i hönsgården. Bönderna försöker sparka ut rävarnas bollar. Den som blir av med bollen hämtar den, driver runt en kon utanför och kommer tillbaka in. Variant: inga bollar, bönderna kullar rävarna.",
+  "points": [
+   "Skydda bollen",
+   "Vänd bort från bonden",
+   "Titta upp",
+   "Snabbt tillbaka"
+  ]
+ },
+ "svb10570": {
+  "name": "Skjut ner bollarna – längre bort ger två poäng",
+  "fmt": "Två lag om fyra",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 10,
+   "balls": 8,
+   "players": 8
+  },
+  "min": 8,
+  "max": 8,
+  "andring": "Barnen skjuter från olika avstånd. Träff från den bortre konen ger två poäng, från den närmre en poäng.",
+  "org": "Yta cirka 20 × 20 meter med fyra koner med bollar på och skjutkoner på två avstånd. Bollar, koner och västar.",
+  "rules": "Lag A har var sin boll och väljer om de vill skjuta från nära eller långt håll mot bollarna på konerna. Sedan är det lag B:s tur. Laget som har flest poäng efter några omgångar vinner.",
+  "points": [
+   "Titta på målet",
+   "Fot vid sidan av bollen",
+   "Träffa mitt på bollen",
+   "Välj ditt avstånd"
+  ]
+ },
+ "svb10574": {
+  "name": "Ta bollen 1 mot 1 – försvararen rundar konen",
+  "fmt": "1 + MV mot 1 + MV",
+  "kit": {
+   "a": 2,
+   "b": 2,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 8,
+   "balls": 6,
+   "players": 6
+  },
+  "min": 6,
+  "max": 8,
+  "andring": "Försvararen startar bredvid sitt mål och måste runda en kon innan den får försvara, så anfallaren får ett litet försprång.",
+  "org": "Spelplan cirka 20 × 15 meter med två mål och en kon vid varje mål. Sex barn: två utespelare och två målvakter åt gången. Bollar, koner och västar.",
+  "rules": "Målvakten i lag A rullar ut bollen till sin medspelare. Samtidigt springer försvararen runt konen och försöker hinna ikapp. Sedan 1 mot 1. Byt utespelare och målvakter efter mål eller efter en viss tid.",
+  "points": [
+   "Anfall direkt",
+   "Fart mot mål",
+   "Försvarare: spring snabbt runt",
+   "Ta bollen"
+  ]
+ },
+ "svb10620": {
+  "name": "Väggspel 2 mot 1 – mål efter vägg ger två",
+  "fmt": "2 mot 1",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 0,
+   "goals": 2,
+   "cones": 4,
+   "balls": 6,
+   "players": 8
+  },
+  "min": 8,
+  "max": 8,
+  "andring": "Ett mål efter ett väggspel ger två poäng, ett mål utan väggspel ger en poäng.",
+  "org": "Två mål cirka 30 meter från varandra. Två lag om fyra i led. Bollar och västar.",
+  "rules": "En spelare i lag A utmanar en försvarare från lag B och kan spela vägg med en medspelare eller dribbla själv och skjuta. Sedan startar lag B. Rotation: bollhållaren blir försvarare, väggen går sist i sitt led och försvararen blir vägg. Lagen tävlar om flest poäng under en viss tid.",
+  "points": [
+   "Utmana försvararen",
+   "Passa när den kliver",
+   "Spring förbi",
+   "Skjut direkt"
+  ]
+ },
+ "svb10626": {
+  "name": "Bollstafett – över hela vägen, under tillbaka",
+  "fmt": "Lag om 4–6",
+  "kit": {
+   "a": 10,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 2,
+   "players": 10
+  },
+  "min": 8,
+  "max": 12,
+  "andring": "Bollen skickas över huvudet hela vägen bakåt och sedan mellan benen hela vägen fram igen.",
+  "org": "Lag om fyra till sex barn som står på led med någon meters mellanrum. En boll per lag och koner i början och slutet.",
+  "rules": "Första barnet lämnar bollen bakåt över huvudet, och den går över huvudet hela vägen till sista barnet. Sedan rullas den mellan benen hela vägen fram. Laget som först har bollen tillbaka hos första barnet vinner. Byt plats i ledet och kör igen.",
+  "points": [
+   "Armarna upp",
+   "Benen isär",
+   "Snabbt men säkert",
+   "Heja på laget"
+  ]
+ },
+ "svb10630": {
+  "name": "Stafett över–under med boll i händerna",
+  "fmt": "Lag om sex",
+  "kit": {
+   "a": 12,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 2,
+   "players": 12
+  },
+  "min": 12,
+  "max": 12,
+  "andring": "Den som kryper och hoppar håller en boll i händerna hela vägen.",
+  "org": "Lag om sex barn med cirka två meters avstånd. En boll per lag.",
+  "rules": "Vartannat barn står bredbent och vartannat som bock. Den sista i laget kryper under och hoppar över kamraterna med bollen i händerna och ställer sig först. Sedan börjar nästa. Laget är klart när alla är tillbaka på sina platser.",
+  "points": [
+   "Håll bollen",
+   "Under och över",
+   "Försiktigt",
+   "Heja på laget"
+  ]
  }
 }
