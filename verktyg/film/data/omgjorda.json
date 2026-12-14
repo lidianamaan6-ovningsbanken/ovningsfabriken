@@ -9448,5 +9448,180 @@
    "Spelbar inne i planen",
    "Avsluta efter vändningen"
   ]
+ },
+ "svb207": {
+  "name": "Djupledsspel i tre zoner – två löpare in",
+  "fmt": "4 + MV mot 4 + MV",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 8,
+   "balls": 6,
+   "players": 10
+  },
+  "min": 10,
+  "max": 12,
+  "andring": "Två spelare får löpa in i anfallszonen när bollen spelas dit, så att det blir två mot målvakten.",
+  "org": "Spelplan cirka 70 × 40 meter delad i tre zoner, med två mål. Två lag om fyra och två målvakter. Bollar, koner och västar.",
+  "rules": "Spel 4 mot 4 i mittzonen. Laget skapar målchans genom att spela in bollen i anfallszonen till en djupledslöpande medspelare. En andra spelare får följa med in. Inga försvarare i egen försvarszon. Stegring: en försvarare får följa med in i zonen när bollen spelats dit.",
+  "points": [
+   "Löp på djupet i tid",
+   "Passa framför löparen",
+   "Följ med som andra löpare",
+   "Spela till den som är friast"
+  ]
+ },
+ "svb208": {
+  "name": "Spel 4 mot 4 – djupledsmål räknas dubbelt",
+  "fmt": "4 + MV mot 4 + MV",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 6,
+   "balls": 6,
+   "players": 10
+  },
+  "min": 10,
+  "max": 12,
+  "andring": "Ett mål efter en passning bakom försvararna, som löparen tar emot i fart, räknas dubbelt.",
+  "org": "Spelplan cirka 40 × 25 meter med två mål. Två lag om fyra och två målvakter. Bollar, koner och västar.",
+  "rules": "Fritt spel 4 mot 4 med målvakter. Lagen försöker skapa mycket djupledsspel. Mål efter en djupledspassning ger två mål, övriga mål ger ett.",
+  "points": [
+   "Löp bakom försvararna",
+   "Passa i rätt ögonblick",
+   "Ta emot i fart",
+   "Avsluta snabbt"
+  ]
+ },
+ "svb408": {
+  "name": "Press 1 mot 1 – styr mot ett av två konmål",
+  "fmt": "1 mot 1",
+  "kit": {
+   "a": 2,
+   "b": 2,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 10,
+   "balls": 4,
+   "players": 4
+  },
+  "min": 4,
+  "max": 8,
+  "andring": "Det finns två konmål på varje kortsida. Pressaren ska styra bollhållaren mot det ena och stänga det andra.",
+  "org": "Yta cirka 20 × 10 meter med två konmål på varje kortsida. Två lag om två. Bollar, koner och västar.",
+  "rules": "X1 passar till X2 som driver framåt och försöker göra mål i något av konmålen. O1 pressar och styr. Vinner O1 bollen bryts övningen. Sedan passar O1 till O2 som anfaller åt andra hållet, och X1 pressar.",
+  "points": [
+   "Snabbt fram",
+   "Bromsa in",
+   "Styr åt ett håll",
+   "Vinn bollen när den släpps"
+  ]
+ },
+ "svb409": {
+  "name": "Press 3 mot 3 – bollvinst inom fem sekunder",
+  "fmt": "3 + 1 mot 3 + 1",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 8,
+   "balls": 4,
+   "players": 8
+  },
+  "min": 8,
+  "max": 10,
+  "andring": "Försvararna får en poäng om de vinner bollen inom fem sekunder.",
+  "org": "Spelplan cirka 25 × 20 meter. Två lag om fyra: tre spelar i ytan och en står bakom kortsidan. Bollar, koner och västar.",
+  "rules": "Spel 3 mot 3. Laget med boll försöker nå sin medspelare bakom kortsidan. Försvararna pressar intensivt och får en poäng om de vinner bollen inom fem sekunder. Efter bollvinst spelar de till sin egen medspelare bakom andra kortsidan.",
+  "points": [
+   "Pressa direkt",
+   "Närmaste pressar, de andra täcker",
+   "Stäng passningen framåt",
+   "Vinn bollen tillsammans"
+  ]
+ },
+ "svb411": {
+  "name": "Press 4 mot 4 – dubbla bollhållaren",
+  "fmt": "4 + MV mot 4 + MV",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 6,
+   "balls": 6,
+   "players": 10
+  },
+  "min": 10,
+  "max": 12,
+  "andring": "När motståndaren tar emot bollen nära sidlinjen pressar två försvarare samtidigt – de dubblar.",
+  "org": "Spelplan cirka 35 × 40 meter med två mål. Två lag om fyra och två målvakter. Bollar, koner och västar.",
+  "rules": "Fritt spel 4 mot 4 med målvakter. Spelet startar från målvakten. Laget som försvarar försöker dubbla bollhållaren när bollen går ut mot en sida. Efter bollvinst anfaller laget direkt mot mål.",
+  "points": [
+   "Använd sidlinjen",
+   "Två på bollen",
+   "Övriga täcker centralt",
+   "Anfall direkt efter bollvinst"
+  ]
+ },
+ "svb410": {
+  "name": "Felvänd 1 mot 1 – tillbakaspel ger 2 mot 1",
+  "fmt": "1 + 1 mot 1",
+  "kit": {
+   "a": 2,
+   "b": 2,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 8,
+   "balls": 4,
+   "players": 4
+  },
+  "min": 4,
+  "max": 8,
+  "andring": "Efter ett tillbakaspel till X1 får X1 också anfalla, så att det blir två mot en.",
+  "org": "Yta cirka 20 × 10 meter med ett konmål på varje kortsida. Två lag om två. Bollar, koner och västar.",
+  "rules": "X1 passar till X2 som står felvänd. O1 pressar X2. X2 får spela tillbaka till X1, som då driver in och anfaller tillsammans med X2. Övningen vänder när O1 vunnit bollen, när X-laget gjort mål eller när bollen gått utanför.",
+  "points": [
+   "Felvänd: skydda bollen",
+   "Spela tillbaka i tid",
+   "Vänd ut och bli spelbar",
+   "Pressaren: tätt bakom"
+  ]
+ },
+ "svb52": {
+  "name": "Överlappning med avslut – försvararen kontrar",
+  "fmt": "2 mot 1 + MV",
+  "kit": {
+   "a": 6,
+   "b": 6,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 10,
+   "balls": 6,
+   "players": 14
+  },
+  "min": 12,
+  "max": 16,
+  "andring": "Efter avslutet får försvararen en ny boll av målvakten och kontrar mot ett litet konmål vid mittlinjen.",
+  "org": "Yta cirka 45 × 40 meter med två mål och ett litet konmål vid mittlinjen på varje sida. Två målvakter och tolv utespelare i led. Bollar, koner och västar.",
+  "rules": "X1 passar till X2 som utmanar O1. X1 överlappar och får bollen av X2. X1 spelar tillbaka till X2 som avslutar. Sedan kastar målvakten ut en ny boll till O1 som kontrar mot konmålet. Övningen körs parallellt mot båda målen. Byt försvarare efter en stund.",
+  "points": [
+   "Utmana försvararen",
+   "Överlappa i fart",
+   "Passa i rätt ögonblick",
+   "Försvararen: ställ om direkt"
+  ]
  }
 }

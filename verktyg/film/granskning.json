@@ -1,37 +1,37 @@
 {
- "svb207": {
-  "fil": "render_egen55.py",
-  "titel": "Djupledsspel i tre zoner Två löpare in",
+ "svb54": {
+  "fil": "render_egen57.py",
+  "titel": "Spel 6 mot 6 Mål efter överlappning räknas dubbelt",
   "fel": []
  },
- "svb208": {
-  "fil": "render_egen55.py",
-  "titel": "Spel 4 mot 4 Djupledsmål räknas dubbelt",
+ "svb53": {
+  "fil": "render_egen57.py",
+  "titel": "Överlappning med kantspelare Inlägg direkt",
   "fel": []
  },
- "svb408": {
-  "fil": "render_egen55.py",
-  "titel": "Press 1 mot 1 Styr mot ett av två konmål",
+ "svb51": {
+  "fil": "render_egen57.py",
+  "titel": "Överlappning Avslut på konmål",
   "fel": []
  },
- "svb409": {
-  "fil": "render_egen55.py",
-  "titel": "Press 3 mot 3 Bollvinst inom fem sekunder",
+ "svb50": {
+  "fil": "render_egen57.py",
+  "titel": "Väggspel ger poäng Med joker",
   "fel": []
  },
- "svb411": {
-  "fil": "render_egen55.py",
-  "titel": "Press 4 mot 4 Dubbla bollhållaren",
+ "svb49": {
+  "fil": "render_egen57.py",
+  "titel": "Väggspel i mittzonen Avslut inom fem sekunder",
   "fel": []
  },
- "svb410": {
-  "fil": "render_egen55.py",
-  "titel": "Felvänd 1 mot 1 Tillbakaspel ger 2 mot 1",
+ "svb47": {
+  "fil": "render_egen57.py",
+  "titel": "Spelbredd och speldjup Tre konmål att välja på",
   "fel": []
  },
- "svb52": {
-  "fil": "render_egen55.py",
-  "titel": "Överlappning med avslut Försvararen kontrar",
+ "svb46": {
+  "fil": "render_egen57.py",
+  "titel": "Väggspel X2 väljer vägg eller vändning",
   "fel": []
  }
 }
