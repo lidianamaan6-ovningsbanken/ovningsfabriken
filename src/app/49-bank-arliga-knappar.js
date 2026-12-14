@@ -94,7 +94,8 @@ detHTML = function (ex) {
   const c = b ? catOf(b) : exCat(ex);
   const tillRegler = !['prev', 'fys'].includes(c) && defKind(ex) !== 'warm';
   const motst = b ? !arUtanMotst(b) : true;
-  if (!tillRegler) h = h.replace(/<section class="det-sec"><h3>Regler och poäng<\/h3>[\s\S]*?<\/section>/, '').replace('<h3>Så går det till</h3>', '<h3>Ordning och tid</h3>').replace('<h3>Coachpunkter</h3>', '<h3>Titta efter</h3>');
+  if (['prev', 'fys'].includes(c)) h = h.replace(/<section class="det-sec"><h3>Regler och poäng<\/h3>[\s\S]*?<\/section>/, '');   // uppvärmning som är en riktig övning behåller sina steg
+  if (!tillRegler) h = h.replace('<h3>Så går det till</h3>', '<h3>Ordning och tid</h3>').replace('<h3>Coachpunkter</h3>', '<h3>Titta efter</h3>');
   if (!tillRegler || !motst) h = h.replace(/<section class="det-sec"><h3>Coachning per roll<\/h3>[\s\S]*?<\/section>/, '');
   h = h.replace(/(data-a="similar" data-id="[^"]*">)Visa liknande</g, '$1Relaterade övningar<').replace(/<b>≈<\/b><span>Liknande<\/span>/, '<b>≈</b><span>Relaterade</span>');
   const fel = '<button type="button" class="btn ghost sm ar-fel" data-a="ovFel" data-id="' + esc(ex.id) + '">Rapportera fel</button>';
