@@ -11023,5 +11023,180 @@
    "Titta upp direkt",
    "Snabb igångsättning"
   ]
+ },
+ "svb65532": {
+  "name": "Målvakter: inlägg och duell – inlägg före konlinjen",
+  "fmt": "4 målvakter",
+  "kit": {
+   "a": 0,
+   "b": 0,
+   "j": 0,
+   "gk": 4,
+   "goals": 2,
+   "cones": 10,
+   "balls": 6,
+   "players": 4
+  },
+  "min": 4,
+  "max": 4,
+  "andring": "Inlägget ska slås innan MvA når en konlinje tio meter från kortlinjen. Annars är det MvC:s boll.",
+  "org": "Yta cirka 30 × 65 meter med två mål. Fyra målvakter. En konlinje tio meter från kortlinjen i varje yttre korridor. Bollar, koner och västar.",
+  "rules": "MvA driver i den yttre korridoren och slår inlägget före konlinjen. MvB flyttar sig efter bollen och försöker ta inlägget eller rädda avslutet. MvC är motståndare i straffområdet. Upprepa med inlägg från MvD. Byt uppgifter efter fyra till sex inlägg. Avsluta med kort återkoppling: vad, varför och hur.",
+  "points": [
+   "Flytta dig med bollen",
+   "Läs inlägget tidigt",
+   "Ta bollen högst upp",
+   "Ropa tydligt"
+  ]
+ },
+ "svb65530": {
+  "name": "Speldjup bakåt och inspark – Y har två touch",
+  "fmt": "MV + 4 mot 4 + Y + MV",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 1,
+   "gk": 2,
+   "goals": 2,
+   "cones": 8,
+   "balls": 6,
+   "players": 11
+  },
+  "min": 11,
+  "max": 11,
+  "andring": "Den neutrala spelaren Y får bara röra bollen två gånger innan den spelar vidare.",
+  "org": "Yta cirka 50 × 25 meter med två mål och tre zoner. Två målvakter och nio utespelare. Bollar, koner och västar.",
+  "rules": "MvA gör en inspark till X1 eller X2. O1 och O2 går in i straffområdet och det blir spel 3 mot 2. Laget försöker passa till Y i mittzonen. Y spelar in bollen i anfallszonen, där det blir 3 mot 3 mot mål. Vinner motståndarna bollen vänder spelet. Avsluta med kort återkoppling: vad, varför och hur.",
+  "points": [
+   "Gör planen stor",
+   "Hitta Y",
+   "Spela bakåt till målvakten",
+   "Snabbt framåt"
+  ]
+ },
+ "svb65529": {
+  "name": "Målvakter: speldjup bakåt – passa och flytta",
+  "fmt": "4 målvakter",
+  "kit": {
+   "a": 0,
+   "b": 0,
+   "j": 0,
+   "gk": 4,
+   "goals": 2,
+   "cones": 6,
+   "balls": 4,
+   "players": 4
+  },
+  "min": 4,
+  "max": 4,
+  "andring": "Efter varje passning ska passaren flytta sig till en ny yta innan den får bollen igen.",
+  "org": "Yta cirka 40 × 40 meter med två mål. Fyra målvakter. Bollar och koner.",
+  "rules": "MvA passar till MvB, som väljer att möta bollen eller skapa ett längre avstånd. MvB blir utespelare och passar till valfri spelare. Efter passningen flyttar passaren sig. Alla är i rörelse och skapar bra vinklar till den som har bollen. Byt uppgifter efter en stund. Avsluta med kort återkoppling: vad, varför och hur.",
+  "points": [
+   "Passa och flytta",
+   "Skapa en vinkel",
+   "Titta upp före passningen",
+   "Variera avståndet"
+  ]
+ },
+ "svb65527": {
+  "name": "Djupledsspel och frilägen – högst fyra passningar",
+  "fmt": "MV + 2 mot 2 + MV",
+  "kit": {
+   "a": 2,
+   "b": 2,
+   "j": 0,
+   "gk": 2,
+   "goals": 1,
+   "cones": 8,
+   "balls": 6,
+   "players": 6
+  },
+  "min": 6,
+  "max": 6,
+  "andring": "Anfallet har högst fyra passningar på sig att spela bollen förbi linjen.",
+  "org": "Yta cirka 40 × 25 meter med ett mål. En linje cirka 20 meter framför målet. Två målvakter och fyra utespelare. Bollar, koner och västar.",
+  "rules": "Försvararna får inte passera linjen förrän bollen har passerat den. Anfallarna kombinerar och spelar bollen förbi linjen till en medspelare som löper i djupled. Sedan får alla följa med. Fångar MvA bollen eller bryter en försvarare spelas den till MvB. Byt målvakt efter fyra anfall. Avsluta med kort återkoppling: vad, varför och hur.",
+  "points": [
+   "Läs djupledspassningen",
+   "Gå ut i rätt läge",
+   "Gör dig stor i frilägen",
+   "Starta spelet till MvB"
+  ]
+ },
+ "svb65525": {
+  "name": "Målvakter: skydda konerna – högst tre passningar",
+  "fmt": "4 målvakter",
+  "kit": {
+   "a": 0,
+   "b": 0,
+   "j": 0,
+   "gk": 4,
+   "goals": 0,
+   "cones": 6,
+   "balls": 3,
+   "players": 4
+  },
+  "min": 4,
+  "max": 4,
+  "andring": "Avslutet ska komma efter högst tre passningar.",
+  "org": "Yta cirka 16 × 20 meter. Fyra målvakter. Koner i en triangel i mitten. Bollar och koner.",
+  "rules": "MvA, MvB och MvC passar en boll mellan sig i hög fart utanför triangeln. MvD flyttar sig i sidled längs triangelns sidor. Efter högst tre passningar försöker någon skjuta ner en kon. MvD skyddar konerna och blockerar avslutet. Byt målvakt efter tre avslut. Avsluta med kort återkoppling: vad, varför och hur.",
+  "points": [
+   "Flytta med bollen",
+   "Stå på tårna",
+   "Gör dig stor",
+   "Blockera med kroppen"
+  ]
+ },
+ "svb65521": {
+  "name": "Skott i smålagsspel – X4 skjuter direkt",
+  "fmt": "MV + 4 mot 3 + MV",
+  "kit": {
+   "a": 4,
+   "b": 3,
+   "j": 0,
+   "gk": 2,
+   "goals": 1,
+   "cones": 8,
+   "balls": 6,
+   "players": 9
+  },
+  "min": 9,
+  "max": 9,
+  "andring": "X4 får bara avsluta med ett tillslag utanför straffområdet.",
+  "org": "Yta cirka 30 × 40 meter med ett mål. Två målvakter och sju utespelare. Bollar, koner och västar.",
+  "rules": "Spel 4 mot 3. X4 får inte gå in i straffområdet. X1–X3 försöker komma till avslut i den markerade zonen framför mål. X4 avslutar direkt utanför straffområdet. Erövrar MvA eller en försvarare bollen spelas den till MvB. En minuts spel och en minuts vila. Byt målvakt efter varje match. Avsluta med kort återkoppling: vad, varför och hur.",
+  "points": [
+   "Grundposition före skottet",
+   "Flytta med bollen",
+   "Ta returerna",
+   "Starta snabbt till MvB"
+  ]
+ },
+ "svb65520": {
+  "name": "Målvakter: skott – MvB har tre touch",
+  "fmt": "4 målvakter",
+  "kit": {
+   "a": 0,
+   "b": 0,
+   "j": 0,
+   "gk": 4,
+   "goals": 1,
+   "cones": 6,
+   "balls": 6,
+   "players": 4
+  },
+  "min": 4,
+  "max": 4,
+  "andring": "MvB får röra bollen högst tre gånger innan passningen till MvA eller MvC.",
+  "org": "Yta cirka 35 × 40 meter med ett mål. Fyra målvakter. Bollar och koner.",
+  "rules": "MvA passar till MvB, som driver mot mål och passar till MvA eller MvC. MvD flyttar sig efter bollen. Mottagaren avslutar med ett tillslag. MvA, MvB och MvC följer upp en eventuell retur. Upprepa från andra sidan. Målvakterna roterar efter tre till fyra upprepningar. Avsluta med kort återkoppling: vad, varför och hur.",
+  "points": [
+   "Grundposition före skottet",
+   "Flytta med passningen",
+   "Fånga eller styr ut",
+   "Var redo för returen"
+  ]
  }
 }

@@ -1,37 +1,37 @@
 {
- "svb65518": {
-  "fil": "render_egen65.py",
-  "titel": "Målvakter: skott i rotation Tre höjder",
+ "svb95": {
+  "fil": "render_egen67.py",
+  "titel": "Målvakter: skott, utrullning och driv Två höjder",
   "fel": []
  },
- "svb109": {
-  "fil": "render_egen65.py",
-  "titel": "Igångsättning Kontra med högst två touch",
+ "svb96": {
+  "fil": "render_egen67.py",
+  "titel": "Målvakter: inläggskast och utkast Högsta punkten",
   "fel": []
  },
- "svb108": {
-  "fil": "render_egen65.py",
-  "titel": "Igångsättning Volley till kanten, in inom tre sekunder",
+ "svb94": {
+  "fil": "render_egen67.py",
+  "titel": "Speluppbyggnad via målvakten Dubbla mål",
   "fel": []
  },
- "svb107": {
-  "fil": "render_egen65.py",
-  "titel": "Målvakter: igångsättning i triangel Utan studs",
+ "svb93": {
+  "fil": "render_egen67.py",
+  "titel": "Speldjup bakåt Poäng med ett tillslag",
   "fel": []
  },
- "svb106": {
-  "fil": "render_egen65.py",
-  "titel": "Målvakter: utspark och mottagning Ett touch",
+ "svb92": {
+  "fil": "render_egen67.py",
+  "titel": "Speldjup bakåt Låret och vristen, två touch",
   "fel": []
  },
- "svb105": {
-  "fil": "render_egen65.py",
-  "titel": "Speldjup bakåt Högst tre touch",
+ "svb91": {
+  "fil": "render_egen67.py",
+  "titel": "Målvakter: passa till ytan framför Inte på fötterna",
   "fel": []
  },
- "svb104": {
-  "fil": "render_egen65.py",
-  "titel": "Speldjup bakåt under press Tre sekunder",
+ "svb90": {
+  "fil": "render_egen67.py",
+  "titel": "Målvakter: insidespassningar Första touchen åt sidan",
   "fel": []
  }
 }
