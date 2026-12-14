@@ -9973,5 +9973,180 @@
    "Läs försvararen",
    "Passa med kvalitet"
   ]
+ },
+ "svb44": {
+  "name": "Mellan målvakterna – via korridoren",
+  "fmt": "6 mot 6 + 2 MV",
+  "kit": {
+   "a": 6,
+   "b": 6,
+   "j": 0,
+   "gk": 2,
+   "goals": 0,
+   "cones": 8,
+   "balls": 6,
+   "players": 14
+  },
+  "min": 14,
+  "max": 16,
+  "andring": "Poängen räknas bara om bollen har gått via en spelare i korridoren på vägen mellan målvakterna.",
+  "org": "Spelplan cirka 50 × 60 meter med en korridor längs varje långsida. Två lag om sex och två målvakter som alltid spelar med det bollhållande laget. Bollar, koner och västar.",
+  "rules": "Possessionsspel 6 mot 6. Laget får poäng genom att först passa till den ena målvakten och sedan till den andra, och bollen ska ha gått via en korridorspelare däremellan. En spelare med boll i korridoren får inte pressas. Variant: minst fyra passningar innan bollen går till nästa målvakt.",
+  "points": [
+   "Använd bredden",
+   "Spelbar i korridoren",
+   "Spela framåt när det öppnar sig",
+   "Målvakterna med i spelet"
+  ]
+ },
+ "svb43": {
+  "name": "Byt yta – fem sekunder till bortre väggen",
+  "fmt": "4 mot 4 + 3 väggar",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 3,
+   "gk": 0,
+   "goals": 0,
+   "cones": 10,
+   "balls": 4,
+   "players": 11
+  },
+  "min": 11,
+  "max": 12,
+  "andring": "Efter fjärde passningen har laget fem sekunder på sig att nå väggen på motsatt kortsida.",
+  "org": "Spelyta cirka 40 × 30 meter delad i två ytor om 20 × 30 meter. Två lag om fyra och tre väggar. Bollar, koner och västar.",
+  "rules": "Spel 4 mot 4 i den ena ytan med tre väggar som spelar med det bollhållande laget. Efter fyra passningar söker laget väggen på motsatt kortsida inom fem sekunder och alla byter till den andra ytan. Väggarna på långsidorna följer med.",
+  "points": [
+   "Räkna passningarna",
+   "Titta upp efter bortre väggen",
+   "Byt yta snabbt",
+   "Försvarare: stäng den långa passningen"
+  ]
+ },
+ "svb38": {
+  "name": "Nio små mål – två mål i rad ger bonus",
+  "fmt": "5 mot 5 + 2 J",
+  "kit": {
+   "a": 5,
+   "b": 5,
+   "j": 2,
+   "gk": 0,
+   "goals": 0,
+   "cones": 18,
+   "balls": 6,
+   "players": 12
+  },
+  "min": 12,
+  "max": 14,
+  "andring": "Gör laget två mål i rad genom olika konmål utan att tappa bollen får det en bonuspoäng.",
+  "org": "Spelplan cirka 50 × 40 meter med nio små konmål utspridda. Två lag om fem och två jokrar. Bollar, koner och västar.",
+  "rules": "Spel 5 mot 5 plus två jokrar som spelar med det bollhållande laget. Mål görs genom att passa genom ett konmål till en medspelare som tar emot. Samma mål får inte användas två gånger i rad. Två mål i rad utan bollförlust ger en bonuspoäng.",
+  "points": [
+   "Hitta det fria målet",
+   "Spelbar på andra sidan",
+   "Byt mål snabbt",
+   "Behåll bollen"
+  ]
+ },
+ "svb37": {
+  "name": "Possession 8 mot 4 – åtta passningar ger poäng",
+  "fmt": "8 mot 4",
+  "kit": {
+   "a": 8,
+   "b": 4,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 8,
+   "balls": 4,
+   "players": 12
+  },
+  "min": 12,
+  "max": 12,
+  "andring": "Det bollhållande laget får en poäng efter åtta passningar i rad.",
+  "org": "Yta cirka 35 × 25 meter. Tre lag om fyra. Bollar, koner och västar.",
+  "rules": "Två lag spelar tillsammans mot det tredje, 8 mot 4. Åtta passningar i rad ger en poäng. Byt uppgift efter brytning eller efter bestämd tid. Spela med fritt antal tillslag eller med tillslagsbegränsning.",
+  "points": [
+   "Gör ytan stor",
+   "Spelbar i vinkel",
+   "Räkna högt",
+   "Försvarare: pressa tillsammans"
+  ]
+ },
+ "svb35701": {
+  "name": "Futsal boxplay – snabbt mål i tomma målet",
+  "fmt": "5 mot 4 + MV",
+  "kit": {
+   "a": 5,
+   "b": 4,
+   "j": 0,
+   "gk": 1,
+   "goals": 2,
+   "cones": 6,
+   "balls": 6,
+   "players": 10
+  },
+  "min": 10,
+  "max": 12,
+  "andring": "Vinner det försvarande laget bollen och gör mål i det tomma målet inom fem sekunder räknas det dubbelt.",
+  "org": "Spelplan cirka 20 × 20 meter med ett mål med målvakt och ett tomt mål. Två lag, fem anfallare mot fyra försvarare och en målvakt. Bollar, koner och västar.",
+  "rules": "Det anfallande laget anfaller med fem utespelare. Kommer laget till avslut startar det ett nytt anfall. Vinner försvararna bollen och gör mål i det tomma målet byter lagen uppgift. Mål inom fem sekunder efter bollvinsten räknas dubbelt. Avsluta med kort återkoppling: vad, varför och hur.",
+  "points": [
+   "Försvarare: håll formen",
+   "Stäng mitten",
+   "Avsluta direkt efter bollvinst",
+   "Anfallare: flytta bollen snabbt"
+  ]
+ },
+ "svb35768": {
+  "name": "Futsal tåpaj – vändning runt konen",
+  "fmt": "1 mot MV",
+  "kit": {
+   "a": 6,
+   "b": 0,
+   "j": 0,
+   "gk": 2,
+   "goals": 1,
+   "cones": 6,
+   "balls": 6,
+   "players": 8
+  },
+  "min": 8,
+  "max": 10,
+  "andring": "Innan avslutet gör spelaren en vändning med sulan runt en kon.",
+  "org": "Yta cirka 20 × 20 meter med ett mål och två koner. Två målvakter och sex utespelare i två led. Bollar och koner.",
+  "rules": "X1 driver bollen med sulan fram till konen, vänder med sulan runt den och avslutar med tåpaj. X1 ställer sig bakom X5. Sedan startar X2 från andra ledet. Byt målvakt efter tre avslut. Avsluta med kort återkoppling: vad, varför och hur.",
+  "points": [
+   "Sulan på bollen",
+   "Vänd tätt runt konen",
+   "Tåpaj snabbt",
+   "Avsluta innan målvakten är klar"
+  ]
+ },
+ "svb35798": {
+  "name": "Futsal possession – fem passningar ger poäng",
+  "fmt": "5 mot 5",
+  "kit": {
+   "a": 5,
+   "b": 5,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 6,
+   "balls": 4,
+   "players": 10
+  },
+  "min": 10,
+  "max": 10,
+  "andring": "Fem passningar i rad ger en poäng. Vid bollförlust pressar hela laget direkt.",
+  "org": "Spelplan cirka 20 × 20 meter. Två lag om fem. Bollar, västar och koner.",
+  "rules": "Båda lagen försöker behålla bollen. Fem passningar i rad ger en poäng. Tappar laget bollen går alla direkt över till försvarsspel och försöker vinna tillbaka den. Stegring: efter en passning på första tillslaget får mottagaren använda valfritt antal tillslag, men efter flera tillslag ska nästa spelare spela direkt. Avsluta med kort återkoppling: vad, varför och hur.",
+  "points": [
+   "Spelbar i vinkel",
+   "Räkna högt",
+   "Press direkt vid tapp",
+   "Första tillslaget när det går"
+  ]
  }
 }
