@@ -23,7 +23,11 @@ module.exports = {
     const r2 = await pg.evaluate(() => RUN && { i: RUN.i, done: RUN.done, running: RUN.running, alert: (document.querySelector('.run-alert') || {}).textContent });
     ok('tar tiden slut medan appen är stängd stannar timern på blocket', r2 && r2.i === 1 && r2.done && !r2.running && /Tiden är ute/.test(r2.alert), r2);
     await pg.evaluate(() => runClose());
-    ok('Stäng tar bort det sparade passet', await pg.evaluate(() => !localStorage.getItem(RUN_KEY)));
+    ok('Stäng behåller passet men öppnar inte timern av sig själv', await pg.evaluate(() => { const d = JSON.parse(localStorage.getItem(RUN_KEY) || 'null'); return !!(d && d.stangd && !RUN); }));
+    await pg.goto(bas()); await pg.waitForTimeout(2500);
+    ok('efter omstart öppnas inte en stängd timer automatiskt', await pg.evaluate(id => !RUN && !!runSparat(id), sid));
+    await pg.evaluate(() => runSlut());
+    ok('Avsluta tar bort det sparade passet', await pg.evaluate(() => !localStorage.getItem(RUN_KEY)));
     /* Utan nät */
     await pg.context().setOffline(true);
     let laddad = false; try { await pg.goto(bas()); await pg.waitForTimeout(2500); laddad = true; } catch (e) { }

@@ -8,7 +8,7 @@
 (function () {
   'use strict';
   /* Versionsnummer för ordlistorna – skrivs av verktyg/sprak/bygg_sprak.py */
-  const V = {"en":"0543efd6","bank-en":"ece7aac4","ar":"7dd047ff","bank-ar":"b2a8e56c","de":"108b6f7f","bank-de":"2a5026d0","es":"7e85f5f7","bank-es":"cfc5af59","fa":"31b17487","bank-fa":"35e92ed6","fi":"cd531e17","bank-fi":"53fc9171","fr":"3e8f80e5","bank-fr":"5712407a","it":"4d5c9f7b","bank-it":"8f46adaa","pl":"794b26a8","bank-pl":"2ad8a783","pt":"edd35180","bank-pt":"2cd274aa","ru":"811cdd59","bank-ru":"a407ea85","tr":"d596510c","bank-tr":"d9336044","uk":"469f6e9e","bank-uk":"ab2b0d2d"};
+  const V = {"en":"a6b3e966","bank-en":"ece7aac4","ar":"e94239f0","bank-ar":"b2a8e56c","de":"5c83610a","bank-de":"2a5026d0","es":"27a2c899","bank-es":"cfc5af59","fa":"9b7c80c0","bank-fa":"35e92ed6","fi":"3ed556e2","bank-fi":"53fc9171","fr":"38e05edc","bank-fr":"5712407a","it":"357169d0","bank-it":"8f46adaa","pl":"f2c6e776","bank-pl":"2ad8a783","pt":"601fc674","bank-pt":"2cd274aa","ru":"bdc3ea3f","bank-ru":"a407ea85","tr":"f21388d4","bank-tr":"d9336044","uk":"5c2b3312","bank-uk":"ab2b0d2d"};
   const LANGS = [
     ['sv', 'Svenska'], ['en', 'English'], ['ar', 'العربية', 1], ['fa', 'فارسی', 1], ['fi', 'Suomi'], ['es', 'Español'],
     ['de', 'Deutsch'], ['fr', 'Français'], ['pl', 'Polski'], ['tr', 'Türkçe'], ['uk', 'Українська'], ['ru', 'Русский'], ['pt', 'Português'], ['it', 'Italiano']

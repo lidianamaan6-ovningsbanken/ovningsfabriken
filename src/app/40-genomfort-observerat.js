@@ -11,6 +11,18 @@ function gjortMin(s, b) {
   return s.completedAt && !s.gjortPerBlock ? b.min : null;
 }
 const gjortStatus = (s, b) => b.gjort ? (b.gjort.hoppad ? 'hoppad' : 'gjort') : s.completedAt && !s.gjortPerBlock ? 'gjort' : '';
+/* Körd, Anpassad eller Hoppades över ('' = okänt). Anpassad = övningen byttes eller tiden skilde sig minst tre minuter. */
+function blockStatus(s, b) {
+  const g = gjortStatus(s, b); if (!g) return ''; if (g === 'hoppad') return 'hoppad';
+  if (b.gjort && b.gjort.st) return b.gjort.st;
+  return b.byttIKor || b.attendanceReplaces || (b.gjort && b.gjort.min != null && Math.abs(b.gjort.min - b.min) >= 3) ? 'anpassad' : 'kord';
+}
+const STATUS_NAMN = { kord: 'Körd', anpassad: 'Anpassad', hoppad: 'Hoppades över' };
+function satStatus(s, b, st) {
+  if (!s.gjortPerBlock) { s.blocks.forEach(x => { if (!x.gjort && x !== b) x.gjort = { min: x.min, at: Date.now() }; }); s.gjortPerBlock = true; }
+  if (st === 'hoppad') b.gjort = { hoppad: true, at: Date.now() };
+  else b.gjort = { min: b.gjort && !b.gjort.hoppad && b.gjort.min != null ? b.gjort.min : b.min, at: Date.now(), st };
+}
 
 /* ---------- Timern registrerar vad som kördes ---------- */
 function gjortRegistrera(i, full) {
@@ -49,7 +61,8 @@ sessHTML = function (s) {
   const plan = s.blocks.reduce((a, b) => a + (Number(b.min) || 0), 0);
   const gj = s.blocks.reduce((a, b) => a + (gjortMin(s, b) || 0), 0);
   const harGjort = s.completedAt || s.blocks.some(b => b.gjort);
-  let topp = '<div class="gj-sum card"><p><b>Planerat ' + plan + ' min</b>' + (harGjort ? ' · <b>genomfört ' + gj + ' min</b>' + (s.blocks.some(b => gjortStatus(s, b) === 'hoppad') ? ' · ' + s.blocks.filter(b => gjortStatus(s, b) === 'hoppad').length + ' block hoppades över' : '') : ' · inte genomfört än') + '</p>'
+  const nHopp = s.blocks.filter(b => gjortStatus(s, b) === 'hoppad').length; const nAnp = s.blocks.filter(b => blockStatus(s, b) === 'anpassad').length;
+  let topp = '<div class="gj-sum card"><p><b>Planerat ' + plan + ' min</b>' + (harGjort ? ' · <b>genomfört ' + gj + ' min</b>' + (nAnp ? ' · ' + nAnp + (nAnp === 1 ? ' block anpassat' : ' block anpassade') : '') + (nHopp ? ' · ' + nHopp + ' block hoppades över' : '') : ' · inte genomfört än') + '</p>'
     + (!s.completedAt && s.blocks.length && s.date && s.date <= todayStr() ? '<button type="button" class="btn sm" data-a="gjortPass">Markera passet som genomfört</button>' : '') + '</div>';
   if (s.obsFokus) topp += '<div class="obs-fokus card"><p><b>Titta efter idag:</b> ' + esc(s.obsFokus.text) + '</p><p class="tiny muted">Från ' + esc(s.obsFokus.from || 'förra passet') + ' · <button type="button" class="linkb" data-a="obsFokusBort">Ta bort</button></p></div>';
   const f = obsForraPass(s);
@@ -62,10 +75,12 @@ sessHTML = function (s) {
   const parts = h.split('<details class="of-block-edit">');
   if (parts.length === s.blocks.length + 1) {
     h = parts[0] + s.blocks.map((b, k) => {
-      const st = gjortStatus(s, b); const m = gjortMin(s, b);
-      const chip = st === 'gjort' ? '<span class="gj-chip ok">✓ Genomfört' + (b.gjort && b.gjort.min != null && b.gjort.min !== b.min ? ' ' + b.gjort.min + ' av ' + b.min + ' min' : '') + '</span>'
-        : st === 'hoppad' ? '<span class="gj-chip skip">Hoppades över</span>' : '';
-      const vx = harGjort ? '<button type="button" class="linkb small" data-a="gjortVaxla" data-i="' + k + '">' + (st === 'hoppad' ? 'Markera som genomfört' : 'Markera som överhoppat') + '</button>' : '';
+      const bs = blockStatus(s, b);
+      const chip = bs ? '<span class="gj-chip ' + (bs === 'hoppad' ? 'skip' : bs === 'anpassad' ? 'anp' : 'ok') + '">' + (bs === 'kord' ? '✓ ' : '') + STATUS_NAMN[bs]
+        + (bs !== 'hoppad' && b.gjort && b.gjort.min != null && b.gjort.min !== b.min ? ' ' + b.gjort.min + ' av ' + b.min + ' min' : '')
+        + (bs === 'anpassad' && (b.byttIKor || b.attendanceReplaces) ? ' · bytt från ' + esc(b.byttIKor || b.attendanceReplaces) : '') + '</span>'
+        : b.skipPlan ? '<span class="gj-chip skip">Hoppas över idag</span>' : '';
+      const vx = harGjort ? '<span class="gj-seg" role="group" aria-label="Vad blev av ' + esc(b.ex.name) + '?">' + ['kord', 'anpassad', 'hoppad'].map(x => '<button type="button" class="gj-sb' + (bs === x ? ' on' : '') + '" aria-pressed="' + (bs === x) + '" data-a="gjortSatt" data-i="' + k + '" data-st="' + x + '">' + STATUS_NAMN[x] + '</button>').join('') + '</span>' : '';
       return '<div class="gj-rad">' + chip + vx + '</div>'
         + '<details class="obs-blk"' + (b.obs ? ' open' : '') + '><summary>' + (b.obs ? 'Observation' : 'Skriv observation') + '</summary><textarea data-obs="' + k + '" rows="2" maxlength="400" placeholder="Vad såg du? T.ex. närmaste spelare gick direkt, men spelare två stängde inte passningen">' + esc(b.obs || '') + '</textarea></details>'
         + '<details class="of-block-edit">' + parts[k + 1];
@@ -85,8 +100,14 @@ document.addEventListener('input', e => {
 Object.assign(A, {
   gjortPass: () => {
     const s = curSess(); if (!s) return; s.completedAt = Date.now();
-    if (s.gjortPerBlock) s.blocks.forEach(b => { if (!b.gjort) b.gjort = { min: b.min, at: Date.now() }; });
-    saveSess(s); openSess(s.id, true); toast('Passet är genomfört. Ändra block som hoppades över, och skriv gärna vad du såg.');
+    /* Kördes passet delvis med timern räknas block som timern aldrig nådde som överhoppade, inte som genomförda */
+    let ej = 0; if (s.gjortPerBlock) s.blocks.forEach(b => { if (!b.gjort) { b.gjort = { hoppad: true, at: Date.now() }; ej++; } });
+    saveSess(s); openSess(s.id, true); toast(ej ? 'Passet är genomfört. ' + ej + (ej === 1 ? ' block som timern inte nådde är markerat' : ' block som timern inte nådde är markerade') + ' som överhoppade. Ändra om det inte stämmer.' : 'Passet är genomfört. Ändra block som hoppades över, och skriv gärna vad du såg.');
+  },
+  gjortSatt: el => {
+    const s = curSess(); const b = s && s.blocks[+el.dataset.i]; if (!b) return;
+    satStatus(s, b, el.dataset.st); saveSess(s); openSess(s.id, true);
+    $('[data-a="gjortSatt"][data-i="' + el.dataset.i + '"][data-st="' + el.dataset.st + '"]')?.focus();
   },
   gjortVaxla: el => {
     const s = curSess(); const b = s && s.blocks[+el.dataset.i]; if (!b) return;
@@ -145,7 +166,8 @@ planTabHTML = function () { return __planTabGj.apply(this, arguments).replace(/(
 (function () {
   const css = document.createElement('style');
   css.textContent = '.gj-sum{padding:10px 14px;margin:12px 0;display:flex;gap:8px 14px;align-items:center;flex-wrap:wrap}.gj-sum p{margin:0;flex:1 1 220px}'
-    + '.gj-rad{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:4px 0}.gj-rad:empty{display:none}.gj-chip{font-size:12px;font-weight:700;border-radius:999px;padding:2px 10px}.gj-chip.ok{background:#dcefe2;color:#1f5a38}.gj-chip.skip{background:#f3e1d6;color:#8a3b12}'
+    + '.gj-rad{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:4px 0}.gj-rad:empty{display:none}.gj-chip{font-size:12px;font-weight:700;border-radius:999px;padding:2px 10px}.gj-chip.ok{background:#dcefe2;color:#1f5a38}.gj-chip.skip{background:#f3e1d6;color:#8a3b12}.gj-chip.anp{background:#fbefd2;color:#6b4500}'
+    + '.gj-seg{display:inline-flex;border:1px solid var(--line,#cfd6cc);border-radius:999px;overflow:hidden}.gj-sb{font:inherit;font-size:13px;font-weight:600;border:0;background:transparent;color:inherit;padding:6px 12px;min-height:36px;cursor:pointer}.gj-sb+.gj-sb{border-left:1px solid var(--line,#cfd6cc)}.gj-sb.on{background:var(--gras,#14402E);color:#fff}@media (pointer:coarse){.gj-sb{min-height:44px}}'
     + '.obs-blk{margin:4px 0 6px}.obs-blk summary{cursor:pointer;font-size:14px;font-weight:600;color:var(--accent,#1f6b45)}.obs-blk textarea,.obs-run textarea{width:100%;font:inherit;font-size:15px;padding:8px 10px;border-radius:10px;border:1px solid var(--line,#cfd6cc);margin-top:6px;resize:vertical}'
     + '.obs-run{display:grid;gap:4px;margin-top:14px;font-size:14px;text-align:left}.obs-run textarea{background:rgba(255,255,255,.95);color:#14221a}'
     + '.obs-fokus{margin:10px 0;padding:10px 14px;background:#eef6ff;border:1px solid #9cbfe6;border-radius:12px;color:#14263a}.obs-fokus p{margin:0 0 2px}'

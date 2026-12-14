@@ -250,21 +250,40 @@ function attendanceCounts(form) {
     && Number.isInteger(gk) && gk >= 0 && gk <= n - 2 ? { n, gk } : null;
 }
 
+/* Vad blocket tränar: ersättare rangordnas efter syftet, inte bara efter hur många som kom.
+ * Ett en-mot-en-block och ”Målvakt och två mot tre” ska alltså inte få samma förslag. */
+function blockSyfte(ex) {
+  const t = ((ex.name || '') + ' ' + (ex.type || '')).toLowerCase(); const st = ex.stage || ''; const k = new Set();
+  const cat = ex.fromBank ? exCat(ex) : catOf(ex);
+  if (/målvakt|målvak/.test(t)) k.add('mv');
+  if (/^duell/.test(ex.type || '') || /\b1 mot 1\b|en mot en|\b2 mot 2\b|två mot två/.test(t)) k.add('duell');
+  if (/överlägsen|\b2 mot 1\b|\b3 mot 2\b|två mot ett|tre mot två|\b2 mot 3\b|två mot tre/.test(t)) k.add('overlage');
+  if (cat === 'fin' || /avslut|skott|gör mål/.test(t) || st === 'Komma till avslut och göra mål') k.add('avslut');
+  if (cat === 'poss' || /rondo|positionsspel|bollinnehav/.test(t)) k.add('innehav');
+  if (cat === 'press' || cat === 'def' || ex.phase === 'Försvar') k.add('forsvar');
+  if (cat === 'pass' || /passning/.test(t)) k.add('passning');
+  if (cat === 'spel' || /smålagsspel|matchlikt|spelövning/.test(t)) k.add('spel');
+  if (cat === 'lek' || /^lek|teknik|koordination/.test(t)) k.add('teknik');
+  return k;
+}
+function syftesPoang(a, b) { let p = 0; a.forEach(x => { if (b.has(x)) p += x === 'mv' ? 1 : 2; }); return p; }
 function attendanceAlternatives(block, counts, used) {
   const original = block.ex;
-  if (!original.stage) return [];
   const category = exCat(original);
-  return BANK.filter(b => b.stage === original.stage && b.phase === original.phase
-      && !used.has(b.id) && passOk(b) && blockFit(b, block.kind)
-      && (category !== 'prev' || catOf(b) === 'prev'))
-    .sort((a, b) => Number(b.type === original.type) - Number(a.type === original.type)
-      || Number(FITS(b, counts.n)) - Number(FITS(a, counts.n)))
-    .map(bankToEx)
+  const syfte = blockSyfte(original);
+  if (!original.stage && !syfte.size) return [];
+  return BANK.filter(b => !used.has(b.id) && passOk(b) && blockFit(b, block.kind)
+      && (category !== 'prev' || catOf(b) === 'prev')
+      && b.phase === original.phase
+      && (b.stage === original.stage || syftesPoang(syfte, blockSyfte(b)) >= 2))
+    .map(b => ({ b, p: syftesPoang(syfte, blockSyfte(b)) * 3 + (b.stage === original.stage ? 2 : 0) + (b.type === original.type ? 1 : 0) + (FITS(b, counts.n) ? 1 : 0) }))
+    .sort((x, y) => y.p - x.p)
+    .map(x => bankToEx(x.b))
     .filter(ex => !sessionBlockSetup(ex, counts.n, counts.gk).review)
     .slice(0, 3);
 }
 
-function applyAttendance(s, counts, swaps) {
+function applyAttendance(s, counts, swaps, beslut) {
   const old = { players: s.players || ST.n };
   old.gk = sessionGoalkeepers(s, old.players);
   if (counts.n !== old.players || counts.gk !== old.gk) s.attendanceBase ??= old;
@@ -274,6 +293,12 @@ function applyAttendance(s, counts, swaps) {
     block.attendanceReplaces = block.attendanceReplaces || block.ex.name;
     block.ex = snapEx(exercise);
     block.note = '';
+    delete block.skipPlan; delete block.korAnda;
+  }
+  for (const [block, v] of (beslut || new Map())) {
+    delete block.skipPlan; delete block.korAnda;
+    if (v === 'hoppa') block.skipPlan = true;
+    if (v === 'behall') block.korAnda = true;
   }
   saveSess(s);
 }
@@ -298,6 +323,7 @@ function openAttendance(s, onSave) {
   const status = dialog.querySelector('.attend-status');
   const swaps = new Map();
   const options = new Map();
+  const beslut = new Map();
   const referenceBlocks = s.blocks.map(b => [b, b.ex, b.kind]);
   let lastCounts;
   const refresh = () => {
@@ -316,9 +342,12 @@ function openAttendance(s, onSave) {
       for (const [block, ex] of swaps) {
         if (sessionBlockSetup(ex, counts.n, counts.gk).review) swaps.delete(block);
       }
+      for (const block of [...beslut.keys()]) {
+        if (!sessionBlockSetup(block.ex, counts.n, counts.gk).review) beslut.delete(block);
+      }
     }
     const used = new Set(s.blocks.map(b => b.ex.basedOn).filter(Boolean));
-    let reviewCount = 0;
+    let reviewCount = 0; let open_ = 0;
     preview.innerHTML = s.blocks.map((b, i) => {
       const selected = swaps.get(b);
       const before = sessionBlockSetup(b.ex, n, gk);
@@ -327,17 +356,25 @@ function openAttendance(s, onSave) {
         : before.groups !== after.groups ? 'Ny gruppindelning eller spelarantal' : 'Samma upplägg';
       if (after.review) reviewCount++;
       let choices = '';
+      const val = beslut.get(b);
       if (after.review || selected) {
         if (!options.has(b)) options.set(b, attendanceAlternatives(b, counts, used));
         const otherChoices = options.get(b).filter(ex => ex.id === selected?.id
           || ![...swaps.values()].some(other => other.id === ex.id));
-        if (otherChoices.length) {
-          choices = '<label class="small">Reservövning för ' + esc(b.ex.name)
-            + '<select data-attend-block="' + i + '"><option value="">Behåll övningen</option>'
-            + otherChoices.map(ex => '<option value="' + esc(ex.id) + '"' + (selected?.id === ex.id ? ' selected' : '')
-              + '>' + esc(ex.name) + '</option>').join('') + '</select></label>';
+        const alt = otherChoices.map(ex => '<option value="' + esc(ex.id) + '"' + (selected?.id === ex.id ? ' selected' : '')
+          + '>' + esc(ex.name) + '</option>').join('');
+        if (after.review && !selected) {
+          /* Kraven går inte ihop: inget förval. Tränaren väljer byte, att hoppa över eller att behålla ändå. */
+          if (!val) open_++;
+          choices = '<label class="small">Vad gör ni med ' + esc(b.ex.name) + '?'
+            + '<select data-attend-block="' + i + '" required><option value=""' + (val ? '' : ' selected') + ' disabled>Välj</option>'
+            + (alt ? '<optgroup label="Byt till">' + alt + '</optgroup>' : '')
+            + '<option value="__hoppa"' + (val === 'hoppa' ? ' selected' : '') + '>Hoppa över blocket</option>'
+            + '<option value="__behall"' + (val === 'behall' ? ' selected' : '') + '>Behåll ändå, jag anpassar själv</option></select></label>'
+            + (otherChoices.length ? '' : '<p class="small muted">Ingen övning i banken med samma syfte går ihop med de här antalen.</p>');
         } else {
-          choices = '<p class="small muted">Inget förslag hittades i samma skede för de här antalen.</p>';
+          choices = '<label class="small">Reservövning för ' + esc(b.ex.name)
+            + '<select data-attend-block="' + i + '"><option value="">Behåll övningen</option>' + alt + '</select></label>';
         }
       }
       return '<section class="card stack"><b>' + esc(b.ex.name) + ' · ' + esc(String(b.min)) + ' min</b>'
@@ -345,7 +382,9 @@ function openAttendance(s, onSave) {
         + choices + (after.groups || '<p class="small muted">Kontrollera spelarantalet mot övningens instruktion.</p>')
         + after.goalkeepers + (selected?.organisation ? '<p class="small">' + esc(selected.organisation) + '</p>' : '') + '</section>';
     }).join('');
-    status.textContent = reviewCount ? 'Block att se över: ' + reviewCount
+    save.disabled = open_ > 0;
+    status.textContent = open_ ? 'Välj vad ni gör med ' + (open_ === 1 ? 'blocket' : open_ + ' block') + ' som inte går ihop med de här antalen.'
+      : reviewCount ? 'Block att se över: ' + reviewCount
       : s.blocks.length ? 'Alla block har ett förslag för de här antalen.' : 'Passet har inga övningar ännu.';
   };
   dialog.querySelector('[data-attend-cancel]').addEventListener('click', () => dialog.close());
@@ -356,8 +395,13 @@ function openAttendance(s, onSave) {
     if (index === undefined) return;
     const block = s.blocks[Number(index)];
     const choice = options.get(block)?.find(ex => ex.id === e.target.value);
+    beslut.delete(block);
     if (choice) swaps.set(block, choice);
-    else swaps.delete(block);
+    else {
+      swaps.delete(block);
+      if (e.target.value === '__hoppa') beslut.set(block, 'hoppa');
+      if (e.target.value === '__behall') beslut.set(block, 'behall');
+    }
     refresh();
     form.querySelector('[data-attend-block="' + Number(index) + '"]')?.focus();
   });
@@ -373,7 +417,7 @@ function openAttendance(s, onSave) {
       toast('Passet har ändrats. Öppna Återbud igen för aktuella förslag.');
       return;
     }
-    applyAttendance(s, counts, swaps);
+    applyAttendance(s, counts, swaps, beslut);
     dialog.close();
     if (onSave) onSave();
     else {
