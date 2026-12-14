@@ -7,7 +7,7 @@
   --pr-gras:#14402E; --pr-gras2:#0E3123; --pr-gras3:#1B4D38;
   --pr-krita:#F1F3EC; --pr-linje:#D3D9CD; --pr-blak:#13241B; --pr-grabla:#56645B;
   --pr-dtext:#EEF1E8; --pr-dmuted:#A9B8AD;
-  --pr-orange:#EE6A24; --pr-orange2:#D4561A; --pr-bla:#2F6BDF;
+  --pr-orange:#EE6A24; --pr-orange2:#D4561A; --pr-knapp:#C44D16; --pr-knapp2:#A93F0E; --pr-bla:#2F6BDF;
   --pr-font:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;
 
   --of-font:var(--pr-font); --f-body:var(--pr-font); --f-display:var(--pr-font); --lux-serif:var(--pr-font);
@@ -66,10 +66,10 @@ h1, h2, h3,
 
 /* Knappar: orange gör något, grönt/ljust är val */
 .btn.primary, .of-hero-btn.is-main, .of-page-heading .btn.primary {
-  background:var(--pr-orange) !important; border-color:var(--pr-orange) !important; color:#fff !important;
-  font-weight:700; box-shadow:0 6px 18px -8px rgba(238,106,36,.7);
+  background:var(--pr-knapp) !important; border-color:var(--pr-knapp) !important; color:#fff !important;
+  font-weight:700; box-shadow:0 6px 18px -8px rgba(196,77,22,.7);
 }
-.btn.primary:hover, .of-hero-btn.is-main:hover { background:var(--pr-orange2) !important; border-color:var(--pr-orange2) !important; }
+.btn.primary:hover, .of-hero-btn.is-main:hover { background:var(--pr-knapp2) !important; border-color:var(--pr-knapp2) !important; }
 .of-hero-btn.is-main svg, .of-hero-btn.is-main span { color:#fff; }
 .btn { border-radius:999px; font-weight:650; }
 .btn.sm { font-weight:650; }
@@ -108,4 +108,18 @@ html[data-sun] .wrap > .of-page-heading h1, html[data-sun] .wrap > .of-page-head
 @media (max-width:640px){
   .wrap > .of-page-heading { padding:24px 20px 22px; border-radius:18px; }
   .wrap > .of-page-heading::before { background:repeating-linear-gradient(90deg,rgba(255,255,255,.025) 0 48px,transparent 48px 96px); }
+}
+
+/* Feedbackfliken: vit text behöver mörkare orange för att nå 4,5:1 */
+#fb-tab { background:var(--pr-knapp2) !important; }
+
+/* Pekskärm: tryckytor minst 44 × 44 px (WCAG 2.5.5) */
+@media (pointer:coarse){
+  .btn, .btn.sm, .chip, .sv-chip, .mini-seg button, .seg button,
+  .v-plan [role="tablist"] button, .v-plan .seg button { min-height:44px !important; }
+  .pi-st { min-height:44px !important; padding-block:0 !important; }
+  .pi-st button { min-width:44px !important; min-height:44px !important; font-size:20px; }
+  .pi-fit { min-height:44px; display:inline-flex; align-items:center; gap:8px; }
+  .pi-fit input { width:22px; height:22px; }
+  .pi-fav { min-width:44px !important; }
 }
