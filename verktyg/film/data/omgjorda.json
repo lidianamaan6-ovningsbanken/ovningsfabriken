@@ -10323,5 +10323,180 @@
    "Våga utmana",
    "Ta bollen tillbaka"
   ]
+ },
+ "svb22966": {
+  "name": "Pendelspel – högst tre passningar",
+  "fmt": "Två lag + 2 MV",
+  "kit": {
+   "a": 3,
+   "b": 3,
+   "j": 0,
+   "gk": 2,
+   "goals": 0,
+   "cones": 4,
+   "balls": 2,
+   "players": 8
+  },
+  "min": 8,
+  "max": 12,
+  "andring": "Laget får en poäng när bollen går från den ena målvakten till den andra på högst tre passningar.",
+  "org": "Yta cirka 15 × 12 meter. En målvakt på varje kortsida och två lag med lika många i varje. Två bollar och västar.",
+  "rules": "Varje lag har en boll och spelar den från kortsida till kortsida. Målvakterna spelar med båda lagen och passar tillbaka till den färg bollen kom ifrån. Högst tre passningar mellan målvakterna ger en poäng. Stegring: målvakterna tar bollen med händerna och rullar ut den. Stegring 2: en boll och fritt spel; poäng när laget når andra målvakten utan att motståndarna bryter.",
+  "points": [
+   "Titta upp",
+   "Spela framåt",
+   "Spelbar för målvakten",
+   "Räkna passningarna"
+  ]
+ },
+ "svb22973": {
+  "name": "Passningsspel – high five med andra laget",
+  "fmt": "Två lag",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 2,
+   "players": 8
+  },
+  "min": 6,
+  "max": 12,
+  "andring": "Efter passningen springer passaren och gör high five med en spelare i det andra laget.",
+  "org": "Yta cirka 15 × 12 meter. Två lag med en boll per lag.",
+  "rules": "Lagen passar sin boll inom laget. Efter varje passning springer passaren till en spelare i det andra laget och gör high five, innan den gör sig spelbar igen. Stegring: kullerbytta i stället för high five.",
+  "points": [
+   "Passa och spring",
+   "Titta upp",
+   "Spelbar igen",
+   "Ha roligt"
+  ]
+ },
+ "svb22981": {
+  "name": "Nummerboll – passaren pressar direkt",
+  "fmt": "5 spelare",
+  "kit": {
+   "a": 5,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 1,
+   "players": 5
+  },
+  "min": 4,
+  "max": 10,
+  "andring": "Den som har passat pressar direkt mottagaren, som har högst två tillslag på sig.",
+  "org": "Yta cirka 15 × 12 meter. Spelarna har varsitt nummer. En eller två bollar.",
+  "rules": "Nummer 1 passar till nummer 2, som passar till nummer 3, och så vidare. Efter passningen springer passaren mot mottagaren och försöker ta tillbaka bollen innan den spelas vidare. Mottagaren har två tillslag.",
+  "points": [
+   "Vet vem du ska passa",
+   "Titta före",
+   "Två tillslag",
+   "Pressa direkt"
+  ]
+ },
+ "svb22984": {
+  "name": "Fyra sidor – två sidor i rad",
+  "fmt": "Alla med boll",
+  "kit": {
+   "a": 6,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 6,
+   "players": 6
+  },
+  "min": 4,
+  "max": 12,
+  "andring": "Ledaren ropar två sidor. Spelarna driver först till den ena och sedan direkt till den andra.",
+  "org": "Yta cirka 15 × 12 meter. Sidorna får namn eller nummer. En boll per spelare och koner.",
+  "rules": "Spelarna driver mot den sida ledaren ropar. Med två sidor i ropet ska de nudda den första sidan och sedan driva till den andra. Stegring: ledaren ropar en ny sida innan spelarna hunnit fram. Stegring 2: en spelare utan boll försöker ta bollen från de andra.",
+  "points": [
+   "Lyssna",
+   "Titta upp",
+   "Vänd snabbt",
+   "Boll nära foten"
+  ]
+ },
+ "svb23196": {
+  "name": "Spel 3 mot 3 – driv genom konmålen",
+  "fmt": "3 mot 3",
+  "kit": {
+   "a": 3,
+   "b": 3,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 8,
+   "balls": 4,
+   "players": 6
+  },
+  "min": 6,
+  "max": 8,
+  "andring": "Två konmål per lag. Mål räknas bara när bollen drivs genom konmålet, inte passas.",
+  "org": "Liten plan med två konmål på varje kortlinje. Två lag om tre. Bollar, västar och koner.",
+  "rules": "Spel 3 mot 3 i aktuell ålders spelform eller mindre. Laget gör mål genom att driva bollen genom ett av motståndarnas två konmål. Är det ena konmålet stängt, byt till det andra.",
+  "points": [
+   "Våga driva",
+   "Titta efter det öppna målet",
+   "Hjälp till i försvaret",
+   "Ha roligt"
+  ]
+ },
+ "svb23200": {
+  "name": "Spel 5 mot 5 – skjut ner bollarna",
+  "fmt": "5 mot 5",
+  "kit": {
+   "a": 5,
+   "b": 5,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 6,
+   "balls": 6,
+   "players": 10
+  },
+  "min": 10,
+  "max": 10,
+  "andring": "Varje lag har tre bollar på koner på sin kortlinje. Laget som skjuter ner alla tre först vinner.",
+  "org": "Plan för spelformen 5 mot 5 eller mindre. Tre koner med en boll på varje kortlinje. Bollar, västar och koner.",
+  "rules": "Spel 5 mot 5. Mål görs genom att skjuta ner bollarna från konerna på motståndarnas kortlinje. Varje nedskjuten boll ger en poäng. När alla tre är nere börjar en ny match.",
+  "points": [
+   "Sikta noga",
+   "Spela fram till ett bra läge",
+   "Försvara konerna",
+   "Byt sida"
+  ]
+ },
+ "svb23201": {
+  "name": "Spel 7 mot 7 – mål efter inlägg räknas dubbelt",
+  "fmt": "7 mot 7",
+  "kit": {
+   "a": 6,
+   "b": 6,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 8,
+   "balls": 6,
+   "players": 14
+  },
+  "min": 14,
+  "max": 14,
+  "andring": "Ett mål som kommer efter en passning från kanten in i straffområdet räknas dubbelt.",
+  "org": "Plan för spelformen 7 mot 7 med två mål och målvakter. Bollar, västar och koner.",
+  "rules": "Vanligt spel 7 mot 7 med målvakter. Lagen försöker spela ut bollen till kanten och slå in den mot mål. Mål efter inlägg från kanten ger två mål.",
+  "points": [
+   "Spela ut till kanten",
+   "Fyll straffområdet",
+   "Inlägg i fart",
+   "Avsluta direkt"
+  ]
  }
 }

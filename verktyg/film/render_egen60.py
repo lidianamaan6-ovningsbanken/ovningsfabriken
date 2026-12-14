@@ -69,9 +69,9 @@ S0 = [(36, 40), (50, 36), (64, 40), (36, 60), (50, 64), (64, 60)]
 team(d, 'b', B, S0, [''] * 6)
 bs = [d.newball(rec(d, f'b{i}', 0)) for i in range(6)]
 for i, (x, y) in enumerate(S0):
-    driv(d, f'b{i}', bs[i], 0.6 + 0.05 * i, [(x, 12 + (i % 3) * 2)], 1.4)
-    driv(d, f'b{i}', bs[i], 2.2 + 0.05 * i, [(x, 50 + (i % 3) * 3)], 1.2)
-    driv(d, f'b{i}', bs[i], 3.5 + 0.05 * i, [(x, 86 - (i % 3) * 2)], 1.2)
+    driv(d, f'b{i}', bs[i], 0.6 + 0.05 * i, [(x, 12 + (i // 3) * 8)], 1.4)
+    driv(d, f'b{i}', bs[i], 2.2 + 0.05 * i, [(x, 44 + (i // 3) * 12)], 1.2)
+    driv(d, f'b{i}', bs[i], 3.5 + 0.05 * i, [(x, 80 + (i // 3) * 8)], 1.2)
     driv(d, f'b{i}', bs[i], 5.0 + 0.05 * i, [(22 + (i % 3) * 4, 30 + i * 8)], 1.8)
 fp = [(0, 'Fyra sidor med namn', 'Ledaren ropar.'),
       (0.5, '"Ett och tre!"', 'Nudda första sidan.'),
