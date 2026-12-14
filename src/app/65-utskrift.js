@@ -169,6 +169,7 @@ function utskriftBlock(ex) {
   }
 }
 
+const utFys = ex => { const b = ex && ex.fromBank ? bankById(ex.basedOn) : null; return ['prev', 'fys'].includes(b ? catOf(b) : exCat(ex)); };
 /* ---------- Övningssidan: samma rubriker och numrerade steg som utskriften ---------- */
 {
   const f0 = detHTML;
@@ -178,7 +179,7 @@ function utskriftBlock(ex) {
     if (!m) return h;
     const steg = ovnSteg(m[1]);
     const ny = '<section class="det-sec"><h3>Så går det till</h3>' + (steg.length > 1 ? '<ol class="det-steg">' + steg.map(s => '<li>' + s + '</li>').join('') + '</ol>' : '<p>' + m[1] + '</p>') + '</section>';
-    return h.replace('<section class="det-sec"><h3>Så går det till</h3>', '<section class="det-sec"><h3>Organisation</h3>').replace('<section class="det-sec"><h3>Ordning och tid</h3>', '<section class="det-sec"><h3>Organisation</h3>').replace(m[0], ny);
+    return h.replace('<section class="det-sec"><h3>Så går det till</h3>', '<section class="det-sec"><h3>Organisation</h3>').replace('<section class="det-sec"><h3>Ordning och tid</h3>', utFys(ex) ? '<section class="det-sec"><h3>Ordning och tid</h3>' : '<section class="det-sec"><h3>Organisation</h3>').replace(m[0], ny);
   };
 }
 (function () {
