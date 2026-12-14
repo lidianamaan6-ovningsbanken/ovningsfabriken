@@ -10848,5 +10848,180 @@
    "Passa med insidan",
    "Byt plats snabbt"
   ]
+ },
+ "svb22908": {
+  "name": "Rädd om fötterna – rädda med en passning",
+  "fmt": "Två lag",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 8,
+   "players": 8
+  },
+  "min": 8,
+  "max": 12,
+  "andring": "Den som blir träffad räddas när en lagkamrat passar en boll mellan dess ben.",
+  "org": "Yta cirka 15 × 12 meter. Två lag med lika många spelare, var sin boll. Västar och koner.",
+  "rules": "Spelarna försöker pricka en motståndare från knät och nedåt med sin boll. Den som blir träffad ställer sig bredbent. En lagkamrat räddar genom att passa en boll mellan benen. Laget som först har tagit alla motståndare samtidigt vinner.",
+  "points": [
+   "Sikta lågt",
+   "Passa med insidan",
+   "Titta upp",
+   "Rädda din kompis"
+  ]
+ },
+ "svb22904": {
+  "name": "Knock out – poäng med egen boll kvar",
+  "fmt": "Alla med boll",
+  "kit": {
+   "a": 8,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 8,
+   "players": 8
+  },
+  "min": 6,
+  "max": 12,
+  "andring": "Den som sparkar ut en annans boll får en poäng, men bara om den har kvar sin egen boll vid foten.",
+  "org": "Yta cirka 15 × 12 meter. Alla har var sin boll. Koner och västar.",
+  "rules": "Spelarna försöker sparka ut de andras bollar och samtidigt behålla sin egen. Lyckas det med egen boll kvar ger det en poäng. Den som blir av med bollen hoppar på ett ben och hämtar den och byter ben på vägen tillbaka.",
+  "points": [
+   "Skydda din boll",
+   "Titta upp",
+   "Boll nära foten",
+   "Välj rätt tillfälle"
+  ]
+ },
+ "svb10615": {
+  "name": "Parfotboll – båda i paret ska röra bollen",
+  "fmt": "3 par mot 3 par",
+  "kit": {
+   "a": 6,
+   "b": 6,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 8,
+   "balls": 4,
+   "players": 12
+  },
+  "min": 12,
+  "max": 12,
+  "andring": "Ett mål räknas bara om båda i paret har rört bollen under anfallet.",
+  "org": "Spelplan cirka 25 × 20 meter med två små mål. Tolv barn i par. Bollar, koner och västar.",
+  "rules": "Spel tre par mot tre par där varje par håller varandra i händerna. Släpper paret taget går bollen över till motståndarna. Mål räknas när båda i paret har rört bollen.",
+  "points": [
+   "Håll i handen",
+   "Prata med din kompis",
+   "Passa till varandra",
+   "Skjut tillsammans"
+  ]
+ },
+ "svb10590": {
+  "name": "Spelbarhet – passa och byt plats",
+  "fmt": "6 + 2 passiva",
+  "kit": {
+   "a": 6,
+   "b": 2,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 8,
+   "balls": 3,
+   "players": 8
+  },
+  "min": 8,
+  "max": 8,
+  "andring": "Den som har passat ska springa till en ny plats innan den får bollen igen.",
+  "org": "Yta cirka 20 × 15 meter. Sex barn med tre bollar och två passiva försvarare. Bollar, koner och västar.",
+  "rules": "De sex barnen passar de tre bollarna till varandra. Efter passningen springer passaren till en ny plats. De två försvararna är passiva och täcker bort spelare utan boll. Byt försvarare.",
+  "points": [
+   "Passa och spring",
+   "Hitta en fri yta",
+   "Visa dig",
+   "Titta upp"
+  ]
+ },
+ "svb10583": {
+  "name": "Markera – tre sekunder på sig",
+  "fmt": "2 mot 1 + 1",
+  "kit": {
+   "a": 2,
+   "b": 2,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 2,
+   "players": 4
+  },
+  "min": 4,
+  "max": 4,
+  "andring": "B har bara tre sekunder på sig att passa vidare till D.",
+  "org": "Yta cirka 15 × 10 meter. Fyra barn. Bollar, koner och västar.",
+  "rules": "A passar till B. C markerar B och försöker hindra passningen till D, som B ska slå inom tre sekunder. Sedan omvänd ordning: D passar till C och B markerar. Byt uppgifter.",
+  "points": [
+   "Vänd snabbt",
+   "Skydda bollen",
+   "Markera tätt",
+   "Läs passningen"
+  ]
+ },
+ "svb65534": {
+  "name": "Inlägg på mellanstor plan – målvakten ropar",
+  "fmt": "MV + 5 mot 3 + MV",
+  "kit": {
+   "a": 6,
+   "b": 3,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 10,
+   "balls": 6,
+   "players": 11
+  },
+  "min": 11,
+  "max": 13,
+  "andring": "Målvakten ropar högt vid varje inlägg: 'Min!' när den tar bollen och 'Bort!' när en försvarare ska rensa.",
+  "org": "Yta cirka 30 × 65 meter med två mål, korridorer och konmål. Två målvakter och nio utespelare. Bollar, koner och västar.",
+  "rules": "X1 passar till X2 och bollen spelas ut till en kantspelare. Kantspelaren väljer tidigt inlägg, sent inlägg eller inspel bakåt. Målvakten ropar vid varje inlägg. Vinner lag O bollen spelar laget i de centrala korridorerna mot konmålen. Återerövrar lag X bollen spelas den ut till en yttre korridor. Byt målvakt. Avsluta med kort återkoppling: vad, varför och hur.",
+  "points": [
+   "Ropa tidigt och tydligt",
+   "Läs inlägget",
+   "Ta bollen högst upp",
+   "Starta spelet snabbt"
+  ]
+ },
+ "svb65533": {
+  "name": "Inlägg i smålagsspel – snabb igångsättning",
+  "fmt": "MV + 4 mot 3 + MV",
+  "kit": {
+   "a": 4,
+   "b": 3,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 10,
+   "balls": 6,
+   "players": 9
+  },
+  "min": 9,
+  "max": 11,
+  "andring": "Målvakten får en poäng för varje inlägg den tar och en extra poäng om den sätter igång spelet inom tre sekunder.",
+  "org": "Yta cirka 40 × 65 meter med två mål och korridorer. Två målvakter och sju utespelare. Bollar, koner och västar.",
+  "rules": "X1 driver i en yttre korridor och väljer tidigt inlägg, sent inlägg i luften eller inspel bakåt längs marken. Tar målvakten bollen startar den spelet snabbt till en medspelare i den centrala korridoren. Återerövrar lag X bollen spelas den ut till X2 och övningen upprepas. Byt målvakt och sida. Avsluta med kort återkoppling: vad, varför och hur.",
+  "points": [
+   "Positionera dig efter bollen",
+   "Ta bollen säkert",
+   "Titta upp direkt",
+   "Snabb igångsättning"
+  ]
  }
 }
