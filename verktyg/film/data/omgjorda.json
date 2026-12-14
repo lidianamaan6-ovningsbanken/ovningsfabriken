@@ -8573,5 +8573,180 @@
    "Händerna som en korg",
    "Byt målvakt ofta"
   ]
+ },
+ "svb200": {
+  "name": "Fallteknik från knä – först med förvarning",
+  "fmt": "2 barn",
+  "kit": {
+   "a": 0,
+   "b": 0,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 4,
+   "players": 2
+  },
+  "min": 2,
+  "max": 2,
+  "andring": "Skytten pekar först åt vilket håll bollen kommer. Efter fem lyckade fångster skjuter skytten utan förvarning.",
+  "org": "Två barn och två mål, eller konmål, 5–8 meter isär. Bollar.",
+  "rules": "A står på knä med rak rygg och 90 graders vinkel i knäleden. B pekar och skjuter bollen vid sidan om A, som viker överkroppen åt sidan och fångar. Efter fem lyckade: ingen förvarning. Byt efter 4–6 upprepningar. Stegring: kasta sig från stående.",
+  "points": [
+   "Rak rygg",
+   "Fall åt sidan – inte bakåt",
+   "Fånga med båda händer",
+   "Titta på bollen"
+  ]
+ },
+ "svb199": {
+  "name": "Greppteknik midjehöjd – varannan med studs",
+  "fmt": "2 barn",
+  "kit": {
+   "a": 0,
+   "b": 0,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 4,
+   "players": 2
+  },
+  "min": 2,
+  "max": 2,
+  "andring": "Varannan boll kastas med en studs framför målvakten, som fångar den i midjehöjd efter studsen.",
+  "org": "Två barn och två mål, eller konmål, 5–8 meter isär. Bollar.",
+  "rules": "A kastar eller skjuter bollen i midjehöjd till B, som fångar. B kastar tillbaka till A. Varannan boll studsar framför mottagaren först.",
+  "points": [
+   "Gå ner mot bollen",
+   "Händerna som en korg",
+   "Bollen in mot magen",
+   "Följ bollen efter studsen"
+  ]
+ },
+ "svb196": {
+  "name": "Spel 3 mot 3 – alla ska ha rört bollen",
+  "fmt": "3 mot 3 + 2 MV",
+  "kit": {
+   "a": 3,
+   "b": 3,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 6,
+   "players": 8
+  },
+  "min": 8,
+  "max": 8,
+  "andring": "Ett mål räknas bara om alla tre i laget har rört bollen i anfallet.",
+  "org": "Spelplan cirka 25 × 20 meter med ett mål i varje ände. Åtta barn, bollar, koner och västar.",
+  "rules": "Spel 3 mot 3 med målvakter. Är ni fler, gör fler planer så att alla är aktiva. Byt målvakt efter några minuter.",
+  "points": [
+   "Hitta den som inte rört bollen",
+   "Gör planen stor",
+   "Målvakt: grundposition",
+   "Byt målvakt ofta"
+  ]
+ },
+ "svb195": {
+  "name": "Igångsättning – utkast och spel framåt",
+  "fmt": "6 mot 6 + 2 MV",
+  "kit": {
+   "a": 6,
+   "b": 6,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 8,
+   "balls": 6,
+   "players": 14
+  },
+  "min": 14,
+  "max": 14,
+  "andring": "Spelet sätts igång med utkast i stället för utspark. Igångsättningspoängen kräver att mottagaren spelar bollen framåt till en medspelare.",
+  "org": "Spelplan cirka 50 × 60 meter med ett mål i varje ände. Två målvakter, tolv utespelare, bollar, koner och västar.",
+  "rules": "Fritt spel 6 mot 6 med målvakter. När bollen går ut sätter målvakten igång spelet med utkast. Mål ger en poäng. Ett utkast som når en medspelare, som sedan spelar framåt till en annan medspelare, ger också en poäng.",
+  "points": [
+   "Målvakt: hitta den fria",
+   "Kasta lätt och rakt",
+   "Mottagare: vänd och spela framåt",
+   "Gör planen stor"
+  ]
+ },
+ "svb193": {
+  "name": "Igångsättning – utkast inom tre sekunder",
+  "fmt": "2 MV + 4 utespelare",
+  "kit": {
+   "a": 4,
+   "b": 0,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 4,
+   "players": 6
+  },
+  "min": 6,
+  "max": 6,
+  "andring": "Efter räddningen har målvakten tre sekunder på sig att kasta ut bollen.",
+  "org": "Spelplan cirka 45 × 35 meter med ett mål i varje ände. Sex spelare, bollar och koner.",
+  "rules": "A skjuter rakt på målvakt 1. Målvakten kastar ut till B inom tre sekunder. B passar till C som avslutar mot målvakt 2. Målvakt 2 kastar ut till D inom tre sekunder, och D passar till A som avslutar mot målvakt 1. Byt så att alla får vara målvakt.",
+  "points": [
+   "Fånga säkert",
+   "Titta upp direkt",
+   "Kasta snabbt och rakt",
+   "Mottagare: spelbar i tid"
+  ]
+ },
+ "svb192": {
+  "name": "Speldjup bakåt – målvakten två tillslag",
+  "fmt": "5 mot 5 + 2 MV",
+  "kit": {
+   "a": 5,
+   "b": 5,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 8,
+   "balls": 6,
+   "players": 12
+  },
+  "min": 12,
+  "max": 12,
+  "andring": "Målvakten får högst två tillslag. Inga avslut.",
+  "org": "Spelplan cirka 45 × 35 meter med ett mål och straffområde i varje ände. Två målvakter, tio utespelare, bollar, koner och västar.",
+  "rules": "Spel 5 mot 5 plus målvakter utan avslut. Utespelarna får inte gå in i motståndarnas straffområde förrän bollen spelats dit. Passning till målvakten följt av ett lyckat uppspel ger en poäng. Därefter måste bollen spelas över mittlinjen innan laget kan få poäng igen.",
+  "points": [
+   "Målvakt: ta emot bort från pressen",
+   "Två tillslag – tänk före",
+   "Gör planen stor",
+   "Över mittlinjen igen"
+  ]
+ },
+ "svb190": {
+  "name": "Friläge 4 mot 2 – avslut inom tio sekunder",
+  "fmt": "2 mot 2 + 2 jokrar + 2 MV",
+  "kit": {
+   "a": 2,
+   "b": 2,
+   "j": 2,
+   "gk": 2,
+   "goals": 2,
+   "cones": 6,
+   "balls": 6,
+   "players": 8
+  },
+  "min": 8,
+  "max": 8,
+  "andring": "Anfallet ska avslutas inom tio sekunder. Annars får försvararna bollen.",
+  "org": "Spelplan cirka 30 × 18 meter med ett mål i varje ände. Två målvakter, sex utespelare, bollar, koner och västar.",
+  "rules": "Spel 2 mot 2 plus två jokrar som alltid är med det anfallande laget – alltså 4 mot 2. Laget spelar sig fram till frilägen och avslutar inom tio sekunder. När anfallet bryts ställer jokrarna om och anfaller mot andra målet.",
+  "points": [
+   "Spela dig till friläge",
+   "Avsluta i tid",
+   "Målvakt: gå ut och minska vinkeln",
+   "Jokrar: ställ om snabbt"
+  ]
  }
 }

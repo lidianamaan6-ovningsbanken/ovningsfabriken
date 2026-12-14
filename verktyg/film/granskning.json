@@ -1,37 +1,37 @@
 {
- "svb378": {
-  "fil": "render_egen49.py",
-  "titel": "Upphoppsteknik Ansatssteg och knät upp",
+ "svb200": {
+  "fil": "render_egen50.py",
+  "titel": "Fallteknik från knä Först med förvarning",
   "fel": []
  },
- "svb379": {
-  "fil": "render_egen49.py",
-  "titel": "Boxteknik Boxa till zonen",
+ "svb199": {
+  "fil": "render_egen50.py",
+  "titel": "Greppteknik midjehöjd Varannan med studs",
   "fel": []
  },
- "svb380": {
-  "fil": "render_egen49.py",
-  "titel": "Inlägg Ropa \"Min!\" först",
+ "svb196": {
+  "fil": "render_egen50.py",
+  "titel": "Spel 3 mot 3 Alla ska ha rört bollen",
   "fel": []
  },
- "svb1991": {
-  "fil": "render_egen49.py",
-  "titel": "Ambulansleken Bara ett sjukhus öppet",
+ "svb195": {
+  "fil": "render_egen50.py",
+  "titel": "Igångsättning Utkast och spel framåt",
   "fel": []
  },
- "svb362": {
-  "fil": "render_egen49.py",
-  "titel": "Greppteknik bröst- och ansiktshöjd Från kast till skott",
+ "svb193": {
+  "fil": "render_egen50.py",
+  "titel": "Igångsättning Utkast inom tre sekunder",
   "fel": []
  },
- "svb361": {
-  "fil": "render_egen49.py",
-  "titel": "Greppteknik längs marken Rulla tillbaka genom målet",
+ "svb192": {
+  "fil": "render_egen50.py",
+  "titel": "Speldjup bakåt Målvakten två tillslag",
   "fel": []
  },
- "svb360": {
-  "fil": "render_egen49.py",
-  "titel": "Spel 4 mot 4 Låga mål räknas dubbelt",
+ "svb190": {
+  "fil": "render_egen50.py",
+  "titel": "Friläge 4 mot 2 Avslut inom tio sekunder",
   "fel": []
  }
 }
