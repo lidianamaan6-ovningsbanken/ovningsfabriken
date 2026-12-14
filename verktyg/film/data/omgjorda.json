@@ -9798,5 +9798,180 @@
    "Passa in i zonen",
    "Ta emot i fart"
   ]
+ },
+ "svb54": {
+  "name": "Spel 6 mot 6 – mål efter överlappning räknas dubbelt",
+  "fmt": "6 + MV mot 6 + MV",
+  "kit": {
+   "a": 6,
+   "b": 6,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 8,
+   "balls": 6,
+   "players": 14
+  },
+  "min": 14,
+  "max": 16,
+  "andring": "Ett mål som kommer efter en överlappning räknas dubbelt.",
+  "org": "Spelplan cirka 50 × 60 meter med två mål. Två lag om sex och två målvakter. Bollar, koner och västar.",
+  "rules": "Fritt spel 6 mot 6 med målvakter. Lagen försöker skapa överlappningar på kanterna. Mål efter att en överlappande spelare haft bollen räknas som två.",
+  "points": [
+   "Utmana inåt",
+   "Överlappa i fart",
+   "Passa i rätt ögonblick",
+   "Avsluta efter inlägget"
+  ]
+ },
+ "svb53": {
+  "name": "Överlappning med kantspelare – inlägg direkt",
+  "fmt": "4 + 2 + MV mot 4 + 2 + MV",
+  "kit": {
+   "a": 6,
+   "b": 6,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 10,
+   "balls": 6,
+   "players": 14
+  },
+  "min": 14,
+  "max": 16,
+  "andring": "Efter överlappningen ska kantspelaren eller överlapparen slå ett inlägg direkt; mål på inlägget räknas dubbelt.",
+  "org": "Spelplan cirka 45 × 60 meter med ytterzoner längs sidorna och två mål. Två lag om sex, varav två kantspelare per lag i ytterzonerna, och två målvakter. Bollar, koner och västar.",
+  "rules": "Spel 4 mot 4 med målvakter i mitten. Innan laget får göra mål ska bollen ut till en kantspelare och en spelare ska överlappa. Mål direkt på inlägg efter överlappningen ger två mål.",
+  "points": [
+   "Spela ut till kanten",
+   "Överlappa utanför",
+   "Inlägg i fart",
+   "Fyll straffområdet"
+  ]
+ },
+ "svb51": {
+  "name": "Överlappning – avslut på konmål",
+  "fmt": "2 mot 1",
+  "kit": {
+   "a": 10,
+   "b": 2,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 12,
+   "balls": 6,
+   "players": 12
+  },
+  "min": 12,
+  "max": 14,
+  "andring": "Efter överlappningen avslutar X1 genom att passa bollen genom ett konmål i stället för att bara driva vidare.",
+  "org": "Yta cirka 45 × 30 meter med två konmål i bortre änden. Tolv spelare i led och två försvarare. Bollar och koner.",
+  "rules": "X1 passar till X2 som utmanar O1. X1 överlappar och får bollen av X2. X1 tar emot, driver och passar genom ett av konmålen. Sedan ställer sig X1 bakom X3. Byt försvarare efter en stund.",
+  "points": [
+   "Utmana försvararen",
+   "Överlappa i fart",
+   "Passa när försvararen kliver",
+   "Avsluta med kvalitet"
+  ]
+ },
+ "svb50": {
+  "name": "Väggspel ger poäng – med joker",
+  "fmt": "6 + MV mot 6 + MV + J",
+  "kit": {
+   "a": 6,
+   "b": 6,
+   "j": 1,
+   "gk": 2,
+   "goals": 2,
+   "cones": 8,
+   "balls": 6,
+   "players": 15
+  },
+  "min": 15,
+  "max": 17,
+  "andring": "En joker spelar med det bollhållande laget. Väggspel via jokern räknas som ett lyckat väggspel.",
+  "org": "Spelplan cirka 50 × 40 meter med två mål. Två lag om sex, en joker och två målvakter. Bollar, koner och västar.",
+  "rules": "Spel 6 mot 6 med målvakter och en joker. Lyckat väggspel ger en poäng, mål ger en poäng och mål direkt efter väggspel ger tre poäng.",
+  "points": [
+   "Utmana och spela vägg",
+   "Jokern: spela direkt",
+   "Löp efter passningen",
+   "Avsluta direkt efter väggen"
+  ]
+ },
+ "svb49": {
+  "name": "Väggspel i mittzonen – avslut inom fem sekunder",
+  "fmt": "5 + MV mot 5 + MV + 2 J",
+  "kit": {
+   "a": 5,
+   "b": 5,
+   "j": 2,
+   "gk": 2,
+   "goals": 2,
+   "cones": 10,
+   "balls": 6,
+   "players": 14
+  },
+  "min": 14,
+  "max": 16,
+  "andring": "Efter väggspelet i mittzonen har laget fem sekunder på sig att göra mål.",
+  "org": "Spelplan cirka 80 × 40 meter med en mittzon på 40 × 40 meter och två mål. Två lag om fem, två jokrar och två målvakter. Bollar, koner och västar.",
+  "rules": "Spel 5 mot 5 med målvakter och två jokrar som spelar med det bollhållande laget. Lyckat väggspel i mittzonen ger en poäng. Därefter spelar laget in i anfallszonen och ska avsluta inom fem sekunder. Ingen spelare får stå i egen försvarszon.",
+  "points": [
+   "Vägg i mittzonen",
+   "Spela framåt direkt",
+   "Löp in i anfallszonen",
+   "Avsluta i tid"
+  ]
+ },
+ "svb47": {
+  "name": "Spelbredd och speldjup – tre konmål att välja på",
+  "fmt": "6 + MV mot 6 + MV",
+  "kit": {
+   "a": 6,
+   "b": 6,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 14,
+   "balls": 6,
+   "players": 14
+  },
+  "min": 14,
+  "max": 16,
+  "andring": "Det finns tre konmål på varje planhalva: ett centralt och två på kanterna. Passerar laget ett kantkonmål får det avsluta direkt.",
+  "org": "Spelplan cirka 50 × 60 meter med två mål och tre konmål på varje planhalva. Två lag om sex och två målvakter. Bollar, koner och västar.",
+  "rules": "Spel 6 mot 6 med målvakter. Laget ska driva eller passa bollen genom ett av konmålen på motståndarnas halva innan det får avsluta. Variant: fritt spel och extra poäng efter drivning eller passning genom ett konmål.",
+  "points": [
+   "Gör planen bred",
+   "Byt sida om mitten är stängd",
+   "Löp på djupet",
+   "Avsluta efter konmålet"
+  ]
+ },
+ "svb46": {
+  "name": "Väggspel – X2 väljer vägg eller vändning",
+  "fmt": "1 mot 1 + vägg",
+  "kit": {
+   "a": 5,
+   "b": 1,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 8,
+   "balls": 4,
+   "players": 6
+  },
+  "min": 6,
+  "max": 8,
+  "andring": "Om försvararen följer X1 får X2 i stället vända upp och passa X3 själv.",
+  "org": "Yta cirka 25 × 15 meter. Fem spelare i led och en försvarare i mitten. Bollar, koner och västar.",
+  "rules": "X1 utmanar O1 och X2 gör sig spelbar. X1 spelar vägg med X2. Följer försvararen X1 vänder X2 upp och passar till X3 själv. X1 ställer sig bakom X3 och X2 bakom X5. Sedan börjar X3 åt andra hållet. Byt försvarare.",
+  "points": [
+   "Utmana försvararen",
+   "Gör dig spelbar i vinkel",
+   "Läs försvararen",
+   "Passa med kvalitet"
+  ]
  }
 }
