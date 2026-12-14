@@ -1,37 +1,37 @@
 {
- "svb370": {
-  "fil": "render_egen48.py",
-  "titel": "Friläge 2 mot 1 Avslut inne i zonen",
+ "svb378": {
+  "fil": "render_egen49.py",
+  "titel": "Upphoppsteknik Ansatssteg och knät upp",
   "fel": []
  },
- "svb371": {
-  "fil": "render_egen48.py",
-  "titel": "Fånga djupledspassningen Rulla ut",
+ "svb379": {
+  "fil": "render_egen49.py",
+  "titel": "Boxteknik Boxa till zonen",
   "fel": []
  },
- "svb372": {
-  "fil": "render_egen48.py",
-  "titel": "Avstyra dribbling Poäng till målvakten",
+ "svb380": {
+  "fil": "render_egen49.py",
+  "titel": "Inlägg Ropa \"Min!\" först",
   "fel": []
  },
- "svb373": {
-  "fil": "render_egen48.py",
-  "titel": "Friläge Högst två tillslag",
+ "svb1991": {
+  "fil": "render_egen49.py",
+  "titel": "Ambulansleken Bara ett sjukhus öppet",
   "fel": []
  },
- "svb374": {
-  "fil": "render_egen48.py",
-  "titel": "Först till bollen Joker i mittzonen",
+ "svb362": {
+  "fil": "render_egen49.py",
+  "titel": "Greppteknik bröst- och ansiktshöjd Från kast till skott",
   "fel": []
  },
- "svb375": {
-  "fil": "render_egen48.py",
-  "titel": "Fånga volleyn Ovanför huvudet",
+ "svb361": {
+  "fil": "render_egen49.py",
+  "titel": "Greppteknik längs marken Rulla tillbaka genom målet",
   "fel": []
  },
- "svb377": {
-  "fil": "render_egen48.py",
-  "titel": "Fånga höga bollar Titta på tränaren",
+ "svb360": {
+  "fil": "render_egen49.py",
+  "titel": "Spel 4 mot 4 Låga mål räknas dubbelt",
   "fel": []
  }
 }

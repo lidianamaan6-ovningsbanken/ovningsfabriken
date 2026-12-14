@@ -8398,5 +8398,180 @@
    "Hoppa från ett eller två ben",
    "Fånga i högsta punkten"
   ]
+ },
+ "svb378": {
+  "name": "Upphoppsteknik – ansatssteg och knät upp",
+  "fmt": "3 MV",
+  "kit": {
+   "a": 0,
+   "b": 0,
+   "j": 0,
+   "gk": 3,
+   "goals": 2,
+   "cones": 0,
+   "balls": 2,
+   "players": 3
+  },
+  "min": 3,
+  "max": 3,
+  "andring": "Mottagaren tar ett ansatssteg framåt mot bollen och hoppar från ett ben, med det andra knät upp som skydd.",
+  "org": "Tre målvakter, två mål 10–15 meter isär och två bollar.",
+  "rules": "A och C har var sin boll. A kastar bollen högt mot B, som tar ett steg fram, hoppar upp och fångar. B går till mål 1. C kastar bollen mot A, som hoppar upp och fångar, och A går till mål 2. Variant: vinkla målen mot varandra.",
+  "points": [
+   "Ansatssteg mot bollen",
+   "Hoppa från ett ben",
+   "Knät upp som skydd",
+   "Fånga i högsta punkten"
+  ]
+ },
+ "svb379": {
+  "name": "Boxteknik – boxa till zonen",
+  "fmt": "3 MV",
+  "kit": {
+   "a": 0,
+   "b": 0,
+   "j": 0,
+   "gk": 3,
+   "goals": 2,
+   "cones": 6,
+   "balls": 2,
+   "players": 3
+  },
+  "min": 3,
+  "max": 3,
+  "andring": "Boxen ska landa i en zon markerad med koner runt mottagaren. Träff i zonen ger en poäng.",
+  "org": "Tre målvakter, två mål 10–15 meter isär och bollar. En zon med koner runt varje mottagare.",
+  "rules": "A kastar upp bollen och boxar den med två händer till B, och följer bollen. B kastar upp bollen och boxar den till C, och följer bollen. Räkna träffar i zonen.",
+  "points": [
+   "Knytnävarna ihop",
+   "Boxa genom bollen",
+   "Armarna sträcks rakt fram",
+   "Följ bollen"
+  ]
+ },
+ "svb380": {
+  "name": "Inlägg – ropa \"Min!\" först",
+  "fmt": "3 MV",
+  "kit": {
+   "a": 0,
+   "b": 0,
+   "j": 0,
+   "gk": 3,
+   "goals": 2,
+   "cones": 0,
+   "balls": 6,
+   "players": 3
+  },
+  "min": 3,
+  "max": 3,
+  "andring": "Målvakten ska ropa \"Min!\" innan hon eller han går ut mot bollen. Inget rop: bollen går till motståndaren.",
+  "org": "Tre målvakter, två mål 10–15 meter isär och bollar.",
+  "rules": "A slår ett inlägg mot B, som är målvakt samtidigt som C är motståndare. A slår sedan ett inlägg mot C, som är målvakt medan B är motståndare. Byt uppgifter efter några inlägg. Inläggen kan kastas, spelas in från marken eller på volley.",
+  "points": [
+   "Ropa \"Min!\" tidigt",
+   "Gå ut i rätt tid",
+   "Fånga i högsta punkten",
+   "Knät upp som skydd"
+  ]
+ },
+ "svb1991": {
+  "name": "Ambulansleken – bara ett sjukhus öppet",
+  "fmt": "Lek: hela gruppen",
+  "kit": {
+   "a": 12,
+   "b": 2,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 12,
+   "balls": 2,
+   "players": 14
+  },
+  "min": 10,
+  "max": 16,
+  "andring": "Bara ett av de tre sjukhusen är öppet åt gången. Tränaren pekar ut vilket.",
+  "org": "Tre sjukhus, ytor på cirka 3 × 3 meter markerade med koner. Två skumgummibollar.",
+  "rules": "Ett eller två barn är \"olyckor\" med skumgummibollar och kullar de andra. Den som blir kullad lägger sig på rygg. Fyra kompisar bär den skadade i armar och ben till det sjukhus som är öppet. Sedan är den skadade med igen. Olyckorna får inte kulla bärarna under transporten.",
+  "points": [
+   "Titta på tränaren",
+   "Samarbeta när ni bär",
+   "Lyft försiktigt",
+   "Snabbt tillbaka i leken"
+  ]
+ },
+ "svb362": {
+  "name": "Greppteknik bröst- och ansiktshöjd – från kast till skott",
+  "fmt": "3 barn med konmål",
+  "kit": {
+   "a": 0,
+   "b": 0,
+   "j": 0,
+   "gk": 3,
+   "goals": 0,
+   "cones": 6,
+   "balls": 3,
+   "players": 3
+  },
+  "min": 3,
+  "max": 3,
+  "andring": "Skytten börjar med att kasta bollen. Efter fem lyckade fångster i rad får skytten skjuta.",
+  "org": "Tre barn och tre konmål på rad, 10–15 meter mellan de yttre målen. Bollar.",
+  "rules": "A kastar bollen i bröst- eller ansiktshöjd till B, som fångar. B kastar till C, som fångar, och C tillbaka till B. Efter fem lyckade fångster går ni över till skott. Byt så att alla får stå i mitten.",
+  "points": [
+   "Händerna i W-grepp",
+   "Armbågarna in mot kroppen",
+   "Bollen mot bröstet",
+   "Titta på bollen hela vägen"
+  ]
+ },
+ "svb361": {
+  "name": "Greppteknik längs marken – rulla tillbaka genom målet",
+  "fmt": "3 barn med konmål",
+  "kit": {
+   "a": 0,
+   "b": 0,
+   "j": 0,
+   "gk": 3,
+   "goals": 0,
+   "cones": 6,
+   "balls": 3,
+   "players": 3
+  },
+  "min": 3,
+  "max": 3,
+  "andring": "Efter fångsten rullar målvakten bollen tillbaka genom skyttens konmål. Träff ger en poäng till målvakten.",
+  "org": "Tre barn och tre konmål på rad, 10–15 meter mellan de yttre målen. Bollar.",
+  "rules": "A skjuter längs marken till B, som fångar och rullar bollen genom A:s konmål. B skjuter till C, som fångar och rullar tillbaka genom B:s mål, och så vidare. Byt så att alla får stå i mitten.",
+  "points": [
+   "Gå ner bakom bollen",
+   "Händerna som en korg",
+   "Rulla ut lätt och rakt",
+   "Sikta på konmålet"
+  ]
+ },
+ "svb360": {
+  "name": "Spel 4 mot 4 – låga mål räknas dubbelt",
+  "fmt": "4 mot 4 + 2 MV",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 6,
+   "players": 10
+  },
+  "min": 10,
+  "max": 10,
+  "andring": "Mål på skott längs marken räknas dubbelt. Målvakterna tränar låga räddningar.",
+  "org": "Spelplan cirka 25 × 20 meter med ett mål i varje ände. Tio barn, bollar, koner och västar.",
+  "rules": "Spel 4 mot 4 med målvakter. Lagen byter ofta målvakt så att alla får stå i mål.",
+  "points": [
+   "Skjut lågt",
+   "Målvakt: ner bakom bollen",
+   "Händerna som en korg",
+   "Byt målvakt ofta"
+  ]
  }
 }
