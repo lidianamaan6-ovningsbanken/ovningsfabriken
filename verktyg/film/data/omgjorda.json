@@ -11373,5 +11373,180 @@
    "Spela bort från pressen",
    "Snabbt uppspel"
   ]
+ },
+ "svb103": {
+  "name": "Speldjup bakåt – skruvad passning framför löparen",
+  "fmt": "3 MV + 4 utespelare",
+  "kit": {
+   "a": 4,
+   "b": 0,
+   "j": 0,
+   "gk": 3,
+   "goals": 2,
+   "cones": 8,
+   "balls": 6,
+   "players": 7
+  },
+  "min": 7,
+  "max": 7,
+  "andring": "Passningen med skruv ska landa framför löparen så att den kan ta bollen i full fart.",
+  "org": "Två mål cirka 70–80 meter isär. Tre målvakter och fyra utespelare. Bollar, koner och västar.",
+  "rules": "Mv1 spelar bollen framför X1. X1 passar till Mv2, som slår en passning med skruv framför X2. X2 passar till Mv1, som spelar bollen framför X2 igen. Sedan fortsätter samma mönster via Mv3. Målvakterna byter uppgift.",
+  "points": [
+   "Passa framför löparen",
+   "Skruva bollen runt",
+   "Ta emot i fart",
+   "Titta upp före passningen"
+  ]
+ },
+ "svb102": {
+  "name": "Speldjup bakåt under press – två touch",
+  "fmt": "MV + 1 mot 1 + MV",
+  "kit": {
+   "a": 1,
+   "b": 1,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 6,
+   "players": 4
+  },
+  "min": 4,
+  "max": 4,
+  "andring": "Målvakten har två touch: ett för mottagningen och ett för uppspelet.",
+  "org": "Yta cirka 30 × 30 meter med två mål. Två målvakter och två utespelare. Bollar och koner.",
+  "rules": "Mv1 passar längs marken till Mv2. A pressar Mv2. Mv2 tar emot och gör ett kort uppspel till B, som avslutar mot Mv1. Sedan passar Mv2 till Mv1, B pressar och Mv1 spelar upp till A, som avslutar mot Mv2.",
+  "points": [
+   "Titta före bollen kommer",
+   "Ta emot bort från pressen",
+   "Kort och snabbt uppspel",
+   "Grundposition före skottet"
+  ]
+ },
+ "svb101": {
+  "name": "Målvakter: passa och följ – längs marken",
+  "fmt": "3 målvakter",
+  "kit": {
+   "a": 0,
+   "b": 0,
+   "j": 0,
+   "gk": 3,
+   "goals": 2,
+   "cones": 6,
+   "balls": 3,
+   "players": 3
+  },
+  "min": 3,
+  "max": 3,
+  "andring": "Alla passningar går längs marken och varje målvakt har högst två touch.",
+  "org": "Yta cirka 40 × 40 meter med två mål. Tre målvakter. Bollar och koner.",
+  "rules": "Mv1 passar till Mv2, som tar emot och passar till Mv3. Mv1 och Mv2 följer bollen efter passningarna. Mv3 driver bollen till Mv1:s startplats och passar till Mv1, som passar till Mv2. Byt riktning.",
+  "points": [
+   "Passa längs marken",
+   "Följ din passning",
+   "Öppen kropp vid mottagningen",
+   "Driv med blicken uppe"
+  ]
+ },
+ "svb100": {
+  "name": "Igångsättning med utkast – avslut inom fem sekunder",
+  "fmt": "3 MV + 14 utespelare",
+  "kit": {
+   "a": 7,
+   "b": 7,
+   "j": 0,
+   "gk": 3,
+   "goals": 2,
+   "cones": 10,
+   "balls": 8,
+   "players": 17
+  },
+  "min": 17,
+  "max": 17,
+  "andring": "Avslutet ska komma inom fem sekunder från utkastet.",
+  "org": "Spelplan cirka 70 × 40 meter med två mål. Tre målvakter och fjorton utespelare. Bollar, koner och västar.",
+  "rules": "Mv1 slår bollen som ett inlägg till Mv2. X1, X2 och X3 löper i djupled. Mv2 kastar ut till någon av dem, och anfallarna avslutar mot Mv3 och försvararen O1 inom fem sekunder. Övningen vänder med boll från Mv1 till Mv3, och nästa grupp anfaller mot O2 och Mv2. Målvakterna byter uppgift.",
+  "points": [
+   "Fånga och kasta direkt",
+   "Kasta framför löparen",
+   "Löp i djupled",
+   "Snabbt avslut"
+  ]
+ },
+ "svb99": {
+  "name": "Kontring från inlägg – avslut inom åtta sekunder",
+  "fmt": "3 MV + 4 mot 2 + MV",
+  "kit": {
+   "a": 6,
+   "b": 6,
+   "j": 0,
+   "gk": 3,
+   "goals": 2,
+   "cones": 10,
+   "balls": 8,
+   "players": 15
+  },
+  "min": 15,
+  "max": 15,
+  "andring": "Kontringen ska vara avslutad inom åtta sekunder från volleyn.",
+  "org": "Spelplan cirka 100 × 40 meter med två mål och en kontringszon. Tre målvakter och tolv utespelare. Bollar, koner och västar.",
+  "rules": "Mv3 slår ett inlägg mot Mv1. Mv1 fångar och spelar bollen på volley in i kontringszonen. X1–X4 löper för att avsluta mot O1, O2 och Mv2 inom åtta sekunder. Sedan vänder övningen: inlägg mot Mv2 och O3–O6 anfaller mot X5, X6 och Mv1. Byt in Mv3 efter några minuter.",
+  "points": [
+   "Ta inlägget högt",
+   "Volley in i ytan",
+   "Löp direkt",
+   "Avsluta snabbt"
+  ]
+ },
+ "svb98": {
+  "name": "Utkast till ytterzonen – två touch efter utkastet",
+  "fmt": "MV + 6 mot 6 + MV",
+  "kit": {
+   "a": 6,
+   "b": 6,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 10,
+   "balls": 6,
+   "players": 14
+  },
+  "min": 14,
+  "max": 14,
+  "andring": "Den som tar emot utkastet får högst två touch innan nästa passning.",
+  "org": "Spelplan cirka 50 × 60 meter med två mål och ytterzoner. Två målvakter och tolv utespelare. Bollar, koner och västar.",
+  "rules": "Spel 6 mot 6 med målvakter. Spelet startar alltid med att målvakten kastar ut längs marken till en medspelare i ytterzonen närmast eget mål. Motståndarna får inte försvara i ytterzonen vid utkastet. Därefter fritt spel. Variant: kast i luften till ytterzonen längst bort, och motståndarna får försvara.",
+  "points": [
+   "Kasta längs marken",
+   "Visa dig i ytterzonen",
+   "Två touch",
+   "Spela framåt direkt"
+  ]
+ },
+ "svb97": {
+  "name": "Målvakter: djupledspass och utspark – utan studs",
+  "fmt": "3 målvakter",
+  "kit": {
+   "a": 0,
+   "b": 0,
+   "j": 0,
+   "gk": 3,
+   "goals": 2,
+   "cones": 4,
+   "balls": 4,
+   "players": 3
+  },
+  "min": 3,
+  "max": 3,
+  "andring": "Utsparken ska gå in i målet utan att studsa.",
+  "org": "Två tomma mål cirka 40–60 meter isär. Tre målvakter. Bollar.",
+  "rules": "Mv1 spelar en djupledspassning till Mv2, som sparkar ut bollen mot det tomma målet. Mv3 tar en ny boll vid målet och spelar en djupledspassning till Mv1, som sparkar ut mot det andra tomma målet. Byt riktning.",
+  "points": [
+   "Passa framför medspelaren",
+   "Ta emot i fart",
+   "Sikta på målet",
+   "Utan studs"
+  ]
  }
 }
