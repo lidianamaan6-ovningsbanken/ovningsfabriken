@@ -5779,7 +5779,7 @@ const sessTotal = s => s.blocks.reduce((t, b) => t + (Number(b.min) || 0), 0);
 const todayStr = () => { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
 function persistSess() { try { localStorage.setItem(LS_S, JSON.stringify(SESS)); } catch (e) { } queueCoachSync('sessions', SESS); window.OF_MOLN?.changedLocally(); }
 function saveSess(s) { s.updatedAt = Date.now(); SESS[s.id] = s; persistSess(); if (db) db.doc('sessions/' + s.id).set(clone(s)).catch(() => { }); }
-function newSess(name) { return { id: 'pass-' + uid(), name: name || 'Träning ' + todayStr(), date: todayStr(), teamId: ST.team || '', players: ST.n, gk: ST.gk, focus: '', blocks: [], reflection: '', createdAt: Date.now(), updatedAt: Date.now() }; }
+function newSess(name) { return { id: 'pass-' + uid(), name: name || 'Träning ' + new Date(todayStr() + 'T12:00').toLocaleDateString('sv-SE', { weekday: 'short', day: 'numeric', month: 'short' }).replace(/\.$/, ''), date: todayStr(), teamId: ST.team || '', players: ST.n, gk: ST.gk, focus: '', blocks: [], reflection: '', createdAt: Date.now(), updatedAt: Date.now() }; }
 function snapEx(ex) { const x = clone(ex); ['adapting', 'animStatus', 'animErr', 'savedAt', 'removed', 'group', 'pending'].forEach(k => delete x[k]); return x; }
 function mkBlock(ex, kind, min) { return { id: 'blk-' + uid(), kind: kind || 'main', min: min || (KINDS.find(k => k[0] === kind) || KINDS[1])[2], ex: snapEx(ex), note: '' }; }
 async function syncSess() {
@@ -8413,7 +8413,7 @@ async function lpBuild(p, w, i) {
 /* ---------- Visning ---------- */
 const lpPhaseCls = stage => PHASES[phaseKey(stagePhase(stage))].cls;
 function lpChain(on) {
-  const st = [['SUP', 'Spelform'], ['Läroplan', 'Ålderskort'], ['Säsong', 'Teman'], ['Pass', 'Övningar']];
+  const st = [['Spelformer', 'Ålder och format'], ['Läroplan', 'Ålderskort'], ['Säsong', 'Teman'], ['Pass', 'Övningar']];
   return '<ol class="lp-chain" aria-label="Röd tråd">' + st.map((x, i) => '<li class="' + (i === on ? 'on' : i < on ? 'done' : '') + '"><b>' + x[0] + '</b><span>' + x[1] + '</span></li>').join('') + '</ol>';
 }
 function lpAgePick() {
@@ -9078,7 +9078,8 @@ function devHTML() {
     const better = rateNum(b.own[st]) > rateNum(a.own[st]), worse = rateNum(b.own[st]) < rateNum(a.own[st]);
     ins.push([better ? 'good' : worse ? 'bad' : 'info', '<b>' + esc(st) + '</b>: ' + RATE_IC[a.own[st]] + ' mot ' + esc(a.oppName || '–') + ' → ' + ds.length + ' genomförda pass → ' + RATE_IC[b.own[st]] + ' mot ' + esc(b.oppName || '–') + (better ? '. Betyget blev bättre – en ledtråd, inte ett bevis på att träningen gjorde skillnaden.' : worse ? '. Betyget blev sämre – titta på dina observationer innan du byter övning.' : '. Oförändrat betyg – fortsätt eller byt vinkel.'), '']);
   }));
-  h += '<section class="card dev-ins"><h3>Att tänka på</h3>' + (ins.length ? ins.slice(0, 8).map(([k, t, b]) => '<div class="ins ' + k + '"><i></i><p class="grow">' + t + '</p>' + b + '</div>').join('') : '<p class="small muted">' + (om.length ? 'Inget som sticker ut just nu. Fortsätt betygsätta efter matcherna.' : 'När du har betygsatt vårt eget spel efter en match (Match → öppna matchen → Vårt eget spel) visas här vad ni behöver träna och om det gav effekt.') + '</p>') + '</section>';
+  /* Tomt läge: kortet ”Så fylls Träningshistoriken på” förklarar redan vad som behövs */
+  if (ins.length || om.length) h += '<section class="card dev-ins"><h3>Att tänka på</h3>' + (ins.length ? ins.slice(0, 8).map(([k, t, b]) => '<div class="ins ' + k + '"><i></i><p class="grow">' + t + '</p>' + b + '</div>').join('') : '<p class="small muted">' + (om.length ? 'Inget som sticker ut just nu. Fortsätt betygsätta efter matcherna.' : 'När du har betygsatt vårt eget spel efter en match (Match → öppna matchen → Vårt eget spel) visas här vad ni behöver träna och om det gav effekt.') + '</p>') + '</section>';
   /* minuter per skede */
   h += '<section class="card"><div class="spread"><h3>Tränat per skede</h3><div class="mini-seg">' + [['4', '4 v'], ['8', '8 v'], ['all', 'Allt']].map(([v, l]) => '<button type="button" data-a="devRange" data-v="' + v + '" class="' + (R === v ? 'on' : '') + '">' + l + '</button>').join('') + '</div></div>';
   h += '<p class="small muted num">' + tot + ' minuter i huvudövningar och spel' + (lpf.length ? '. ★ = läroplanens tyngdpunkt för ' + lpAge() + ' år' : '') + '.</p>';
@@ -9961,7 +9962,7 @@ function workspaceTools() {
     ...(NO_AI ? [] : [['make', 'Övningar och progressioner', 'Ta fram övningar i flera steg utifrån spelskede och ålder.', NAV_IC.make]]),
     ['plan', ofIsJfa() ? 'Läroplan och säsong' : 'Säsongsplan', ofIsJfa() ? 'Se ålderskort och planera träningsperioder.' : 'Planera träningsperioder vecka för vecka.', workspaceIcon(1)],
   ];
-  return workspaceTop('Verktyg', 'Övningsfabriken') + '<div class="of-tools-grid">'
+  return workspaceTop('Verktyg', 'Rita, spara och planera') + '<div class="of-tools-grid">'
     + tools.map(([view, label, text, icon]) => '<button type="button" class="of-card of-tool" data-a="' + (view === 'plan' ? 'workspaceCurriculum' : 'view')
       + '" data-v="' + view + '"><span class="of-card-icon" aria-hidden="true">' + icon + '</span><strong>' + label + '</strong><span>' + text + '</span></button>').join('')
     + '</div>'
@@ -13834,7 +13835,7 @@ function passarIdag(b, n, gk) {
 }
 const PI_TXT = { direkt: 'Passar direkt', anpassning: 'Passar med anpassning', inte: 'Passar inte' };
 const piRad = r => r.status === 'inte' ? esc(r.why || 'Går inte att köra med ' + r.n + ' spelare')
-  : r.n + ' spelare · ' + esc(r.grupper) + ' · ' + esc(r.yta) + ' · ' + esc(r.mv);
+  : [r.n + ' spelare', r.grupper, r.yta === 'yta ej angiven' ? '' : r.yta, /målvakt/.test(r.grupper) ? '' : r.mv].filter(Boolean).map(esc).join(' · ');
 const piBadge = r => r.status !== 'inte' && r.granskad === false ? '<span class="pi pi-ogr" title="Går att ställa upp, men övningen är inte granskad än">Ej granskad</span>' : '<span class="pi pi-' + r.status + '">' + PI_TXT[r.status] + '</span>';
 
 /* ---------- Skiss av dagens uppställning ---------- */

@@ -266,7 +266,7 @@ async function lpBuild(p, w, i) {
 /* ---------- Visning ---------- */
 const lpPhaseCls = stage => PHASES[phaseKey(stagePhase(stage))].cls;
 function lpChain(on) {
-  const st = [['SUP', 'Spelform'], ['Läroplan', 'Ålderskort'], ['Säsong', 'Teman'], ['Pass', 'Övningar']];
+  const st = [['Spelformer', 'Ålder och format'], ['Läroplan', 'Ålderskort'], ['Säsong', 'Teman'], ['Pass', 'Övningar']];
   return '<ol class="lp-chain" aria-label="Röd tråd">' + st.map((x, i) => '<li class="' + (i === on ? 'on' : i < on ? 'done' : '') + '"><b>' + x[0] + '</b><span>' + x[1] + '</span></li>').join('') + '</ol>';
 }
 function lpAgePick() {

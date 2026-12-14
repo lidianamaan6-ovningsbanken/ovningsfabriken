@@ -33,7 +33,7 @@ function passarIdag(b, n, gk) {
 }
 const PI_TXT = { direkt: 'Passar direkt', anpassning: 'Passar med anpassning', inte: 'Passar inte' };
 const piRad = r => r.status === 'inte' ? esc(r.why || 'Går inte att köra med ' + r.n + ' spelare')
-  : r.n + ' spelare · ' + esc(r.grupper) + ' · ' + esc(r.yta) + ' · ' + esc(r.mv);
+  : [r.n + ' spelare', r.grupper, r.yta === 'yta ej angiven' ? '' : r.yta, /målvakt/.test(r.grupper) ? '' : r.mv].filter(Boolean).map(esc).join(' · ');
 const piBadge = r => r.status !== 'inte' && r.granskad === false ? '<span class="pi pi-ogr" title="Går att ställa upp, men övningen är inte granskad än">Ej granskad</span>' : '<span class="pi pi-' + r.status + '">' + PI_TXT[r.status] + '</span>';
 
 /* ---------- Skiss av dagens uppställning ---------- */

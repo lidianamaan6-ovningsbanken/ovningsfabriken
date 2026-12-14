@@ -29,7 +29,7 @@ const sessTotal = s => s.blocks.reduce((t, b) => t + (Number(b.min) || 0), 0);
 const todayStr = () => { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
 function persistSess() { try { localStorage.setItem(LS_S, JSON.stringify(SESS)); } catch (e) { } queueCoachSync('sessions', SESS); window.OF_MOLN?.changedLocally(); }
 function saveSess(s) { s.updatedAt = Date.now(); SESS[s.id] = s; persistSess(); if (db) db.doc('sessions/' + s.id).set(clone(s)).catch(() => { }); }
-function newSess(name) { return { id: 'pass-' + uid(), name: name || 'Träning ' + todayStr(), date: todayStr(), teamId: ST.team || '', players: ST.n, gk: ST.gk, focus: '', blocks: [], reflection: '', createdAt: Date.now(), updatedAt: Date.now() }; }
+function newSess(name) { return { id: 'pass-' + uid(), name: name || 'Träning ' + new Date(todayStr() + 'T12:00').toLocaleDateString('sv-SE', { weekday: 'short', day: 'numeric', month: 'short' }).replace(/\.$/, ''), date: todayStr(), teamId: ST.team || '', players: ST.n, gk: ST.gk, focus: '', blocks: [], reflection: '', createdAt: Date.now(), updatedAt: Date.now() }; }
 function snapEx(ex) { const x = clone(ex); ['adapting', 'animStatus', 'animErr', 'savedAt', 'removed', 'group', 'pending'].forEach(k => delete x[k]); return x; }
 function mkBlock(ex, kind, min) { return { id: 'blk-' + uid(), kind: kind || 'main', min: min || (KINDS.find(k => k[0] === kind) || KINDS[1])[2], ex: snapEx(ex), note: '' }; }
 async function syncSess() {

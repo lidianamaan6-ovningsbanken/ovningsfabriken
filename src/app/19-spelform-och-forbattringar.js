@@ -310,7 +310,7 @@ function workspaceTools() {
     ...(NO_AI ? [] : [['make', 'Övningar och progressioner', 'Ta fram övningar i flera steg utifrån spelskede och ålder.', NAV_IC.make]]),
     ['plan', ofIsJfa() ? 'Läroplan och säsong' : 'Säsongsplan', ofIsJfa() ? 'Se ålderskort och planera träningsperioder.' : 'Planera träningsperioder vecka för vecka.', workspaceIcon(1)],
   ];
-  return workspaceTop('Verktyg', 'Övningsfabriken') + '<div class="of-tools-grid">'
+  return workspaceTop('Verktyg', 'Rita, spara och planera') + '<div class="of-tools-grid">'
     + tools.map(([view, label, text, icon]) => '<button type="button" class="of-card of-tool" data-a="' + (view === 'plan' ? 'workspaceCurriculum' : 'view')
       + '" data-v="' + view + '"><span class="of-card-icon" aria-hidden="true">' + icon + '</span><strong>' + label + '</strong><span>' + text + '</span></button>').join('')
     + '</div>'
