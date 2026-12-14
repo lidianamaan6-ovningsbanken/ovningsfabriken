@@ -3,12 +3,24 @@
    gräsgrönt för planen, kritvitt underlag och orange för knappar som gör något. */
 @font-face { font-family:"Archivo"; src:url(fonts/archivo.woff2) format("woff2"); font-weight:100 900; font-stretch:62% 125%; font-display:swap; }
 
+/* tokens:start */
+:root{
+--gras:#14402E;--gras2:#0E3123;--gras3:#1B4D38;
+--krita:#F1F3EC;--krita2:#E5E9DF;--vit:#FFFFFF;
+--blak:#13241B;--grabla:#56645B;--linje:#D3D9CD;
+--kritlinje:rgba(241,243,236,.82);--kritsvag:rgba(241,243,236,.16);--dtext:#EEF1E8;--dmuted:#A9B8AD;
+--orange:#EE6A24;--orange2:#B04310;--knapp:#C44D16;--knapp2:#A93F0E;
+--bla:#2F6BDF;--bla2:#5A8BEA;--fel:#B3261E;--gul:#E0A100;--neutral:#7A8A80;
+--typsnitt:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;
+--smal:70%;--halvsmal:86%;
+--r-kort:20px;--r-ruta:14px;--r-knapp:999px}
+/* tokens:slut */
 :root {
-  --pr-gras:#14402E; --pr-gras2:#0E3123; --pr-gras3:#1B4D38;
-  --pr-krita:#F1F3EC; --pr-linje:#D3D9CD; --pr-blak:#13241B; --pr-grabla:#56645B;
-  --pr-dtext:#EEF1E8; --pr-dmuted:#A9B8AD;
-  --pr-orange:#EE6A24; --pr-orange2:#D4561A; --pr-knapp:#C44D16; --pr-knapp2:#A93F0E; --pr-bla:#2F6BDF;
-  --pr-font:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --pr-gras:var(--gras); --pr-gras2:var(--gras2); --pr-gras3:var(--gras3);
+  --pr-krita:var(--krita); --pr-linje:var(--linje); --pr-blak:var(--blak); --pr-grabla:var(--grabla);
+  --pr-dtext:var(--dtext); --pr-dmuted:var(--dmuted);
+  --pr-orange:var(--orange); --pr-orange2:var(--orange2); --pr-knapp:var(--knapp); --pr-knapp2:var(--knapp2); --pr-bla:var(--bla);
+  --pr-font:var(--typsnitt);
 
   --of-font:var(--pr-font); --f-body:var(--pr-font); --f-display:var(--pr-font); --lux-serif:var(--pr-font);
   --of-paper:var(--pr-krita); --bg:var(--pr-krita);
@@ -30,7 +42,7 @@ body { font-family:var(--pr-font); font-stretch:100%; -webkit-font-smoothing:ant
 /* Rubriker: smala och tunga, som på startsidan */
 h1, h2, h3,
 .of-hero2 h1, .of-home2 .of-panel-head h2, .of-page-heading h1, .of-quick-item strong, .of-quick-item b {
-  font-family:var(--pr-font); font-stretch:68%; font-weight:800; letter-spacing:-.005em;
+  font-family:var(--pr-font); font-stretch:var(--smal); font-weight:800; letter-spacing:-.005em;
 }
 .of-page-heading h1 { font-size:clamp(38px,5.4vw,58px); line-height:.95; letter-spacing:-.01em; }
 .of-hero2 h1 { font-size:clamp(46px,6.6vw,88px); line-height:.92; font-weight:850; }
@@ -47,7 +59,7 @@ h1, h2, h3,
 .wrap > .of-page-heading {
   position:relative; isolation:isolate; overflow:hidden;
   background:var(--pr-gras); color:var(--pr-dtext);
-  border-radius:20px; padding:30px 30px 28px; margin-top:4px;
+  border-radius:var(--r-kort); padding:30px 30px 28px; margin-top:4px;
 }
 .wrap > .of-page-heading::before {
   content:""; position:absolute; z-index:-1; inset:0; pointer-events:none;
@@ -58,7 +70,7 @@ h1, h2, h3,
 }
 .wrap > .of-page-heading h1 { color:#fff; }
 .wrap > .of-page-heading p { color:var(--pr-dmuted); max-width:56ch; }
-.of-bank .bd-hero { border-radius:20px; }
+.of-bank .bd-hero { border-radius:var(--r-kort); }
 .of-bank .bd-hero .of-page-heading { background:none; padding:0; }
 
 /* Övningsbanken: etiketter i vanlig skiftläge */
@@ -82,9 +94,9 @@ h1, h2, h3,
 /* Idag */
 .of-hero2 {
   background-image:linear-gradient(100deg,rgba(9,30,21,.94) 0%,rgba(14,49,35,.8) 40%,rgba(14,49,35,.25) 78%,rgba(14,49,35,.05) 100%),var(--of-foto,url("./assets/traningsplan-kvall.webp")) !important;
-  border-radius:22px;
+  border-radius:var(--r-kort);
 }
-.of-quick-item { border-radius:16px; }
+.of-quick-item { border-radius:var(--r-ruta); }
 .of-quick-item.of-quick-main { background:var(--pr-gras) !important; border-color:var(--pr-gras) !important; }
 .of-quick-item .of-quick-ic, .of-quick-main [class*="ic"] { background:var(--pr-orange) !important; color:#fff !important; }
 .of-day.is-today { background:var(--pr-gras) !important; border-color:var(--pr-gras) !important; color:#fff; }
@@ -106,7 +118,7 @@ html[data-sun] .wrap > .of-page-heading::before { display:none; }
 html[data-sun] .wrap > .of-page-heading h1, html[data-sun] .wrap > .of-page-heading p { color:#000; }
 
 @media (max-width:640px){
-  .wrap > .of-page-heading { padding:24px 20px 22px; border-radius:18px; }
+  .wrap > .of-page-heading { padding:24px 20px 22px; border-radius:var(--r-kort); }
   .wrap > .of-page-heading::before { background:repeating-linear-gradient(90deg,rgba(255,255,255,.025) 0 48px,transparent 48px 96px); }
 }
 
@@ -129,7 +141,7 @@ html[data-sun] .wrap > .of-page-heading h1, html[data-sun] .wrap > .of-page-head
 /* Inloggning och lagval: samma typsnitt och färger som resten av appen */
 .of-grind { font-family:var(--pr-font); background:radial-gradient(120% 90% at 0% 0%, var(--pr-gras3) 0%, var(--pr-gras2) 55%, #08150f 100%); }
 .of-grind .of-eyebrow { color:var(--pr-grabla); letter-spacing:0; text-transform:none; font-size:14px; font-weight:650; }
-.of-grind h1, .of-grind-side p, .of-valk h1 { font-family:var(--pr-font); font-stretch:68%; font-weight:800; letter-spacing:-.005em; }
+.of-grind h1, .of-grind-side p, .of-valk h1 { font-family:var(--pr-font); font-stretch:var(--smal); font-weight:800; letter-spacing:-.005em; }
 .of-grind h1 { font-size:48px; line-height:.95; color:var(--pr-blak); }
 .of-grind-side p { font-size:36px; line-height:1; }
 .of-grind-card { background:var(--pr-krita); box-shadow:0 40px 100px -30px rgba(0,0,0,.6); }
@@ -143,9 +155,9 @@ html[data-sun] .wrap > .of-page-heading h1, html[data-sun] .wrap > .of-page-head
 /* Verktyg och andra vyer med enkel rubrik: samma gräsband som Planering och Match */
 .wrap > .of-top, .of-workspace > .of-top {
   position:relative; isolation:isolate; overflow:hidden; background:var(--pr-gras); color:var(--pr-dtext);
-  border-radius:20px; padding:28px 30px;
+  border-radius:var(--r-kort); padding:28px 30px;
 }
-.wrap > .of-top h1, .of-workspace > .of-top h1 { color:#fff; font-stretch:68%; font-weight:800; font-size:clamp(38px,5.4vw,58px); line-height:.95; letter-spacing:-.01em; }
+.wrap > .of-top h1, .of-workspace > .of-top h1 { color:#fff; font-stretch:var(--smal); font-weight:800; font-size:clamp(38px,5.4vw,58px); line-height:.95; letter-spacing:-.01em; }
 .wrap > .of-top .of-kicker, .of-workspace > .of-top .of-kicker { color:var(--pr-dmuted); letter-spacing:0; }
 .wrap > .of-top .of-mobile-title, .of-workspace > .of-top .of-mobile-title { color:#fff; }
 html[data-sun] .wrap > .of-top, html[data-sun] .of-workspace > .of-top { background:#fff; color:#000; border:2px solid #000; }
@@ -158,8 +170,8 @@ html[data-sun] .wrap > .of-top h1 { color:#000; }
 .btn.add-b { border:1px solid var(--line) !important; border-style:solid !important; background:var(--surface) !important; color:var(--ink) !important; gap:8px; }
 .btn.add-b::before { content:""; width:10px; height:10px; border-radius:50%; background:var(--kind,#56645B); flex:none; }
 .btn.add-b:hover { border-color:var(--ink) !important; }
-.add-b.k-warm { --kind:#E0A100; } .add-b.k-skill { --kind:var(--pr-bla); } .add-b.k-main { --kind:var(--pr-orange); }
-.add-b.k-game { --kind:var(--pr-gras); } .add-b.k-cool { --kind:#7A8A80; } .add-b.k-other { --kind:#7A8A80; }
+.add-b.k-warm { --kind:var(--gul); } .add-b.k-skill { --kind:var(--pr-bla); } .add-b.k-main { --kind:var(--pr-orange); }
+.add-b.k-game { --kind:var(--pr-gras); } .add-b.k-cool { --kind:var(--neutral); } .add-b.k-other { --kind:var(--neutral); }
 
 /* Avstängd huvudknapp: tydligt grå i stället för blek orange */
 .btn.primary:disabled, .btn.primary[disabled] {

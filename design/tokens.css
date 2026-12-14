@@ -1,0 +1,13 @@
+/* Övningsfabriken – designtokens (enda källan).
+   Ändra här och kör: python3 verktyg/bygg_tokens.py
+   Skriptet kopierar blocket nedan till startsidan (index.html) och appen (app/premium.css). */
+:root{
+--gras:#14402E;--gras2:#0E3123;--gras3:#1B4D38;
+--krita:#F1F3EC;--krita2:#E5E9DF;--vit:#FFFFFF;
+--blak:#13241B;--grabla:#56645B;--linje:#D3D9CD;
+--kritlinje:rgba(241,243,236,.82);--kritsvag:rgba(241,243,236,.16);--dtext:#EEF1E8;--dmuted:#A9B8AD;
+--orange:#EE6A24;--orange2:#B04310;--knapp:#C44D16;--knapp2:#A93F0E;
+--bla:#2F6BDF;--bla2:#5A8BEA;--fel:#B3261E;--gul:#E0A100;--neutral:#7A8A80;
+--typsnitt:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;
+--smal:70%;--halvsmal:86%;
+--r-kort:20px;--r-ruta:14px;--r-knapp:999px}
