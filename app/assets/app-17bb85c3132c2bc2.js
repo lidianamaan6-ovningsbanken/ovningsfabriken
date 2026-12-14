@@ -17191,7 +17191,7 @@ render = function () {
     /* sidans bakgrund: svaga klippränder som på en gräsplan */
     'html.bd-bank body,html.bd-bank main{background-color:var(--bd-bg1);background-image:repeating-linear-gradient(90deg,var(--bd-bg1) 0 72px,var(--bd-bg2) 72px 144px)}',
     /* toppytan */
-    '.bd-hero{position:relative;overflow:hidden;border-radius:24px;padding:28px 28px 22px;margin-bottom:18px;color:#fff;background:' + plan + ' right -40px center/auto 128% no-repeat,radial-gradient(120% 140% at 0% 0%,#2a7a55 0%,#1a5a3e 45%,#103b29 100%);box-shadow:0 18px 40px -22px rgba(9,40,26,.7)}',
+    '.bd-hero{position:relative;overflow:hidden;border-radius:24px;padding:28px 28px 22px;margin-bottom:18px;color:#fff;background:' + plan + ' right -40px center/auto 128% no-repeat,radial-gradient(120% 140% at 0% 0%,#1B4D38 0%,#14402E 50%,#0E3123 100%);box-shadow:0 18px 40px -22px rgba(9,40,26,.7)}',
     '.bd-hero .of-page-heading h1{color:#fff}',
     '.bd-hero .of-page-heading p{color:#cfe6d6;margin-top:4px}',
     '.bd-fakta{display:flex;flex-wrap:wrap;gap:6px 18px;margin:12px 0 0!important;font-size:13px;color:#b9dcc5!important}',

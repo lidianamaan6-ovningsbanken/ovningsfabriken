@@ -1,0 +1,111 @@
+/* Övningsfabriken – appens premiumlager (samma formspråk som startsidan).
+   Läggs sist, efter workspace.css och grind.css. Ett typsnitt (Archivo, smal bredd i rubriker),
+   gräsgrönt för planen, kritvitt underlag och orange för knappar som gör något. */
+@font-face { font-family:"Archivo"; src:url(fonts/archivo.woff2) format("woff2"); font-weight:100 900; font-stretch:62% 125%; font-display:swap; }
+
+:root {
+  --pr-gras:#14402E; --pr-gras2:#0E3123; --pr-gras3:#1B4D38;
+  --pr-krita:#F1F3EC; --pr-linje:#D3D9CD; --pr-blak:#13241B; --pr-grabla:#56645B;
+  --pr-dtext:#EEF1E8; --pr-dmuted:#A9B8AD;
+  --pr-orange:#EE6A24; --pr-orange2:#D4561A; --pr-bla:#2F6BDF;
+  --pr-font:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;
+
+  --of-font:var(--pr-font); --f-body:var(--pr-font); --f-display:var(--pr-font); --lux-serif:var(--pr-font);
+  --of-paper:var(--pr-krita); --bg:var(--pr-krita);
+  --of-ink:var(--pr-blak); --of-muted:var(--pr-grabla); --of-line:var(--pr-linje);
+  --of-nav:var(--pr-gras2); --of-forest:var(--pr-gras2); --lux-forest:var(--pr-gras2);
+  --of-accent:var(--pr-orange);
+  --lux-gold:var(--pr-grabla); --lux-gold-2:var(--pr-dmuted); --lux-lime:var(--pr-orange);
+  --accent:var(--pr-gras); --accent-soft:#E1EBE3; --surface-2:#E7EBE2;
+  --shadow:0 1px 0 rgba(19,36,27,.04);
+}
+:root[data-theme="dark"] {
+  --of-paper:#0C1A13; --bg:#0C1A13; --of-white:#14241B; --surface:#14241B; --surface-2:#1B2E23;
+  --of-ink:var(--pr-dtext); --of-muted:var(--pr-dmuted); --of-line:#2A3D31;
+  --accent:#5DBA84; --accent-soft:#18301F; --lux-gold:var(--pr-dmuted);
+}
+
+body { font-family:var(--pr-font); font-stretch:100%; -webkit-font-smoothing:antialiased; }
+
+/* Rubriker: smala och tunga, som på startsidan */
+h1, h2, h3,
+.of-hero2 h1, .of-home2 .of-panel-head h2, .of-page-heading h1, .of-quick-item strong, .of-quick-item b {
+  font-family:var(--pr-font); font-stretch:68%; font-weight:800; letter-spacing:-.005em;
+}
+.of-page-heading h1 { font-size:clamp(38px,5.4vw,58px); line-height:.95; letter-spacing:-.01em; }
+.of-hero2 h1 { font-size:clamp(46px,6.6vw,88px); line-height:.92; font-weight:850; }
+.of-home2 .of-panel-head h2 { font-size:30px; line-height:1; }
+
+/* Etiketter: vanlig skiftläge, ingen spärrning */
+.of-eyebrow, .label, .of-home2 .of-eyebrow {
+  text-transform:none; letter-spacing:0; font-family:var(--pr-font); font-stretch:100%;
+  font-size:13.5px; font-weight:650; color:var(--muted);
+}
+.of-hero2 .of-eyebrow { color:var(--pr-dmuted); }
+
+/* Sidhuvud på Planering, Match m.fl.: gräsband med kritlinjer */
+.wrap > .of-page-heading {
+  position:relative; isolation:isolate; overflow:hidden;
+  background:var(--pr-gras); color:var(--pr-dtext);
+  border-radius:20px; padding:30px 30px 28px; margin-top:4px;
+}
+.wrap > .of-page-heading::before {
+  content:""; position:absolute; z-index:-1; inset:0; pointer-events:none;
+  background:
+    linear-gradient(90deg,transparent calc(72% - 1px),rgba(241,243,236,.16) calc(72% - 1px),rgba(241,243,236,.16) calc(72% + 1px),transparent calc(72% + 1px)),
+    radial-gradient(circle at 72% 50%,transparent 74px,rgba(241,243,236,.16) 75px,rgba(241,243,236,.16) 77px,transparent 78px),
+    repeating-linear-gradient(90deg,rgba(255,255,255,.025) 0 64px,transparent 64px 128px);
+}
+.wrap > .of-page-heading h1 { color:#fff; }
+.wrap > .of-page-heading p { color:var(--pr-dmuted); max-width:56ch; }
+.of-bank .bd-hero { border-radius:20px; }
+.of-bank .bd-hero .of-page-heading { background:none; padding:0; }
+
+/* Övningsbanken: etiketter i vanlig skiftläge */
+#of-bank-results .sv-chips > span, #of-bank-results .pi-forut > span:first-child { text-transform:none !important; letter-spacing:0 !important; font-size:13.5px !important; font-weight:650 !important; }
+
+/* Knappar: orange gör något, grönt/ljust är val */
+.btn.primary, .of-hero-btn.is-main, .of-page-heading .btn.primary {
+  background:var(--pr-orange) !important; border-color:var(--pr-orange) !important; color:#fff !important;
+  font-weight:700; box-shadow:0 6px 18px -8px rgba(238,106,36,.7);
+}
+.btn.primary:hover, .of-hero-btn.is-main:hover { background:var(--pr-orange2) !important; border-color:var(--pr-orange2) !important; }
+.of-hero-btn.is-main svg, .of-hero-btn.is-main span { color:#fff; }
+.btn { border-radius:999px; font-weight:650; }
+.btn.sm { font-weight:650; }
+
+/* Sidomeny */
+.of-links button[aria-current="page"] { background:rgba(241,243,236,.09); box-shadow:inset 3px 0 0 var(--pr-orange); }
+.of-links button[aria-current="page"] svg { color:var(--pr-orange); }
+@media (max-width:899px){ .of-links button[aria-current="page"] { box-shadow:none; } }
+
+/* Idag */
+.of-hero2 {
+  background-image:linear-gradient(100deg,rgba(9,30,21,.94) 0%,rgba(14,49,35,.8) 40%,rgba(14,49,35,.25) 78%,rgba(14,49,35,.05) 100%),var(--of-foto,url("./assets/traningsplan-kvall.webp")) !important;
+  border-radius:22px;
+}
+.of-quick-item { border-radius:16px; }
+.of-quick-item.of-quick-main { background:var(--pr-gras) !important; border-color:var(--pr-gras) !important; }
+.of-quick-item .of-quick-ic, .of-quick-main [class*="ic"] { background:var(--pr-orange) !important; color:#fff !important; }
+.of-day.is-today { background:var(--pr-gras) !important; border-color:var(--pr-gras) !important; color:#fff; }
+.of-day.is-today * { color:#fff !important; }
+.of-day span, .of-day small { text-transform:none; letter-spacing:0; }
+.of-home2 .of-panel-head .of-text-action { border-bottom-color:var(--pr-orange); }
+
+/* Kort och paneler: en tydlig kant i stället för mjuka skuggor */
+.card, .of-panel, .of-home2 .of-panel {
+  box-shadow:none; border:1px solid var(--line);
+}
+
+/* Flikar inom en vy */
+.seg button.on, .tabs button.on, [role="tablist"] button[aria-selected="true"] { font-weight:700; }
+
+/* Solläge behåller sin höga kontrast */
+html[data-sun] .wrap > .of-page-heading { background:#fff; color:#000; border:2px solid #000; }
+html[data-sun] .wrap > .of-page-heading::before { display:none; }
+html[data-sun] .wrap > .of-page-heading h1, html[data-sun] .wrap > .of-page-heading p { color:#000; }
+
+@media (max-width:640px){
+  .wrap > .of-page-heading { padding:24px 20px 22px; border-radius:18px; }
+  .wrap > .of-page-heading::before { background:repeating-linear-gradient(90deg,rgba(255,255,255,.025) 0 48px,transparent 48px 96px); }
+}
