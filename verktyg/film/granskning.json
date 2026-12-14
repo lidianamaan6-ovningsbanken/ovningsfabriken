@@ -1,37 +1,37 @@
 {
- "svb53157": {
-  "fil": "render_egen51.py",
-  "titel": "Tre zoner Via jokern ger dubbelt",
+ "svb48349": {
+  "fil": "render_egen52.py",
+  "titel": "Stort mål mot konmål Tränaren väljer konmål",
   "fel": []
  },
- "svb48353": {
-  "fil": "render_egen51.py",
-  "titel": "Två lag mot ett Högst två tillslag",
+ "svb48350": {
+  "fil": "render_egen52.py",
+  "titel": "Spel 7 mot 7 Tränaren väljer återstart",
   "fel": []
  },
- "svb48371": {
-  "fil": "render_egen51.py",
-  "titel": "Tre zoner Passningen längs marken",
+ "svb55590": {
+  "fil": "render_egen52.py",
+  "titel": "Tre zoner Mittlaget räknar bollvinster",
   "fel": []
  },
- "svb48372": {
-  "fil": "render_egen51.py",
-  "titel": "Speluppbyggnad 7 mot 7 Via målvakten",
+ "svb55592": {
+  "fil": "render_egen52.py",
+  "titel": "Tre zoner Högst tre passningar",
   "fel": []
  },
- "svb48377": {
-  "fil": "render_egen51.py",
-  "titel": "Speluppbyggnad 1-3 Fyra passningar",
+ "svb55596": {
+  "fil": "render_egen52.py",
+  "titel": "Speluppbyggnad 7 mot 7 Högst åtta passningar",
   "fel": []
  },
- "svb48378": {
-  "fil": "render_egen51.py",
-  "titel": "Speluppbyggnad 7 mot 7 Snabb kontring dubbelt",
+ "svb55597": {
+  "fil": "render_egen52.py",
+  "titel": "Speluppbyggnad 1-3 Kort start från målvakten",
   "fel": []
  },
- "svb55327": {
-  "fil": "render_egen51.py",
-  "titel": "Speluppbyggnad mot högt försvar Via kanten",
+ "svb55598": {
+  "fil": "render_egen52.py",
+  "titel": "Speluppbyggnad 7 mot 7 Inkast och tillbaka",
   "fel": []
  }
 }

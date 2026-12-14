@@ -8923,5 +8923,180 @@
    "Spela förbi pressen",
    "Försvarare: pressa tillsammans"
   ]
+ },
+ "svb48349": {
+  "name": "Stort mål mot konmål – tränaren väljer konmål",
+  "fmt": "6 + MV mot 6",
+  "kit": {
+   "a": 6,
+   "b": 6,
+   "j": 0,
+   "gk": 1,
+   "goals": 1,
+   "cones": 10,
+   "balls": 6,
+   "players": 13
+  },
+  "min": 13,
+  "max": 14,
+  "andring": "Det finns tre konmål. Vid varje återstart ropar tränaren vilket konmål som gäller: vänster, mitten eller höger.",
+  "org": "Spelyta cirka 35 × 30 meter med ett stort mål i ena änden och tre konmål i den andra. Två lag om sju; ena laget har sex utespelare och målvakt. Målvakten som inte spelar coachar.",
+  "rules": "Fritt spel. Ena laget gör mål i det stora målet, det andra i det konmål som tränaren ropat. Laget som försvarar kontrar när det erövrar bollen. Spelet startar om från målvakten när bollen lämnar ytan eller när en kontring är avslutad. Byt målvakt efter några anfall.",
+  "points": [
+   "Lyssna på tränaren",
+   "Spela mot rätt konmål",
+   "Kontra snabbt",
+   "Målvakt: starta spelet"
+  ]
+ },
+ "svb48350": {
+  "name": "Spel 7 mot 7 – tränaren väljer återstart",
+  "fmt": "7 mot 7",
+  "kit": {
+   "a": 6,
+   "b": 6,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 8,
+   "balls": 6,
+   "players": 14
+  },
+  "min": 14,
+  "max": 14,
+  "andring": "Tränaren visar en kon när bollen går ut: gul betyder passning till målvakten, röd betyder inkast.",
+  "org": "Plan cirka 50–55 × 30–35 meter, som spelformen 7 mot 7. Två mål, bollar, koner och västar.",
+  "rules": "Fritt spel. När bollen lämnar planen visar tränaren hur spelet ska startas om – med en passning till målvakten i det anfallande laget eller med ett inkast. Så får spelarna fler repetitioner av båda.",
+  "points": [
+   "Titta på tränaren",
+   "Snabb återstart",
+   "Gör planen stor",
+   "Spelbar för kastaren"
+  ]
+ },
+ "svb55590": {
+  "name": "Tre zoner – mittlaget räknar bollvinster",
+  "fmt": "4 + 4 mot 3 + 2 MV",
+  "kit": {
+   "a": 8,
+   "b": 3,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 8,
+   "balls": 4,
+   "players": 13
+  },
+  "min": 11,
+  "max": 17,
+  "andring": "Mittlaget får en poäng för varje bollvinst. Laget med flest bollvinster efter tre minuter i mitten vinner.",
+  "org": "Yta cirka 45 × 15 meter: ytterzoner på 20 × 15 meter och en mittzon på 5 × 15 meter. En målvakt på varje kortsida. Bollar, koner och västar.",
+  "rules": "Ett lag i varje zon. Lagen i ytterzonerna spelar bollen till varandra, och målvakterna deltar i uppbyggnaden. Laget i mittzonen försvarar och får gå in med två spelare i den zon där bollen är. Byt lag i mitten efter tre minuter.",
+  "points": [
+   "Pressa tillsammans",
+   "Stäng passningen genom mitten",
+   "Ytterlag: flytta bollen snabbt",
+   "Målvakten med i spelet"
+  ]
+ },
+ "svb55592": {
+  "name": "Tre zoner – högst tre passningar",
+  "fmt": "4 + 4 mot 3 + 2 MV",
+  "kit": {
+   "a": 8,
+   "b": 3,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 8,
+   "balls": 4,
+   "players": 13
+  },
+  "min": 11,
+  "max": 17,
+  "andring": "Ytterlaget får högst tre passningar inom sin zon innan bollen ska spelas till andra ytterzonen.",
+  "org": "Yta cirka 35 × 12 meter: ytterzoner på 15 × 12 meter och en mittzon på 5 × 12 meter. En målvakt på varje kortsida. Bollar, koner och västar.",
+  "rules": "Ett lag i varje zon. Lagen i ytterzonerna spelar bollen till varandra, och målvakterna deltar i uppbyggnaden. Laget i mittzonen försvarar och får gå in med en spelare. Byt lag i mitten efter en stund.",
+  "points": [
+   "Tänk före",
+   "Hitta luckan tidigt",
+   "Spelbar på andra sidan",
+   "Målvakten med i uppbyggnaden"
+  ]
+ },
+ "svb55596": {
+  "name": "Speluppbyggnad 7 mot 7 – högst åtta passningar",
+  "fmt": "7 mot 7",
+  "kit": {
+   "a": 6,
+   "b": 6,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 8,
+   "balls": 6,
+   "players": 14
+  },
+  "min": 14,
+  "max": 14,
+  "andring": "Det anfallande laget ska ta sig in i sista tredjedelen på högst åtta passningar.",
+  "org": "Plan cirka 50–55 × 30–35 meter med retreatlinjer som markerar tredjedelar. Två mål, bollar, koner och västar. Uppställning 2-1-3 i uppbyggnad, 2-3-1 i försvarsspel.",
+  "rules": "Starta alltid med en passning till målvakten i det anfallande laget. Det försvarande laget får bara försvara i den centrala tredjedelen. Det anfallande laget spelar bollen förbi försvararna till sista tredjedelen på högst åtta passningar. Vinner försvararna bollen kontrar de. Därefter fritt spel.",
+  "points": [
+   "Räkna passningarna",
+   "Spela framåt när det går",
+   "Spelbar mellan motståndarna",
+   "Kontra vid bollvinst"
+  ]
+ },
+ "svb55597": {
+  "name": "Speluppbyggnad 1-3 – kort start från målvakten",
+  "fmt": "4 mot 4 + 2 MV + vilande lag",
+  "kit": {
+   "a": 8,
+   "b": 4,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 4,
+   "players": 14
+  },
+  "min": 15,
+  "max": 15,
+  "andring": "Målvakten får inte slå långt. Första passningen ska gå till en spelare på egen planhalva.",
+  "org": "Yta cirka 27,5 × 17,5 meter med ett mål på varje kortsida. Tre lag och målvakter. Bollar, koner och västar. Uppställning 1-3 i uppbyggnad, 3-1 i försvarsspel.",
+  "rules": "Spelet startar med en passning till målvakten i det ena laget. Det försvarande laget ställer upp på egen planhalva. När målvakten startar med en kort passning är det fritt spel över hela planen. Spela två minuter och byt vilande lag. Det vilande laget coachar.",
+  "points": [
+   "Målvakt: kort och säkert",
+   "Gör planen stor",
+   "Vänd upp och spela framåt",
+   "Vilande lag: coacha"
+  ]
+ },
+ "svb55598": {
+  "name": "Speluppbyggnad 7 mot 7 – inkast och tillbaka",
+  "fmt": "7 mot 7",
+  "kit": {
+   "a": 6,
+   "b": 6,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 8,
+   "balls": 6,
+   "players": 14
+  },
+  "min": 14,
+  "max": 14,
+  "andring": "Vid inkast i första tredjedelen ska mottagaren direkt spela tillbaka till kastaren eller målvakten.",
+  "org": "Plan cirka 50–55 × 30–35 meter med tredjedelar markerade. Två mål, bollar, koner och västar. Uppställning 2-1-3 i uppbyggnad, 2-3-1 i försvarsspel.",
+  "rules": "Spelet startar med en passning till målvakten eller ett inkast i första tredjedelen. Det försvarande laget får bara ha en spelare i motståndarnas första tredjedel; övriga samarbetar i den centrala tredjedelen. Erövrar de bollen blir det fritt spel.",
+  "points": [
+   "Inkast: spela tillbaka direkt",
+   "Kastaren: gör dig spelbar",
+   "Använd målvakten",
+   "Spela framåt när det öppnar sig"
+  ]
  }
 }

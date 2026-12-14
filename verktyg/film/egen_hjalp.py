@@ -26,3 +26,6 @@ def fem(d, bp, rp):
     """5 mot 5: MV i varje ände, blå anfaller uppåt."""
     d.p('m1', 'MV', MVC, (50, 94)); d.p('m2', 'MV', MVC, (50, 6)); team(d, 'b', B, bp, [''] * len(bp)); team(d, 'r', R, rp, [''] * len(rp))
 def femplan(): return [('box', *FEMBX), ('line', [(30, 50), (70, 50)])] + straff(38, 62, 4, 18) + straff(38, 62, 96, 82)
+def ny_boll(d, t, pos):
+    """Boll som syns först vid tiden t (ligger utanför bild innan)."""
+    b = d.newball((200, 200)); d.balls[b] = [(0, (200, 200)), (t - 0.01, (200, 200)), (t, pos)]; return b
