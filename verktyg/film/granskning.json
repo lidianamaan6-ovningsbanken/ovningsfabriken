@@ -1,37 +1,37 @@
 {
- "svb1551": {
-  "fil": "render_egen54.py",
-  "titel": "Spelbarhet Försvararen får vinna bollen",
+ "svb207": {
+  "fil": "render_egen55.py",
+  "titel": "Djupledsspel i tre zoner Två löpare in",
   "fel": []
  },
- "svb1552": {
-  "fil": "render_egen54.py",
-  "titel": "Spel 4 mot 3 Poäng efter sex passningar",
+ "svb208": {
+  "fil": "render_egen55.py",
+  "titel": "Spel 4 mot 4 Djupledsmål räknas dubbelt",
   "fel": []
  },
- "svb1553": {
-  "fil": "render_egen54.py",
-  "titel": "Speldjup Med passiv försvarare i mitten",
+ "svb408": {
+  "fil": "render_egen55.py",
+  "titel": "Press 1 mot 1 Styr mot ett av två konmål",
   "fel": []
  },
- "svb1555": {
-  "fil": "render_egen54.py",
-  "titel": "Uppflyttning 6 mot 6 Ta emot bakom linjen",
+ "svb409": {
+  "fil": "render_egen55.py",
+  "titel": "Press 3 mot 3 Bollvinst inom fem sekunder",
   "fel": []
  },
- "svb1556": {
-  "fil": "render_egen54.py",
-  "titel": "Uppflyttning Mittmålet ger två poäng",
+ "svb411": {
+  "fil": "render_egen55.py",
+  "titel": "Press 4 mot 4 Dubbla bollhållaren",
   "fel": []
  },
- "svb1557": {
-  "fil": "render_egen54.py",
-  "titel": "Spelvändning Driv genom konporten",
+ "svb410": {
+  "fil": "render_egen55.py",
+  "titel": "Felvänd 1 mot 1 Tillbakaspel ger 2 mot 1",
   "fel": []
  },
- "svb1558": {
-  "fil": "render_egen54.py",
-  "titel": "Spelvändning 6 mot 6 Dubbla mål via båda korridorerna",
+ "svb52": {
+  "fil": "render_egen55.py",
+  "titel": "Överlappning med avslut Försvararen kontrar",
   "fel": []
  }
 }

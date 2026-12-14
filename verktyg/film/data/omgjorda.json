@@ -9273,5 +9273,180 @@
    "Följ med in i zon 3",
    "Avsluta snabbt"
   ]
+ },
+ "svb1551": {
+  "name": "Spelbarhet – försvararen får vinna bollen",
+  "fmt": "4 + 4 mot 4",
+  "kit": {
+   "a": 8,
+   "b": 4,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 8,
+   "balls": 4,
+   "players": 12
+  },
+  "min": 12,
+  "max": 14,
+  "andring": "Försvararen får bryta passningen. Bryter den, byter försvararen roll med anfallaren som var markerad.",
+  "org": "Yta cirka 30 × 25 meter. Fyra spelare med boll, fyra medspelare utan boll och fyra försvarare. Bollar, koner och västar.",
+  "rules": "Varje bollhållare har en medspelare som ska göra sig spelbar. Försvararna täcker anfallarna utan boll. När medspelaren tydligt gjort sig fri passar bollhållaren. Bryter försvararen passningen byter de två roller direkt. Byt uppgifter efter en stund.",
+  "points": [
+   "Rör dig bort och kom tillbaka",
+   "Visa dig tydligt",
+   "Passa i rätt ögonblick",
+   "Försvarare: läs passningen"
+  ]
+ },
+ "svb1552": {
+  "name": "Spel 4 mot 3 – poäng efter sex passningar",
+  "fmt": "4 mot 3",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 8,
+   "balls": 4,
+   "players": 8
+  },
+  "min": 8,
+  "max": 10,
+  "andring": "Det anfallande laget får en poäng efter sex passningar i rad.",
+  "org": "Yta cirka 25 × 20 meter. Två lag om fyra; spelarna numreras 1–4. Bollar, koner och västar.",
+  "rules": "Spel 4 mot 3 där det försvarande laget har nummer 1 som avbytare. Sex passningar i rad ger en poäng. Vinner försvararna bollen görs ett kort uppehåll: nummer 1 i laget som tappade går ut och nummer 1 i laget som vann bollen kommer in.",
+  "points": [
+   "Gör ytan stor",
+   "Spelavstånd",
+   "Vinkla dig",
+   "Räkna högt"
+  ]
+ },
+ "svb1553": {
+  "name": "Speldjup – med passiv försvarare i mitten",
+  "fmt": "6 + 1 passiv",
+  "kit": {
+   "a": 6,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 8,
+   "balls": 4,
+   "players": 6
+  },
+  "min": 7,
+  "max": 9,
+  "andring": "En passiv försvarare står i mitten. X1 och X2 måste kolla över axeln innan de tar emot.",
+  "org": "Yta cirka 35 × 20 meter. Två spelare i mitten, två i varje ände och en passiv försvarare. Bollar och koner.",
+  "rules": "X1 möter X3 men får ingen passning. X3 passar till X2 som spelar tillbaka till X1. X1 passar framför X4, som spelar vidare till X5. X3 och X4 byter sida. Sedan startar X5 och X6 åt andra hållet. Försvararen flyttar sig långsamt och tar inte bollen. Byt spelare i mitten.",
+  "points": [
+   "Kolla över axeln",
+   "Möt och ta avstånd",
+   "Spela framför löparen",
+   "Byt försvarare ofta"
+  ]
+ },
+ "svb1555": {
+  "name": "Uppflyttning 6 mot 6 – ta emot bakom linjen",
+  "fmt": "6 mot 6",
+  "kit": {
+   "a": 6,
+   "b": 6,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 10,
+   "balls": 6,
+   "players": 12
+  },
+  "min": 12,
+  "max": 14,
+  "andring": "Poäng ges bara när en spelare tar emot en passning i zonen bakom motståndarnas mållinje – och hela laget har passerat mittlinjen.",
+  "org": "Spelplan cirka 50 × 40 meter med en mittlinje och en zon på cirka fem meter bakom varje mållinje. Två lag om sex. Bollar, koner och västar.",
+  "rules": "Fritt spel 6 mot 6. Laget som anfaller försöker spela en passning till en medspelare som tar emot i zonen bakom mållinjen. Poängen räknas bara om alla i laget har flyttat upp förbi mittlinjen.",
+  "points": [
+   "Flytta upp tillsammans",
+   "Spelbar på djupet",
+   "Passa i tid",
+   "Hela laget med"
+  ]
+ },
+ "svb1556": {
+  "name": "Uppflyttning – mittmålet ger två poäng",
+  "fmt": "6 mot 6",
+  "kit": {
+   "a": 6,
+   "b": 6,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 12,
+   "balls": 6,
+   "players": 12
+  },
+  "min": 12,
+  "max": 14,
+  "andring": "Mål i det mittersta lilla målet ger två poäng, mål i de yttre ger en poäng.",
+  "org": "Spelplan cirka 50 × 40 meter med tre små mål på varje kortsida. Två lag om sex. Bollar, koner och västar.",
+  "rules": "Spel 6 mot 6 där varje lag försvarar tre små mål. Ett mål räknas bara om hela laget har flyttat upp till offensiv planhalva. Mål i mittmålet ger två poäng.",
+  "points": [
+   "Flytta upp tillsammans",
+   "Hitta mittmålet",
+   "Byt sida om mitten är stängd",
+   "Försvara mitten först"
+  ]
+ },
+ "svb1557": {
+  "name": "Spelvändning – driv genom konporten",
+  "fmt": "6 spelare",
+  "kit": {
+   "a": 6,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 10,
+   "balls": 4,
+   "players": 6
+  },
+  "min": 6,
+  "max": 8,
+  "andring": "Efter spelvändningen tar X4 första touchen framåt och driver genom en konport innan passningen till X5.",
+  "org": "Yta cirka 50 × 40 meter med en konport framför X4. Sex spelare, bollar och koner.",
+  "rules": "X1 passar till X2 som spelar tillbaka. X1 passar till X3 och X2 ger understöd. X3 spelar tillbaka till X2 som vänder spelet till X4. X4 tar med sig bollen genom konporten och passar till X5. Övningen fortsätter med passning från X5 till X6.",
+  "points": [
+   "Understöd snett bakom",
+   "Öppna kroppen",
+   "Första touch framåt",
+   "Tempo i vändningen"
+  ]
+ },
+ "svb1558": {
+  "name": "Spelvändning 6 mot 6 – dubbla mål via båda korridorerna",
+  "fmt": "6 + MV mot 6 + MV",
+  "kit": {
+   "a": 6,
+   "b": 6,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 10,
+   "balls": 6,
+   "players": 14
+  },
+  "min": 14,
+  "max": 16,
+  "andring": "Alla mål räknas, men ett mål efter att båda korridorspelarna haft bollen räknas dubbelt.",
+  "org": "Spelplan cirka 50 × 60 meter med två korridorer längs sidorna och två mål. Två lag om sex, varav två fasta korridorspelare per lag, och två målvakter. Bollar, koner och västar.",
+  "rules": "Spel 6 mot 6 med målvakter. Korridorspelarna får inte pressas. Laget som gör mål efter en spelvändning där båda korridorspelarna haft bollen får två mål. Stegring: spela utan fasta korridorspelare men med samma regel.",
+  "points": [
+   "Byt sida",
+   "Använd båda korridorerna",
+   "Spelbar inne i planen",
+   "Avsluta efter vändningen"
+  ]
  }
 }
