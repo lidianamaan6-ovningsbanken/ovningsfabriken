@@ -123,3 +123,54 @@ html[data-sun] .wrap > .of-page-heading h1, html[data-sun] .wrap > .of-page-head
   .pi-fit input { width:22px; height:22px; }
   .pi-fav { min-width:44px !important; }
 }
+
+/* ===== Designgranskning: rättelser ===== */
+
+/* Inloggning och lagval: samma typsnitt och färger som resten av appen */
+.of-grind { font-family:var(--pr-font); background:radial-gradient(120% 90% at 0% 0%, var(--pr-gras3) 0%, var(--pr-gras2) 55%, #08150f 100%); }
+.of-grind .of-eyebrow { color:var(--pr-grabla); letter-spacing:0; text-transform:none; font-size:14px; font-weight:650; }
+.of-grind h1, .of-grind-side p, .of-valk h1 { font-family:var(--pr-font); font-stretch:68%; font-weight:800; letter-spacing:-.005em; }
+.of-grind h1 { font-size:48px; line-height:.95; color:var(--pr-blak); }
+.of-grind-side p { font-size:36px; line-height:1; }
+.of-grind-card { background:var(--pr-krita); box-shadow:0 40px 100px -30px rgba(0,0,0,.6); }
+.of-grind-form input:focus, .of-grind-inline input:focus { outline:2px solid var(--pr-gras); border-color:var(--pr-gras); }
+.of-grind-team input:focus-visible + span { outline-color:var(--pr-gras); }
+.of-grind-btn:not(.is-ghost) { background:var(--pr-knapp); }
+.of-grind-btn:not(.is-ghost):hover { background:var(--pr-knapp2); }
+.of-grind-spin { border-top-color:var(--pr-orange); }
+.of-valk blockquote { font-family:var(--pr-font); font-style:normal; }
+
+/* Verktyg och andra vyer med enkel rubrik: samma gräsband som Planering och Match */
+.wrap > .of-top, .of-workspace > .of-top {
+  position:relative; isolation:isolate; overflow:hidden; background:var(--pr-gras); color:var(--pr-dtext);
+  border-radius:20px; padding:28px 30px;
+}
+.wrap > .of-top h1, .of-workspace > .of-top h1 { color:#fff; font-stretch:68%; font-weight:800; font-size:clamp(38px,5.4vw,58px); line-height:.95; letter-spacing:-.01em; }
+.wrap > .of-top .of-kicker, .of-workspace > .of-top .of-kicker { color:var(--pr-dmuted); letter-spacing:0; }
+.wrap > .of-top .of-mobile-title, .of-workspace > .of-top .of-mobile-title { color:#fff; }
+html[data-sun] .wrap > .of-top, html[data-sun] .of-workspace > .of-top { background:#fff; color:#000; border:2px solid #000; }
+html[data-sun] .wrap > .of-top h1 { color:#000; }
+
+/* Idag: kategorin på Dagens övning i vanlig text */
+.of-home2 .of-tip-body .of-exercise-stage { color:var(--muted); font-size:13.5px; letter-spacing:0; text-transform:none; font-weight:650; }
+
+/* Passbyggaren: lugna tilläggsknappar, färgen sitter i en prick */
+.btn.add-b { border:1px solid var(--line) !important; border-style:solid !important; background:var(--surface) !important; color:var(--ink) !important; gap:8px; }
+.btn.add-b::before { content:""; width:10px; height:10px; border-radius:50%; background:var(--kind,#56645B); flex:none; }
+.btn.add-b:hover { border-color:var(--ink) !important; }
+.add-b.k-warm { --kind:#E0A100; } .add-b.k-skill { --kind:var(--pr-bla); } .add-b.k-main { --kind:var(--pr-orange); }
+.add-b.k-game { --kind:var(--pr-gras); } .add-b.k-cool { --kind:#7A8A80; } .add-b.k-other { --kind:#7A8A80; }
+
+/* Avstängd huvudknapp: tydligt grå i stället för blek orange */
+.btn.primary:disabled, .btn.primary[disabled] {
+  background:var(--surface-2) !important; border-color:var(--line) !important; color:var(--muted) !important;
+  box-shadow:none !important; opacity:1 !important; cursor:not-allowed;
+}
+
+/* Mobilens sidhuvud: appnamnet i full textfärg */
+header.top .brand b { color:var(--ink); }
+.wrap > .of-top .of-club, .of-workspace > .of-top .of-club { color:var(--pr-blak); }
+.wrap > .of-top .of-mobile-title *, .of-workspace > .of-top .of-mobile-title * { color:#fff !important; }
+.wrap > .of-top .of-mobile-title svg, .of-workspace > .of-top .of-mobile-title svg { stroke:#fff; }
+.wrap > .of-top .of-mobile-title img, .of-workspace > .of-top .of-mobile-title img,
+.wrap > .of-top .of-mobile-title .of-brand-mark, .of-workspace > .of-top .of-mobile-title > * { filter:brightness(0) invert(1); }
