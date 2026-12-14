@@ -1,37 +1,37 @@
 {
- "svb48349": {
-  "fil": "render_egen52.py",
-  "titel": "Stort mål mot konmål Tränaren väljer konmål",
+ "svb1551": {
+  "fil": "render_egen54.py",
+  "titel": "Spelbarhet Försvararen får vinna bollen",
   "fel": []
  },
- "svb48350": {
-  "fil": "render_egen52.py",
-  "titel": "Spel 7 mot 7 Tränaren väljer återstart",
+ "svb1552": {
+  "fil": "render_egen54.py",
+  "titel": "Spel 4 mot 3 Poäng efter sex passningar",
   "fel": []
  },
- "svb55590": {
-  "fil": "render_egen52.py",
-  "titel": "Tre zoner Mittlaget räknar bollvinster",
+ "svb1553": {
+  "fil": "render_egen54.py",
+  "titel": "Speldjup Med passiv försvarare i mitten",
   "fel": []
  },
- "svb55592": {
-  "fil": "render_egen52.py",
-  "titel": "Tre zoner Högst tre passningar",
+ "svb1555": {
+  "fil": "render_egen54.py",
+  "titel": "Uppflyttning 6 mot 6 Ta emot bakom linjen",
   "fel": []
  },
- "svb55596": {
-  "fil": "render_egen52.py",
-  "titel": "Speluppbyggnad 7 mot 7 Högst åtta passningar",
+ "svb1556": {
+  "fil": "render_egen54.py",
+  "titel": "Uppflyttning Mittmålet ger två poäng",
   "fel": []
  },
- "svb55597": {
-  "fil": "render_egen52.py",
-  "titel": "Speluppbyggnad 1-3 Kort start från målvakten",
+ "svb1557": {
+  "fil": "render_egen54.py",
+  "titel": "Spelvändning Driv genom konporten",
   "fel": []
  },
- "svb55598": {
-  "fil": "render_egen52.py",
-  "titel": "Speluppbyggnad 7 mot 7 Inkast och tillbaka",
+ "svb1558": {
+  "fil": "render_egen54.py",
+  "titel": "Spelvändning 6 mot 6 Dubbla mål via båda korridorerna",
   "fel": []
  }
 }

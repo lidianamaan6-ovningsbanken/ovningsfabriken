@@ -9098,5 +9098,180 @@
    "Använd målvakten",
    "Spela framåt när det öppnar sig"
   ]
+ },
+ "svb412": {
+  "name": "Press och täckning 2 mot 2 – med joker på sidan",
+  "fmt": "2 + J mot 2",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 1,
+   "gk": 0,
+   "goals": 0,
+   "cones": 8,
+   "balls": 4,
+   "players": 9
+  },
+  "min": 9,
+  "max": 13,
+  "andring": "En joker står på sidlinjen och spelar med det anfallande laget. Försvararna måste pressa och täcka även när bollen går via jokern.",
+  "org": "Yta cirka 30 × 20 meter. Två lag om fyra som spelar två och två, plus en joker på sidlinjen. Bollar, koner och västar.",
+  "rules": "X1 passar till X2 och anfallarna försöker driva bollen över mållinjen. Anfallarna får använda jokern, som spelar bollen direkt tillbaka. O1 och O2 pressar och täcker. Övningen avbryts när försvararna vinner bollen eller när anfallarna driver över linjen. Sedan anfaller nästa par från andra hållet.",
+  "points": [
+   "Närmaste pressar",
+   "Den andra täcker bakom",
+   "Flytta med när bollen går till jokern",
+   "Vinn bollen tillsammans"
+  ]
+ },
+ "svb414": {
+  "name": "Press och styrning – sex sekunder på sig",
+  "fmt": "4 mot 3",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 8,
+   "balls": 4,
+   "players": 8
+  },
+  "min": 8,
+  "max": 12,
+  "andring": "Anfallarna har sex sekunder på sig att nå X4. Lyckas inte det vinner försvararna.",
+  "org": "Yta cirka 25 × 15 meter. X4 står bakom ytans bortre kortlinje. Tre försvarare i ytan och en som vilar. Bollar, koner och västar.",
+  "rules": "X1, X2 och X3 passar mellan varandra och försöker nå X4 med en passning längs marken inom sex sekunder. Närmaste försvarare pressar och styr bollhållaren utan att ta bollen. De andra täcker bakom. Byt försvarare efter några försök.",
+  "points": [
+   "Pressa snabbt",
+   "Styr åt ett håll",
+   "Täck bakom den som pressar",
+   "Stäng passningen till X4"
+  ]
+ },
+ "svb415": {
+  "name": "Spel 4 mot 4 – dubbla mål efter hög bollvinst",
+  "fmt": "4 + MV mot 4 + MV",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 6,
+   "balls": 6,
+   "players": 10
+  },
+  "min": 10,
+  "max": 12,
+  "andring": "Ett mål som görs efter bollvinst på motståndarnas planhalva räknas dubbelt.",
+  "org": "Spelplan cirka 35 × 40 meter med en mittlinje och två mål. Två lag om fyra och två målvakter. Bollar, koner och västar.",
+  "rules": "Fritt spel 4 mot 4 med målvakter. Laget som försvarar försöker vinna bollen högt upp. Vinner laget bollen på motståndarnas halva och gör mål räknas det som två mål. Spelet startar alltid från målvakten.",
+  "points": [
+   "Pressa tillsammans",
+   "Närmaste pressar, de andra täcker",
+   "Läs passningen",
+   "Avsluta snabbt efter bollvinst"
+  ]
+ },
+ "svb1546": {
+  "name": "Långa passningen via joker i mittzonen",
+  "fmt": "4 mot 2 + joker",
+  "kit": {
+   "a": 8,
+   "b": 4,
+   "j": 1,
+   "gk": 0,
+   "goals": 0,
+   "cones": 8,
+   "balls": 4,
+   "players": 13
+  },
+  "min": 13,
+  "max": 16,
+  "andring": "En joker står i mittzonen och spelar med det bollhållande laget. Den långa passningen får gå via jokern, som spelar direkt vidare.",
+  "org": "Yta cirka 40 × 20 meter delad i tre zoner. Tre lag om fyra och en joker i mittzonen. Bollar, koner och västar.",
+  "rules": "Lag X spelar 4 mot 2 mot två spelare från mittlaget. Efter minst tre passningar spelar laget bollen till andra ytterzonen, direkt eller via jokern. De två mittspelarna som är kvar försöker bryta. Sedan vänder övningen. Byt mittlag efter ett antal brytningar eller efter en viss tid.",
+  "points": [
+   "Gör ytan stor",
+   "Titta upp efter jokern",
+   "Jokern: spela direkt",
+   "Mittlaget: läs den långa bollen"
+  ]
+ },
+ "svb413": {
+  "name": "Spel 2 mot 2 – sex sekunder till avslut",
+  "fmt": "2 + MV mot 2 + MV",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 6,
+   "balls": 6,
+   "players": 10
+  },
+  "min": 10,
+  "max": 12,
+  "andring": "Anfallarna har sex sekunder på sig att göra mål efter utkastet.",
+  "org": "Spelplan cirka 35 × 20 meter med två mål. Två lag om fyra som spelar två och två, plus två målvakter. Bollar, koner och västar.",
+  "rules": "Målvakten kastar ut bollen till ett par som anfaller mot två försvarare och den andra målvakten. Nedräkningen startar när bollen tas emot. Vinner försvararna bollen anfaller de åt andra hållet. Därefter kastar den andra målvakten ut till nästa par.",
+  "points": [
+   "Anfall snabbt",
+   "Utnyttja två mot ett",
+   "Försvarare: närmaste pressar",
+   "Avsluta i tid"
+  ]
+ },
+ "svb1548": {
+  "name": "Spel 6 mot 6 – via målvakten innan mittlinjen",
+  "fmt": "6 + MV mot 6 + MV",
+  "kit": {
+   "a": 6,
+   "b": 6,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 8,
+   "balls": 6,
+   "players": 14
+  },
+  "min": 14,
+  "max": 16,
+  "andring": "Bollen ska gå via målvakten minst en gång innan den får spelas över mittlinjen.",
+  "org": "Spelplan cirka 50 × 40 meter med en mittlinje och två mål. Två lag om sex och två målvakter. Bollar, koner och västar.",
+  "rules": "Anfallande lag startar från målvakten och spelar bollen på egen halva. Minst en passning ska gå tillbaka till målvakten innan bollen spelas in på motståndarnas halva. Forwards stannar på motståndarnas halva, övriga spelare får vara på hela planen.",
+  "points": [
+   "Använd målvakten",
+   "Byt sida",
+   "Spelbar framåt",
+   "Spela in när det öppnar sig"
+  ]
+ },
+ "svb1549": {
+  "name": "Tre zoner 70 × 40 – genom mitten med direktspel",
+  "fmt": "7 + MV mot 7 + MV + 2 J",
+  "kit": {
+   "a": 7,
+   "b": 7,
+   "j": 2,
+   "gk": 2,
+   "goals": 2,
+   "cones": 10,
+   "balls": 6,
+   "players": 18
+  },
+  "min": 18,
+  "max": 20,
+  "andring": "Bollen måste gå via mittzonen – ingen lång boll direkt till sista zonen. Jokrarna i mittzonen spelar på ett tillslag.",
+  "org": "Spelplan cirka 70 × 40 meter delad i tre zoner. Zon 1: målvakt och 2 mot 2. Zon 2: 3 mot 3 och två jokrar. Zon 3: 2 mot 2 och målvakt. Två mål, bollar, koner och västar.",
+  "rules": "Laget bygger upp från målvakten i zon 1 och spelar in bollen i zon 2. Jokrarna spelar med det bollhållande laget och spelar direkt. När bollen spelas in i zon 3 får en spelare från zon 2 följa med och skapa 3 mot 2 plus målvakt.",
+  "points": [
+   "Hitta spelaren i mitten",
+   "Jokrar: spela direkt",
+   "Följ med in i zon 3",
+   "Avsluta snabbt"
+  ]
  }
 }
