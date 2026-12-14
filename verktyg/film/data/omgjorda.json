@@ -11548,5 +11548,180 @@
    "Sikta på målet",
    "Utan studs"
   ]
+ },
+ "svb95": {
+  "name": "Målvakter: skott, utrullning och driv – två höjder",
+  "fmt": "3 målvakter",
+  "kit": {
+   "a": 0,
+   "b": 0,
+   "j": 0,
+   "gk": 3,
+   "goals": 1,
+   "cones": 4,
+   "balls": 4,
+   "players": 3
+  },
+  "min": 3,
+  "max": 3,
+  "andring": "Skotten växlar: varannan gång längs marken, varannan gång i midjehöjd.",
+  "org": "Ett mål och en startpunkt cirka 20 meter bort. Tre målvakter. Bollar och koner.",
+  "rules": "Mv1 skjuter mot Mv2, som fångar och rullar ut längs marken till Mv3. Mv1 och Mv2 följer bollens väg. Mv3 driver bollen till Mv1:s startplats och skjuter mot Mv1, som nu står i mål. Byt spelriktning efter en stund.",
+  "points": [
+   "Grundposition före skottet",
+   "Fånga framför kroppen",
+   "Rulla ut mjukt",
+   "Följ bollens väg"
+  ]
+ },
+ "svb96": {
+  "name": "Målvakter: inläggskast och utkast – högsta punkten",
+  "fmt": "3 målvakter",
+  "kit": {
+   "a": 0,
+   "b": 0,
+   "j": 0,
+   "gk": 3,
+   "goals": 2,
+   "cones": 4,
+   "balls": 4,
+   "players": 3
+  },
+  "min": 3,
+  "max": 3,
+  "andring": "Inläggskastet ska fångas på högsta punkten med båda händerna.",
+  "org": "Två mål cirka 30–40 meter isär. Tre målvakter. Bollar.",
+  "rules": "Mv1 kastar bollen som ett inlägg till Mv2. Mv2 fångar och kastar ut mot det tomma målet. Mv1 går in i målet. Mv3 kastar ett inlägg till Mv1, som fångar och kastar ut mot det andra tomma målet. Byt riktning.",
+  "points": [
+   "Ta bollen högst upp",
+   "Två händer",
+   "Kasta direkt",
+   "Sikta på målet"
+  ]
+ },
+ "svb94": {
+  "name": "Speluppbyggnad via målvakten – dubbla mål",
+  "fmt": "MV + 5 mot 5 + MV",
+  "kit": {
+   "a": 5,
+   "b": 5,
+   "j": 0,
+   "gk": 3,
+   "goals": 2,
+   "cones": 10,
+   "balls": 6,
+   "players": 13
+  },
+  "min": 13,
+  "max": 13,
+  "andring": "Ett mål där bollen har gått via Mv1 under uppbyggnaden räknas dubbelt.",
+  "org": "Spelplan cirka 60 × 40 meter med två mål. Tre målvakter och tio utespelare. Bollar, koner och västar.",
+  "rules": "Mv1 spelar med lag X och Mv2 med lag O. Mv1 kastar ut till en försvarare på kanten, som passar till en central försvarare. När den centrala försvararen får bollen får lag O pressa, och bollen spelas tillbaka till Mv1. Mv1 är med i uppbyggnaden och lag X försöker göra mål på Mv2. Erövrar lag O bollen anfaller det mot Mv1. Efter avslutat anfall börjar övningen om.",
+  "points": [
+   "Använd målvakten",
+   "Spela bort från pressen",
+   "Bredd i uppbyggnaden",
+   "Snabbt framåt efter vändningen"
+  ]
+ },
+ "svb93": {
+  "name": "Speldjup bakåt – poäng med ett tillslag",
+  "fmt": "MV + 5 mot 5 + MV",
+  "kit": {
+   "a": 5,
+   "b": 5,
+   "j": 0,
+   "gk": 3,
+   "goals": 2,
+   "cones": 8,
+   "balls": 6,
+   "players": 13
+  },
+  "min": 13,
+  "max": 13,
+  "andring": "Poängen räknas bara om målvakten spelar tillbaka med ett tillslag.",
+  "org": "Spelplan cirka 60 × 40 meter med två mål. Tre målvakter och tio utespelare. Bollar, västar och koner.",
+  "rules": "Spel 5 mot 5 med målvakter. Lag X håller bollen och försöker passa till valfri målvakt. Spelar målvakten tillbaka direkt ger det en poäng, och sedan försöker laget nå den andra målvakten. Erövrar lag O bollen gör det på samma sätt. Byt målvakter.",
+  "points": [
+   "Visa dig för målvakten",
+   "Målvakten spelar direkt",
+   "Byt sida snabbt",
+   "Gör planen stor"
+  ]
+ },
+ "svb92": {
+  "name": "Speldjup bakåt – låret och vristen, två touch",
+  "fmt": "3 MV + 4 utespelare",
+  "kit": {
+   "a": 4,
+   "b": 0,
+   "j": 0,
+   "gk": 3,
+   "goals": 2,
+   "cones": 8,
+   "balls": 6,
+   "players": 7
+  },
+  "min": 7,
+  "max": 7,
+  "andring": "Mv2 har två touch: mottagning med låret och passning med vristen.",
+  "org": "Spelplan cirka 60 × 60 meter med två mål. Tre målvakter och fyra utespelare. Bollar, koner och västar.",
+  "rules": "Mv1 spelar bollen i luften till Mv2. Mv2 tar emot med låret och passar till X1. X1 passar tillbaka till Mv2, som passar vidare till X2. X2 passar i luften till X3, som avslutar mot Mv3. Sedan spelar Mv1 bollen i luften till Mv3 och övningen upprepas åt andra hållet.",
+  "points": [
+   "Dämpa med låret",
+   "Passa med vristen",
+   "Titta upp före passningen",
+   "Avsluta tidigt"
+  ]
+ },
+ "svb91": {
+  "name": "Målvakter: passa till ytan framför",
+  "fmt": "3 målvakter",
+  "kit": {
+   "a": 0,
+   "b": 0,
+   "j": 0,
+   "gk": 3,
+   "goals": 2,
+   "cones": 6,
+   "balls": 3,
+   "players": 3
+  },
+  "min": 3,
+  "max": 3,
+  "andring": "Passningen ska gå till ytan framför mottagaren, aldrig direkt på fötterna.",
+  "org": "Yta cirka 30 × 30 meter med två små mål och koner. Tre målvakter. Bollar och koner.",
+  "rules": "Mv1 passar till Mv2. Mv2 tar emot och passar till ytan framför Mv3, och flyttar sedan till konen. Mv3 tar emot i fart och driver till det första målet. Mv3 passar till Mv1, som passar tillbaka. Mv3 passar till ytan framför Mv2, som driver till det andra målet. Byt uppgifter.",
+  "points": [
+   "Passa med insidan",
+   "Till ytan framför",
+   "Ta emot i fart",
+   "Titta upp"
+  ]
+ },
+ "svb90": {
+  "name": "Målvakter: insidespassningar – första touchen åt sidan",
+  "fmt": "3 målvakter",
+  "kit": {
+   "a": 0,
+   "b": 0,
+   "j": 0,
+   "gk": 3,
+   "goals": 2,
+   "cones": 4,
+   "balls": 3,
+   "players": 3
+  },
+  "min": 3,
+  "max": 3,
+  "andring": "Den som tar emot ska ta första touchen åt sidan, ut från målet.",
+  "org": "Två mål cirka 20–30 meter isär. Tre målvakter. Bollar och koner.",
+  "rules": "Mv1 passar till Mv2, som tar emot och passar till Mv3. Mv1 och Mv2 byter plats. Mv3 tar emot och passar till Mv2, som passar tillbaka. Mv3 passar till Mv1, som passar tillbaka till Mv3. Variant: alla passar med ett tillslag.",
+  "points": [
+   "Första touchen åt sidan",
+   "Passa med insidan",
+   "Öppen kropp",
+   "Titta upp"
+  ]
  }
 }
