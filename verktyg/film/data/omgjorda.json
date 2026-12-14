@@ -8748,5 +8748,180 @@
    "Målvakt: gå ut och minska vinkeln",
    "Jokrar: ställ om snabbt"
   ]
+ },
+ "svb53157": {
+  "name": "Tre zoner – via jokern ger dubbelt",
+  "fmt": "4 + 4 mot 3 + joker + 2 MV",
+  "kit": {
+   "a": 8,
+   "b": 3,
+   "j": 1,
+   "gk": 2,
+   "goals": 2,
+   "cones": 8,
+   "balls": 4,
+   "players": 14
+  },
+  "min": 12,
+  "max": 17,
+  "andring": "En joker i mittzonen spelar med ytterlagen. Passning till andra ytterzonen via jokern ger två poäng, direkt passning en poäng.",
+  "org": "Yta cirka 45 × 15 meter: två ytterzoner på 20 × 15 meter och en mittzon på 5 × 15 meter. En målvakt på varje kortsida. Bollar, koner och västar.",
+  "rules": "Ett lag i varje zon. Lagen i ytterzonerna spelar bollen till varandra, och målvakterna deltar i speluppbyggnaden. Laget i mittzonen försvarar och får gå in i en ytterzon med två spelare. Jokern stannar i mittzonen. Byt lag i mitten efter en stund.",
+  "points": [
+   "Gör ytan stor",
+   "Spela via jokern",
+   "Flytta bollen snabbt",
+   "Målvakten med i uppbyggnaden"
+  ]
+ },
+ "svb48353": {
+  "name": "Två lag mot ett – högst två tillslag",
+  "fmt": "4 + 4 mot 4 + 2 MV",
+  "kit": {
+   "a": 8,
+   "b": 4,
+   "j": 0,
+   "gk": 2,
+   "goals": 0,
+   "cones": 4,
+   "balls": 4,
+   "players": 14
+  },
+  "min": 11,
+  "max": 17,
+  "andring": "De två bollhållande lagen får högst två tillslag. Målvakterna spelar med dem.",
+  "org": "Yta cirka 27 × 17 meter med en målvakt på varje kortsida. Tre lag i olika färger. Bollar, koner och västar.",
+  "rules": "Först spelar varje lag sin boll från målvakt till målvakt, och alla i laget ska ha bollen innan passningen till målvakten. Sedan blir det spel: två lag mot ett. De två lagen håller bollen med hjälp av målvakterna, med högst två tillslag. Laget som tappar bollen blir försvarare.",
+  "points": [
+   "Tänk före – två tillslag",
+   "Spelbar för bollhållaren",
+   "Använd målvakterna",
+   "Snabb omställning"
+  ]
+ },
+ "svb48371": {
+  "name": "Tre zoner – passningen längs marken",
+  "fmt": "4 + 4 mot 3 + 2 MV",
+  "kit": {
+   "a": 8,
+   "b": 3,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 8,
+   "balls": 4,
+   "players": 13
+  },
+  "min": 11,
+  "max": 17,
+  "andring": "Passningen över mittzonen ska gå längs marken. Lyfter laget bollen får försvararna den.",
+  "org": "Yta cirka 35 × 12 meter: två ytterzoner på 15 × 12 meter och en mittzon på 5 × 12 meter. En målvakt på varje kortsida. Bollar, koner och västar.",
+  "rules": "Ett lag i varje zon. Lagen i ytterzonerna spelar bollen till varandra längs marken, och målvakterna deltar i uppbyggnaden. Laget i mittzonen försvarar och får gå in i en ytterzon med en spelare. Byt lag i mitten efter en stund.",
+  "points": [
+   "Passa längs marken",
+   "Hitta luckan mellan försvararna",
+   "Spelbar på andra sidan",
+   "Målvakten med i uppbyggnaden"
+  ]
+ },
+ "svb48372": {
+  "name": "Speluppbyggnad 7 mot 7 – via målvakten",
+  "fmt": "7 mot 7",
+  "kit": {
+   "a": 6,
+   "b": 6,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 8,
+   "balls": 6,
+   "players": 14
+  },
+  "min": 14,
+  "max": 14,
+  "andring": "Bollen ska ha gått tillbaka till målvakten minst en gång innan den får spelas in i sista tredjedelen.",
+  "org": "Plan cirka 50–55 × 30–35 meter med retreatlinjer som delar in den i tredjedelar. Två mål, bollar, koner och västar. Uppställning i uppbyggnad: 2-1-3, mot 2-3-1.",
+  "rules": "Spelet startar alltid med en passning till målvakten i det anfallande laget. Det försvarande laget får bara försvara i den centrala tredjedelen. Det anfallande laget ska spela bollen förbi försvararna in i sista tredjedelen, efter minst en passning tillbaka till målvakten. Vinner försvararna bollen kontrar de. När bollen når sista tredjedelen eller försvararna vinner den blir det fritt spel.",
+  "points": [
+   "Gör planen stor",
+   "Spela tillbaka för att komma framåt",
+   "Spelbar mellan motståndarna",
+   "Kontra direkt vid bollvinst"
+  ]
+ },
+ "svb48377": {
+  "name": "Speluppbyggnad 1-3 – fyra passningar",
+  "fmt": "4 mot 4 + 2 MV + vilande lag",
+  "kit": {
+   "a": 8,
+   "b": 4,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 4,
+   "balls": 4,
+   "players": 14
+  },
+  "min": 15,
+  "max": 15,
+  "andring": "Laget får en poäng när bollen går från målvakten till den främsta spelaren på högst fyra passningar.",
+  "org": "Yta cirka 27,5 × 17,5 meter med ett mål på varje kortsida. Tre lag och målvakter. Bollar, koner och västar. Uppställning 1-3 i uppbyggnad, 3-1 i försvarsspel.",
+  "rules": "Spelet startar alltid med en passning till målvakten i det ena laget. Det försvarande laget ställer upp på egen planhalva. När målvakten startar är det fritt spel över hela planen. Spela två minuter och byt vilande lag. Det vilande laget coachar.",
+  "points": [
+   "Hitta formationen",
+   "Spela framåt när det går",
+   "Fyra passningar räcker",
+   "Vilande lag: coacha"
+  ]
+ },
+ "svb48378": {
+  "name": "Speluppbyggnad 7 mot 7 – snabb kontring dubbelt",
+  "fmt": "7 mot 7",
+  "kit": {
+   "a": 6,
+   "b": 6,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 8,
+   "balls": 6,
+   "players": 14
+  },
+  "min": 14,
+  "max": 14,
+  "andring": "Vinner det försvarande laget bollen i den centrala tredjedelen och gör mål inom tio sekunder ger det två poäng.",
+  "org": "Plan cirka 50–55 × 30–35 meter med tredjedelar markerade. Två mål, bollar, koner och västar. Uppställning 2-1-3 i uppbyggnad, 2-3-1 i försvarsspel.",
+  "rules": "Spelet startar med en passning till målvakten eller ett inkast i första tredjedelen. Det försvarande laget får bara ha en spelare i motståndarnas första tredjedel; övriga samarbetar i den centrala tredjedelen. Erövrar de bollen blir det fritt spel. Mål inom tio sekunder efter bollvinst ger två poäng.",
+  "points": [
+   "Samarbeta i mitten",
+   "Bollvinst – spela framåt direkt",
+   "Avsluta snabbt",
+   "Anfallare: säkra uppbyggnaden"
+  ]
+ },
+ "svb55327": {
+  "name": "Speluppbyggnad mot högt försvar – via kanten",
+  "fmt": "Lag mot lag + 2 MV",
+  "kit": {
+   "a": 5,
+   "b": 5,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 8,
+   "balls": 6,
+   "players": 12
+  },
+  "min": 11,
+  "max": 17,
+  "andring": "Anfallande laget får en poäng när bollen når offensiv planhalva via en spelare i någon av kantzonerna.",
+  "org": "Yta cirka 27 × 17 meter med ett mål i varje ände och en kantzon längs varje långsida. Bollar, koner och västar.",
+  "rules": "Två lika stora lag. Målvakten börjar med bollen och det anfallande laget försöker spela upp den på offensiv planhalva. Det försvarande laget samlas minst nio meter från straffområdet och pressar högt när målvakten startar, för att vinna bollen, kontra och göra mål. Progression: pressen startar i den centrala tredjedelen.",
+  "points": [
+   "Gör planen stor – använd kanterna",
+   "Spelbar på rätt sida",
+   "Spela förbi pressen",
+   "Försvarare: pressa tillsammans"
+  ]
  }
 }
