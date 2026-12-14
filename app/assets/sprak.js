@@ -8,7 +8,7 @@
 (function () {
   'use strict';
   /* Versionsnummer för ordlistorna – skrivs av verktyg/sprak/bygg_sprak.py */
-  const V = {"en":"2767345a","bank-en":"2852ab28","ar":"2c3d306a","bank-ar":"54c4e5d5","de":"6205eec5","bank-de":"d922215a","es":"51add488","bank-es":"fdf0c21b","fa":"730a37b6","bank-fa":"35e92ed6","fi":"b4b77a91","bank-fi":"6054bb86","fr":"4f78e2b0","bank-fr":"a4662cca","it":"8c868e2d","bank-it":"296a24d7","pl":"55bbc43d","bank-pl":"6e62acab","pt":"ad1c9119","bank-pt":"49c1e4bf","ru":"c68891f8","bank-ru":"cfc569d7","tr":"823adf2f","bank-tr":"3c5ccca8","uk":"1ee799af","bank-uk":"7ee91ed7"};
+  const V = {"en":"81929eda","bank-en":"ece7aac4","ar":"7dd047ff","bank-ar":"b2a8e56c","de":"108b6f7f","bank-de":"2a5026d0","es":"7e85f5f7","bank-es":"cfc5af59","fa":"31b17487","bank-fa":"35e92ed6","fi":"cd531e17","bank-fi":"53fc9171","fr":"3e8f80e5","bank-fr":"5712407a","it":"4d5c9f7b","bank-it":"8f46adaa","pl":"794b26a8","bank-pl":"2ad8a783","pt":"edd35180","bank-pt":"2cd274aa","ru":"811cdd59","bank-ru":"a407ea85","tr":"d596510c","bank-tr":"d9336044","uk":"469f6e9e","bank-uk":"ab2b0d2d"};
   const LANGS = [
     ['sv', 'Svenska'], ['en', 'English'], ['ar', 'العربية', 1], ['fa', 'فارسی', 1], ['fi', 'Suomi'], ['es', 'Español'],
     ['de', 'Deutsch'], ['fr', 'Français'], ['pl', 'Polski'], ['tr', 'Türkçe'], ['uk', 'Українська'], ['ru', 'Русский'], ['pt', 'Português'], ['it', 'Italiano']
@@ -165,6 +165,7 @@
   const get = n => fetch(base + n + '.json?v=' + (V[n] || ''), { cache: 'force-cache' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
   const ui = get(lang);
   ui.then(start).catch(() => { root.classList.remove('of-sp-wait'); });
+  api.klar = ui.then(() => { });
   /* Övningsbankens texter behövs bara i appen – hämtas parallellt och läggs till när de kommer */
   if (document.querySelector('meta[name="of-app"]') && V['bank-' + lang]) Promise.all([ui, get('bank-' + lang)]).then(([, b]) => api.addBank(b)).catch(() => { });
 })();
