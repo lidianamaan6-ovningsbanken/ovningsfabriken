@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Övningsfabriken – tränarens verktyg för hela säsongen</title>
 <script src="app/assets/sprak.js?v=f2656a16"></script>
-<meta name="description" content="Övningsfabriken är appen för fotbollstränare: bygg träningspass på minuter, läroplan med ålderskort enligt spelarutbildningsplanen, säsongsplanering, matchanalys och 1 550 övningar, med nya varje vecka. Licens för tränare eller hela klubben.">
+<meta name="description" content="Övningsfabriken är appen för fotbollstränare: bygg träningspass på minuter, läroplan med ålderskort enligt spelarutbildningsplanen, säsongsplanering, matchanalys och över 1 400 övningar, med nya varje vecka. Licens för tränare eller hela klubben.">
 <meta property="og:title" content="Övningsfabriken – övningsbanken för fotbollstränare">
 <meta property="og:description" content="Färdiga fotbollsövningar med animerad video. För tränare och klubbar.">
 <meta property="og:type" content="website">
@@ -159,6 +159,9 @@ body>header.fast,body>header.oppen{background:rgba(10,36,25,.86);backdrop-filter
 
 
 /* prova själv: passbyggaren */
+.produktfilm{margin:0 auto 64px;max-width:960px}
+.produktfilm video{display:block;width:100%;height:auto;aspect-ratio:1280/660;border-radius:16px;background:#0b2219;box-shadow:0 30px 60px -30px rgba(10,30,20,.45)}
+.produktfilm figcaption{margin-top:14px;text-align:center;font-size:15px;line-height:1.5}
 .byggare{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px;align-items:start;margin-bottom:112px}
 .val{display:grid;gap:30px;position:sticky;top:100px}
 .prova{font-size:16px;font-weight:600;color:var(--orange2);display:flex;align-items:center;gap:10px}
@@ -410,7 +413,7 @@ footer a:hover{color:var(--dtext)}
 <div class="wrap hero-in">
 <div class="hero-txt">
 <h1>Passet klart innan du kliver ut på planen.</h1>
-<p class="lead">Övningsfabriken är <b>tränarens verktyg för hela säsongen</b>. Bygg passet på några minuter, planera säsongen efter spelarutbildningsplanen och följ upp matcherna. Med 1&nbsp;550 övningar att välja bland, och nya varje vecka.</p>
+<p class="lead">Övningsfabriken är <b>tränarens verktyg för hela säsongen</b>. Bygg passet på några minuter, planera säsongen efter spelarutbildningsplanen och följ upp matcherna. Med över 1&nbsp;400 övningar att välja bland, och nya varje vecka.</p>
 <div class="act"><a class="btn stor" href="app/" data-app>Logga in</a><a class="btn ghost stor" href="#licenser">Licens för hela klubben</a></div>
 </div>
 <figure class="tavla clip">
@@ -420,7 +423,7 @@ footer a:hover{color:var(--dtext)}
 </div>
 <div class="wrap facts" aria-label="Kort om appen">
 <ul>
-<li><b>1&nbsp;550 övningar</b><span>Nya varje vecka. Klubben kan också ladda upp egna, som stannar i laget.</span></li>
+<li><b>Över 1&nbsp;400 övningar</b><span>Nya varje vecka. Klubben kan också ladda upp egna, som stannar i laget.</span></li>
 <li><b>Läroplan per ålder</b><span>Ålderskort från 8 till 17 år enligt spelarutbildningsplanen, och lek för 6–7 år.</span></li>
 <li><b>Inga spelaruppgifter</b><span>Inga namn på barn eller vuxna. Aldrig.</span></li>
 </ul>
@@ -433,6 +436,10 @@ footer a:hover{color:var(--dtext)}
 <h2>Från tom kväll till färdigt pass.</h2>
 <p class="sub">Skriv vad ni ska träna, hur många spelare och målvakter ni har och hur lång träningen är. Resten sköter appen.</p>
 </div>
+<figure class="produktfilm">
+<video src="video/produkt-film.mp4" poster="video/produkt-film.jpg" muted loop playsinline controls preload="metadata" width="1280" height="660" aria-label="Film: ett pass byggs i Övningsfabriken, från tom kväll till färdigt pass"></video>
+<figcaption>Så ser det ut i appen, från tom kväll till färdigt pass.</figcaption>
+</figure>
 <div class="byggare">
 <form class="val" id="byggVal" aria-label="Prova att bygga ett pass">
 <p class="prova">Prova själv</p>
@@ -450,7 +457,7 @@ footer a:hover{color:var(--dtext)}
 <label><input type="radio" name="tid" value="75" checked><span>75 min</span></label>
 <label><input type="radio" name="tid" value="90"><span>90 min</span></label>
 </div></fieldset>
-<p class="not">Ett exempel på hur appen sätter ihop passet. I appen väljer du bland 1&nbsp;550 övningar och byter fritt i varje block.</p>
+<p class="not">Ett exempel på hur appen sätter ihop passet. I appen väljer du bland över 1&nbsp;400 övningar och byter fritt i varje block.</p>
 </form>
 <article class="passkort" aria-live="polite">
 <header><p class="pk-dag">Tisdag 18.00</p><h3 id="pkTitel">Speluppbyggnad</h3><p class="pk-meta" id="pkMeta">12 spelare · 75 min · 4 block</p></header>
@@ -476,7 +483,7 @@ footer a:hover{color:var(--dtext)}
 <div class="appen">
 <div>
 <div class="tabs" role="tablist" aria-label="Delar av appen"><button type="button" role="tab" id="tab-idag" aria-controls="p-idag" aria-selected="true" tabindex="0">Idag</button><button type="button" role="tab" id="tab-pass" aria-controls="p-pass" aria-selected="false" tabindex="-1">Träningspass</button><button type="button" role="tab" id="tab-bank" aria-controls="p-bank" aria-selected="false" tabindex="-1">Övningsbank</button><button type="button" role="tab" id="tab-laroplan" aria-controls="p-laroplan" aria-selected="false" tabindex="-1">Läroplan</button><button type="button" role="tab" id="tab-sasong" aria-controls="p-sasong" aria-selected="false" tabindex="-1">Säsong</button><button type="button" role="tab" id="tab-spelide" aria-controls="p-spelide" aria-selected="false" tabindex="-1">Spelidé</button><button type="button" role="tab" id="tab-match" aria-controls="p-match" aria-selected="false" tabindex="-1">Matchförberedelse</button><button type="button" role="tab" id="tab-matchdag" aria-controls="p-matchdag" aria-selected="false" tabindex="-1">Matchdag</button></div>
-<div class="tabpanel" role="tabpanel" id="p-idag" aria-labelledby="tab-idag"><span class="num">01 / 08</span><h3>Dagen och veckan på en skärm.</h3><p>Appen öppnar på idag: vilken vecka det är, vad som är planerat och vad som är nästa steg. Inget planerat? Bygg dagens pass med ett tryck.</p><ul><li>Bygg dagens pass eller planera veckan</li><li>Snabbt pass, tomt pass eller från övningsbanken</li><li>Ditt lag och er spelform är redan valda</li></ul></div><div class="tabpanel" role="tabpanel" id="p-pass" aria-labelledby="tab-pass" hidden><span class="num">02 / 08</span><h3>Ett färdigt pass, block för block.</h3><p>Skriv vad ni ska träna, hur många spelare och målvakter ni har och hur lång träningen är. Du får ett pass med uppvärmning, huvudövningar och spel, där varje block har en bild av övningen.</p><ul><li>Ändra minuter och byt övning i varje block</li><li>Kör passet med timer ute på planen</li><li>Återbud? Passet anpassas efter antalet spelare</li><li>Dela passet eller spara det som PDF</li></ul></div><div class="tabpanel" role="tabpanel" id="p-bank" aria-labelledby="tab-bank" hidden><span class="num">03 / 08</span><h3>1 550 övningar, sorterade och sökbara.</h3><p>Sök på det ni behöver träna och filtrera på spelskede, kategori och antal spelare. Varje övning har en bild, och många har animerad video.</p><ul><li>Visar direkt om övningen passar ert antal spelare</li><li>Film och animation på hundratals övningar</li><li>Lägg övningen direkt i ett pass</li><li>Nya övningar varje vecka, och klubbens egna stannar i laget</li></ul></div><div class="tabpanel" role="tabpanel" id="p-laroplan" aria-labelledby="tab-laroplan" hidden><span class="num">04 / 08</span><h3>Ålderskort för varje årskull.</h3><p>Från 6–7 år och 3 mot 3 till 17 år och 11 mot 11, enligt spelarutbildningsplanen. Varje ålderskort visar spelform, passlängd och hur mycket färdighet och spel det ska vara.</p><ul><li>Spelform, passlängd och antal pass i veckan per ålder</li><li>Fördelning mellan färdighet och spel</li><li>Skapa en säsongsplan direkt från ålderskortet</li></ul></div><div class="tabpanel" role="tabpanel" id="p-sasong" aria-labelledby="tab-sasong" hidden><span class="num">05 / 08</span><h3>Säsongen planerad vecka för vecka.</h3><p>Välj lag, antal spelare, vilka dagar ni tränar och hur länge passen är. Du får en plan där varje vecka har ett tema från läroplanen.</p><ul><li>Bygger på klubbens egen läroplan</li><li>Träningsdagar och passlängd</li><li>Lägg till egna perioder</li></ul></div><div class="tabpanel" role="tabpanel" id="p-spelide" aria-labelledby="tab-spelide" hidden><span class="num">06 / 08</span><h3>Lagets spelidé och egna ord.</h3><p>Skriv in lagets principer för varje spelskede och lagets egna ord och begrepp. Pass och matchplaner utgår sedan från dem, så att spelarna hör samma språk hela säsongen.</p><ul><li>Principer för varje spelskede</li><li>Lagets ord och begrepp med förklaring</li><li>Principerna syns i passen</li></ul></div><div class="tabpanel" role="tabpanel" id="p-match" aria-labelledby="tab-match" hidden><span class="num">07 / 08</span><h3>Före, under och efter matchen.</h3><p>Lägg in nästa match och läs av motståndaren. Motståndaren sparas som lagprofil, och träningsveckan byggs mot matchen.</p><ul><li>Lagprofil för varje motståndare</li><li>Träningsveckan byggs mot matchen</li><li>Uppföljning efter matchen sparas till nästa möte</li></ul></div><div class="tabpanel" role="tabpanel" id="p-matchdag" aria-labelledby="tab-matchdag" hidden><span class="num">08 / 08</span><h3>Matchdagen i mobilen.</h3><p>Ställ upp laget, starta klockan och byt spelare med ett tryck. Appen räknar speltiden för varje spelare, så att alla får spela lika mycket.</p><ul><li>Klocka, perioder och resultat</li><li>Formation och byten direkt på planen</li><li>Rättvis speltid, räknad för varje spelare</li></ul></div>
+<div class="tabpanel" role="tabpanel" id="p-idag" aria-labelledby="tab-idag"><span class="num">01 / 08</span><h3>Dagen och veckan på en skärm.</h3><p>Appen öppnar på idag: vilken vecka det är, vad som är planerat och vad som är nästa steg. Inget planerat? Bygg dagens pass med ett tryck.</p><ul><li>Bygg dagens pass eller planera veckan</li><li>Snabbt pass, tomt pass eller från övningsbanken</li><li>Ditt lag och er spelform är redan valda</li></ul></div><div class="tabpanel" role="tabpanel" id="p-pass" aria-labelledby="tab-pass" hidden><span class="num">02 / 08</span><h3>Ett färdigt pass, block för block.</h3><p>Skriv vad ni ska träna, hur många spelare och målvakter ni har och hur lång träningen är. Du får ett pass med uppvärmning, huvudövningar och spel, där varje block har en bild av övningen.</p><ul><li>Ändra minuter och byt övning i varje block</li><li>Kör passet med timer ute på planen</li><li>Återbud? Passet anpassas efter antalet spelare</li><li>Dela passet eller spara det som PDF</li></ul></div><div class="tabpanel" role="tabpanel" id="p-bank" aria-labelledby="tab-bank" hidden><span class="num">03 / 08</span><h3>Över 1 400 övningar, sorterade och sökbara.</h3><p>Sök på det ni behöver träna och filtrera på spelskede, kategori och antal spelare. Varje övning har en bild, och många har animerad video.</p><ul><li>Visar direkt om övningen passar ert antal spelare</li><li>Film och animation på hundratals övningar</li><li>Lägg övningen direkt i ett pass</li><li>Nya övningar varje vecka, och klubbens egna stannar i laget</li></ul></div><div class="tabpanel" role="tabpanel" id="p-laroplan" aria-labelledby="tab-laroplan" hidden><span class="num">04 / 08</span><h3>Ålderskort för varje årskull.</h3><p>Från 6–7 år och 3 mot 3 till 17 år och 11 mot 11, enligt spelarutbildningsplanen. Varje ålderskort visar spelform, passlängd och hur mycket färdighet och spel det ska vara.</p><ul><li>Spelform, passlängd och antal pass i veckan per ålder</li><li>Fördelning mellan färdighet och spel</li><li>Skapa en säsongsplan direkt från ålderskortet</li></ul></div><div class="tabpanel" role="tabpanel" id="p-sasong" aria-labelledby="tab-sasong" hidden><span class="num">05 / 08</span><h3>Säsongen planerad vecka för vecka.</h3><p>Välj lag, antal spelare, vilka dagar ni tränar och hur länge passen är. Du får en plan där varje vecka har ett tema från läroplanen.</p><ul><li>Bygger på klubbens egen läroplan</li><li>Träningsdagar och passlängd</li><li>Lägg till egna perioder</li></ul></div><div class="tabpanel" role="tabpanel" id="p-spelide" aria-labelledby="tab-spelide" hidden><span class="num">06 / 08</span><h3>Lagets spelidé och egna ord.</h3><p>Skriv in lagets principer för varje spelskede och lagets egna ord och begrepp. Pass och matchplaner utgår sedan från dem, så att spelarna hör samma språk hela säsongen.</p><ul><li>Principer för varje spelskede</li><li>Lagets ord och begrepp med förklaring</li><li>Principerna syns i passen</li></ul></div><div class="tabpanel" role="tabpanel" id="p-match" aria-labelledby="tab-match" hidden><span class="num">07 / 08</span><h3>Före, under och efter matchen.</h3><p>Lägg in nästa match och läs av motståndaren. Motståndaren sparas som lagprofil, och träningsveckan byggs mot matchen.</p><ul><li>Lagprofil för varje motståndare</li><li>Träningsveckan byggs mot matchen</li><li>Uppföljning efter matchen sparas till nästa möte</li></ul></div><div class="tabpanel" role="tabpanel" id="p-matchdag" aria-labelledby="tab-matchdag" hidden><span class="num">08 / 08</span><h3>Matchdagen i mobilen.</h3><p>Ställ upp laget, starta klockan och byt spelare med ett tryck. Appen räknar speltiden för varje spelare, så att alla får spela lika mycket.</p><ul><li>Klocka, perioder och resultat</li><li>Formation och byten direkt på planen</li><li>Rättvis speltid, räknad för varje spelare</li></ul></div>
 <p class="ex">Bilder från appen med exempeldata.</p>
 </div>
 <div class="stage" aria-label="Skärmar från appen. Dra åt sidan för att byta."><div class="phone" data-i="0"><div class="scr"><img src="bilder/tel-idag.webp" width="780" height="1688" decoding="async" draggable="false" alt="Skärmbild från appen: Idag"></div></div><div class="phone" data-i="1"><div class="scr"><img src="bilder/tel-pass.webp" width="780" height="1688" decoding="async" draggable="false" alt="Skärmbild från appen: Träningspass"></div></div><div class="phone" data-i="2"><div class="scr"><img src="bilder/tel-bank.webp" width="780" height="1688" decoding="async" draggable="false" alt="Skärmbild från appen: Övningsbank"></div></div><div class="phone" data-i="3"><div class="scr"><img src="bilder/tel-laroplan.webp" width="780" height="1688" loading="lazy" decoding="async" draggable="false" alt="Skärmbild från appen: Läroplan"></div></div><div class="phone" data-i="4"><div class="scr"><img src="bilder/tel-sasong.webp" width="780" height="1688" loading="lazy" decoding="async" draggable="false" alt="Skärmbild från appen: Säsong"></div></div><div class="phone" data-i="5"><div class="scr"><img src="bilder/tel-spelide.webp" width="780" height="1688" loading="lazy" decoding="async" draggable="false" alt="Skärmbild från appen: Spelidé"></div></div><div class="phone" data-i="6"><div class="scr"><img src="bilder/tel-match.webp" width="780" height="1688" loading="lazy" decoding="async" draggable="false" alt="Skärmbild från appen: Matchförberedelse"></div></div><div class="phone" data-i="7"><div class="scr"><img src="bilder/tel-matchdag.webp" width="780" height="1688" loading="lazy" decoding="async" draggable="false" alt="Skärmbild från appen: Matchdag"></div></div><span class="hint-drag" aria-hidden="true">← Dra för att byta →</span></div>
@@ -486,7 +493,7 @@ footer a:hover{color:var(--dtext)}
 <ul>
 <li>Träningspass block för block, med timer</li>
 <li>Utrustningslista till varje pass</li>
-<li>1 550 övningar med bild och filter, nya varje vecka</li>
+<li>Över 1 400 övningar med bild och filter, nya varje vecka</li>
 <li>Animerade videor till många övningar</li>
 <li>Läroplan med ålderskort 8–17 år (och lek för 6–7 år)</li>
 <li>Säsongsplan från klubbens läroplan</li>
@@ -514,7 +521,7 @@ footer a:hover{color:var(--dtext)}
 <div class="drills" id="drills" aria-live="polite">
 <div class="skel"></div><div class="skel"></div><div class="skel"></div>
 </div>
-<p class="hint" id="hint" hidden>1&nbsp;550 övningar finns i appen, och nya kommer varje vecka.</p>
+<p class="hint" id="hint" hidden>Över 1&nbsp;400 övningar finns i appen, och nya kommer varje vecka.</p>
 <div class="bank" id="bank" hidden>
 <p class="label">Det här finns i banken just nu</p>
 <span class="total" id="bankTotal"></span>
@@ -529,7 +536,7 @@ footer a:hover{color:var(--dtext)}
 <div class="duo">
 <article class="lag">
 <span class="vem">Tränare</span>
-<div class="big">1&nbsp;550</div>
+<div class="big">1&nbsp;400+</div>
 <p>färdiga övningar, de flesta med bild och många med animerad video</p>
 <ul class="feat">
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg><b>Passet på minuter</b><span>Uppvärmning, huvudövningar och spel, block för block.</span></li>
@@ -654,6 +661,8 @@ const $=id=>document.getElementById(id);
 document.querySelectorAll('[data-app]').forEach(a=>{a.href=APP;a.target='_blank';a.rel='noopener'});
 $('yr').textContent=new Date().getFullYear();
 document.querySelectorAll('[data-plan]').forEach(a=>a.addEventListener('click',()=>{$('interest').value=a.dataset.plan}));
+const pf=document.querySelector('.produktfilm video');
+if(pf&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){pf.play().catch(()=>{})}else{pf.pause()}}),{threshold:.5}).observe(pf)}
 if(matchMedia('(prefers-reduced-motion: reduce)').matches){const h=document.querySelector('.clip video');h.removeAttribute('autoplay');h.pause();h.controls=true}
 
 /* ---------- Övningar från databasen ---------- */
