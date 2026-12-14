@@ -9623,5 +9623,180 @@
    "Passa i rätt ögonblick",
    "Försvararen: ställ om direkt"
   ]
+ },
+ "svb48": {
+  "name": "Väggspel och avslut – försvararen jagar",
+  "fmt": "1 mot 1 + vägg + MV",
+  "kit": {
+   "a": 6,
+   "b": 6,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 8,
+   "balls": 8,
+   "players": 14
+  },
+  "min": 12,
+  "max": 16,
+  "andring": "Försvararen får jaga efter väggspelet och försöka hinna ifatt innan avslutet.",
+  "org": "Yta cirka 40 × 25 meter med två mål. Två målvakter och tolv utespelare i led, en försvarare och en väggspelare per sida. Bollar, koner och västar.",
+  "rules": "X1 utmanar O1, spelar vägg med X2 och avslutar mot målvakten. O1 vänder och jagar direkt efter väggen. Övningen körs mot båda målen samtidigt. Efter avslut går spelarna till motsatt led. Byt försvarare och vägg, och byt så att väggen sker åt andra hållet.",
+  "points": [
+   "Utmana i fart",
+   "Passa när försvararen kliver",
+   "Ta emot i löpriktningen",
+   "Avsluta snabbt"
+  ]
+ },
+ "svb42": {
+  "name": "Spelbredd och speldjup – djupledspassning genom port",
+  "fmt": "12 spelare",
+  "kit": {
+   "a": 12,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 10,
+   "balls": 4,
+   "players": 12
+  },
+  "min": 10,
+  "max": 14,
+  "andring": "Djupledspassningen till X3 ska gå längs marken genom en konport i mitten av ytan.",
+  "org": "Yta cirka 45 × 30 meter med en konport i mitten på varje sida. Tolv spelare i två parallella grupper. Bollar och koner.",
+  "rules": "X1 erbjuder spelbredd. X2 passar till X1 som spelar tillbaka. X2 passar genom konporten till djupledslöpande X3 som passar till X4. Samtidigt körs övningen på andra sidan. Rotation: X2 till X1, X1 till X3 och X3 bakom X7. Byt riktning. Stegring: en passiv motståndare vid X3.",
+  "points": [
+   "Gör planen bred",
+   "Tillbakaspel med kvalitet",
+   "Passa genom porten",
+   "Löp i tid"
+  ]
+ },
+ "svb39": {
+  "name": "Spel 6 mot 6 – fem passningar ger dubbla mål",
+  "fmt": "6 + MV mot 6 + MV",
+  "kit": {
+   "a": 6,
+   "b": 6,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 8,
+   "balls": 6,
+   "players": 14
+  },
+  "min": 14,
+  "max": 16,
+  "andring": "Ett mål efter minst fem passningar i rad räknas dubbelt.",
+  "org": "Spelplan cirka 50 × 40 meter med två mål. Två lag om sex och två målvakter. Bollar, koner och västar.",
+  "rules": "Fritt spel 6 mot 6 med målvakter. Laget räknar passningarna högt. Gör laget mål efter fem eller fler passningar i rad räknas målet som två.",
+  "points": [
+   "Spelbar för bollhållaren",
+   "Lagom spelavstånd",
+   "Räkna högt",
+   "Ta chansen när den kommer"
+  ]
+ },
+ "svb36": {
+  "name": "Spel 4 mot 2 i nio rutor – byt ruta efter passningen",
+  "fmt": "4 mot 2",
+  "kit": {
+   "a": 4,
+   "b": 2,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 16,
+   "balls": 4,
+   "players": 6
+  },
+  "min": 6,
+  "max": 8,
+  "andring": "Två anfallare får aldrig stå i samma ruta, och den som passar ska direkt flytta till en ny ruta.",
+  "org": "Yta cirka 12 × 9 meter indelad i nio rutor om cirka 4 × 3 meter. Sex spelare, bollar, västar och koner.",
+  "rules": "Spel 4 mot 2. Efter varje passning flyttar passaren till en tom ruta. Byt uppgift efter brytning eller efter bestämd tid. Spela med fritt antal tillslag eller med tillslagsbegränsning.",
+  "points": [
+   "Passa och flytta",
+   "En per ruta",
+   "Spelbar i vinkel",
+   "Titta före du tar emot"
+  ]
+ },
+ "svb1925": {
+  "name": "Kontring via mittzonen – snabbt mål räknas dubbelt",
+  "fmt": "6 + MV mot 6 + MV",
+  "kit": {
+   "a": 6,
+   "b": 6,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 10,
+   "balls": 6,
+   "players": 14
+  },
+  "min": 14,
+  "max": 16,
+  "andring": "Ett mål inom åtta sekunder efter brytningen räknas dubbelt.",
+  "org": "Spelplan cirka 70 × 30 meter med en mittzon på cirka 10 meter och två mål. Två lag om sex och två målvakter. Bollar, koner och västar.",
+  "rules": "Lag X anfaller mot lag O:s mål. När lag O bryter ställer laget om och spelar sig snabbt in i den fria mittzonen och vidare mot mål. Mål inom åtta sekunder räknas dubbelt. Gör det anfallande laget mål får det fortsätta mot andra målet.",
+  "points": [
+   "Ställ om direkt",
+   "Första passningen framåt",
+   "Spela in i mittzonen",
+   "Avsluta snabbt"
+  ]
+ },
+ "svb206": {
+  "name": "Djupledsspel 4 mot 4 – tre passningar först",
+  "fmt": "4 mot 4",
+  "kit": {
+   "a": 4,
+   "b": 4,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 8,
+   "balls": 4,
+   "players": 8
+  },
+  "min": 8,
+  "max": 10,
+  "andring": "Laget ska ha minst tre passningar innan djupledspassningen in i zonen räknas.",
+  "org": "Spelplan cirka 50 × 30 meter med en försvarszon i varje ände. Två lag om fyra. Bollar, koner och västar.",
+  "rules": "Spel 4 mot 4. Laget får poäng genom att spela bollen till en medspelare som löper in i motståndarnas försvarszon, men först efter minst tre passningar. Inga försvarare i egen försvarszon.",
+  "points": [
+   "Tålamod i uppbyggnaden",
+   "Löp när passaren är redo",
+   "Passa framför löparen",
+   "Försvarare: följ löparen"
+  ]
+ },
+ "svb205": {
+  "name": "Djupledsspel – ta emot i zonen",
+  "fmt": "4 + 4 spelare",
+  "kit": {
+   "a": 8,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 12,
+   "balls": 4,
+   "players": 8
+  },
+  "min": 8,
+  "max": 10,
+  "andring": "Djupledspassningen ska tas emot inne i en markerad zon på cirka 5 × 5 meter.",
+  "org": "Yta cirka 30 × 25 meter med en markerad mottagningszon på varje sida. Åtta spelare i två grupper. Bollar och koner.",
+  "rules": "X1 passar till X2 som möter och spelar tillbaka. X1 passar framför X2 som löper i djupled och tar emot i zonen. X2 passar till X3. X1 tar X2:s plats och X2 går bakom X3. Övningen körs parallellt på andra sidan. Stegring: X4 är passiv motspelare till X2.",
+  "points": [
+   "Möt bollen",
+   "Tillbakaspel med kvalitet",
+   "Passa in i zonen",
+   "Ta emot i fart"
+  ]
  }
 }
