@@ -10148,5 +10148,180 @@
    "Press direkt vid tapp",
    "Första tillslaget när det går"
   ]
+ },
+ "svb23484": {
+  "name": "Barnen väljer lek – tre stationer",
+  "fmt": "Lekstationer",
+  "kit": {
+   "a": 6,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 12,
+   "balls": 6,
+   "players": 6
+  },
+  "min": 6,
+  "max": 18,
+  "andring": "Barnen väljer mellan tre lekar genom att driva sin boll till den station de vill börja på. Vid signal byter alla station.",
+  "org": "Tre stationer med koner, till exempel kull med boll, bollstafett och skjuta på konmål. Bollar och koner.",
+  "rules": "Tränaren visar de tre lekarna. Barnen driver sin boll till den station de väljer och leker där. Vid signal byter alla till nästa station, så att alla får prova allt. Låt barnen föreslå regler.",
+  "points": [
+   "Välj själv",
+   "Ha roligt",
+   "Boll vid foten",
+   "Byt vid signal"
+  ]
+ },
+ "svb8153": {
+  "name": "Driva boll – jägaren har också boll",
+  "fmt": "6 barn",
+  "kit": {
+   "a": 6,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 8,
+   "balls": 6,
+   "players": 6
+  },
+  "min": 6,
+  "max": 8,
+  "andring": "Jägaren driver också en boll medan den jagar. Den som blir kullad blir ny jägare.",
+  "org": "Yta cirka 15 × 15 meter med koner i hörnen. Sex barn med var sin boll.",
+  "rules": "Barnen driver var sin boll mellan kvadratens sidor. Stegring: alla driver runt i kvadraten och ett barn är jägare som också driver en boll. Den som blir kullad blir ny jägare.",
+  "points": [
+   "Titta upp",
+   "Små tillslag",
+   "Byt riktning snabbt",
+   "Boll nära foten"
+  ]
+ },
+ "svb8157": {
+  "name": "Bollstafett – sista barnet driver fram",
+  "fmt": "Lag om 4–6",
+  "kit": {
+   "a": 10,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 4,
+   "balls": 2,
+   "players": 10
+  },
+  "min": 8,
+  "max": 12,
+  "andring": "När bollen når sista barnet driver det bollen med fötterna runt en kon och ställer sig först.",
+  "org": "Lag om fyra till sex barn som står på led med någon meters mellanrum. En boll per lag och koner som markerar början och slutet.",
+  "rules": "Första barnet sträcker upp armarna och lämnar bollen till nummer två, som rullar den mellan benen till nummer tre, och så vidare. Sista barnet driver bollen runt konen och ställer sig först. Laget är klart när alla står på sina ursprungliga platser.",
+  "points": [
+   "Över huvudet, under benen",
+   "Snabbt men säkert",
+   "Driv nära foten",
+   "Heja på laget"
+  ]
+ },
+ "svb8163": {
+  "name": "Skjuta – slalom innan avslutet",
+  "fmt": "8 barn + 2 MV",
+  "kit": {
+   "a": 8,
+   "b": 0,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 8,
+   "balls": 8,
+   "players": 10
+  },
+  "min": 8,
+  "max": 10,
+  "andring": "Innan avslutet går barnet slalom runt två koner.",
+  "org": "Två mål cirka 20 meter från varandra, två led och två koner framför varje led. Bollar och koner.",
+  "rules": "A och B driver i slalom runt konerna, spelar bollen snett framåt och avslutar. Sedan ställer de sig sist i motsatt led. Byt målvakt efter några minuter.",
+  "points": [
+   "Små tillslag i slalom",
+   "Spela snett framåt",
+   "Titta på målet",
+   "Träffa målet"
+  ]
+ },
+ "svb11257": {
+  "name": "Driva boll – byt rektangel genom porten",
+  "fmt": "12 barn",
+  "kit": {
+   "a": 12,
+   "b": 0,
+   "j": 0,
+   "gk": 0,
+   "goals": 0,
+   "cones": 8,
+   "balls": 12,
+   "players": 12
+  },
+  "min": 10,
+  "max": 12,
+  "andring": "Vid signal byter barnen rektangel genom att driva genom en av konportarna i mittlinjen.",
+  "org": "Yta cirka 20 × 20 meter delad i två rektanglar med två konportar i mittlinjen. Tolv barn med var sin boll, koner och västar.",
+  "rules": "Sex barn driver sin boll i den ena rektangeln och sex i den andra. Vid signal driver alla genom en port till den andra rektangeln. Stegring: fyra kvadrater med tre barn i varje, och vid signal byter barnen kvadrat.",
+  "points": [
+   "Titta upp",
+   "Hitta porten",
+   "Boll nära foten",
+   "Fart när du byter"
+  ]
+ },
+ "svb11340": {
+  "name": "Rädda distansskott – poäng för räddning",
+  "fmt": "2 mot 1 + MV på varje halva",
+  "kit": {
+   "a": 3,
+   "b": 3,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 6,
+   "balls": 6,
+   "players": 8
+  },
+  "min": 8,
+  "max": 10,
+  "andring": "Skott får bara tas bakom mittlinjen, och målvakten får en poäng för varje räddning.",
+  "org": "Spelplan cirka 25 × 20 meter med två mål och en mittlinje. Sex utespelare och två målvakter. Bollar, koner och västar.",
+  "rules": "Spel 2 mot 1 på varje planhalva. Målvakt 1 spelar ut till A eller B som skjuter från egen halva mot målvakt 2. C tar returer på andra halvan. Bryter D spelas bollen till E eller F som skjuter mot målvakt 1. Varje räddning ger målvakten en poäng. Variant: A eller B passar till C som avslutar på nära håll.",
+  "points": [
+   "Målvakt: grundposition",
+   "Fånga bollen",
+   "Skytt: träffa målet",
+   "Ta returen"
+  ]
+ },
+ "svb11505": {
+  "name": "Ta bollen 1 mot 1 – målvakten är med",
+  "fmt": "1 + MV mot 1 + MV",
+  "kit": {
+   "a": 2,
+   "b": 2,
+   "j": 0,
+   "gk": 2,
+   "goals": 2,
+   "cones": 6,
+   "balls": 6,
+   "players": 6
+  },
+  "min": 6,
+  "max": 8,
+  "andring": "Utespelaren får spela tillbaka till sin målvakt och få bollen igen.",
+  "org": "Spelplan cirka 20 × 15 meter med två mål. Sex barn: två utespelare och två målvakter åt gången. Bollar, koner och västar.",
+  "rules": "Målvakten i lag A rullar ut bollen till sin medspelare och sedan spelas 1 mot 1. Den med bollen får spela tillbaka till sin målvakt och få den igen. Byt utespelare och målvakter efter mål eller efter en viss tid.",
+  "points": [
+   "Skydda bollen",
+   "Använd målvakten",
+   "Våga utmana",
+   "Ta bollen tillbaka"
+  ]
  }
 }
