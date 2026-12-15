@@ -6,6 +6,12 @@
   const ago = t => { if (!t) return 'aldrig'; const s = Math.round((Date.now() - t) / 1000); return s < 10 ? 'nyss' : s < 60 ? s + ' s sedan' : s < 3600 ? Math.round(s / 60) + ' min sedan' : new Date(t).toLocaleString('sv-SE'); };
   const STATUS = { av: 'Inte inloggad', ansluter: 'Ansluter …', sparar: 'Sparar …', synkad: 'Sparat i molnet', fel: 'Kunde inte synka' };
 
+  /* Tekniska id:n (UUID, långa hex- eller teckensträngar utan mellanslag) visas aldrig för tränaren */
+  function soloNamn(s) {
+    const t = String(s || '').trim();
+    if (!t || /^[0-9a-f]{8}-[0-9a-f-]{20,}$/i.test(t) || /^[0-9a-f]{16,}$/i.test(t) || (t.length > 24 && !/\s/.test(t))) return 'Din licens';
+    return t;
+  }
   function statusLine(st) {
     if (!st.user) return 'Sparas bara på den här enheten';
     if (st.status === 'fel') return 'Kunde inte synka. Försöker igen.';
@@ -62,7 +68,7 @@
     for (const c of clubs) {
       if (c.kind === 'solo') {
         const t = (c.own_teams || [])[0];
-        h += '<section class="of-klubb-c"><div class="of-klubb-top"><div><span class="of-eyebrow">Egen licens</span><h3>' + esc((c.home_club || '').trim() || 'Din licens') + '</h3></div></div>'
+        h += '<section class="of-klubb-c"><div class="of-klubb-top"><div><span class="of-eyebrow">Egen licens</span><h3>' + esc(soloNamn(c.home_club)) + '</h3></div></div>'
           + '<p class="of-konto-note">' + (c.active ? 'Licensen gäller till ' + esc(c.valid_until) : 'Licensen gick ut ' + esc(c.valid_until)) + '</p>'
           + '<p class="of-konto-note">' + (t ? 'Ditt lag: <b>' + esc(t.name) + '</b>' + (t.y ? ' (födda ' + esc(t.y) + ')' : '') : 'Du har inte lagt upp något lag än.')
           + ' <button type="button" class="of-text-action" data-konto="ownteam">' + (t ? 'Ändra' : 'Lägg upp lag') + '</button></p>'
