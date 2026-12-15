@@ -9768,12 +9768,14 @@ const WS_DATEFMT = new Map();   /* Intl-formaterare är dyra att skapa – åter
 const workspaceDate = (date, options) => { const k = JSON.stringify(options || {}); let f = WS_DATEFMT.get(k); if (!f) { f = new Intl.DateTimeFormat('sv-SE', options); WS_DATEFMT.set(k, f); } return f.format(new Date(date + 'T12:00')); };
 const workspaceBrand = () => '<img class="of-brand-lockup" src="assets/ovningsfabriken-logo.svg" alt="Övningsfabriken" width="405" height="132">';
 
+/* Kortare menytexter i den nedre menyn på smala skärmar (granskningen, punkt 8.1) */
+const WS_SHORT = { plan: 'Planera', bank: 'Övningar' };
 renderNav = function () {
   const active = ['make', 'draw', 'saved'].includes(ST.view) ? 'tools' : ST.view;
   $('#nav-root').innerHTML = '<nav class="of-nav" aria-label="Huvudmeny">'
     + '<button class="of-brand" type="button" data-a="view" data-v="today">' + workspaceBrand() + '</button>'
     + '<div class="of-links">' + WORKSPACE_PAGES.map(([view, label], i) =>
-      '<button type="button" data-a="view" data-v="' + view + '"' + (active === view ? ' aria-current="page"' : '') + '>' + workspaceIcon(i) + (view === 'bank' ? '<span><span class="l-long">' + label + '</span><span class="l-short">Övningar</span></span>' : '<span>' + label + '</span>') + '</button>').join('')
+      '<button type="button" data-a="view" data-v="' + view + '"' + (active === view ? ' aria-current="page"' : '') + '>' + workspaceIcon(i) + (WS_SHORT[view] ? '<span><span class="l-long">' + label + '</span><span class="l-short">' + WS_SHORT[view] + '</span></span>' : '<span>' + label + '</span>') + '</button>').join('')
     + '<button type="button" class="of-more" data-a="navMore"' + (['tools', 'dev', 'draw', 'saved', 'make'].includes(active) ? ' aria-current="page"' : '') + ' aria-label="Mer: verktyg och konto"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span>Mer</span></button></div>'
     + workspaceNavTeam() + workspaceNavLang() + '<button type="button" class="of-nav-acc" data-a="ofAccount" data-moln-nav>' + (window.OF_KONTO ? OF_KONTO.navHTML() : 'Logga in') + '</button>'
     + workspaceClubBadge('of-nav-club', 'Tränarverktyg') + '</nav>';
@@ -10032,7 +10034,7 @@ function workspaceTools() {
     ['draw', 'Rita egen övning', 'Placera spelare, mål och koner. Visa hur övningen går till.', NAV_IC.draw],
     ['saved', 'Sparade övningar', 'Hitta dina favoriter och dina egna övningar.', NAV_IC.saved],
     ...(NO_AI ? [] : [['make', 'Övningar och progressioner', 'Ta fram övningar i flera steg utifrån spelskede och ålder.', NAV_IC.make]]),
-    ['plan', ofIsJfa() ? 'Läroplan och säsong' : 'Säsongsplan', ofIsJfa() ? 'Se ålderskort och planera träningsperioder.' : 'Planera träningsperioder vecka för vecka.', workspaceIcon(1)],
+    ['plan', 'Läroplan och säsong', ofIsJfa() ? 'Se ålderskort och planera träningsperioder.' : 'Läroplanen följer lagets ålder. Seniorlag använder ålderskortet för 17 år.', workspaceIcon(1)],
   ];
   return workspaceTop('Verktyg', 'Rita, spara och planera') + '<div class="of-tools-grid">'
     + tools.map(([view, label, text, icon]) => '<button type="button" class="of-card of-tool" data-a="' + (view === 'plan' ? 'workspaceCurriculum' : 'view')
@@ -11384,11 +11386,13 @@ Object.assign(A, {
       + it('moreAcc', '', 'Konto och klubb', 'Inloggning, tränarlaget, enheter och lösenord')
       + it('moreData', '', 'Så sparas dina data', 'Vad som finns på kontot och vem som ser vad')
       + (devOk() ? it('moreGo', 'dev', 'Utvecklare', 'Klubbar, licenser och ägarlänkar (admin)') : '')
+      + it('moreFeedback', '', 'Ge feedback', 'Skriv eller rita vad som inte fungerar. Syns också som knapp nere till höger')
       + '<button type="button" class="more-i more-lang" data-sprak-open><b>' + LANG_ICON + '<span translate="no">Språk · Language</span></b><small>' + langName() + '</small></button>'
       + '<button type="button" class="btn ghost" data-a="moreClose">Stäng</button></div></div>';
   },
   moreClose: (el, e) => { if (el.classList.contains('modal-wrap') && e && e.target !== el) return; closeM2(); },
   moreGo: el => { closeM2(); A.view({ dataset: { v: el.dataset.v } }); },
+  moreFeedback: () => { closeM2(); if (A.fbOpen) A.fbOpen({}); },
   moreAcc: () => { closeM2(); A.ofAccount(); },
   moreData: () => { closeM2(); A.dataInfo(); },
 });

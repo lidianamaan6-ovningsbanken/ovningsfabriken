@@ -29,6 +29,25 @@
   const ver = (re) => esc((document.querySelector(re)?.getAttribute('src') || document.querySelector(re)?.getAttribute('href') || '').split('?v=')[1] || '–');
   const lsSize = () => { let n = 0; try { for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); n += k.length + (localStorage.getItem(k) || '').length; } } catch (e) { } return n * 2; };
 
+  /* Granskningen (punkt 9): visa aktiv licens, aktivt lag och antal pass för laget, så att lokala och molnsiffror går att förklara */
+  function activeLicense() {
+    try {
+      const c = (window.OF_ACCESS?.clubs || []).find(x => x.active) || (window.OF_ACCESS?.clubs || [])[0];
+      if (!c) return '–';
+      return esc(c.kind === 'solo' ? 'Egen licens' : c.name) + ' · gäller till ' + esc(c.valid_until || '–');
+    } catch (e) { return '–'; }
+  }
+  function activeTeam() {
+    try { const t = typeof clubTeam === 'function' ? clubTeam() : null; return t ? esc(t.name) + ' (' + esc(t.id) + ')' : 'Inget lag valt'; } catch (e) { return '–'; }
+  }
+  function activeTeamPasses() {
+    try {
+      const t = typeof clubTeam === 'function' ? clubTeam() : null;
+      const list = typeof sessList === 'function' ? sessList() : [];
+      const n = t ? list.filter(s => !s.teamId || s.teamId === t.id).length : list.length;
+      return nf.format(n) + (t ? ' · för ' + esc(t.name) : ' · alla pass');
+    } catch (e) { return '–'; }
+  }
   function html() {
     const BANK = g('BANK') || [], FILMS = g('OF_EXERCISE_FILM_IDS') || new Set(), POST = g('OF_FILM_POSTERS') || {};
     const st = M()?.state || {};
@@ -53,6 +72,9 @@
       ['Inloggad', st.user ? esc(st.user.email) : 'Nej (appen fungerar ändå, allt sparas lokalt)'],
       ['Synkstatus', esc(st.status || '–') + (st.pending ? ' · ' + st.pending + ' väntar' : '')],
       ['Senast synkad', st.lastSync ? new Date(st.lastSync).toLocaleTimeString('sv-SE') : '–'],
+      ['Aktiv licens', activeLicense()],
+      ['Aktivt lag', activeTeam()],
+      ['Pass för aktivt lag (på enheten)', activeTeamPasses()],
     ]) + '<table class="of-dev-table"><thead><tr><th>Data</th><th>På enheten</th><th>I molnet</th></tr></thead><tbody>' + countRows + '</tbody></table>'
       + (cloudErr ? '<p class="of-konto-msg">' + esc(cloudErr) + '</p>' : '')
       + '<div class="of-dev-actions">' + (st.user

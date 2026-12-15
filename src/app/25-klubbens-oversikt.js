@@ -87,11 +87,13 @@ Object.assign(A, {
       + it('moreAcc', '', 'Konto och klubb', 'Inloggning, tränarlaget, enheter och lösenord')
       + it('moreData', '', 'Så sparas dina data', 'Vad som finns på kontot och vem som ser vad')
       + (devOk() ? it('moreGo', 'dev', 'Utvecklare', 'Klubbar, licenser och ägarlänkar (admin)') : '')
+      + it('moreFeedback', '', 'Ge feedback', 'Skriv eller rita vad som inte fungerar. Syns också som knapp nere till höger')
       + '<button type="button" class="more-i more-lang" data-sprak-open><b>' + LANG_ICON + '<span translate="no">Språk · Language</span></b><small>' + langName() + '</small></button>'
       + '<button type="button" class="btn ghost" data-a="moreClose">Stäng</button></div></div>';
   },
   moreClose: (el, e) => { if (el.classList.contains('modal-wrap') && e && e.target !== el) return; closeM2(); },
   moreGo: el => { closeM2(); A.view({ dataset: { v: el.dataset.v } }); },
+  moreFeedback: () => { closeM2(); if (A.fbOpen) A.fbOpen({}); },
   moreAcc: () => { closeM2(); A.ofAccount(); },
   moreData: () => { closeM2(); A.dataInfo(); },
 });
