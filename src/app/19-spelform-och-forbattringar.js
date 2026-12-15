@@ -221,7 +221,8 @@ function workspaceToday() {
         + '<span class="of-day-marks">' + ps.map(s => '<i class="' + (s.completedAt ? 'done' : 'pass') + '"></i>').join('') + ms.map(() => '<i class="match"></i>').join('') + '</span></button>';
     }).join('') + '</div><p class="of-week-legend"><span><i class="pass"></i>Träning</span><span><i class="done"></i>Genomförd</span><span><i class="match"></i>Match</span></p></section>';
 
-  return '<div class="of-home of-home2">' + header + teamRow + '<div class="of-home-grid"><div class="of-home-main">'
+  const syncVarn = SYNC?.state === 'err' ? '<p class="kl-varn" role="alert">Det gick inte att spara i molnet just nu. Dina pass finns kvar på den här enheten och synkas när anslutningen är tillbaka.</p>' : '';
+  return '<div class="of-home of-home2">' + syncVarn + header + teamRow + '<div class="of-home-grid"><div class="of-home-main">'
     + (matchFirst ? match + training : training + match) + finished + empty + week
     + (!showComposer ? workspaceComposer(false) : '') + '</div><aside class="of-home-side">' + upcoming + workspaceTip() + '</aside></div></div>';
 }
@@ -311,6 +312,13 @@ function workspaceTodayPasses(passes) {
       + '<div>' + passes.slice(1).map(p => passCard(p, false)).join('') + '</div></details>' : '') + '</section>';
 }
 
+/* Licensstatus som tränaren ska se direkt (granskningen, P1 ”Gör aktiv licens tydlig”) */
+function licensRad() {
+  const c = (window.OF_ACCESS?.clubs || [])[0];
+  if (!c) return '';
+  const namn = c.kind === 'solo' ? 'Egen licens' : c.name;
+  return ' · ' + esc(namn) + ': ' + (c.active ? 'aktiv till ' : 'gick ut ') + esc(c.valid_until || '–');
+}
 function workspaceTools() {
   const tools = [
     ['draw', 'Rita egen övning', 'Placera spelare, mål och koner. Visa hur övningen går till.', NAV_IC.draw],
@@ -323,7 +331,7 @@ function workspaceTools() {
       + '" data-v="' + view + '"><span class="of-card-icon" aria-hidden="true">' + icon + '</span><strong>' + label + '</strong><span>' + text + '</span></button>').join('')
     + '</div>'
     + '<button type="button" class="of-card of-tool of-tool-acc" data-a="ofAccount"><span class="of-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></span><strong>Konto och klubb</strong>'
-    + '<span data-moln-line-tools>' + (window.OF_ACCESS?.clubs?.some(c => c.role === 'owner') ? 'Klubbadministration: bjud in och ta bort tränare, se platser och enheter.' : window.OF_MOLN?.state.user ? 'Inloggad som ' + esc(OF_MOLN.state.user.email) : 'Logga in så sparas dina pass på alla enheter.') + '</span></button>'
+    + '<span data-moln-line-tools>' + (window.OF_ACCESS?.clubs?.some(c => c.role === 'owner') ? 'Klubbadministration: bjud in och ta bort tränare, se platser och enheter.' : window.OF_MOLN?.state.user ? 'Inloggad som ' + esc(OF_MOLN.state.user.email) + licensRad() : 'Logga in så sparas dina pass på alla enheter.') + '</span></button>'
     + '<button type="button" class="of-card of-tool" data-a="dataInfo"><span class="of-card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><strong>Så sparas dina data</strong><span>Vad som finns på ditt konto, vad som bara finns på enheten och vem som ser vad.</span></button>';
 }
 
