@@ -5788,12 +5788,15 @@ async function syncSess() {
   try {
     const snap = await db.collection('sessions').get(); let changed = false;
     snap.docs.forEach(d => { const r = d.data(); if (!r) return; const l = SESS[d.id]; if (!l || (r.updatedAt || 0) > (l.updatedAt || 0)) { SESS[d.id] = r; changed = true; } });
-    for (const id in SESS) if (!snap.docs.some(d => d.id === id)) db.doc('sessions/' + id).set(clone(SESS[id])).catch(() => { });
+    /* Skicka pass som bara finns på enheten. Fel räknas – ”Synkat” visas först när alla skickats */
+    await Promise.all(Object.keys(SESS).filter(id => !snap.docs.some(d => d.id === id)).map(id => db.doc('sessions/' + id).set(clone(SESS[id]))));
     const sd = await db.doc('plans/season').get(); const r = sd && sd.exists ? sd.data() : null;
     if (r && (r.updatedAt || 0) > ((ST.season || {}).updatedAt || 0)) { ST.season = r; persist(); changed = true; }
     if (changed) { persistSess(); render(); if (SOPEN) openSess(SOPEN, true); }
-  } catch (e) { }
+    SYNC = { state: 'ok', msg: '' }; paintSync();
+  } catch (e) { syncFail(e); }
 }
+window.addEventListener('online', () => { syncSess(); });
 function saveSeason() { ST.season.updatedAt = Date.now(); persist(); if (db) db.doc('plans/season').set(clone(ST.season)).catch(() => { }); }
 
 /* hitta övningar som bara finns i ett pass (till exempel anpassade) */
@@ -8080,6 +8083,22 @@ const __bankList17 = bankListHTML;
 bankListHTML = function () { const q = (ST.bankQ || '').trim(); return q.length < 2 ? __bankList17() : withLand(() => __bankList17()); };
 document.addEventListener('change', e => { const k = e.target && e.target.dataset && e.target.dataset.change; if (k === 'bankLand') { ST.bankLand = e.target.value; persist(); render(); } });
 
+
+/* ---------- Lagets uppgifter måste hänga ihop: namn, kategori, födelseår och ålder ---------- */
+function lagVarningar(t) {
+  if (!t || t.group || t.series) return [];
+  const v = [], namn = String(t.name || '');
+  if (!t.y) v.push('Födelseår saknas. Åldern ' + t.u + ' år är en uppskattning. Ange lagets födelseår.');
+  if ((t.g === 'Pojkar' || t.g === 'Flickor') && Number(t.u) >= 18) v.push('Lagets kategori är ' + t.g + ' men åldern är ' + t.u + ' år. Kontrollera att kategori och ålder stämmer.');
+  /* Namn med tvåsiffrigt tal (t.ex. JFA14) ska stämma med födelseåret eller åldern. ”U12” är en åldersbeteckning och kontrolleras inte */
+  if (!/U\d/i.test(namn)) { const m = namn.match(/(?<!\d)(\d{2})(?!\d)/); if (m) { const n = Number(m[1]); const stammer = (t.y && n === t.y % 100) || n === Number(t.u); if (!stammer) v.push('Namnet anger ' + n + ' men lagets uppgifter säger ' + (t.y ? 'född ' + t.y : t.u + ' år') + '. Kontrollera.'); } }
+  return v;
+}
+const __teamCardHTML10 = teamCardHTML;
+teamCardHTML = function (t) {
+  const h = __teamCardHTML10(t); const v = lagVarningar(t);
+  return v.length ? h + '<div class="kl-varn" role="note">' + v.map(esc).join('<br>') + '</div>' : h;
+};
 /* ===== 2. PDF ===== */
 let JSPDF_P = null;
 function loadJsPDF() {
@@ -8907,7 +8926,9 @@ function paintSync() {
   const t = l[0] === 'ok' ? 'Det du sparar finns på alla dina enheter.' : l[0] === 'err' ? (SYNC.msg || 'Kunde inte synka') + '. Allt finns kvar på den här enheten och synkas när det fungerar igen.' : 'Pass och favoriter sparas i den här webbläsaren.';
   document.querySelectorAll('header.top .brand').forEach(b => b.insertAdjacentHTML('afterend', '<button type="button" class="sync-pill s-' + l[0] + '" data-a="syncInfo" title="' + esc(t) + '" aria-label="' + esc(l[1] + '. ' + t) + '"><i></i><span>' + esc(l[1]) + '</span></button>'));
 }
-function syncOk() { if (SYNC.state !== 'ok' && SYNC.state !== 'local') { SYNC = { state: 'ok', msg: '' }; paintSync(); } }
+/* Ett lyckat anrop ger bara ”Synkat” innan synken körts första gången. Efter det avgör syncSess() statusen,
+   så att en oberoende lyckad läsning inte döljer ett fel i passynken. */
+function syncOk() { if (SYNC.state === 'wait') { SYNC = { state: 'ok', msg: '' }; paintSync(); } }
 function syncFail(e) {
   const c = (e && e.code) || '';
   if (!ME.owner && c === 'invalid_argument') { if (SYNC.state !== 'local') { SYNC = { state: 'local', msg: '' }; paintSync(); } return; }
@@ -10228,7 +10249,7 @@ function workspaceBankCards() {
   });
   return ageNote + '<p class="of-bank-count" role="status">' + matches.length + (matches.length === 1 ? ' övning' : ' övningar') + (q ? ' för ”' + esc(q) + '” <button type="button" class="of-text-action" data-a="workspaceBankClearQ">Rensa sökningen</button>' : profile ? ' av ' + BANK.length.toLocaleString('sv-SE') : '') + '</p>'
     + (matches.length ? '<div class="of-bank-grid">' + cards.join('') + '</div>'
-      : '<div class="of-card"><h2>Inga övningar matchar</h2><p>Prova ett annat sökord eller välj färre filter.</p>'
+      : '<div class="of-card"><h2>Vi hittade inga övningar</h2><p>Prova ett annat sökord eller justera dina filter.</p>'
         + '<button type="button" class="of-text-action" data-a="workspaceBankReset">Rensa sökning och filter</button></div>')
     + (matches.length > workspaceBankLimit ? '<button class="btn of-bank-more" type="button" data-a="workspaceBankMore">Visa fler övningar</button>' : '');
 }
@@ -14003,7 +14024,7 @@ workspaceBankCards = function () {
     + miljoSeg + '<label class="pi-fit"><input type="checkbox" data-bank-field="fit"' + (ST.workspaceBankFit ? ' checked' : '') + '> Visa bara det som passar idag</label>' + (ST.workspaceBankFit ? '<label class="pi-fit pi-insp"><input type="checkbox" data-bank-field="insp"' + (ST.bankInsp ? ' checked' : '') + '> Visa även övningar som kräver egen anpassning</label>' : '') + '</div>';
   return forut + ageNote + '<p class="of-bank-count" role="status">' + matches.length + (matches.length === 1 ? ' övning' : ' övningar') + (q ? ' för ”' + esc(q) + '” <button type="button" class="of-text-action" data-a="workspaceBankClearQ">Rensa sökningen</button>' : profile ? ' av ' + BANK.length.toLocaleString('sv-SE') : '') + '</p>'
     + (matches.length ? '<div class="of-bank-grid">' + cards.join('') + '</div>'
-      : '<div class="of-card"><h2>Inga övningar matchar</h2><p>' + (ST.workspaceBankFit ? 'Ingen övning med de här valen går att köra med ' + ST.n + ' spelare och ' + piGk() + ' målvakter.' : 'Prova ett annat sökord eller välj färre filter.') + '</p>'
+      : '<div class="of-card"><h2>Vi hittade inga övningar</h2><p>' + (ST.workspaceBankFit ? 'Ingen övning med de här valen går att köra med ' + ST.n + ' spelare och ' + piGk() + ' målvakter. Prova ett annat sökord eller stäng av ”Visa bara det som passar idag”.' : 'Prova ett annat sökord eller justera dina filter.') + '</p>'
         + '<button type="button" class="of-text-action" data-a="workspaceBankReset">Rensa sökning och filter</button></div>')
     + (matches.length > workspaceBankLimit ? '<button class="btn of-bank-more" type="button" data-a="workspaceBankMore">Visa fler övningar</button>' : '');
 };
@@ -14462,7 +14483,7 @@ workspaceBankCards = function () {
   let lista = WS_BANK_MEMO.list || [];
   if (q && SV_RE[sokFold(q)]) { const har = new Set(lista); const cat = ST.bankCat || 'all'; const miljo = piMiljo();
     lista = lista.concat(BANK.filter(b => !har.has(b) && (cat === 'all' || catOf(b) === cat) && (miljo === 'alla' || (miljo === 'futsal') === piFutsal(b)) && svRelevant(b, q))); }
-  const tre = q ? svTreHTML(lista, q) : '';
+  const tre = q && lista.length ? svTreHTML(lista, q) : '';
   const i = h.indexOf('<p class="of-bank-count"');
   const insp = q && tre ? '<p class="tiny muted sv-alla">Alla träffar nedan. Kontrollerade står först – övriga är inspiration och föreslås inte automatiskt.</p>' : '';
   return i >= 0 ? svChipsHTML() + h.slice(0, i) + tre + h.slice(i).replace('</p>', '</p>' + insp) : svChipsHTML() + tre + h;

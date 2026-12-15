@@ -81,7 +81,7 @@ workspaceBankCards = function () {
   let lista = WS_BANK_MEMO.list || [];
   if (q && SV_RE[sokFold(q)]) { const har = new Set(lista); const cat = ST.bankCat || 'all'; const miljo = piMiljo();
     lista = lista.concat(BANK.filter(b => !har.has(b) && (cat === 'all' || catOf(b) === cat) && (miljo === 'alla' || (miljo === 'futsal') === piFutsal(b)) && svRelevant(b, q))); }
-  const tre = q ? svTreHTML(lista, q) : '';
+  const tre = q && lista.length ? svTreHTML(lista, q) : '';
   const i = h.indexOf('<p class="of-bank-count"');
   const insp = q && tre ? '<p class="tiny muted sv-alla">Alla träffar nedan. Kontrollerade står först – övriga är inspiration och föreslås inte automatiskt.</p>' : '';
   return i >= 0 ? svChipsHTML() + h.slice(0, i) + tre + h.slice(i).replace('</p>', '</p>' + insp) : svChipsHTML() + tre + h;

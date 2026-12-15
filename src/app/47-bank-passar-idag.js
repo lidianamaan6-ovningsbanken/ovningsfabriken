@@ -132,7 +132,7 @@ workspaceBankCards = function () {
     + miljoSeg + '<label class="pi-fit"><input type="checkbox" data-bank-field="fit"' + (ST.workspaceBankFit ? ' checked' : '') + '> Visa bara det som passar idag</label>' + (ST.workspaceBankFit ? '<label class="pi-fit pi-insp"><input type="checkbox" data-bank-field="insp"' + (ST.bankInsp ? ' checked' : '') + '> Visa även övningar som kräver egen anpassning</label>' : '') + '</div>';
   return forut + ageNote + '<p class="of-bank-count" role="status">' + matches.length + (matches.length === 1 ? ' övning' : ' övningar') + (q ? ' för ”' + esc(q) + '” <button type="button" class="of-text-action" data-a="workspaceBankClearQ">Rensa sökningen</button>' : profile ? ' av ' + BANK.length.toLocaleString('sv-SE') : '') + '</p>'
     + (matches.length ? '<div class="of-bank-grid">' + cards.join('') + '</div>'
-      : '<div class="of-card"><h2>Inga övningar matchar</h2><p>' + (ST.workspaceBankFit ? 'Ingen övning med de här valen går att köra med ' + ST.n + ' spelare och ' + piGk() + ' målvakter.' : 'Prova ett annat sökord eller välj färre filter.') + '</p>'
+      : '<div class="of-card"><h2>Vi hittade inga övningar</h2><p>' + (ST.workspaceBankFit ? 'Ingen övning med de här valen går att köra med ' + ST.n + ' spelare och ' + piGk() + ' målvakter. Prova ett annat sökord eller stäng av ”Visa bara det som passar idag”.' : 'Prova ett annat sökord eller justera dina filter.') + '</p>'
         + '<button type="button" class="of-text-action" data-a="workspaceBankReset">Rensa sökning och filter</button></div>')
     + (matches.length > workspaceBankLimit ? '<button class="btn of-bank-more" type="button" data-a="workspaceBankMore">Visa fler övningar</button>' : '');
 };

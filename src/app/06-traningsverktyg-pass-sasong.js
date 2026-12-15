@@ -37,12 +37,15 @@ async function syncSess() {
   try {
     const snap = await db.collection('sessions').get(); let changed = false;
     snap.docs.forEach(d => { const r = d.data(); if (!r) return; const l = SESS[d.id]; if (!l || (r.updatedAt || 0) > (l.updatedAt || 0)) { SESS[d.id] = r; changed = true; } });
-    for (const id in SESS) if (!snap.docs.some(d => d.id === id)) db.doc('sessions/' + id).set(clone(SESS[id])).catch(() => { });
+    /* Skicka pass som bara finns på enheten. Fel räknas – ”Synkat” visas först när alla skickats */
+    await Promise.all(Object.keys(SESS).filter(id => !snap.docs.some(d => d.id === id)).map(id => db.doc('sessions/' + id).set(clone(SESS[id]))));
     const sd = await db.doc('plans/season').get(); const r = sd && sd.exists ? sd.data() : null;
     if (r && (r.updatedAt || 0) > ((ST.season || {}).updatedAt || 0)) { ST.season = r; persist(); changed = true; }
     if (changed) { persistSess(); render(); if (SOPEN) openSess(SOPEN, true); }
-  } catch (e) { }
+    SYNC = { state: 'ok', msg: '' }; paintSync();
+  } catch (e) { syncFail(e); }
 }
+window.addEventListener('online', () => { syncSess(); });
 function saveSeason() { ST.season.updatedAt = Date.now(); persist(); if (db) db.doc('plans/season').set(clone(ST.season)).catch(() => { }); }
 
 /* hitta övningar som bara finns i ett pass (till exempel anpassade) */

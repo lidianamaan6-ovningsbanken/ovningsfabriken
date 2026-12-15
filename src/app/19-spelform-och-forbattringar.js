@@ -531,7 +531,7 @@ function workspaceBankCards() {
   });
   return ageNote + '<p class="of-bank-count" role="status">' + matches.length + (matches.length === 1 ? ' övning' : ' övningar') + (q ? ' för ”' + esc(q) + '” <button type="button" class="of-text-action" data-a="workspaceBankClearQ">Rensa sökningen</button>' : profile ? ' av ' + BANK.length.toLocaleString('sv-SE') : '') + '</p>'
     + (matches.length ? '<div class="of-bank-grid">' + cards.join('') + '</div>'
-      : '<div class="of-card"><h2>Inga övningar matchar</h2><p>Prova ett annat sökord eller välj färre filter.</p>'
+      : '<div class="of-card"><h2>Vi hittade inga övningar</h2><p>Prova ett annat sökord eller justera dina filter.</p>'
         + '<button type="button" class="of-text-action" data-a="workspaceBankReset">Rensa sökning och filter</button></div>')
     + (matches.length > workspaceBankLimit ? '<button class="btn of-bank-more" type="button" data-a="workspaceBankMore">Visa fler övningar</button>' : '');
 }

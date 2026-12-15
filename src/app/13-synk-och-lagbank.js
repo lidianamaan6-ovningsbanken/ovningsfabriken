@@ -17,7 +17,9 @@ function paintSync() {
   const t = l[0] === 'ok' ? 'Det du sparar finns på alla dina enheter.' : l[0] === 'err' ? (SYNC.msg || 'Kunde inte synka') + '. Allt finns kvar på den här enheten och synkas när det fungerar igen.' : 'Pass och favoriter sparas i den här webbläsaren.';
   document.querySelectorAll('header.top .brand').forEach(b => b.insertAdjacentHTML('afterend', '<button type="button" class="sync-pill s-' + l[0] + '" data-a="syncInfo" title="' + esc(t) + '" aria-label="' + esc(l[1] + '. ' + t) + '"><i></i><span>' + esc(l[1]) + '</span></button>'));
 }
-function syncOk() { if (SYNC.state !== 'ok' && SYNC.state !== 'local') { SYNC = { state: 'ok', msg: '' }; paintSync(); } }
+/* Ett lyckat anrop ger bara ”Synkat” innan synken körts första gången. Efter det avgör syncSess() statusen,
+   så att en oberoende lyckad läsning inte döljer ett fel i passynken. */
+function syncOk() { if (SYNC.state === 'wait') { SYNC = { state: 'ok', msg: '' }; paintSync(); } }
 function syncFail(e) {
   const c = (e && e.code) || '';
   if (!ME.owner && c === 'invalid_argument') { if (SYNC.state !== 'local') { SYNC = { state: 'local', msg: '' }; paintSync(); } return; }

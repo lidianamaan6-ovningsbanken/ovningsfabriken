@@ -490,3 +490,19 @@ const __bankList17 = bankListHTML;
 bankListHTML = function () { const q = (ST.bankQ || '').trim(); return q.length < 2 ? __bankList17() : withLand(() => __bankList17()); };
 document.addEventListener('change', e => { const k = e.target && e.target.dataset && e.target.dataset.change; if (k === 'bankLand') { ST.bankLand = e.target.value; persist(); render(); } });
 
+
+/* ---------- Lagets uppgifter måste hänga ihop: namn, kategori, födelseår och ålder ---------- */
+function lagVarningar(t) {
+  if (!t || t.group || t.series) return [];
+  const v = [], namn = String(t.name || '');
+  if (!t.y) v.push('Födelseår saknas. Åldern ' + t.u + ' år är en uppskattning. Ange lagets födelseår.');
+  if ((t.g === 'Pojkar' || t.g === 'Flickor') && Number(t.u) >= 18) v.push('Lagets kategori är ' + t.g + ' men åldern är ' + t.u + ' år. Kontrollera att kategori och ålder stämmer.');
+  /* Namn med tvåsiffrigt tal (t.ex. JFA14) ska stämma med födelseåret eller åldern. ”U12” är en åldersbeteckning och kontrolleras inte */
+  if (!/U\d/i.test(namn)) { const m = namn.match(/(?<!\d)(\d{2})(?!\d)/); if (m) { const n = Number(m[1]); const stammer = (t.y && n === t.y % 100) || n === Number(t.u); if (!stammer) v.push('Namnet anger ' + n + ' men lagets uppgifter säger ' + (t.y ? 'född ' + t.y : t.u + ' år') + '. Kontrollera.'); } }
+  return v;
+}
+const __teamCardHTML10 = teamCardHTML;
+teamCardHTML = function (t) {
+  const h = __teamCardHTML10(t); const v = lagVarningar(t);
+  return v.length ? h + '<div class="kl-varn" role="note">' + v.map(esc).join('<br>') + '</div>' : h;
+};
