@@ -3,7 +3,7 @@ module.exports = {
   namn: 'Säsong utifrån träningsdagar',
   kor: async ({ pg, ok }) => {
     pg.on('dialog', d => d.accept());
-    await pg.evaluate(() => { sessList().filter(s => s.seAuto).forEach(s => { delete SESS[s.id]; }); ST.seDays = { dagar: [1, 3, 4, 0], min: 60, start: '2026-12-07', lov: true }; ST.seWeeks = 12; ST.seLen = 2; persist(); location.hash = '#planering/sasong'; render(); }); await pg.waitForTimeout(800);
+    await pg.evaluate(() => { sessList().filter(s => s.seAuto).forEach(s => { delete SESS[s.id]; }); ST.seDays = { dagar: [1, 3, 4, 0], min: 60, n: 0, gk: -1, start: '2026-12-07', lov: true }; ST.seWeeks = 12; ST.seLen = 2; persist(); location.hash = '#planering/sasong'; render(); }); await pg.waitForTimeout(800);
     ok('knappen är låst tills antal spelare är valt', await pg.locator('[data-a=seMake]').first().isDisabled());
     await pg.evaluate(() => { ST.seDays.n = 10; ST.seDays.gk = 1; persist(); render(); }); await pg.waitForTimeout(400);
     ok('kortet visar 48 pass', /48 pass/.test(await pg.locator('.se-sum').first().innerText()));

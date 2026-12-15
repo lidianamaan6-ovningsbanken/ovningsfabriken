@@ -11773,7 +11773,11 @@ const seLovNamn = w => w === 44 ? 'höstlov' : (w === 52 || w === 53 || w === 1)
 const seDagNamn = d => (SE_DAGAR.find(x => x[0] === d.getDay()) || ['', '', ''])[2];
 const seDatum = d => d.toLocaleDateString('sv-SE', { day: 'numeric', month: 'short' });
 function seOpt() {
-  const o = Object.assign({ dagar: [], min: 60, start: seNextMonday(), lov: true, n: 0, gk: -1 }, ST.seDays || {});
+  /* Granskningen: säsongsplaneringen ska utgå från lagets förval (antal spelare, målvakter, längd) precis som snabbpasset.
+   * Användarens egna val i säsongen (ST.seDays) går alltid före förvalet. Utan lag krävs fortfarande ett val av spelare. */
+  const t = clubTeam(); const d = t ? (supOf(t) || {}) : {};
+  const forval = t ? { min: d.durDef || ST.passDur || 60, n: d.n || ST.n || 0, gk: typeof d.gk === 'number' ? d.gk : (typeof ST.gk === 'number' ? ST.gk : -1) } : { min: 60, n: 0, gk: -1 };
+  const o = Object.assign({ dagar: [], start: seNextMonday(), lov: true }, forval, ST.seDays || {});
   o.veckor = ST.seWeeks || 8; o.len = ST.seLen || 2;
   if (o.start < seYmd(new Date())) o.start = seNextMonday();
   return o;
