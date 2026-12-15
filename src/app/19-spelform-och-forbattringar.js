@@ -121,7 +121,7 @@ function workspaceTeamChoiceBase(team, firstVisit) {
     + '<label for="of-home-team">Lag</label><select id="of-home-team" name="team" required' + (club ? '' : ' disabled') + '>'
     + workspaceTeamOptions(club, team?.id) + '</select>'
     + '<div class="of-home-actions"><button class="btn primary" type="submit"' + (club ? '' : ' disabled') + '>' + (firstVisit ? 'Fortsätt' : 'Spara lag') + '</button>'
-    + (!IS_OPEN || team ? '<button type="button" class="of-text-action" data-a="workspaceSkipTeam">' + (firstVisit ? 'Fortsätt utan lag' : 'Ta bort lagval') + '</button>' : '')
+    + (!IS_OPEN || team ? '<button type="button" class="btn" data-a="workspaceSkipTeam">' + (firstVisit ? 'Hoppa över, välj lag senare' : 'Ta bort lagval') + '</button>' : '')
     + '</div></form>';
 }
 
@@ -170,7 +170,7 @@ function workspaceToday() {
   if (firstVisit && !IS_OPEN) {
     return '<div class="of-home">' + header
       + '<section class="of-home-panel of-home-welcome"><h2>Kom igång med Övningsfabriken</h2>'
-      + '<p>Välj lag för att anpassa passen efter ålder och spelform.</p>'
+      + '<p>Välj lag så anpassas övningarna efter ålder och spelform. Du kan alltid ändra det senare.</p>'
       + workspaceTeamChoice(team, true) + '</section></div>';
   }
 
