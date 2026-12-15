@@ -11886,7 +11886,7 @@ function seKortHTML() {
   const steg = (nr, titel, body) => '<div class="se-steg-k"><span class="se-nr">' + nr + '</span><div class="grow"><h4>' + titel + '</h4>' + body + '</div></div>';
   const step = (k, v, min, max) => '<div class="se-step"><button type="button" class="se-sb" data-a="seAdd" data-k="' + k + '" data-v="-1" aria-label="Färre">−</button><b>' + (v < 0 || (k === 'n' && !v) ? '–' : v) + '</b><button type="button" class="se-sb" data-a="seAdd" data-k="' + k + '" data-v="1" aria-label="Fler">+</button></div>';
   return '<section class="card se-kort"><span class="label">Säsongsplanering</span><h3>Planera säsongen</h3>'
-    + steg(1, 'Laget', '<p class="small">' + (L.t ? '<b>' + esc(L.t.name) + '</b> · ' : '') + L.age + ' år · ' + esc(sfTxt || '') + '<br><span class="muted">Övningarna väljs efter ålder, spelform och antal spelare.' + (L.t ? '' : ' Välj lag i menyn för att använda lagets spelform.') + '</span></p>'
+    + steg(1, 'Laget', '<p class="small">' + (L.t ? '<b>' + esc(L.t.name) + '</b> · ' : '') + (L.age >= 18 ? 'Senior' : L.age + ' år') + ' · ' + esc(sfTxt || '') + '<br><span class="muted">Övningarna väljs efter ålder, spelform och antal spelare.' + (L.t ? '' : ' Välj lag i menyn för att använda lagets spelform.') + '</span></p>'
       + '<div class="se-two"><div><span class="label">Antal spelare på träningen</span>' + step('n', o.n, 4, 30) + '</div><div><span class="label">Varav målvakter</span>' + step('gk', o.gk, 0, 4) + '</div></div>'
       + (o.n ? '' : '<p class="se-krav">Välj antal spelare – passen byggs för exakt så många.</p>'))
     + steg(2, 'Träningsdagar och tid', '<div class="se-dagval" role="group" aria-label="Träningsdagar">' + SE_DAGAR.map(([g, kort, lang]) => '<button type="button" class="chip' + (o.dagar.includes(g) ? ' on' : '') + '" data-a="seDag" data-v="' + g + '" aria-pressed="' + o.dagar.includes(g) + '" aria-label="' + lang + '">' + kort + '</button>').join('') + '</div>'
@@ -13946,7 +13946,7 @@ function piSkiss(r) {
     const cell = (W - 2 * P) / per;
     return '<svg viewBox="0 0 ' + W + ' ' + W + '" class="pi-sk" role="img" aria-label="Grupp ' + (i + 1) + ': ' + esc(gr.t) + '"><rect x="2" y="2" width="' + (W - 4) + '" height="' + (W - 4) + '" rx="6" fill="#2a7a4b" stroke="#fff" stroke-width="1.5"/>'
       + dots.map((c, d) => '<circle cx="' + (P + cell * (d % per) + cell / 2) + '" cy="' + (P + cell * Math.floor(d / per) + cell / 2) + '" r="' + Math.min(8, cell / 3) + '" fill="' + c + '" stroke="#fff" stroke-width="1"/>').join('')
-      + '</svg><span class="tiny">Grupp ' + (i + 1) + ': ' + esc(gr.t) + (st.byt ? ' (' + st.byt + ' byter in)' : '') + '</span>';
+      + '</svg><span class="tiny">Grupp ' + (i + 1) + ': ' + esc(gr.t) + (st.byt && !/byter in/.test(gr.t) ? ' (' + st.byt + ' byter in)' : '') + '</span>';
   };
   return '<div class="pi-skiss">' + G.map((gr, i) => '<figure>' + ruta(gr, i) + '</figure>').join('') + '</div>'
     + '<p class="tiny muted pi-leg"><i style="background:#e85d1a"></i>Lag 1 <i style="background:#2f6fd6"></i>Lag 2 <i style="background:#e8c547"></i>Jokrar</p>';

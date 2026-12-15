@@ -48,7 +48,7 @@ function piSkiss(r) {
     const cell = (W - 2 * P) / per;
     return '<svg viewBox="0 0 ' + W + ' ' + W + '" class="pi-sk" role="img" aria-label="Grupp ' + (i + 1) + ': ' + esc(gr.t) + '"><rect x="2" y="2" width="' + (W - 4) + '" height="' + (W - 4) + '" rx="6" fill="#2a7a4b" stroke="#fff" stroke-width="1.5"/>'
       + dots.map((c, d) => '<circle cx="' + (P + cell * (d % per) + cell / 2) + '" cy="' + (P + cell * Math.floor(d / per) + cell / 2) + '" r="' + Math.min(8, cell / 3) + '" fill="' + c + '" stroke="#fff" stroke-width="1"/>').join('')
-      + '</svg><span class="tiny">Grupp ' + (i + 1) + ': ' + esc(gr.t) + (st.byt ? ' (' + st.byt + ' byter in)' : '') + '</span>';
+      + '</svg><span class="tiny">Grupp ' + (i + 1) + ': ' + esc(gr.t) + (st.byt && !/byter in/.test(gr.t) ? ' (' + st.byt + ' byter in)' : '') + '</span>';
   };
   return '<div class="pi-skiss">' + G.map((gr, i) => '<figure>' + ruta(gr, i) + '</figure>').join('') + '</div>'
     + '<p class="tiny muted pi-leg"><i style="background:#e85d1a"></i>Lag 1 <i style="background:#2f6fd6"></i>Lag 2 <i style="background:#e8c547"></i>Jokrar</p>';
