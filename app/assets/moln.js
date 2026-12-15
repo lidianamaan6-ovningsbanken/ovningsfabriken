@@ -10,7 +10,7 @@
   const SETTINGS_DEF = { n: 12, gk: 1, age: '13–15 år', level: 'Fördjupning' };   // samma förval som ST i appen
   const SETTINGS_KEYS = ['team', 'n', 'gk', 'age', 'level', 'passDur', 'workspaceTeamChoice', 'bankJ', 'idea', 'season', 'lpAge', 'lpWeeks', 'lpLen'];   // spelidé och säsongsplan följer också med kontot
 
-  const state = { user: null, status: 'av', lastSync: 0, lastError: '', pushing: false, pulling: false, pending: 0, log: [] };
+  const state = { user: null, status: 'av', lastSync: 0, lastOkPush: 0, lastOkPull: 0, lastError: '', pushing: false, pulling: false, pending: 0, log: [] };
   const listeners = new Set();
   const emit = () => listeners.forEach(fn => { try { fn(state); } catch (e) { } });
   const log = (msg) => { state.log.unshift(new Date().toLocaleTimeString('sv-SE') + ' ' + msg); state.log.length = Math.min(state.log.length, 60); };
@@ -73,7 +73,7 @@
       }
       writeJSON('synced', synced);
       log('Sparade ' + changes.length + ' ändring' + (changes.length === 1 ? '' : 'ar'));
-      state.status = 'synkad'; state.lastSync = Date.now(); state.lastError = '';
+      state.status = 'synkad'; state.lastSync = Date.now(); state.lastOkPush = state.lastSync; state.lastError = '';
     } catch (e) {
       state.status = 'fel'; state.lastError = e.message || String(e); log('Fel vid sparande: ' + state.lastError);
       clearTimeout(pushTimer); pushTimer = setTimeout(push, 8000);
@@ -134,7 +134,7 @@
         log('Hämtade ' + changed + ' ändring' + (changed === 1 ? '' : 'ar') + ' från molnet');
         try { g('render')?.(); } catch (e) { }
       }
-      state.lastSync = Date.now(); if (state.status !== 'fel') state.status = 'synkad';
+      state.lastSync = Date.now(); state.lastOkPull = state.lastSync; if (state.status !== 'fel') state.status = 'synkad';
     } catch (e) {
       state.status = 'fel'; state.lastError = e.message || String(e); log('Fel vid hämtning: ' + state.lastError);
     } finally {
