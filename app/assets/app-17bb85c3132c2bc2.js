@@ -9819,6 +9819,12 @@ function workspaceTeamOptions(club, selected) {
 }
 
 function workspaceTeamChoice(team, firstVisit) {
+  /* Lagvarningar syns i lagväljaren på Idag (öppnas via JFA-chippet eller "Byt lag") */
+  const varn = team ? lagVarningar(team) : [];
+  const varnHTML = varn.length ? '<div class="kl-varn" role="note">' + varn.map(esc).join('<br>') + '</div>' : '';
+  return varnHTML + workspaceTeamChoiceBase(team, firstVisit);
+}
+function workspaceTeamChoiceBase(team, firstVisit) {
   /* G7: inloggad tränare byter bara bland klubbens egna lag (via inloggningens lagval) */
   const pc = window.OF_PROFILE?.club;
   if (pc) return '<div class="of-home-team-form"><p class="small">Du tränar i <b>' + esc(pc.name || '') + '</b>. Du ser bara klubbens egna lag och material.</p>'

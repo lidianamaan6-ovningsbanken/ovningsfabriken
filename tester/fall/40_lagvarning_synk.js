@@ -12,5 +12,12 @@ module.exports = {
     const s = await pg.evaluate(() => { SYNC = { state: 'err', msg: 'Ingen kontakt' }; syncOk(); return SYNC.state; });
     ok('en lyckad oberoende läsning ändrar inte ett synkfel', s === 'err', s);
     await pg.evaluate(() => { SYNC = { state: 'wait', msg: '' }; });
+    /* Varningen ska också synas i lagväljaren på Idag, inte bara i startytan för skapa pass */
+    const k = await pg.evaluate(() => ({
+      jfa: workspaceTeamChoice({ id: 'jfa14t', name: 'JFA14', g: 'Pojkar', u: 20, club: 'Test', sf: '9v9' }, false),
+      rent: workspaceTeamChoice({ id: 'u12t', name: 'U12 – P2014A', g: 'Pojkar', y: 2014, u: 12, club: 'Test', sf: '9v9' }, false),
+    }));
+    ok('lagväljaren visar varningen för JFA14', k.jfa.includes('kl-varn'), k.jfa.slice(0, 80));
+    ok('lagväljaren visar ingen varning för U12 2014', !k.rent.includes('kl-varn'), k.rent.slice(0, 80));
   },
 };
