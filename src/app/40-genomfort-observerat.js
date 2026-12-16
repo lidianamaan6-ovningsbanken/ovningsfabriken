@@ -158,7 +158,15 @@ devHTML = function () {
     + '<p class="tiny muted">Det här är en träningshistorik: den visar vad ni har tränat, inte om laget har blivit bättre. Det säger dina observationer och matchbetygen. Pass räknas som genomförda när de körts med timern eller markerats som genomförda.</p>'
     + (obs.length ? '<ul class="gj-obs">' + obs.slice(0, 8).map(({ s, b }) => '<li><span class="small muted">' + esc(fmtDate(s.date)) + ' · ' + esc(b.ex.name) + '</span>”' + esc(b.obs) + '”</li>').join('') + '</ul>' : '<p class="small muted">Inga observationer än. Skriv vad du såg under ett block i passvyn eller i timern.</p>')
     + '</section>';
-  const i = h.indexOf('<section'); return i >= 0 ? h.slice(0, i) + intro + h.slice(i) : h + intro;
+  /* Granskningen: påminn om skeden som inte tränats på fyra veckor. Bara när det finns genomförda pass, så nya användare inte påminns. */
+  const harGjort = sessList().some(s => s.completedAt);
+  const luckor = harGjort ? DEV_STAGES.filter(x => { const d = lastTrained(x.stage); return !d || d < addDays(to, -28); }).slice(0, 3) : [];
+  const paminn = luckor.length ? '<div class="gj-luckor" role="note"><b>Påminnelse</b>' + luckor.map(x => {
+    const d = lastTrained(x.stage); const namn = devShort(x.stage).toLowerCase();
+    return '<p class="small">' + (d ? 'Ni har inte tränat ' + esc(namn) + ' på fyra veckor.' : 'Ni har ännu inte tränat ' + esc(namn) + '.') + '</p>';
+  }).join('') + '</div>' : '';
+  const introMedPaminn = intro.replace(/<\/section>$/, paminn + '</section>');
+  const i = h.indexOf('<section'); return i >= 0 ? h.slice(0, i) + introMedPaminn + h.slice(i) : h + introMedPaminn;
 };
 const __planTabGj = planTabHTML;
 planTabHTML = function () { return __planTabGj.apply(this, arguments).replace(/(data-v="dev"[^>]*>)Utveckling</, '$1Träningshistorik<'); };
