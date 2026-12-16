@@ -428,6 +428,7 @@ function drawTabHTML() {
     '<label class="cta' + (IMP && IMP.busy ? ' busy' : '') + '"><input type="file" id="imp-file" accept="image/*" hidden' + (IMP && IMP.busy ? ' disabled' : '') + '><span class="cta-ic">' + CAM + '</span><b>Fota eller ladda upp</b><small>En skiss, en sida ur en bok eller en whiteboard blir en animation.</small></label></div>');
   if (IMP && IMP.busy) h += '<div class="card phcard">' + BALL + '<div class="grow"><b>AI:n läser bilden …</b><br><span class="small muted">Spelare, pilar och text blir en animation. Det tar en halv minut eller så.</span></div></div>';
   else if (IMP && IMP.err) h += '<div class="err">' + esc(IMP.err) + '</div>';
+  h += drMallarHTML();
   h += '<div class="spread" style="margin-top:6px"><h2>Mina egna övningar <span class="muted num" style="font-size:20px">' + own.length + '</span></h2><label class="btn sm up-own-btn"><input type="file" id="up-file3" accept="image/*,application/pdf,.pdf" hidden>+ Ladda upp bild eller PDF</label></div>';
   if (!own.length) h += '<div class="card empty"><h3 style="color:var(--ink)">Inga egna övningar än</h3><p>Övningar du ritar eller laddar upp hamnar här och synkas till dina andra enheter. Du kan också trycka på "Rita egen version" på en övning i banken.</p></div>';
   else h += '<div class="tiles">' + own.map(ex => exTile(ex)).join('') + '</div>';

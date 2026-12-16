@@ -3980,6 +3980,7 @@ function drawTabHTML() {
     '<label class="cta' + (IMP && IMP.busy ? ' busy' : '') + '"><input type="file" id="imp-file" accept="image/*" hidden' + (IMP && IMP.busy ? ' disabled' : '') + '><span class="cta-ic">' + CAM + '</span><b>Fota eller ladda upp</b><small>En skiss, en sida ur en bok eller en whiteboard blir en animation.</small></label></div>');
   if (IMP && IMP.busy) h += '<div class="card phcard">' + BALL + '<div class="grow"><b>AI:n läser bilden …</b><br><span class="small muted">Spelare, pilar och text blir en animation. Det tar en halv minut eller så.</span></div></div>';
   else if (IMP && IMP.err) h += '<div class="err">' + esc(IMP.err) + '</div>';
+  h += drMallarHTML();
   h += '<div class="spread" style="margin-top:6px"><h2>Mina egna övningar <span class="muted num" style="font-size:20px">' + own.length + '</span></h2><label class="btn sm up-own-btn"><input type="file" id="up-file3" accept="image/*,application/pdf,.pdf" hidden>+ Ladda upp bild eller PDF</label></div>';
   if (!own.length) h += '<div class="card empty"><h3 style="color:var(--ink)">Inga egna övningar än</h3><p>Övningar du ritar eller laddar upp hamnar här och synkas till dina andra enheter. Du kan också trycka på "Rita egen version" på en övning i banken.</p></div>';
   else h += '<div class="tiles">' + own.map(ex => exTile(ex)).join('') + '</div>';
@@ -11193,6 +11194,48 @@ exImgData0 = async function (ex) {
   return out.toDataURL('image/jpeg', 0.9);
 };
 
+/* Granskningen (ritverktyget): färdiga mallar så att en ny tränare snabbt kommer igång.
+ * En mall är bara ett utgångsläge: spelare på planen, en boll och ett namn. Tränaren ändrar fritt i ritverktyget.
+ * Koordinaterna följer planen som är 100 × 64 (BW × BH). */
+const DR_MALLAR = [
+  { key: 'rondo', label: 'Rondo', small: '4 mot 1 i mitten', name: 'Rondo 4 mot 1', rules: 'Fyra spelare håller bollen i ytan. Försvararen i mitten vinner bollen och byter plats med den som förlorade den.', points: 'Poäng för varje följd passning utan att bollen tappas. Byt försvarare efter ett visst antal poäng.',
+    spelare: [['a1', 'a', 35, 20], ['a2', 'a', 65, 20], ['a3', 'a', 65, 44], ['a4', 'a', 35, 44], ['b1', 'b', 50, 32]], boll: 'a1' },
+  { key: 'passning', label: 'Passningsövning', small: '3 mot 3 med två ytor', name: 'Passningsövning 3 mot 3', rules: 'Två lag med tre spelare på varsin sida. Passa bollen i lagets egen zon och räkna passningar i rad.', points: 'Ett poäng per passning i rad. Byt lag när ni når ett bestämt antal.',
+    spelare: [['a1', 'a', 20, 20], ['a2', 'a', 20, 32], ['a3', 'a', 20, 44], ['b1', 'b', 80, 20], ['b2', 'b', 80, 32], ['b3', 'b', 80, 44]], boll: 'a1' },
+  { key: 'avslut', label: 'Avslutsövning', small: '3 anfallare mot 1 försvarare', name: 'Avslutsövning', rules: 'Tre anfallare spelar mot en försvarare och en målvakt. Avsluta inom en bestämd tid.', points: 'Mål räknas för anfallslaget. Räkna mål av fem försök.',
+    spelare: [['a1', 'a', 60, 20], ['a2', 'a', 60, 32], ['a3', 'a', 60, 44], ['b1', 'b', 75, 32], ['g1', 'gk', 93, 32]], boll: 'a2' },
+  { key: 'positionsspel', label: 'Positionsspel', small: '4 mot 4 med målvakter', name: 'Positionsspel 4 mot 4', rules: 'Fyra mot fyra med målvakter. Spela med tydliga positioner och räkna in målvakterna som utespelare när de är med i uppbyggnaden.', points: 'Ett poäng för varje lyckad passning till en spelare i en fri position. Två poäng för genombrott.',
+    spelare: [['a1', 'a', 30, 15], ['a2', 'a', 30, 49], ['a3', 'a', 55, 32], ['a4', 'a', 70, 20], ['b1', 'b', 45, 15], ['b2', 'b', 45, 49], ['b3', 'b', 65, 40], ['b4', 'b', 80, 30], ['g1', 'gk', 4, 32], ['g2', 'gk', 96, 32]], boll: 'a3' },
+  { key: 'smalag', label: 'Smålagsspel', small: '4 mot 4 med två mål', name: 'Smålagsspel 4 mot 4', rules: 'Två mål, fyra spelare per lag. Gör mål på valfritt mål, försvara båda.', points: 'Mål ger ett poäng. Ett mål från en omställning ger två poäng.',
+    spelare: [['a1', 'a', 25, 22], ['a2', 'a', 25, 42], ['a3', 'a', 40, 32], ['a4', 'a', 30, 32], ['b1', 'b', 75, 22], ['b2', 'b', 75, 42], ['b3', 'b', 60, 32], ['b4', 'b', 70, 32]], boll: 'a3' },
+  { key: 'omstallning', label: 'Omställningsövning', small: '3 mot 3 efter bollvinst', name: 'Omställningsövning 3 mot 3', rules: 'Laget som vinner bollen startar en snabb kontring mot det andra lagets mål. Förlorarna ställer om direkt till försvar.', points: 'Mål inom sex sekunder efter bollvinst ger två poäng.',
+    spelare: [['a1', 'a', 25, 20], ['a2', 'a', 25, 32], ['a3', 'a', 25, 44], ['b1', 'b', 70, 20], ['b2', 'b', 70, 32], ['b3', 'b', 70, 44]], boll: 'a2' },
+  { key: 'tom', label: 'Tom plan', small: 'Börja från början', name: 'Ny övning', rules: '', points: '', spelare: [], boll: null },
+];
+
+/* Bygger en ny ritning (drBlank) från en mall. Okänd nyckel ger en tom plan. */
+function drMallDraw(key) {
+  const mall = DR_MALLAR.find(m => m.key === key) || DR_MALLAR[DR_MALLAR.length - 1];
+  const D = drBlank();
+  D.name = mall.name; D.rules = mall.rules; D.points = mall.points;
+  const p = {};
+  mall.spelare.forEach(([id, team, x, y]) => {
+    D.labels[id] = drLabel(team, id); p[id] = [clampX(x), clampY(y)];
+  });
+  D.frames = [{ c: '', p, b: mall.boll || null }];
+  D.k = 0; D.tool = 'move'; D.hist = [];
+  return D;
+}
+
+/* Knapparna i ritfliken. Mallarna visas under uppladdningen, så att de egna övningarna ligger kvar nedanför. */
+function drMallarHTML() {
+  return '<section class="draw-mallar" aria-labelledby="dr-mallar-h"><h2 id="dr-mallar-h">Färdiga mallar</h2>'
+    + '<p class="small muted">Välj en mall som utgångsläge och ändra den fritt i ritverktyget.</p>'
+    + '<div class="mall-grid">' + DR_MALLAR.map(m => '<button type="button" class="mall-item" data-a="drMall" data-v="' + m.key + '">'
+      + '<b>' + esc(m.label) + '</b><small>' + esc(m.small) + '</small></button>').join('') + '</div></section>';
+}
+
+A.drMall = el => openDraw(drMallDraw(el.dataset.v));
 /* ---------- B: passet i fem färgade delar ---------- */
 KINDS.splice(0, KINDS.length, ['warm', 'Uppvärmning', 10], ['skill', 'Färdighet', 15], ['main', 'Huvuddel', 15], ['game', 'Spelform', 15], ['cool', 'Avslutning', 10], ['other', 'Övrigt', 10]);
 function sessPartsHTML(s) {
@@ -13536,6 +13579,42 @@ Object.assign(A, {
     + '.styr-val{margin-top:4px}.styr-val .row{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}.ide-rad{margin:4px 0;padding-left:10px;border-left:3px solid #9cc3a9}';
   document.head.appendChild(css);
 })();
+/* Granskningen: ”Anpassa efter dagens närvaro”. Ett planerat pass kan byggas om för det antal spelare som kommer i dag.
+ * Datum, tid, lag och namn behålls. Passet byggs med samma regler som passbyggaren, så att inget block kräver
+ * fler spelare eller målvakter än som finns. Genomförda pass ändras aldrig. */
+const __sessHTMLNarvaro = sessHTML;
+function narvaroHTML(s) {
+  const n = Number(s.players) || ST.n || 12;
+  return '<section class="of-narvaro" aria-labelledby="narvaro-h-' + esc(s.id) + '"><h3 id="narvaro-h-' + esc(s.id) + '">Dagens närvaro</h3>'
+    + '<p class="small muted">Kommer fler eller färre än planerat? Ange antalet och passet byggs om för dem. Datum, tid och namn behålls.</p>'
+    + '<div class="of-narvaro-row"><label for="narvaro-' + esc(s.id) + '">Antal spelare</label>'
+    + '<input id="narvaro-' + esc(s.id) + '" type="number" inputmode="numeric" min="4" max="30" value="' + n + '">'
+    + '<button type="button" class="btn" data-a="sessNarvaro" data-id="' + esc(s.id) + '">Anpassa passet</button></div></section>';
+}
+sessHTML = function (s) {
+  let h = __sessHTMLNarvaro.apply(this, arguments);
+  if (!s || s.completedAt || !Array.isArray(s.blocks) || !s.blocks.length || !s.date || s.date < todayStr()) return h;
+  const marker = '<div class="of-section-head"><h2>Passets upplägg';
+  const i = h.indexOf(marker);
+  return i >= 0 ? h.slice(0, i) + narvaroHTML(s) + h.slice(i) : narvaroHTML(s) + h;
+};
+A.sessNarvaro = el => {
+  const s = SESS[el.dataset.id]; if (!s || s.completedAt) return;
+  const inp = document.getElementById('narvaro-' + s.id);
+  const n = Math.round(Number(inp && inp.value));
+  if (!(n >= 4 && n <= 30)) { toast('Ange mellan 4 och 30 spelare'); return; }
+  const dur = s.dur || sessTotal(s) || ST.passDur || 75;
+  /* Samma väg som passbyggaren: bygg, och låt kpEnsure ta bort eller byta block som inte går att köra för n spelare */
+  const gammalt = { players: s.players, gk: s.gk, blocks: s.blocks };
+  s.players = n; s.gk = typeof s.gk === 'number' ? Math.min(s.gk, Math.max(0, n - 2)) : ST.gk;
+  s.blocks = localBuild(s.q || '', dur, n, s.stage || null);
+  try { kpEnsure(s); } catch (e) { s.blocks = []; }
+  if (!s.blocks || !s.blocks.length) { Object.assign(s, gammalt); toast('Det gick inte att bygga om passet för ' + n + ' spelare. Passet är oförändrat.'); return; }
+  s.narvaroAt = Date.now();
+  saveSess(s); persist();
+  toast('Passet är anpassat för ' + n + ' spelare');
+  if (SOPEN === s.id) openSess(s.id, true); else render();
+};
 /* ===== Ställ in eller flytta ett pass =====
  * Tisdagens träning ställs in: tränaren flyttar passet till en annan dag samma vecka (lagets träningsdagar markerade).
  * Passet behåller vecka, tema och steg. Har dagen redan ett pass väljer tränaren om det ska ersättas eller ligga kvar.
