@@ -9879,8 +9879,8 @@ function workspaceToday() {
     + '<div class="of-home-headline"><div class="of-eyebrow">' + esc(dateLabel) + ' <i aria-hidden="true">·</i> Vecka ' + workspaceWeekNo(today) + '</div><h1>' + workspaceGreeting() + (window.OF_PROFILE?.name ? ', ' + esc(OF_PROFILE.name) : '') + '</h1>'
     + '<p class="of-hero-status">' + esc(status) + '</p></div>'
     + (fresh
-      ? '<div class="of-hero-cta"><button type="button" class="of-hero-btn is-main" data-a="workspaceOpenComposer">Bygg dagens pass <span aria-hidden="true">→</span></button>'
-        + '<button type="button" class="of-hero-btn" data-a="view" data-v="plan">Planera veckan <span aria-hidden="true">→</span></button></div>'
+      /* Granskningen: ”Bygg dagens pass” och ”Skapa ett pass” gjorde samma sak. Den stora knappen finns kvar i sektionen nedanför. */
+      ? '<div class="of-hero-cta"><button type="button" class="of-hero-btn is-main" data-a="view" data-v="plan">Planera veckan <span aria-hidden="true">→</span></button></div>'
       : '<div class="of-hero-stats">' + stat('Pass i veckan', weekPasses.length)
         + stat('Nästa pass', nextPass ? workspaceDate(nextPass.date, { weekday: 'short', day: 'numeric' }).replace('.', '') : '–')
         + stat('Övningar', BANK.length.toLocaleString('sv-SE'), OF_EXERCISE_FILM_IDS.size.toLocaleString('sv-SE') + ' med film') + '</div>')

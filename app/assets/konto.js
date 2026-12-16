@@ -65,7 +65,11 @@
     const clubs = a?.clubs || [];
     if (!clubs.length) { clubCache = '<h3>Klubb</h3><p class="of-konto-note">' + (a?.admin ? 'Du är admin men inte med i någon klubb.' : 'Kontot är inte kopplat till någon klubb.') + '</p>'; box.innerHTML = clubCache; return; }
     let h = '';
-    for (const c of clubs) {
+    /* Granskningen: utgångna licenser hamnar under en egen historiksektion, aktiva visas först */
+    const ordnade = [...clubs.filter(c => c.active), ...clubs.filter(c => !c.active)];
+    let historik = false;
+    for (const c of ordnade) {
+      if (!c.active && !historik) { h += '<details class="of-konto-historik"><summary>Tidigare licenser</summary>'; historik = true; }
       if (c.kind === 'solo') {
         const t = (c.own_teams || [])[0];
         h += '<section class="of-klubb-c"><div class="of-klubb-top"><div><span class="of-eyebrow">Egen licens</span><h3>' + esc(soloNamn(c.home_club)) + '</h3></div></div>'
@@ -96,6 +100,7 @@
       }
       h += '</section>';
     }
+    if (historik) h += '</details>';
     const { data: devs } = await M().sb.from('user_devices').select('device_id,label,last_seen').order('last_seen', { ascending: false });
     const mine = M().deviceId();
     h += '<section class="of-klubb-c"><h4>Dina enheter</h4><ul class="of-klubb-list">' + (Array.isArray(devs) ? devs : []).map(d => '<li><span class="grow">' + esc(d.label || 'Okänd enhet') + (d.device_id === mine ? ' <small>(den här)</small>' : '')
