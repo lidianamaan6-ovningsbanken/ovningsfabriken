@@ -359,7 +359,9 @@ function fdOmforma(m) {
   if (inn) { inn.innerHTML = ''; inn.appendChild(mot); inn.appendChild(plan); if (vk) inn.appendChild(vk); const s = deep.querySelector('summary .small'); if (s) s.textContent = 'Motståndaren, matchplan och träningsveckan'; if (FD_NY || (WK && WK.id === m.id)) deep.open = true; }
   if (FD_NY) mot.open = true;
   /* Utvärdera motståndaren hör hemma efter matchen */
-  const aft = sec('after'); if (aft) { const b = aft.querySelector('summary b'); if (b) b.textContent = 'Efter matchen: motståndaren'; if (deep && deep.contains(aft)) deep.insertAdjacentElement('beforebegin', aft); }
+  /* Granskningen: i ett osparat nytt matchformulär visas inte eftermatchsektionen. Den hör till när matchen är spelad. */
+  let aft = sec('after'); if (aft && m.draft) { aft.remove(); aft = null; }
+  if (aft) { const b = aft.querySelector('summary b'); if (b) b.textContent = 'Efter matchen: motståndaren'; if (deep && deep.contains(aft)) deep.insertAdjacentElement('beforebegin', aft); }
   /* matchbrief */
   const brief = fdBriefHTML(m); const day = root.querySelector('.m-day');
   if (brief && day) day.insertAdjacentHTML('afterend', brief);
