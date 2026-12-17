@@ -1077,3 +1077,25 @@ button.of-mobile-title { border:0; background:none; padding:0; font:inherit; col
 .draw-mallar .mall-item:focus-visible { outline: 3px solid var(--lux-gold, #d4af37); outline-offset: 2px; }
 .draw-mallar .mall-item b { font-size: 15px; }
 .draw-mallar .mall-item small { color: var(--muted, #9fb3a7); font-size: 12px; }
+
+/* Säsongsplaneringens guide och översikt (granskningen) */
+.se-guide .se-stegrad { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 8px 0 12px; }
+.se-guide .se-stegrad li { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--muted, #9fb3a7); }
+.se-guide .se-stegrad li span { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; border: 1px solid currentColor; font-size: 12px; }
+.se-guide .se-stegrad li.on { color: var(--ink, #f3fbf6); font-weight: 700; }
+.se-guide .se-stegrad li.on span { background: var(--lux-gold, #d4af37); color: #111; border-color: transparent; }
+.se-guide .se-stegrad li.done span { background: var(--muted, #9fb3a7); color: #111; border-color: transparent; }
+.se-guide .se-nav { display: flex; justify-content: space-between; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
+.se-vis { display: grid; grid-template-columns: repeat(auto-fill, minmax(64px, 1fr)); gap: 6px; margin: 6px 0 10px; }
+.se-vt { display: flex; flex-direction: column; gap: 4px; padding: 6px; border-radius: 10px; border: 1px solid var(--line, #2a3b31); font-size: 12px; }
+.se-vt i { display: block; height: 8px; border-radius: 4px; background: var(--muted, #9fb3a7); }
+
+/* Matchen i tre lägen (granskningen): före, under och efter match */
+.mdet .match-fas { margin: 8px 0 10px; }
+.mdet[data-phase="fore"] details.msec[data-sec="after"],
+.mdet[data-phase="fore"] .live-go,
+.mdet[data-phase="under"] details.msec,
+.mdet[data-phase="under"] details.m-deep,
+.mdet[data-phase="efter"] details.msec:not([data-sec="after"]),
+.mdet[data-phase="efter"] details.m-deep,
+.mdet[data-phase="efter"] .live-go { display: none !important; }

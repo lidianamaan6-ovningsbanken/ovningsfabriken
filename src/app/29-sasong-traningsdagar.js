@@ -138,15 +138,24 @@ function seVeckaHTML(v) {
         + '<span class="se-steg">' + esc(st) + '</span><span class="se-ovn">' + s.blocks.map(b => '<span class="se-b k-' + b.kind + '"><i></i><em>' + b.min + '′</em>' + esc(b.ex.name) + '</span>').join('') + '</span><span class="se-pil" aria-hidden="true">›</span></button></li>';
     }).join('') + '</ol></section>';
 }
-function seKortHTML() {
+function seKortHTML(guided) {
+  guided = guided || 0;
   const o = seOpt(); const L = seLag(); const { weeks, skip } = seWeeks(o);
   const nPass = weeks.reduce((a, x) => a + seDates(o, x.mon).length, 0); const themes = seThemes(L.age);
   const teman = []; for (let i = 0, k = 0; i < weeks.length; i += o.len, k++) { const g = weeks.slice(i, i + o.len); teman.push({ t: themes[k % themes.length], from: g[0].w, to: g[g.length - 1].w, ws: g.map(y => y.w) }); }
   const forsta = weeks.length ? seDates(o, weeks[0].mon)[0] : null;
   const sfTxt = sfOf(L.sf) ? sfOf(L.sf)[1] : L.sf; const redo = o.n > 0 && o.dagar.length > 0;
-  const steg = (nr, titel, body) => '<div class="se-steg-k"><span class="se-nr">' + nr + '</span><div class="grow"><h4>' + titel + '</h4>' + body + '</div></div>';
+  /* Granskningen: guiden visar ett steg i taget. Utan guidesteg (0) visas alla steg, som förut. */
+  const STEG_NAMN = ['Laget', 'Träningsdagar och tid', 'Perioden', 'Översikt'];
+  const steg = (nr, titel, body) => (!guided || guided === nr) ? '<div class="se-steg-k"><span class="se-nr">' + nr + '</span><div class="grow"><h4>' + titel + '</h4>' + body + '</div></div>' : '';
+  const stegrad = guided ? '<ol class="se-stegrad" aria-label="Steg i säsongsplaneringen">' + STEG_NAMN.map((n, i) => '<li' + (i + 1 === guided ? ' class="on" aria-current="step"' : (i + 1 < guided ? ' class="done"' : '')) + '><span>' + (i + 1) + '</span>' + n + '</li>').join('') + '</ol>' : '';
+  const nav = guided ? '<div class="se-nav">' + (guided > 1 ? '<button type="button" class="btn" data-a="seStep" data-v="' + (guided - 1) + '">Tillbaka</button>' : '<span></span>')
+    + (guided < 4 ? '<button type="button" class="btn primary" data-a="seStep" data-v="' + (guided + 1) + '">Nästa: ' + STEG_NAMN[guided] + '</button>' : '') + '</div>' : '';
+  /* Översikt som bild: en ruta per vecka, färgad efter fas, lovveckor utelämnade */
+  const vis = '<div class="se-vis" role="list" aria-label="Veckor i säsongen">' + weeks.map((x, i) => { const t = teman[Math.floor(i / o.len)]; return t ? '<span role="listitem" class="se-vt" title="v.' + x.w + ' · ' + esc(seTemaNamn(t.t)) + '"><b>v.' + x.w + '</b><i class="' + PHASES[phaseKey(stagePhase(t.t.stage))].cls + '"></i></span>' : ''; }).join('') + '</div>'
+    + (skip.length ? '<p class="tiny muted">Lovveckor hoppas över: v.' + skip.join(', ') + '.</p>' : '');
   const step = (k, v, min, max) => '<div class="se-step"><button type="button" class="se-sb" data-a="seAdd" data-k="' + k + '" data-v="-1" aria-label="Färre">−</button><b>' + (v < 0 || (k === 'n' && !v) ? '–' : v) + '</b><button type="button" class="se-sb" data-a="seAdd" data-k="' + k + '" data-v="1" aria-label="Fler">+</button></div>';
-  return '<section class="card se-kort"><span class="label">Säsongsplanering</span><h3>Planera säsongen</h3>'
+  return '<section class="card se-kort' + (guided ? ' se-guide' : '') + '"><span class="label">Säsongsplanering</span><h3>Planera säsongen</h3>' + stegrad
     + steg(1, 'Laget', '<p class="small">' + (L.t ? '<b>' + esc(L.t.name) + '</b> · ' : '') + (L.age >= 18 ? 'Senior' : L.age + ' år') + ' · ' + esc(sfTxt || '') + '<br><span class="muted">Övningarna väljs efter ålder, spelform och antal spelare.' + (L.t ? '' : ' Välj lag i menyn för att använda lagets spelform.') + '</span></p>'
       + '<div class="se-two"><div><span class="label">Antal spelare på träningen</span>' + step('n', o.n, 4, 30) + '</div><div><span class="label">Varav målvakter</span>' + step('gk', o.gk, 0, 4) + '</div></div>'
       + (o.n ? '' : '<p class="se-krav">Välj antal spelare – passen byggs för exakt så många.</p>'))
@@ -156,11 +165,11 @@ function seKortHTML() {
       + '<div><span class="label">Antal veckor</span><div class="mini-seg">' + [4, 6, 8, 10, 12, 16].map(x => '<button type="button" data-a="seVeckor" data-v="' + x + '" class="' + (o.veckor === x ? 'on' : '') + '">' + x + '</button>').join('') + '</div></div>'
       + '<div><span class="label">Veckor per tema</span><div class="mini-seg">' + [1, 2, 3, 4].map(x => '<button type="button" data-a="seLen" data-v="' + x + '" class="' + (o.len === x ? 'on' : '') + '">' + x + '</button>').join('') + '</div></div></div>'
       + '<label class="se-lov"><input type="checkbox" data-se="lov"' + (o.lov ? ' checked' : '') + '> Hoppa över lovveckor' + (skip.length ? ' <span class="muted">(v.' + skip.join(', ') + ' – ' + [...new Set(skip.map(seLovNamn))].join(', ') + ')</span>' : '') + '</label>')
-    + steg(4, 'Översikt', '<ol class="se-teman">' + teman.map(x => '<li><span class="se-tw">v.' + (x.ws.every((w, i) => !i || w === x.ws[i - 1] + 1) ? x.from + (x.to !== x.from ? '–' + x.to : '') : x.ws.join(', ')) + '</span><span class="pill ' + PHASES[phaseKey(stagePhase(x.t.stage))].cls + '">' + esc(x.t.stage) + '</span> ' + esc(seTemaNamn(x.t)) + '</li>').join('') + '</ol>' + (skip.length ? '<p class="small">Uppehåll: v.' + skip.join(', ') + '. Ni tränar v.' + weeks.map(x => x.w).join(', ') + '.</p>' : '')
+    + steg(4, 'Översikt', vis + '<ol class="se-teman">' + teman.map(x => '<li><span class="se-tw">v.' + (x.ws.every((w, i) => !i || w === x.ws[i - 1] + 1) ? x.from + (x.to !== x.from ? '–' + x.to : '') : x.ws.join(', ')) + '</span><span class="pill ' + PHASES[phaseKey(stagePhase(x.t.stage))].cls + '">' + esc(x.t.stage) + '</span> ' + esc(seTemaNamn(x.t)) + '</li>').join('') + '</ol>' + (skip.length ? '<p class="small">Uppehåll: v.' + skip.join(', ') + '. Ni tränar v.' + weeks.map(x => x.w).join(', ') + '.</p>' : '')
       + '<p class="se-sum"><b>' + nPass + ' pass</b> · ' + o.dagar.length + ' dagar i veckan × ' + weeks.length + ' veckor · ' + o.min + ' min · ' + (o.n || '–') + ' spelare</p>'
       + '<p class="small muted">Varje tema har några få kärnövningar. Samma övningar hela veckan, svårare för varje dag: <b>lär in → öka kraven → tävla och spela</b>. Nästa vecka i temat tar ett svårare steg.</p>'
       + '<button type="button" class="btn primary" data-a="seMake"' + (redo ? '' : ' disabled') + '>' + (redo ? 'Skapa ' + nPass + ' pass' : o.n ? 'Välj träningsdagar' : 'Välj antal spelare') + '</button>')
-    + '</section>';
+    + nav + '</section>';
 }
 const __seasonHTMLDagar = seasonHTML;
 seasonHTML = function () {
@@ -169,8 +178,8 @@ seasonHTML = function () {
   let rest; try { rest = __seasonHTMLDagar.apply(this, arguments); } finally { se.periods = alla; }
   rest = rest.replace(/<section class="card lp-gen">[\s\S]*?<\/section>/, '');   // ersätts av kortet nedan
   const V = seVeckorISasong();
-  if (!V.length) return seKortHTML() + rest;
-  const ny = '<details class="card se-andra"' + (ST.seOpen ? ' open' : '') + '><summary><b>Ändra eller skapa om säsongen</b></summary>' + seKortHTML() + '</details>';
+  if (!V.length) return seKortHTML(ST.seStep || 1) + rest;
+  const ny = '<details class="card se-andra"' + (ST.seOpen ? ' open' : '') + '><summary><b>Ändra eller skapa om säsongen</b></summary>' + seKortHTML(0) + '</details>';
   return '<div class="se-head"><div><span class="label">Säsongen</span><h2>' + V.length + ' veckor · ' + V.reduce((a, v) => a + v.list.length, 0) + ' pass</h2><p class="small muted">Tryck på en dag för att öppna passet. Allt går att ändra.</p></div></div>'
     + V.map(seVeckaHTML).join('') + ny + rest;
 };
@@ -225,6 +234,7 @@ function sePdfVecka(k) {
 Object.assign(A, {
   seDag: el => { const g = Number(el.dataset.v); const o = seOpt(); const d = o.dagar.includes(g) ? o.dagar.filter(x => x !== g) : o.dagar.concat(g); seSet('dagar', d.sort((a, b) => ((a + 6) % 7) - ((b + 6) % 7))); },
   seMin: el => seSet('min', Number(el.dataset.v)),
+  seStep: el => { ST.seStep = Math.max(1, Math.min(4, Number(el.dataset.v) || 1)); persist(); render(); },
   seVeckor: el => { ST.seWeeks = Number(el.dataset.v); persist(); render(); },
   seLen: el => { ST.seLen = Number(el.dataset.v); persist(); render(); },
   seAdd: el => { const o = seOpt(); const k = el.dataset.k, dv = Number(el.dataset.v); if (k === 'n') seSet('n', Math.max(4, Math.min(30, (o.n || ST.n || 12) + (o.n ? dv : 0)))); else seSet('gk', Math.max(0, Math.min(4, (o.gk < 0 ? 1 : o.gk) + (o.gk < 0 ? 0 : dv)))); },
