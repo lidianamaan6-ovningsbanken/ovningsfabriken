@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest: #10241d;
+  --color-moss: #1d3b30;
+  --color-wine: #5c1824;
+  --color-brass: #e0b96f;
+  --color-linen: #f4ecdb;
+  --color-soft: #c9d1c6;
+  --font-display: "Federo", "Gill Sans", "Trebuchet MS", sans-serif;
+  --font-body: "Alegreya Sans", "Segoe UI", sans-serif;
+}
+
+html {
+  font-family: var(--font-body);
+  background: var(--color-forest);
+  color: var(--color-linen);
+}
+
+body {
+  margin: 0;
+}
