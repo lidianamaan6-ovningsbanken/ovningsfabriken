@@ -19,4 +19,104 @@ html {
 
 body {
   margin: 0;
+  background:
+    radial-gradient(1000px 520px at 15% -10%, #2a5244 0%, transparent 60%),
+    radial-gradient(800px 500px at 100% 0%, #5c182433 0%, transparent 60%),
+    var(--color-forest);
+  min-height: 100dvh;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-6px);
+  }
+  75% {
+    transform: translateX(6px);
+  }
+}
+
+@keyframes confetti-fall {
+  0% {
+    transform: translateY(-10vh) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(110vh) rotate(720deg);
+    opacity: 0;
+  }
+}
+
+@keyframes glow {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 #e0b96f55;
+  }
+  50% {
+    box-shadow: 0 0 40px 6px #e0b96f66;
+  }
+}
+
+.fade-up {
+  animation: fade-up 0.6s ease-out both;
+}
+
+.shake {
+  animation: shake 0.35s ease-in-out;
+}
+
+.glow {
+  animation: glow 2.4s ease-in-out infinite;
+}
+
+.confetti {
+  position: fixed;
+  top: 0;
+  width: 10px;
+  height: 14px;
+  pointer-events: none;
+  animation: confetti-fall linear forwards;
+  z-index: 50;
+}
+
+.brass-line {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--color-brass), transparent);
+}
+
+.parchment {
+  background:
+    radial-gradient(circle at 20% 10%, #fff8e6 0%, transparent 55%),
+    linear-gradient(180deg, #f4ecdb, #e9dcc0);
+  color: #1b2a23;
+}
+
+.seal {
+  background: radial-gradient(circle at 35% 30%, #a3323f, #5c1824 70%);
+  box-shadow:
+    inset 0 2px 4px #ffffff40,
+    0 6px 16px #0008;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fade-up,
+  .shake,
+  .glow,
+  .confetti {
+    animation: none;
+  }
 }

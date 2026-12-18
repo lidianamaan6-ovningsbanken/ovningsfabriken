@@ -1,18 +1,16 @@
-import { useState, type ButtonHTMLAttributes, type ReactNode } from 'react';
+import { useEffect, useMemo, useState, type ButtonHTMLAttributes, type ReactNode } from 'react';
 import { useGame, nextUnsolved } from './store';
 import { CODE, HOTEL, INTRO, REWARD, STATIONS, TITLE, norm } from './data';
+import { sfx } from './sound';
 
 const TOTAL = STATIONS.length;
 
 function speak(text: string) {
-  if (!('speechSynthesis' in window)) {
-    alert('Uppläsning stöds inte i den här webbläsaren.');
-    return;
-  }
+  if (!('speechSynthesis' in window)) return;
   speechSynthesis.cancel();
   const u = new SpeechSynthesisUtterance(text);
   u.lang = 'sv-SE';
-  u.rate = 0.9;
+  u.rate = 0.92;
   speechSynthesis.speak(u);
 }
 
@@ -23,11 +21,12 @@ function Button({
   ...props
 }: ButtonHTMLAttributes<HTMLButtonElement> & { variant?: 'primary' | 'secondary' | 'link' }) {
   const base =
-    'inline-flex min-h-12 items-center justify-center rounded px-5 py-2.5 text-lg font-bold transition disabled:opacity-40 cursor-pointer disabled:cursor-not-allowed';
+    'inline-flex min-h-12 items-center justify-center gap-2 rounded-sm px-6 py-3 text-lg font-bold tracking-wide transition duration-200 disabled:cursor-not-allowed disabled:opacity-40 cursor-pointer';
   const styles = {
-    primary: 'bg-brass text-[#1a1a10] hover:bg-[#f0cf8e]',
-    secondary: 'border border-brass text-linen hover:bg-white/10',
-    link: 'text-brass underline underline-offset-4 min-h-11 px-2',
+    primary:
+      'bg-gradient-to-b from-[#f3d48f] to-[#c8973f] text-[#1a1408] shadow-lg shadow-black/40 hover:-translate-y-0.5 hover:shadow-xl hover:shadow-brass/20',
+    secondary: 'border border-brass/70 text-linen hover:bg-brass/10',
+    link: 'min-h-11 px-2 text-brass underline underline-offset-4 decoration-brass/50 hover:decoration-brass',
   }[variant];
   return (
     <button {...props} className={`${base} ${styles} ${className}`}>
@@ -36,51 +35,94 @@ function Button({
   );
 }
 
+function Eyebrow({ children }: { children: ReactNode }) {
+  return <p className="text-xs font-bold uppercase tracking-[0.3em] text-brass/90">{children}</p>;
+}
+
 function Shell({ children }: { children: ReactNode }) {
-  const reset = useGame((s) => s.reset);
-  const screen = useGame((s) => s.screen);
+  const { reset, screen } = useGame();
   return (
     <div className="min-h-dvh">
-      <header className="sticky top-0 z-10 flex items-center justify-between gap-4 border-b border-white/10 bg-forest/95 px-4 py-3 backdrop-blur">
-        <span className="font-display text-xl text-brass">HOTEL MYSTERY</span>
-        {screen !== 'welcome' && (
-          <Button
-            variant="link"
-            onClick={() => {
-              if (confirm('Börja om från början? Dina framsteg försvinner.')) reset();
-            }}
-          >
-            Börja om
-          </Button>
-        )}
+      <header className="sticky top-0 z-20 border-b border-brass/20 bg-forest/80 backdrop-blur-md">
+        <div className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-5 py-3">
+          <span className="font-display text-lg tracking-[0.2em] text-brass">HOTEL MYSTERY</span>
+          {screen !== 'welcome' && (
+            <Button
+              variant="link"
+              onClick={() => {
+                if (confirm('Börja om från början? Dina framsteg försvinner.')) reset();
+              }}
+            >
+              Börja om
+            </Button>
+          )}
+        </div>
       </header>
-      <main className="mx-auto w-full max-w-2xl px-4 pb-16 pt-8">{children}</main>
+      <main className="mx-auto w-full max-w-5xl px-5 pb-20 pt-8">{children}</main>
     </div>
+  );
+}
+
+function Confetti() {
+  const pieces = useMemo(
+    () =>
+      Array.from({ length: 70 }, (_, i) => ({
+        id: i,
+        left: Math.random() * 100,
+        delay: Math.random() * 1.2,
+        duration: 2.6 + Math.random() * 2,
+        color: ['#e0b96f', '#f3d48f', '#a3323f', '#2a5244', '#f4ecdb'][i % 5],
+      })),
+    [],
+  );
+  return (
+    <>
+      {pieces.map((p) => (
+        <span
+          key={p.id}
+          className="confetti"
+          style={{
+            left: `${p.left}%`,
+            background: p.color,
+            animationDelay: `${p.delay}s`,
+            animationDuration: `${p.duration}s`,
+          }}
+        />
+      ))}
+    </>
   );
 }
 
 function Welcome() {
   const setScreen = useGame((s) => s.setScreen);
   return (
-    <div className="flex flex-col gap-6 pt-10">
-      <p className="text-sm uppercase tracking-[0.2em] text-soft">{HOTEL} · Ett digitalt mysterium</p>
-      <h1 className="font-display text-5xl leading-tight text-linen">{TITLE}</h1>
-      <p className="text-lg text-soft">{INTRO}</p>
-      <ul className="flex flex-wrap gap-6 text-soft">
-        <li>
-          <b className="block text-brass">{TOTAL} stationer</b>Berättelse och gåtor
-        </li>
-        <li>
-          <b className="block text-brass">25–35 min</b>Ungefärlig speltid
-        </li>
-        <li>
-          <b className="block text-brass">1–6 gäster</b>Spela tillsammans
-        </li>
+    <div className="fade-up">
+      <section className="relative -mx-5 -mt-8 mb-12 min-h-[72dvh] overflow-hidden sm:mx-0 sm:rounded-sm">
+        <img src="img/hotel.jpg" alt="Herrgårdens receptionshall i kvällsljus" className="absolute inset-0 h-full w-full object-cover" />
+        <div className="absolute inset-0 bg-gradient-to-t from-forest via-forest/70 to-forest/10" />
+        <div className="relative flex h-full min-h-[72dvh] flex-col justify-end gap-6 p-7 pb-12 sm:p-12">
+          <Eyebrow>{HOTEL} · Ett digitalt mysterium</Eyebrow>
+          <h1 className="font-display text-5xl leading-[1.05] sm:text-7xl">{TITLE}</h1>
+          <p className="max-w-xl text-lg text-linen/85">{INTRO}</p>
+          <div>
+            <Button onClick={() => setScreen('briefing')}>Starta mysteriet</Button>
+          </div>
+        </div>
+      </section>
+
+      <ul className="grid gap-4 sm:grid-cols-3">
+        {[
+          [`${TOTAL} stationer`, 'Berättelse, gåta och ledtråd'],
+          ['25–35 minuter', 'Ungefärlig speltid'],
+          ['1–6 gäster', 'Lös den tillsammans'],
+        ].map(([head, sub]) => (
+          <li key={head} className="rounded-sm border border-brass/25 bg-moss/40 p-5">
+            <b className="block font-display text-2xl text-brass">{head}</b>
+            <span className="text-soft">{sub}</span>
+          </li>
+        ))}
       </ul>
-      <div>
-        <Button onClick={() => setScreen('briefing')}>Starta mysteriet</Button>
-      </div>
-      <p className="text-sm text-soft">Fiktiv miljö. Inga verkliga hotellplatser krävs.</p>
+      <p className="mt-8 text-sm text-soft/70">Fiktiv miljö. Herrgård Lindely och bilderna är påhittade.</p>
     </div>
   );
 }
@@ -90,100 +132,150 @@ function Briefing() {
   const [team, setTeam] = useState('');
   return (
     <form
-      className="flex flex-col gap-6"
+      className="fade-up mx-auto max-w-2xl"
       onSubmit={(e) => {
         e.preventDefault();
+        sfx.unlock();
         startGame(team);
       }}
     >
-      <h2 className="font-display text-4xl">Uppdraget</h2>
-      <div className="flex flex-col gap-3 text-lg text-soft">
-        <p>
-          Nyckeln till herrgårdens hemliga arkiv har försvunnit. Värden är borta, och den sista kända
-          platsen är en låst kista någonstans i huset.
-        </p>
-        <p>
-          Följ tio spår genom huset. Lyssna på berättelsen, lös gåtan på varje station och samla
-          ledtråden. Ledtrådarna bildar en kod till kistan.
-        </p>
-        <p>Har du kört fast kan du visa en ledtråd. Den ger ingen poäng, men hjälper dig vidare.</p>
-      </div>
-      <label className="flex flex-col gap-2">
-        <span className="text-soft">Ditt detektivnamn eller lag</span>
-        <input
-          value={team}
-          onChange={(e) => setTeam(e.target.value)}
-          maxLength={35}
-          placeholder="Team Nyckel"
-          className="rounded border border-white/20 bg-moss px-4 py-3 text-lg text-linen placeholder:text-soft/60"
-        />
-      </label>
-      <div>
-        <Button type="submit">Påbörja utredningen</Button>
+      <div className="parchment relative rounded-sm p-8 shadow-2xl sm:p-12">
+        <Eyebrow>
+          <span className="text-[#7a5a24]">Brev från värden</span>
+        </Eyebrow>
+        <h2 className="mt-3 font-display text-4xl text-[#1b2a23]">Uppdraget</h2>
+        <div className="brass-line my-6" />
+        <div className="flex flex-col gap-4 text-lg leading-relaxed text-[#2b3a33]">
+          <p>
+            Nyckeln till herrgårdens hemliga arkiv har försvunnit. Värden är borta, och den sista kända platsen
+            är en låst kista någonstans i huset.
+          </p>
+          <p>
+            Följ tio spår. Lyssna på berättelsen, lös gåtan på varje station och samla ledtråden. Ledtrådarna
+            bildar en kod, men det finns villospår längs vägen.
+          </p>
+          <p>
+            Fastnat? Du kan visa en ledtråd. Den ger ingen poäng, men hjälper dig vidare. Den som löser varje
+            gåta på första försöket utan ledtråd får full poäng.
+          </p>
+        </div>
+        <label className="mt-8 flex flex-col gap-2">
+          <span className="text-sm font-bold uppercase tracking-widest text-[#7a5a24]">
+            Ditt detektivnamn eller lag
+          </span>
+          <input
+            value={team}
+            onChange={(e) => setTeam(e.target.value)}
+            maxLength={35}
+            placeholder="Team Nyckel"
+            className="rounded-sm border border-[#7a5a24]/40 bg-white/60 px-4 py-3 text-lg text-[#1b2a23] placeholder:text-[#1b2a23]/40"
+          />
+        </label>
+        <div className="mt-8">
+          <Button type="submit">Påbörja utredningen</Button>
+        </div>
       </div>
     </form>
   );
 }
 
-function Map() {
+function StationMap() {
   const { solved, current, team, setScreen, openStation } = useGame();
   const next = nextUnsolved(solved);
-  const allSolved = Object.keys(solved).length === TOTAL;
+  const doneCount = Object.keys(solved).length;
+  const allSolved = doneCount === TOTAL;
+
   return (
-    <div className="flex flex-col gap-8">
-      <div>
-        <p className="text-sm uppercase tracking-[0.2em] text-soft">{team}</p>
-        <h2 className="font-display text-4xl">Stationer</h2>
-        <p className="mt-2 text-soft">
-          {Object.keys(solved).length} av {TOTAL} spår följda.
-        </p>
+    <div className="fade-up flex flex-col gap-10">
+      <div className="flex flex-wrap items-end justify-between gap-6">
+        <div>
+          <Eyebrow>{team}</Eyebrow>
+          <h2 className="mt-2 font-display text-4xl sm:text-5xl">Stationerna</h2>
+          <p className="mt-2 text-soft">
+            {doneCount} av {TOTAL} spår följda
+          </p>
+        </div>
+        <div className="w-full max-w-xs">
+          <div className="h-2 w-full overflow-hidden rounded-full bg-white/10">
+            <div
+              className="h-full rounded-full bg-gradient-to-r from-[#c8973f] to-[#f3d48f] transition-all duration-700"
+              style={{ width: `${(doneCount / TOTAL) * 100}%` }}
+            />
+          </div>
+        </div>
       </div>
 
-      <ol className="flex flex-col gap-2">
+      <ol className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {STATIONS.map((st, i) => {
           const done = !!solved[i];
           const available = i <= next;
           return (
-            <li key={st.place}>
+            <li key={st.place} className="fade-up" style={{ animationDelay: `${i * 40}ms` }}>
               <button
                 disabled={!available}
-                onClick={() => openStation(i)}
-                className={`flex w-full items-center gap-4 rounded border px-4 py-3 text-left transition ${
+                onClick={() => {
+                  sfx.click();
+                  openStation(i);
+                }}
+                className={`group relative block w-full overflow-hidden rounded-sm border text-left transition duration-300 ${
                   done
-                    ? 'border-brass/60 bg-moss'
+                    ? 'border-brass/50'
                     : available
-                      ? 'border-brass bg-moss hover:bg-[#25493c]'
-                      : 'border-white/10 bg-moss/40 opacity-60'
+                      ? 'border-brass glow hover:-translate-y-1'
+                      : 'border-white/10 opacity-50'
                 }`}
               >
-                <span className="w-8 font-display text-2xl text-brass">{String(i + 1).padStart(2, '0')}</span>
-                <span className="flex-1 text-lg">{st.place}</span>
-                <span className="text-sm text-soft">
-                  {done ? '✓ Klar' : i === current && available ? 'Pågående' : available ? 'Tillgänglig' : 'Låst'}
-                </span>
+                <div className="relative aspect-[4/3] overflow-hidden">
+                  <img
+                    src={st.image}
+                    alt=""
+                    loading="lazy"
+                    className={`h-full w-full object-cover transition duration-700 group-hover:scale-105 ${
+                      available ? '' : 'grayscale'
+                    }`}
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-forest via-forest/30 to-transparent" />
+                  <span className="absolute left-4 top-3 font-display text-3xl text-brass drop-shadow">
+                    {String(i + 1).padStart(2, '0')}
+                  </span>
+                  {done && (
+                    <span className="seal absolute right-3 top-3 flex h-10 w-10 items-center justify-center rounded-full text-lg text-linen">
+                      ✓
+                    </span>
+                  )}
+                </div>
+                <div className="flex items-center justify-between gap-3 bg-moss/70 px-4 py-3">
+                  <span className="font-display text-xl">{st.place}</span>
+                  <span className="shrink-0 text-xs uppercase tracking-widest text-soft">
+                    {done ? 'Löst' : i === current && available ? 'Pågår' : available ? 'Öppen' : 'Låst'}
+                  </span>
+                </div>
               </button>
             </li>
           );
         })}
       </ol>
 
-      <section aria-labelledby="ledger" className="rounded border border-white/10 bg-moss/50 p-5">
-        <h3 id="ledger" className="font-display text-2xl">Ledtrådsboken</h3>
-        <ul className="mt-3 flex flex-col gap-2">
+      <section aria-labelledby="ledger" className="rounded-sm border border-brass/25 bg-moss/40 p-6">
+        <h3 id="ledger" className="font-display text-2xl">
+          Ledtrådsboken
+        </h3>
+        <div className="brass-line my-4" />
+        <ul className="grid gap-x-8 gap-y-2 sm:grid-cols-2">
           {STATIONS.map((st, i) => (
-            <li key={st.place} className="flex justify-between gap-4 text-lg">
+            <li key={st.place} className="flex justify-between gap-4 border-b border-white/5 py-1.5 text-lg">
               <span className="text-soft">{st.place}</span>
-              <span className="font-bold text-brass">{solved[i] ? st.clue : '• • •'}</span>
+              <span className="font-bold tracking-wider text-brass">{solved[i] ? st.clue : '· · ·'}</span>
             </li>
           ))}
         </ul>
       </section>
 
-      <div className="flex flex-wrap gap-3">
+      <div className="flex flex-wrap items-center gap-4">
         <Button disabled={!allSolved} onClick={() => setScreen('final')}>
           Gå till kistan
         </Button>
-        {!allSolved && <p className="self-center text-soft">Lös alla stationer för att öppna kistan.</p>}
+        {!allSolved && <p className="text-soft">Lös alla stationer för att öppna kistan.</p>}
       </div>
     </div>
   );
@@ -195,71 +287,95 @@ function StationView() {
   const isSolved = !!solved[i];
   const [showHint, setShowHint] = useState(false);
   const [text, setText] = useState('');
-  const [feedback, setFeedback] = useState('');
-  const [feedbackOk, setFeedbackOk] = useState(false);
+  const [feedback, setFeedback] = useState<{ ok: boolean; msg: string } | null>(null);
+  const [shake, setShake] = useState(0);
   const next = nextUnsolved(solved);
   const correctIdx = st.puzzle.kind === 'choice' ? st.puzzle.correct : -1;
 
+  useEffect(() => {
+    setShowHint(false);
+    setText('');
+    setFeedback(null);
+  }, [i]);
+
   const onCorrect = () => {
+    sfx.correct();
     solveStation(i);
-    setFeedbackOk(true);
-    setFeedback('Rätt! Du har hittat spåret.');
+    setFeedback({ ok: true, msg: 'Rätt! Spåret är ditt.' });
   };
-  const onWrong = (msg: string) => {
+  const onWrong = () => {
+    sfx.wrong();
     registerWrong(i);
-    setFeedbackOk(false);
-    setFeedback(msg);
+    setShake((n) => n + 1);
+    setFeedback({ ok: false, msg: 'Inte riktigt. Läs berättelsen igen eller visa ledtråden.' });
   };
 
   return (
-    <div className="flex flex-col gap-6">
+    <div className="fade-up mx-auto flex max-w-3xl flex-col gap-7">
       <div className="flex items-center justify-between text-soft">
-        <button className="underline underline-offset-4 min-h-11" onClick={() => setScreen('map')}>
-          ← Till kartan
+        <button className="min-h-11 underline underline-offset-4" onClick={() => setScreen('map')}>
+          ← Kartan
         </button>
-        <span>
+        <span className="text-sm uppercase tracking-widest">
           Station {i + 1} av {TOTAL}
         </span>
       </div>
-      <div className="h-1.5 w-full overflow-hidden rounded bg-white/10">
-        <div className="h-full bg-brass" style={{ width: `${(Object.keys(solved).length / TOTAL) * 100}%` }} />
+
+      <div className="relative aspect-[16/10] overflow-hidden rounded-sm border border-brass/30 shadow-2xl">
+        <img src={st.image} alt={st.locate} className="h-full w-full object-cover" />
+        <div className="absolute inset-0 bg-gradient-to-t from-forest via-forest/20 to-transparent" />
+        <div className="absolute bottom-5 left-5 right-5">
+          <Eyebrow>{st.place}</Eyebrow>
+          <h2 className="mt-1 font-display text-3xl sm:text-4xl">{st.locate}</h2>
+        </div>
       </div>
 
-      <div className="flex h-28 items-center justify-center rounded border border-brass/40 bg-moss font-display text-6xl text-brass">
-        {st.symbol}
-      </div>
-      <div>
-        <p className="text-sm uppercase tracking-[0.2em] text-soft">{st.place}</p>
-        <h2 className="font-display text-3xl">{st.locate}</h2>
-      </div>
-      <p className="text-lg leading-relaxed">{st.story}</p>
-      <div className="flex flex-wrap gap-3">
-        <Button variant="secondary" onClick={() => speak(st.story)}>
-          ▶ Lyssna
-        </Button>
-        {!isSolved && (
+      <div className="rounded-sm border border-brass/20 bg-moss/40 p-6">
+        <p className="text-lg leading-relaxed text-linen/90">{st.story}</p>
+        <div className="mt-5 flex flex-wrap gap-3">
           <Button
-            variant="link"
+            variant="secondary"
             onClick={() => {
-              setShowHint((v) => !v);
-              if (!hinted[i]) useHint(i);
+              sfx.click();
+              speak(st.story);
             }}
           >
-            {showHint ? 'Dölj ledtråd' : 'Visa ledtråd'}
+            ▶ Lyssna
           </Button>
+          {!isSolved && (
+            <Button
+              variant="link"
+              onClick={() => {
+                setShowHint((v) => !v);
+                if (!hinted[i]) useHint(i);
+              }}
+            >
+              {showHint ? 'Dölj ledtråd' : 'Visa ledtråd'}
+            </Button>
+          )}
+        </div>
+        {showHint && !isSolved && (
+          <p className="fade-up mt-4 rounded-sm border-l-2 border-brass bg-black/20 p-4 text-soft">{st.hint}</p>
         )}
       </div>
-      {showHint && !isSolved && <p className="rounded border border-brass/40 bg-moss p-4 text-soft">{st.hint}</p>}
 
       {isSolved ? (
-        <div className="flex flex-col gap-4 rounded border border-brass bg-moss p-5">
-          <p className="text-lg">
-            Ledtråd insamlad: <b className="text-brass">{st.clue}</b>
-          </p>
+        <div className="fade-up glow flex flex-col gap-5 rounded-sm border border-brass bg-moss p-6">
+          <div className="flex items-center gap-4">
+            <span className="seal flex h-12 w-12 shrink-0 items-center justify-center rounded-full text-xl">✓</span>
+            <p className="text-lg">
+              Ledtråd insamlad: <b className="font-display text-2xl tracking-wider text-brass">{st.clue}</b>
+            </p>
+          </div>
           <div>
             {next < TOTAL ? (
-              <Button onClick={() => openStation(next)}>
-                Nästa spår – {STATIONS[next].place}
+              <Button
+                onClick={() => {
+                  sfx.click();
+                  openStation(next);
+                }}
+              >
+                Nästa spår – {STATIONS[next].place} →
               </Button>
             ) : (
               <Button onClick={() => setScreen('map')}>Till kartan</Button>
@@ -267,8 +383,8 @@ function StationView() {
           </div>
         </div>
       ) : (
-        <section aria-labelledby="puzzle" className="flex flex-col gap-4">
-          <h3 id="puzzle" className="font-display text-2xl">
+        <section aria-labelledby="puzzle" className={`flex flex-col gap-4 ${shake ? 'shake' : ''}`} key={shake}>
+          <h3 id="puzzle" className="font-display text-3xl">
             {st.puzzle.question}
           </h3>
           {st.puzzle.kind === 'choice' ? (
@@ -276,15 +392,11 @@ function StationView() {
               {st.puzzle.options.map((opt, idx) => (
                 <button
                   key={opt}
-                  onClick={() =>
-                    idx === correctIdx
-                      ? onCorrect()
-                      : onWrong('Inte riktigt. Undersök ledtråden och försök igen.')
-                  }
-                  className="flex min-h-14 items-center gap-3 rounded border border-white/20 bg-moss px-4 py-3 text-left text-lg hover:border-brass"
+                  onClick={() => (idx === correctIdx ? onCorrect() : onWrong())}
+                  className="group flex min-h-16 items-center gap-4 rounded-sm border border-white/15 bg-moss/60 px-5 py-4 text-left text-lg transition hover:-translate-y-0.5 hover:border-brass hover:bg-moss"
                 >
-                  <b className="text-brass">{'ABCD'[idx]}</b>
-                  {opt}
+                  <b className="font-display text-2xl text-brass group-hover:text-[#f3d48f]">{'ABCD'[idx]}</b>
+                  <span>{opt}</span>
                 </button>
               ))}
             </div>
@@ -295,7 +407,7 @@ function StationView() {
                 e.preventDefault();
                 if (st.puzzle.kind !== 'text') return;
                 if (norm(text) === norm(st.puzzle.answer)) onCorrect();
-                else onWrong('Inte riktigt. Läs berättelsen igen.');
+                else onWrong();
               }}
             >
               <input
@@ -303,14 +415,15 @@ function StationView() {
                 onChange={(e) => setText(e.target.value)}
                 aria-label="Ditt svar"
                 autoComplete="off"
-                className="min-h-12 flex-1 rounded border border-white/20 bg-moss px-4 text-lg text-linen"
+                placeholder="Skriv svaret här"
+                className="min-h-14 flex-1 rounded-sm border border-white/20 bg-moss/60 px-5 font-display text-2xl tracking-wider text-linen placeholder:text-soft/40 focus:border-brass focus:outline-none"
               />
               <Button type="submit">Kontrollera</Button>
             </form>
           )}
           {feedback && (
-            <p role="status" className={feedbackOk ? 'text-brass' : 'text-[#f0b8a8]'}>
-              {feedback}
+            <p role="status" className={`fade-up text-lg ${feedback.ok ? 'text-brass' : 'text-[#f0b8a8]'}`}>
+              {feedback.msg}
             </p>
           )}
         </section>
@@ -323,16 +436,19 @@ function Final() {
   const { solved, setScreen, solveFinal } = useGame();
   const [code, setCode] = useState('');
   const [msg, setMsg] = useState('');
+  const [shake, setShake] = useState(0);
   const allSolved = Object.keys(solved).length === TOTAL;
 
   if (!allSolved) {
     return (
-      <div className="flex flex-col gap-4">
-        <h2 className="font-display text-3xl">Kistan är låst</h2>
-        <p className="text-soft">Lös alla stationer först.</p>
-        <Button variant="secondary" onClick={() => setScreen('map')}>
-          Till kartan
-        </Button>
+      <div className="fade-up mx-auto flex max-w-xl flex-col gap-5 text-center">
+        <h2 className="font-display text-4xl">Kistan är låst</h2>
+        <p className="text-soft">Du har inte följt alla spår än.</p>
+        <div>
+          <Button variant="secondary" onClick={() => setScreen('map')}>
+            Till kartan
+          </Button>
+        </div>
       </div>
     );
   }
@@ -342,88 +458,113 @@ function Final() {
   );
 
   return (
-    <div className="flex flex-col gap-8">
-      <div>
-        <p className="text-sm uppercase tracking-[0.2em] text-soft">Den sista hemligheten</p>
-        <h2 className="font-display text-4xl">Den låsta kistan</h2>
-        <p className="mt-3 text-lg text-soft">
-          Sätt de fyra siffrorna i den ordning stationerna besöktes. Siffrorna i ledtrådsboken är koden.
-        </p>
+    <div className="fade-up flex flex-col gap-10">
+      <div className="relative aspect-[16/9] overflow-hidden rounded-sm border border-brass/30 shadow-2xl sm:aspect-[21/9]">
+        <img src="img/scene-5.jpg" alt="Antik träkista med kodlås" className="h-full w-full object-cover object-[50%_60%]" />
+        <div className="absolute inset-0 bg-gradient-to-t from-forest via-forest/40 to-transparent" />
+        <div className="absolute bottom-6 left-6 right-6">
+          <Eyebrow>Den sista hemligheten</Eyebrow>
+          <h2 className="mt-1 font-display text-4xl sm:text-5xl">Den låsta kistan</h2>
+        </div>
       </div>
 
-      <section aria-label="Kodsiffror" className="rounded border border-white/10 bg-moss/50 p-5">
-        <ul className="flex flex-col gap-2 text-lg">
-          {digits.map((d) => (
-            <li key={d.i} className="flex justify-between">
-              <span className="text-soft">{d.place}</span>
-              <span className="font-bold text-brass">{d.digit}</span>
-            </li>
-          ))}
-        </ul>
-      </section>
-
-      <form
-        className="flex flex-col gap-4"
-        onSubmit={(e) => {
-          e.preventDefault();
-          if (code.trim() === CODE) {
-            solveFinal();
-          } else {
-            setMsg('Kistan är fortfarande låst. Kontrollera ledtrådsboken och ordningen.');
-          }
-        }}
-      >
-        <label className="flex flex-col gap-2">
-          <span className="text-soft">Kistans kod</span>
-          <input
-            inputMode="numeric"
-            autoComplete="off"
-            maxLength={4}
-            placeholder="• • • •"
-            value={code}
-            onChange={(e) => setCode(e.target.value.replace(/\D/g, ''))}
-            className="rounded border border-white/20 bg-moss px-4 py-3 font-display text-3xl tracking-[0.4em] text-linen"
-          />
-        </label>
-        <div>
-          <Button type="submit">Öppna kistan</Button>
-        </div>
-        {msg && (
-          <p role="status" className="text-[#f0b8a8]">
-            {msg}
+      <div className="grid gap-8 md:grid-cols-[1fr_1.2fr]">
+        <section aria-label="Kodsiffror" className="rounded-sm border border-brass/25 bg-moss/40 p-6">
+          <Eyebrow>Din ledtrådsbok</Eyebrow>
+          <ul className="mt-4 flex flex-col gap-3">
+            {digits.map((d) => (
+              <li key={d.i} className="flex items-center justify-between border-b border-white/5 pb-2 text-lg">
+                <span className="text-soft">{d.place}</span>
+                <span className="font-display text-3xl text-brass">{d.digit}</span>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-5 text-sm text-soft">
+            Siffrorna läses i stationsordning. Kistans lås visar andra siffror, och de är ett villospår.
           </p>
-        )}
-      </form>
+        </section>
+
+        <form
+          key={shake}
+          className={`flex flex-col gap-5 rounded-sm border border-brass/40 bg-gradient-to-b from-[#1d3b30] to-forest p-6 ${shake ? 'shake' : ''}`}
+          onSubmit={(e) => {
+            e.preventDefault();
+            if (code === CODE) {
+              sfx.unlock();
+              solveFinal();
+            } else {
+              sfx.wrong();
+              setShake((n) => n + 1);
+              setMsg('Kistan är fortfarande låst. Kontrollera ledtrådsboken och ordningen.');
+            }
+          }}
+        >
+          <label className="flex flex-col gap-3">
+            <span className="text-xs font-bold uppercase tracking-[0.3em] text-brass/90">Kistans kod</span>
+            <input
+              inputMode="numeric"
+              autoComplete="off"
+              maxLength={4}
+              placeholder="• • • •"
+              value={code}
+              onChange={(e) => setCode(e.target.value.replace(/\D/g, '').slice(0, 4))}
+              className="rounded-sm border border-brass/40 bg-black/30 px-4 py-4 text-center font-display text-5xl tracking-[0.5em] text-linen placeholder:text-soft/30 focus:border-brass focus:outline-none"
+            />
+          </label>
+          <Button type="submit" disabled={code.length !== 4}>
+            Öppna kistan
+          </Button>
+          {msg && (
+            <p role="status" className="text-[#f0b8a8]">
+              {msg}
+            </p>
+          )}
+        </form>
+      </div>
     </div>
   );
 }
 
 function Result() {
   const { score, team, reset, setScreen } = useGame();
+  const stars = Math.max(1, Math.round((score / TOTAL) * 5));
+  const title =
+    score === TOTAL
+      ? 'Ett perfekt mysterium'
+      : score >= TOTAL * 0.6
+        ? 'Skarp detektiv'
+        : 'Kistan är öppen';
+
   return (
-    <div className="flex flex-col gap-8">
+    <div className="fade-up flex flex-col gap-10">
+      <Confetti />
       <div className="text-center">
-        <p className="text-sm uppercase tracking-[0.2em] text-soft">Mysteriet är löst</p>
-        <h2 className="font-display text-5xl text-brass">Kistan är öppnad</h2>
-        <p className="mt-4 text-lg text-soft">{REWARD}</p>
+        <Eyebrow>Mysteriet är löst</Eyebrow>
+        <h2 className="mt-3 font-display text-5xl text-brass sm:text-6xl">{title}</h2>
+        <p className="mx-auto mt-5 max-w-xl text-lg text-linen/85">{REWARD}</p>
       </div>
 
-      <article className="rounded border-2 border-brass bg-wine p-8 text-center print:bg-white print:text-black">
-        <p className="text-sm uppercase tracking-[0.3em] text-brass print:text-black">Diplom</p>
-        <h3 className="mt-3 font-display text-4xl">Mästerdetektiv</h3>
-        <p className="mt-4 text-lg">{team}</p>
-        <p className="mt-2 text-soft print:text-black">
-          för att ha löst {TITLE} på {HOTEL}
-        </p>
-        <p className="mt-6 font-display text-3xl text-brass print:text-black">
-          {score} / {TOTAL} poäng
-        </p>
+      <article className="parchment relative mx-auto w-full max-w-2xl rounded-sm p-8 text-center shadow-2xl sm:p-12 print:shadow-none">
+        <div className="absolute inset-3 rounded-sm border border-[#7a5a24]/50" />
+        <p className="text-xs font-bold uppercase tracking-[0.4em] text-[#7a5a24]">Diplom</p>
+        <h3 className="mt-4 font-display text-5xl text-[#1b2a23]">Mästerdetektiv</h3>
+        <p className="mt-6 text-xl text-[#2b3a33]">{team}</p>
+        <p className="mt-2 text-[#2b3a33]/80">för att ha löst {TITLE} på {HOTEL}</p>
+        <div className="mt-6 text-2xl tracking-[0.3em] text-[#a3741e]">{'★'.repeat(stars)}{'☆'.repeat(5 - stars)}</div>
+        <div className="mt-6 flex items-center justify-center gap-6">
+          <span className="font-display text-4xl text-[#1b2a23]">
+            {score} / {TOTAL}
+          </span>
+          <span className="seal flex h-16 w-16 items-center justify-center rounded-full font-display text-xl text-linen">
+            ⚿
+          </span>
+        </div>
       </article>
 
-      <div className="flex flex-wrap gap-3">
+      <div className="flex flex-wrap justify-center gap-3">
         <Button onClick={() => window.print()}>Skriv ut diplomet</Button>
         <Button variant="secondary" onClick={() => setScreen('map')}>
-          Gå tillbaka till kartan
+          Tillbaka till kartan
         </Button>
         <Button variant="link" onClick={() => reset()}>
           Spela igen
@@ -443,7 +584,7 @@ export default function App() {
       case 'briefing':
         return <Briefing />;
       case 'map':
-        return <Map />;
+        return <StationMap />;
       case 'station':
         return <StationView />;
       case 'final':

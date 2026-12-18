@@ -7,10 +7,11 @@ export type Puzzle =
 
 export interface Station {
   place: string;
-  symbol: string;
+  image: string;
   locate: string;
   story: string;
   puzzle: Puzzle;
+  /** Det som hamnar i ledtrådsboken när stationen är löst. */
   clue: string;
   /** Siffra som ingår i kistans kod, om stationen ger en. */
   codeDigit?: string;
@@ -20,82 +21,81 @@ export interface Station {
 export const TITLE = 'Den försvunna nyckeln';
 export const HOTEL = 'Herrgård Lindely';
 export const INTRO =
-  'En gammal nyckel har försvunnit från herrgårdens hemliga arkiv. För att hitta den måste du följa tio spår genom huset och trädgården. Varje svar tar dig närmare sanningen.';
+  'En gammal nyckel har försvunnit från herrgårdens hemliga arkiv. Den som hittar den vinner kistans innehåll. Följ tio spår genom huset och trädgården, och var uppmärksam: det finns fler villospår än du tror.';
 export const REWARD =
   'Du har öppnat herrgårdens kista och blivit mästerdetektiv. Visa diplomet för ditt sällskap!';
 
 export const STATIONS: Station[] = [
   {
     place: 'Receptionen',
-    symbol: '✦',
-    locate: 'Leta efter en dörr med ett djurhuvud i mässing.',
+    image: 'img/scene-0.jpg',
+    locate: 'Ett brev med ett lejon i vaxet',
     story:
-      'En okänd avsändare har lämnat ett brev i receptionen. Sigillet föreställer ett djur som sägs vakta herrgårdens hemlighet. Följ dess spår.',
+      'Värden har lämnat ett brev vid receptionen. Vaxet bär ett lejonhuvud, men texten är kodad: M F K P O. Varje bokstav har flyttats ett steg framåt i alfabetet.',
     puzzle: {
-      kind: 'choice',
-      question: 'Vilket djur ser du på sigillets bildledtråd?',
-      options: ['Häst', 'Lejon', 'Uggla', 'Räv'],
-      correct: 1,
+      kind: 'text',
+      question: 'Flytta varje bokstav ett steg bakåt. Vad står det?',
+      answer: 'LEJON',
     },
-    clue: 'SIGILLET',
-    hint: 'Titta på manen och nosen.',
+    clue: 'LEJON',
+    hint: 'M blir L. Gör likadant med resten.',
   },
   {
     place: 'Den gamla trappan',
-    symbol: '◇',
-    locate: 'Hitta en gammal klocka.',
+    image: 'img/scene-1.jpg',
+    locate: 'En klocka som står stilla',
     story:
-      'Du finner klockan. I brevets marginal står det: IX. Det är den första siffran i kistans kod.',
+      'Klockan på trappavsatsen har stannat. I brevets marginal står en räkneuppgift skriven i romerska siffror: IX minus IV plus III. Svaret är kistans första siffra.',
     puzzle: {
       kind: 'choice',
-      question: 'Vilken siffra betyder IX?',
-      options: ['4', '6', '9', '11'],
+      question: 'Vad är IX − IV + III?',
+      options: ['6', '7', '8', '9'],
       correct: 2,
     },
-    clue: '9',
-    codeDigit: '9',
-    hint: 'X är tio. I före X betyder minus ett.',
+    clue: 'ÅTTA',
+    codeDigit: '8',
+    hint: 'IX är 9 och IV är 4. Räkna i ordning.',
   },
   {
     place: 'Porträttgalleriet',
-    symbol: '♔',
-    locate: 'Hitta porträttet där en person håller en nyckel.',
+    image: 'img/scene-2.jpg',
+    locate: 'Damen i den gröna klänningen',
     story:
-      'I galleriet håller en avbildad person något som antyder vad som är gömt. Undersök vad personen håller i.',
+      'Damen på porträttet håller något upp mot ljuset. Galleriets gäster brukar missa det, eftersom det är lätt att titta på ansiktet i stället.',
     puzzle: {
       kind: 'choice',
-      question: 'Vilket föremål håller personen i porträttet?',
-      options: ['Ett brev', 'En nyckel', 'En klocka', 'En blomma'],
-      correct: 1,
+      question: 'Vad håller damen upp, och vilken färg har hennes klänning?',
+      options: ['Nyckel och grön', 'Brev och röd', 'Nyckel och svart', 'Blomma och vit'],
+      correct: 0,
     },
     clue: 'NYCKEL',
-    hint: 'Titta på händerna på porträttet.',
+    hint: 'Börja med klänningen och följ sedan armen.',
   },
   {
     place: 'Biblioteket',
-    symbol: '▤',
-    locate: 'Leta efter ett brev eller ett skrivbord.',
+    image: 'img/scene-3.jpg',
+    locate: 'Ett förseglat brev på skrivbordet',
     story:
-      'Brevet säger: Hemligheten är delad i två lika delar. Fyra sigill har lämnats, men bara hälften är äkta.',
+      'Brevet är förseglat med fleur-de-lis-sigill. Texten säger: hemligheten är delad i två lika delar. Fyra sigill har lämnats, men bara hälften är äkta.',
     puzzle: {
       kind: 'choice',
       question: 'Hur många äkta sigill återstår?',
       options: ['1', '2', '3', '4'],
       correct: 1,
     },
-    clue: '2',
+    clue: 'TVÅ',
     codeDigit: '2',
     hint: 'Dela fyra i två lika grupper.',
   },
   {
     place: 'Salongen',
-    symbol: '☕',
-    locate: 'Hitta platsen där gäster sitter och samtalar.',
+    image: 'img/scene-6.jpg',
+    locate: 'Ett bord med små bokstavsbrickor',
     story:
-      'Ett meddelande består av fem bokstäver som ligger utspridda på bordet: L, Å, S, E och T. Läs dem tillsammans för att finna nästa spår.',
+      'På salongsbordet ligger fem bokstavsbrickor: T, E, S, Å och L. Någon har lagt dem i oordning, och brickorna måste läsas i rätt ordning för att ge ett ord.',
     puzzle: {
       kind: 'text',
-      question: 'Vilket ord bildar bokstäverna? Skriv det.',
+      question: 'Lägg bokstäverna i rätt ordning. Vilket ord bildar de?',
       answer: 'LÅSET',
     },
     clue: 'LÅSET',
@@ -103,41 +103,41 @@ export const STATIONS: Station[] = [
   },
   {
     place: 'Restaurangen',
-    symbol: '✧',
-    locate: 'Leta upp restaurangens välkomstområde.',
+    image: 'img/scene-7.jpg',
+    locate: 'Dukade tallrikar för tre rätter',
     story:
-      'Vid restaurangen finns en gåta från herrgårdens kock. Tre rätter ska serveras i en viss ordning.',
+      'Kocken har dukat för en trerättersmeny. Gästen som ska hitta nästa spår måste veta vilken rätt som alltid kommer först.',
     puzzle: {
       kind: 'choice',
       question: 'Vilken rätt serveras först i en trerättersmeny?',
-      options: ['Förrätt', 'Huvudrätt', 'Dessert', 'Frukost'],
+      options: ['Förrätt', 'Huvudrätt', 'Dessert', 'Mellanmål'],
       correct: 0,
     },
-    clue: 'MENYN',
-    hint: 'Det som inleder måltiden.',
+    clue: 'FÖRRÄTT',
+    hint: 'Det som kommer före huvudrätten.',
   },
   {
     place: 'Spaentrén',
-    symbol: '≈',
-    locate: 'Hitta mosaiken nära spaentrén, utan att gå in i våtzoner.',
+    image: 'img/scene-4.jpg',
+    locate: 'Fontänen med blå mosaik',
     story:
-      'Det blå mosaikmotivet gömmer en räknegåta. Åtta droppar är ritade i berättelsen. En har försvunnit.',
+      'Mosaiken runt fontänen har åtta blå droppar i berättelsen. En av dem har försvunnit i vattnet. Räkna det som finns kvar.',
     puzzle: {
       kind: 'choice',
       question: 'Hur många droppar återstår?',
       options: ['5', '6', '7', '8'],
       correct: 2,
     },
-    clue: '7',
+    clue: 'SJU',
     codeDigit: '7',
-    hint: 'Åtta minus ett.',
+    hint: 'Åtta minus en.',
   },
   {
     place: 'Vinterträdgården',
-    symbol: '❋',
-    locate: 'Hitta en plats med växter eller en trädgård.',
+    image: 'img/scene-8.jpg',
+    locate: 'En skylt bland växterna',
     story:
-      'I trädgården finns ett ord som saknar sina bokstäver: V _ X T. Det är något som växer.',
+      'Bland växterna hänger en skylt där bokstäver saknas: V _ X T. Ordet beskriver något som växer ur jorden.',
     puzzle: {
       kind: 'text',
       question: 'Fyll i hela ordet.',
@@ -148,31 +148,36 @@ export const STATIONS: Station[] = [
   },
   {
     place: 'Terrassen',
-    symbol: '☾',
-    locate: 'Leta efter det föreslagna tidsmotivet vid terrassen.',
+    image: 'img/scene-9.jpg',
+    locate: 'Solnedgången över sjön',
     story:
-      'Det sista brevet beskriver ett år med vår, sommar, höst och vinter. Varje årstid bär en del av hemligheten.',
+      'Brevet som hittades på terrassen nämner ett år med vår, sommar, höst och vinter. Varje årstid bär en del av hemligheten.',
     puzzle: {
       kind: 'choice',
       question: 'Hur många årstider nämns i brevet?',
       options: ['2', '3', '4', '5'],
       correct: 2,
     },
-    clue: '4',
+    clue: 'FYRA',
     codeDigit: '4',
     hint: 'Räkna vår, sommar, höst och vinter.',
   },
   {
     place: 'Den hemliga dörren',
-    symbol: '⚿',
-    locate: 'Följ det sista spåret till den godkända finalstationen.',
+    image: 'img/scene-5.jpg',
+    locate: 'Kistan med kodlåset',
     story:
-      'Du har följt nio spår. Brevet, nyckeln och siffrorna visar vägen till kistan. Den sista dörren är låst.',
+      'Alla spår har lett hit. Kistans lås visar fyra siffror, men de är ett villospår. Den riktiga koden måste du bygga själv av de siffror du samlat.',
     puzzle: {
       kind: 'choice',
-      question: 'Vad behöver du för att öppna kistans kodlås?',
-      options: ['Alla färger', 'De siffror du samlat', 'Alla platsnamn', 'Alla väderstreck'],
-      correct: 1,
+      question: 'Vad ska du använda för att öppna kistan?',
+      options: [
+        'Siffrorna från stationerna med kodsymbol',
+        'Siffrorna som syns på kistans lås',
+        'Alla platsnamn i huset',
+        'Väderstrecken på kartan',
+      ],
+      correct: 0,
     },
     clue: 'KISTAN',
     hint: 'Titta i din ledtrådsbok.',
@@ -180,7 +185,9 @@ export const STATIONS: Station[] = [
 ];
 
 /** Kistans kod: de siffror som stationerna ger, i stationsordning. */
-export const CODE = STATIONS.filter((s) => s.codeDigit).map((s) => s.codeDigit).join('');
+export const CODE = STATIONS.filter((s) => s.codeDigit)
+  .map((s) => s.codeDigit)
+  .join('');
 
 /** Jämför text utan skiftlägen, mellanslag och accenter. */
 export const norm = (s: string) =>
