@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState, type ButtonHTMLAttributes, type ReactNode } from 'react';
 import { useGame, nextUnsolved } from './store';
-import { FINAL_CODE, HOTEL, INTRO, INTRO_LINES, REVEAL_LINES, REWARD, STATIONS, TAGLINE, TITLE, norm, type Line } from './data';
+import { FINAL_CODE, HOTEL, INTRO, INTRO_LINES, REVEAL_LINES, REWARD, STATIONS, SUSPECTS, TAGLINE, TITLE, norm, type Line } from './data';
 import { sfx } from './sound';
 import QRCode from 'qrcode';
 
@@ -204,6 +204,49 @@ function Briefing() {
   );
 }
 
+function Suspects({ solvedCount }: { solvedCount: number }) {
+  return (
+    <section aria-labelledby="sus" className="flex flex-col gap-4">
+      <div>
+        <h3 id="sus" className="font-display text-2xl">
+          Misstänkta
+        </h3>
+        <p className="text-sm text-soft">Ju fler spår du följer, desto mer vet du om dem.</p>
+      </div>
+      <div className="grid gap-4 md:grid-cols-3">
+        {SUSPECTS.map((s) => {
+          const showSuspicion = solvedCount >= s.unlockAfter;
+          const showTruth = solvedCount >= s.unlockAfter + 1;
+          return (
+            <article key={s.name} className="rounded-sm border border-brass/25 bg-moss/40 p-5">
+              <b className="font-display text-xl">{s.name}</b>
+              <p className="text-sm text-soft">{s.role}</p>
+              {showSuspicion ? (
+                <div className="fade-up mt-3 flex flex-col gap-2 text-sm leading-relaxed">
+                  <p>
+                    <span className="font-bold text-brass">Misstanke: </span>
+                    {s.suspicion}
+                  </p>
+                  {showTruth ? (
+                    <p>
+                      <span className="font-bold text-brass">Det du kommer fram till: </span>
+                      {s.truth}
+                    </p>
+                  ) : (
+                    <p className="text-soft/70">Sanningen om {s.name.split(' ')[0]} låses upp snart.</p>
+                  )}
+                </div>
+              ) : (
+                <p className="mt-3 text-sm text-soft/70">Låst. Lös ytterligare {s.unlockAfter - solvedCount} {s.unlockAfter - solvedCount === 1 ? 'spår' : 'spår'} för att få veta mer.</p>
+              )}
+            </article>
+          );
+        })}
+      </div>
+    </section>
+  );
+}
+
 function StationMap() {
   const { solved, current, team, setScreen, openStation } = useGame();
   const next = nextUnsolved(solved);
@@ -281,6 +324,8 @@ function StationMap() {
         })}
       </ol>
 
+      <Suspects solvedCount={doneCount} />
+
       <section aria-labelledby="ledger" className="rounded-sm border border-brass/25 bg-moss/40 p-6">
         <h3 id="ledger" className="font-display text-2xl">
           Ledtrådsboken
@@ -307,19 +352,25 @@ function StationMap() {
 }
 
 function StationView() {
-  const { current: i, solved, hinted, openStation, setScreen, registerWrong, useHint, solveStation } = useGame();
+  const { current: i, solved, hinted, examined, openStation, setScreen, registerWrong, useHint, solveStation, examine } =
+    useGame();
   const st = STATIONS[i];
   const isSolved = !!solved[i];
   const [showHint, setShowHint] = useState(false);
   const [text, setText] = useState('');
+  const [seq, setSeq] = useState<number[]>([]);
   const [feedback, setFeedback] = useState<{ ok: boolean; msg: string } | null>(null);
   const [shake, setShake] = useState(0);
-  const next = nextUnsolved(solved);
+  const nxt = nextUnsolved(solved);
   const correctIdx = st.puzzle.kind === 'choice' ? st.puzzle.correct : -1;
+  const items = st.items ?? [];
+  const itemKey = (id: string) => `${i}:${id}`;
+  const allExamined = items.every((it) => examined[itemKey(it.id)]);
 
   useEffect(() => {
     setShowHint(false);
     setText('');
+    setSeq([]);
     setFeedback(null);
   }, [i]);
 
@@ -332,7 +383,20 @@ function StationView() {
     sfx.wrong();
     registerWrong(i);
     setShake((n) => n + 1);
-    setFeedback({ ok: false, msg: 'Inte riktigt. Läs scenen igen eller visa ledtråden.' });
+    setFeedback({ ok: false, msg: 'Inte riktigt. Läs scenen och föremålen igen, eller visa ledtråden.' });
+  };
+  const onSequence = (idx: number) => {
+    if (st.puzzle.kind !== 'sequence') return;
+    const order = st.puzzle.order;
+    const chosen = [...seq, idx];
+    setSeq(chosen);
+    if (chosen.length === order.length) {
+      if (chosen.every((v, k) => v === order[k])) onCorrect();
+      else {
+        setSeq([]);
+        onWrong();
+      }
+    }
   };
 
   return (
@@ -384,6 +448,43 @@ function StationView() {
         )}
       </div>
 
+      {items.length > 0 && !isSolved && (
+        <section aria-labelledby="items-h" className="flex flex-col gap-4">
+          <h3 id="items-h" className="font-display text-2xl">
+            Undersök platsen
+          </h3>
+          <div className="grid gap-3 sm:grid-cols-2">
+            {items.map((it) => {
+              const done = !!examined[itemKey(it.id)];
+              return (
+                <button
+                  key={it.id}
+                  onClick={() => {
+                    if (done) return;
+                    sfx.click();
+                    examine(itemKey(it.id));
+                  }}
+                  className={`flex min-h-16 items-start gap-4 rounded-sm border px-5 py-4 text-left transition ${
+                    done ? 'border-brass/50 bg-black/20' : 'border-white/20 bg-moss/60 hover:border-brass'
+                  }`}
+                >
+                  <span className="font-display text-2xl text-brass">{it.icon}</span>
+                  <span className="flex flex-col gap-1">
+                    <b className="font-display text-lg">{it.title}</b>
+                    {done ? (
+                      <span className="fade-up text-soft">{it.text}</span>
+                    ) : (
+                      <span className="text-sm text-soft/70">Tryck för att undersöka</span>
+                    )}
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+          {!allExamined && <p className="text-soft">Undersök alla föremål för att se gåtan.</p>}
+        </section>
+      )}
+
       {isSolved ? (
         <div className="fade-up flex flex-col gap-5">
           {st.after && (
@@ -399,14 +500,14 @@ function StationView() {
               </p>
             </div>
             <div>
-              {next < TOTAL ? (
+              {nxt < TOTAL ? (
                 <Button
                   onClick={() => {
                     sfx.click();
-                    openStation(next);
+                    openStation(nxt);
                   }}
                 >
-                  Nästa spår – {STATIONS[next].place} →
+                  Nästa spår – {STATIONS[nxt].place} →
                 </Button>
               ) : (
                 <Button onClick={() => setScreen('map')}>Till kartan</Button>
@@ -414,7 +515,7 @@ function StationView() {
             </div>
           </div>
         </div>
-      ) : (
+      ) : allExamined ? (
         <section aria-labelledby="puzzle" className={`flex flex-col gap-4 ${shake ? 'shake' : ''}`} key={shake}>
           <h3 id="puzzle" className="font-display text-3xl">
             {st.puzzle.question}
@@ -432,7 +533,7 @@ function StationView() {
                 </button>
               ))}
             </div>
-          ) : (
+          ) : st.puzzle.kind === 'text' ? (
             <form
               className="flex flex-col gap-3 sm:flex-row"
               onSubmit={(e) => {
@@ -452,6 +553,36 @@ function StationView() {
               />
               <Button type="submit">Kontrollera</Button>
             </form>
+          ) : (
+            <div className="flex flex-col gap-4">
+              <div className="flex gap-3">
+                {(st.puzzle.kind === 'sequence' ? st.puzzle.order : []).map((_, k) => (
+                  <span
+                    key={k}
+                    className="flex min-h-14 flex-1 items-center justify-center rounded-sm border border-dashed border-brass/40 px-2 text-center font-display text-lg"
+                  >
+                    {seq[k] !== undefined ? st.puzzle.kind === 'sequence' && st.puzzle.options[seq[k]] : k + 1}
+                  </span>
+                ))}
+              </div>
+              <div className="grid gap-3 sm:grid-cols-3">
+                {st.puzzle.options.map((opt, idx) => (
+                  <button
+                    key={opt}
+                    disabled={seq.includes(idx)}
+                    onClick={() => onSequence(idx)}
+                    className="min-h-14 rounded-sm border border-white/15 bg-moss/60 px-4 py-3 text-lg transition hover:border-brass disabled:opacity-30"
+                  >
+                    {opt}
+                  </button>
+                ))}
+              </div>
+              <div>
+                <Button variant="link" onClick={() => setSeq([])}>
+                  Nollställ
+                </Button>
+              </div>
+            </div>
           )}
           {feedback && (
             <p role="status" className={`fade-up text-lg ${feedback.ok ? 'text-brass' : 'text-[#f0b8a8]'}`}>
@@ -459,7 +590,7 @@ function StationView() {
             </p>
           )}
         </section>
-      )}
+      ) : null}
     </div>
   );
 }

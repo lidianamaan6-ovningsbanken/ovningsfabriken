@@ -4,7 +4,26 @@
 
 export type Puzzle =
   | { kind: 'choice'; question: string; options: string[]; correct: number }
-  | { kind: 'text'; question: string; answer: string };
+  | { kind: 'text'; question: string; answer: string }
+  /** Spelaren trycker i rätt ordning. `order` är index i `options`. */
+  | { kind: 'sequence'; question: string; options: string[]; order: number[] };
+
+/** Ett föremål som spelaren kan undersöka innan gåtan visas. */
+export interface Item {
+  id: string;
+  icon: string;
+  title: string;
+  text: string;
+}
+
+export interface Suspect {
+  name: string;
+  role: string;
+  /** Antal lösta stationer innan profilen låses upp. */
+  unlockAfter: number;
+  suspicion: string;
+  truth: string;
+}
 
 /** En rad i en scen. Utan talare är det berättarröst eller en beskrivning. */
 export interface Line {
@@ -21,6 +40,8 @@ export interface Station {
   /** Det som hamnar i ledtrådsboken när stationen är löst. */
   clue: string;
   hint: string;
+  /** Föremål som måste undersökas innan gåtan visas. */
+  items?: Item[];
   /** Visas först när stationen är löst, som övergång till nästa plats. */
   after?: Line[];
 }
@@ -66,6 +87,10 @@ export const STATIONS: Station[] = [
       { speaker: 'Clara', text: 'Vänta. Det finns något under sammeten. En symbol, en stjärna. Det här är ingen vanlig märkning.' },
       { text: 'En handskriven lapp hittas bland sammeten: "Det första ljuset visar vägen."' },
     ],
+    items: [
+      { id: 'asken', icon: '◻', title: 'Sammetsasken', text: 'Asken är tom och kantad av mässing. Det ligger ett dammigt veck av siden i botten, men ingen nyckel.' },
+      { id: 'symbol', icon: '✦', title: 'Märkningen', text: 'Under sammeten är en symbol ristad i trä. Fem uddar, en tydlig form.' },
+    ],
     puzzle: {
       kind: 'choice',
       question: 'Vilken symbol finns gömd under sammeten?',
@@ -107,6 +132,10 @@ export const STATIONS: Station[] = [
       { speaker: 'Clara', text: 'Märta Lind. Hon arbetade här i fyrtio år.' },
       { text: 'På ett gammalt fotografi syns Astrid Falk, Elias far och Märta Lind. Bakom Märtas bild finns en symbol.' },
     ],
+    items: [
+      { id: 'foto', icon: '▣', title: 'Fotografiet', text: 'Astrid Falk, Elias far och Märta Lind står på rad. Bakom Märtas bild syns ett litet blad, ritat i blyerts.' },
+      { id: 'ram', icon: '▭', title: 'Den tomma ramen', text: 'På ramens baksida står en lapp: "Borttagen 1931". Ingen i huset vill säga vem som beslutade det.' },
+    ],
     puzzle: {
       kind: 'choice',
       question: 'Vilken symbol finns bakom Märtas fotografi?',
@@ -126,6 +155,10 @@ export const STATIONS: Station[] = [
       { speaker: 'Spelaren', text: 'Vad upptäckte hon?' },
       { speaker: 'Clara', text: 'Den sidan är utriven.' },
       { text: 'På tre bokryggar står orden SANNING, FINNS och UNDER. En fjärde bok har en vågsymbol.' },
+    ],
+    items: [
+      { id: 'dagbok', icon: '▤', title: 'Dagboken', text: 'Märtas handstil: "Det jag hittade gömmer sig där vatten och sten möts." Sidan efter är utriven.' },
+      { id: 'bokryggar', icon: '≈', title: 'Bokryggarna', text: 'Tre ryggar har ord i guldtryck. En fjärde bok har en vågsymbol instucken i läderbandet.' },
     ],
     puzzle: {
       kind: 'text',
@@ -148,6 +181,10 @@ export const STATIONS: Station[] = [
       { speaker: 'Elias', text: 'Där finns handlingar som kan avgöra vem som egentligen har rätt till huset.' },
       { text: 'På bordet ligger ett försäljningsavtal och ett äldre brev. Båda har datum.' },
     ],
+    items: [
+      { id: 'avtal', icon: '✎', title: 'Försäljningsavtalet', text: 'Daterat 1931. Herrgården ska säljas till ett bolag i Stockholm, om avtalet godkänns.' },
+      { id: 'brev', icon: '✉', title: 'Det äldre brevet', text: 'Daterat 1924. Märta Lind skriver: "Jag lånar ut mina besparingar. Inga krav, inga namn."' },
+    ],
     puzzle: {
       kind: 'choice',
       question: 'Vilket dokument är äldst?',
@@ -169,6 +206,10 @@ export const STATIONS: Station[] = [
       { speaker: 'Viktor', text: 'Nästan.' },
       { text: 'Ett kvitto visar 21.05. En arbetsorder står: "21.20: Flytta skrin från biblioteket."' },
     ],
+    items: [
+      { id: 'kvitto', icon: '▯', title: 'Kvittot', text: 'Restaurangen. Tidsstämpel 21.05. Två kaffe och en kanelbulle.' },
+      { id: 'order', icon: '▥', title: 'Arbetsordern', text: '21.20: Flytta skrin från biblioteket. Signerad V. Holm.' },
+    ],
     puzzle: {
       kind: 'choice',
       question: 'Vilken händelse inträffade sist?',
@@ -189,11 +230,14 @@ export const STATIONS: Station[] = [
       { speaker: 'Clara', text: 'En gammal stentrappa som ledde till vinterträdgården.' },
       { text: 'Ritningen har tre markerade symboler: en stjärna, en växt och vatten. Pilar går mellan dem.' },
     ],
+    items: [
+      { id: 'ritning', icon: '⌘', title: 'Ritningen', text: 'Tre symboler med pilar emellan. Pilen från stjärnan pekar mot växten, och pilen från växten pekar mot vattnet.' },
+    ],
     puzzle: {
-      kind: 'choice',
-      question: 'I vilken ordning visar pilarna symbolerna?',
-      options: ['Stjärna, växt, vatten', 'Vatten, växt, stjärna', 'Växt, stjärna, vatten', 'Stjärna, vatten, växt'],
-      correct: 0,
+      kind: 'sequence',
+      question: 'Tryck på symbolerna i den ordning pilarna visar.',
+      options: ['Vatten', 'Växt', 'Stjärna'],
+      order: [2, 1, 0],
     },
     clue: 'SYMBOLORDNING',
     hint: 'Följ pilarna från den första symbolen.',
@@ -270,3 +314,28 @@ export const norm = (s: string) =>
     .replace(/[\u0300-\u036f]/g, '')
     .replace(/[^A-Za-z0-9]/g, '')
     .toUpperCase();
+
+/** Misstänkta. Profilerna låses upp gradvis när spelaren löser stationer. */
+export const SUSPECTS: Suspect[] = [
+  {
+    name: 'Elias Berg',
+    role: 'Herrgårdens värd',
+    unlockAfter: 2,
+    suspicion: 'Han vill inte prata om arkivet och verkar ha något att dölja.',
+    truth: 'Herrgården riskerar att säljas. Han har inte tagit nyckeln, men undanhåller information om arkivet.',
+  },
+  {
+    name: 'Clara Lind',
+    role: 'Historiker',
+    unlockAfter: 4,
+    suspicion: 'Hon kände till Märta Lind innan hon kom hit, och hon har rört vid lådorna i biblioteket.',
+    truth: 'Hon är släkt med Märta Lind och vill återupprätta familjens historia. Hon har inte stulit nyckeln.',
+  },
+  {
+    name: 'Viktor Holm',
+    role: 'Vaktmästare',
+    unlockAfter: 6,
+    suspicion: 'Han har tillgång till servicegångarna och var i biblioteket samma kväll.',
+    truth: 'Han flyttade ett skrin på Astrids instruktioner utan att veta vad det innehöll. Nyckeln följde med.',
+  },
+];

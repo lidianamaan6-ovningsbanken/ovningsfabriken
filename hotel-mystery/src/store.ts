@@ -13,6 +13,8 @@ interface GameState {
   hinted: Record<number, boolean>;
   score: number;
   finalSolved: boolean;
+  /** Undersökta föremål, nycklar som "stationsindex:föremålsid". */
+  examined: Record<string, boolean>;
 
   setScreen: (screen: Screen) => void;
   startGame: (team: string) => void;
@@ -22,6 +24,7 @@ interface GameState {
   useHint: (index: number) => void;
   solveStation: (index: number) => void;
   solveFinal: () => void;
+  examine: (key: string) => void;
   reset: () => void;
 }
 
@@ -34,6 +37,7 @@ const empty = {
   hinted: {},
   score: 0,
   finalSolved: false,
+  examined: {},
 };
 
 /** Första station som inte är löst. Finns ingen returneras antalet stationer. */
@@ -80,6 +84,8 @@ export const useGame = create<GameState>()(
       },
 
       solveFinal: () => set({ finalSolved: true, screen: 'result' }),
+
+      examine: (key) => set((s) => ({ examined: { ...s.examined, [key]: true } })),
 
       reset: () => set({ ...empty }),
     }),
