@@ -17,6 +17,7 @@ interface GameState {
   setScreen: (screen: Screen) => void;
   startGame: (team: string) => void;
   openStation: (index: number) => void;
+  openFromLink: (index: number) => void;
   registerWrong: (index: number) => void;
   useHint: (index: number) => void;
   solveStation: (index: number) => void;
@@ -51,6 +52,16 @@ export const useGame = create<GameState>()(
       startGame: (team) => set({ ...empty, team: team.trim() || 'Gäst', screen: 'map' }),
 
       openStation: (index) => set({ current: index, screen: 'station' }),
+
+      // En QR-skylt öppnar stationen direkt. Gästen behöver inte gå genom uppdraget först.
+      // Man kommer bara till en station som är nästa i ordningen.
+      openFromLink: (index) => {
+        const s = get();
+        if (index < 0 || index >= STATIONS.length) return;
+        if (!s.team) set({ ...empty, team: 'Gäst', screen: 'map' });
+        if (index <= nextUnsolved(get().solved)) set({ current: index, screen: 'station' });
+        else set({ screen: 'map' });
+      },
 
       registerWrong: (index) =>
         set((s) => ({ wrong: { ...s.wrong, [index]: (s.wrong[index] ?? 0) + 1 } })),

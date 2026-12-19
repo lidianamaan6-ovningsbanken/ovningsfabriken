@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState, type ButtonHTMLAttributes, type ReactNode
 import { useGame, nextUnsolved } from './store';
 import { CODE, HOTEL, INTRO, REWARD, STATIONS, TITLE, norm } from './data';
 import { sfx } from './sound';
+import QRCode from 'qrcode';
 
 const TOTAL = STATIONS.length;
 
@@ -574,8 +575,76 @@ function Result() {
   );
 }
 
+/** Utskriftssida för QR-skyltar: en startskylt och en skylt per station. Öppnas med #skyltar. */
+function Skyltar() {
+  const [codes, setCodes] = useState<{ label: string; sub: string; src: string }[]>([]);
+  const base = window.location.origin + window.location.pathname;
+
+  useEffect(() => {
+    const items = [
+      { label: 'Starta mysteriet', sub: 'Startkod', url: base },
+      ...STATIONS.map((st, i) => ({ label: st.place, sub: `Station ${i + 1}`, url: `${base}#station=${i + 1}` })),
+    ];
+    Promise.all(
+      items.map(async (it) => ({
+        label: it.label,
+        sub: it.sub,
+        src: await QRCode.toDataURL(it.url, { margin: 1, width: 360, color: { dark: '#14251e', light: '#ffffff' } }),
+      })),
+    ).then(setCodes);
+  }, [base]);
+
+  return (
+    <div className="fade-up flex flex-col gap-8">
+      <div className="flex flex-wrap items-end justify-between gap-4 print:hidden">
+        <div>
+          <Eyebrow>Utskrift</Eyebrow>
+          <h2 className="mt-2 font-display text-4xl">QR-skyltar</h2>
+          <p className="mt-2 max-w-xl text-soft">
+            Skriv ut och placera en skylt vid varje station. Gästen skannar koden och hamnar direkt på rätt plats.
+          </p>
+        </div>
+        <Button onClick={() => window.print()}>Skriv ut</Button>
+      </div>
+      <div className="grid grid-cols-2 gap-6 sm:grid-cols-3 print:grid-cols-3 print:gap-4">
+        {codes.map((c) => (
+          <div
+            key={c.label}
+            className="flex flex-col items-center gap-3 rounded-sm bg-white p-4 text-center text-[#14251e] print:break-inside-avoid"
+          >
+            <span className="font-display text-xs tracking-[0.3em] text-[#7a5a24]">HOTEL MYSTERY</span>
+            <span className="font-display text-xl leading-tight">{c.label}</span>
+            <img src={c.src} alt={`QR-kod för ${c.label}`} className="w-full max-w-[200px]" />
+            <span className="text-xs text-[#14251e]/60">{c.sub}</span>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 export default function App() {
   const screen = useGame((s) => s.screen);
+  const [hash, setHash] = useState(window.location.hash);
+
+  // QR-länkar: #station=N öppnar stationen direkt, och #skyltar visar utskriftssidan.
+  useEffect(() => {
+    const onHash = () => {
+      const h = window.location.hash;
+      setHash(h);
+      const m = h.match(/^#station=(\d+)$/);
+      if (m) {
+        useGame.getState().openFromLink(Number(m[1]) - 1);
+        window.history.replaceState(null, '', window.location.pathname);
+        setHash('');
+      }
+    };
+    onHash();
+    window.addEventListener('hashchange', onHash);
+    return () => window.removeEventListener('hashchange', onHash);
+  }, []);
+
+  if (hash === '#skyltar') return <Shell>{<Skyltar />}</Shell>;
 
   const view = (() => {
     switch (screen) {
