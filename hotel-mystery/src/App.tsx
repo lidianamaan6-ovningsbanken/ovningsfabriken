@@ -68,21 +68,28 @@ function Dialogue({ lines, dark = true }: { lines: Line[]; dark?: boolean }) {
 
 function Shell({ children }: { children: ReactNode }) {
   const { reset, screen } = useGame();
+  const [askReset, setAskReset] = useState(false);
   return (
     <div className="min-h-dvh">
       <header className="sticky top-0 z-20 border-b border-brass/20 bg-forest/80 backdrop-blur-md">
         <div className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-5 py-3">
           <span className="font-display text-lg tracking-[0.2em] text-brass">HOTEL MYSTERY</span>
-          {screen !== 'welcome' && (
-            <Button
-              variant="link"
-              onClick={() => {
-                if (confirm('Börja om från början? Dina framsteg försvinner.')) reset();
-              }}
-            >
-              Börja om
-            </Button>
-          )}
+          {screen !== 'welcome' &&
+            (askReset ? (
+              <div className="flex items-center gap-3 text-sm">
+                <span className="text-soft">Börja om? Framstegen försvinner.</span>
+                <Button variant="link" onClick={() => reset()}>
+                  Ja
+                </Button>
+                <Button variant="link" onClick={() => setAskReset(false)}>
+                  Nej
+                </Button>
+              </div>
+            ) : (
+              <Button variant="link" onClick={() => setAskReset(true)}>
+                Börja om
+              </Button>
+            ))}
         </div>
       </header>
       <main className="mx-auto w-full max-w-5xl px-5 pb-20 pt-8">{children}</main>
@@ -593,7 +600,6 @@ function Result() {
       </article>
 
       <div className="flex flex-wrap justify-center gap-3">
-        <Button onClick={() => window.print()}>Skriv ut diplomet</Button>
         <Button variant="secondary" onClick={() => setScreen('map')}>
           Tillbaka till kartan
         </Button>
@@ -613,7 +619,7 @@ function Skyltar() {
   useEffect(() => {
     const items = [
       { label: 'Starta mysteriet', sub: 'Startkod', url: base },
-      ...STATIONS.map((st, i) => ({ label: st.place, sub: `Station ${i + 1}`, url: `${base}#station=${i + 1}` })),
+      ...STATIONS.map((st, i) => ({ label: st.place, sub: `Station ${i + 1}`, url: `${base}#station-${i + 1}` })),
     ];
     Promise.all(
       items.map(async (it) => ({
@@ -634,7 +640,6 @@ function Skyltar() {
             Skriv ut och placera en skylt vid varje station. Gästen skannar koden och hamnar direkt på rätt plats.
           </p>
         </div>
-        <Button onClick={() => window.print()}>Skriv ut</Button>
       </div>
       <div className="grid grid-cols-2 gap-6 sm:grid-cols-3 print:grid-cols-3 print:gap-4">
         {codes.map((c) => (
@@ -657,12 +662,12 @@ export default function App() {
   const screen = useGame((s) => s.screen);
   const [hash, setHash] = useState(window.location.hash);
 
-  // QR-länkar: #station=N öppnar stationen direkt, och #skyltar visar utskriftssidan.
+  // QR-länkar: #station-N öppnar stationen direkt, och #skyltar visar utskriftssidan.
   useEffect(() => {
     const onHash = () => {
       const h = window.location.hash;
       setHash(h);
-      const m = h.match(/^#station=(\d+)$/);
+      const m = h.match(/^#station-(\d+)$/);
       if (m) {
         useGame.getState().openFromLink(Number(m[1]) - 1);
         window.history.replaceState(null, '', window.location.pathname);
