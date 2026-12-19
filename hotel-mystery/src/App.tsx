@@ -1,10 +1,13 @@
 import { useEffect, useMemo, useState, type ButtonHTMLAttributes, type ReactNode } from 'react';
 import { useGame, nextUnsolved } from './store';
-import { FINAL_CODE, HOTEL, INTRO, INTRO_LINES, REVEAL_LINES, REWARD, STATIONS, SUSPECTS, TAGLINE, TITLE, norm, type Line } from './data';
+import { FINAL_CODE, INTRO, INTRO_LINES, REVEAL_LINES, REWARD, STATIONS, SUSPECTS, TAGLINE, TITLE, norm, type Line } from './data';
 import { sfx } from './sound';
+import { hotelName, hotelLink } from './hotel';
 import QRCode from 'qrcode';
 
 const TOTAL = STATIONS.length;
+/** Hotellets namn: från länken (?hotel=) eller standardnamnet. */
+const HOTEL = hotelName();
 
 function speak(text: string) {
   if (!('speechSynthesis' in window)) return;
@@ -157,7 +160,7 @@ function Welcome() {
           </li>
         ))}
       </ul>
-      <p className="mt-8 text-sm text-soft/70">Fiktiv miljö. Herrgård Lindely och bilderna är påhittade.</p>
+      <p className="mt-8 text-sm text-soft/70">Fiktiv miljö. Personer, händelser och bilderna är påhittade.</p>
     </div>
   );
 }
@@ -742,6 +745,43 @@ function Result() {
   );
 }
 
+/** Inställningssida för hotell: skriv namnet, få en länk. Öppnas med #setup. */
+function Setup() {
+  const [name, setName] = useState('');
+  const link = name.trim() ? hotelLink(name) : '';
+  return (
+    <div className="fade-up mx-auto flex max-w-xl flex-col gap-6">
+      <Eyebrow>För hotell</Eyebrow>
+      <h2 className="font-display text-4xl">Skapa en länk för ert hotell</h2>
+      <p className="text-soft">
+        Skriv hotellets namn. Spelet visar namnet på startsidan och på diplomet. Det skapas ingen ny kopia av spelet, utan alla som öppnar länken spelar samma mysterium.
+      </p>
+      <label className="flex flex-col gap-2">
+        <span className="text-sm text-soft/80">Hotellets namn</span>
+        <input
+          value={name}
+          onChange={(e) => setName(e.target.value)}
+          maxLength={80}
+          placeholder="Till exempel Hotell Exempel"
+          className="rounded-sm border border-brass/40 bg-moss/50 px-4 py-3 text-linen outline-none focus:border-brass"
+        />
+      </label>
+      {link && (
+        <div className="flex flex-col gap-3">
+          <span className="text-sm text-soft/80">Länk att skicka</span>
+          <input
+            readOnly
+            value={link}
+            onFocus={(e) => e.currentTarget.select()}
+            className="rounded-sm border border-brass/25 bg-forest px-4 py-3 text-sm text-linen"
+          />
+          <a href={link} className="text-brass underline underline-offset-4">Förhandsgranska spelet</a>
+        </div>
+      )}
+    </div>
+  );
+}
+
 /** Utskriftssida för QR-skyltar: en startskylt och en skylt per station. Öppnas med #skyltar. */
 function Skyltar() {
   const [codes, setCodes] = useState<{ label: string; sub: string; src: string }[]>([]);
@@ -811,6 +851,7 @@ export default function App() {
   }, []);
 
   if (hash === '#skyltar') return <Shell>{<Skyltar />}</Shell>;
+  if (hash === '#setup') return <Shell>{<Setup />}</Shell>;
 
   const view = (() => {
     switch (screen) {
