@@ -1,4 +1,4 @@
-import { HOTEL as DEFAULT_HOTEL } from './data';
+const DEFAULT_HOTEL = 'Herrgård Lindely';
 
 /** Hotellnamn från länken: ?hotel=Namn. Faller tillbaka på standardnamnet. */
 export function hotelName(): string {
