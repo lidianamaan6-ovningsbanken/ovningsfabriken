@@ -23,5 +23,6 @@ Bygget är statiskt och använder relativa sökvägar, så det går att lägga i
 
 ## Innehåll
 
-Berättelser, gåtor och ledtrådar ligger i `src/data.ts`. Kistans kod byggs av de stationer som har `codeDigit`.
+Intro, scener, gåtor, ledtrådar och finalens kod ligger i `src/data.ts`. Berättelsen följer manuset
+"Hotel Mystery – Filmmanus, karaktärsbibel och storyboard, version 1.0". Arkivdörrens kod är `FINAL_CODE` (2117).
 Bilderna ligger i `public/img/`.

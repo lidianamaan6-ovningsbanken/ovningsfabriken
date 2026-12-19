@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState, type ButtonHTMLAttributes, type ReactNode } from 'react';
 import { useGame, nextUnsolved } from './store';
-import { CODE, HOTEL, INTRO, REWARD, STATIONS, TITLE, norm } from './data';
+import { FINAL_CODE, HOTEL, INTRO, INTRO_LINES, REVEAL_LINES, REWARD, STATIONS, TAGLINE, TITLE, norm, type Line } from './data';
 import { sfx } from './sound';
 import QRCode from 'qrcode';
 
@@ -14,6 +14,8 @@ function speak(text: string) {
   u.rate = 0.92;
   speechSynthesis.speak(u);
 }
+
+const linesToText = (lines: Line[]) => lines.map((l) => (l.speaker ? `${l.speaker}: ${l.text}` : l.text)).join(' ');
 
 function Button({
   children,
@@ -38,6 +40,30 @@ function Button({
 
 function Eyebrow({ children }: { children: ReactNode }) {
   return <p className="text-xs font-bold uppercase tracking-[0.3em] text-brass/90">{children}</p>;
+}
+
+/** Dialog och berättarröst som text. Fungerar även med ljudet avstängt. */
+function Dialogue({ lines, dark = true }: { lines: Line[]; dark?: boolean }) {
+  return (
+    <div className="flex flex-col gap-3">
+      {lines.map((l, i) => (
+        <p
+          key={i}
+          className={`fade-up text-lg leading-relaxed ${dark ? 'text-linen/90' : 'text-[#2b3a33]'} ${
+            l.speaker ? '' : 'italic opacity-90'
+          }`}
+          style={{ animationDelay: `${i * 120}ms` }}
+        >
+          {l.speaker && (
+            <b className={`mr-2 font-display text-xl not-italic tracking-wide ${dark ? 'text-brass' : 'text-[#7a5a24]'}`}>
+              {l.speaker}
+            </b>
+          )}
+          {l.text}
+        </p>
+      ))}
+    </div>
+  );
 }
 
 function Shell({ children }: { children: ReactNode }) {
@@ -104,6 +130,7 @@ function Welcome() {
         <div className="relative flex h-full min-h-[72dvh] flex-col justify-end gap-6 p-7 pb-12 sm:p-12">
           <Eyebrow>{HOTEL} · Ett digitalt mysterium</Eyebrow>
           <h1 className="font-display text-5xl leading-[1.05] sm:text-7xl">{TITLE}</h1>
+          <p className="font-display text-2xl text-brass/90">{TAGLINE}</p>
           <p className="max-w-xl text-lg text-linen/85">{INTRO}</p>
           <div>
             <Button onClick={() => setScreen('briefing')}>Starta mysteriet</Button>
@@ -113,8 +140,8 @@ function Welcome() {
 
       <ul className="grid gap-4 sm:grid-cols-3">
         {[
-          [`${TOTAL} stationer`, 'Berättelse, gåta och ledtråd'],
-          ['25–35 minuter', 'Ungefärlig speltid'],
+          [`${TOTAL} stationer`, 'Scener, gåtor och ledtrådar'],
+          ['35–45 minuter', 'Ungefärlig speltid'],
           ['1–6 gäster', 'Lös den tillsammans'],
         ].map(([head, sub]) => (
           <li key={head} className="rounded-sm border border-brass/25 bg-moss/40 p-5">
@@ -141,25 +168,15 @@ function Briefing() {
       }}
     >
       <div className="parchment relative rounded-sm p-8 shadow-2xl sm:p-12">
-        <Eyebrow>
-          <span className="text-[#7a5a24]">Brev från värden</span>
-        </Eyebrow>
-        <h2 className="mt-3 font-display text-4xl text-[#1b2a23]">Uppdraget</h2>
+        <p className="text-xs font-bold uppercase tracking-[0.3em] text-[#7a5a24]">Introduktion</p>
+        <h2 className="mt-3 font-display text-4xl text-[#1b2a23]">Den första natten</h2>
         <div className="brass-line my-6" />
-        <div className="flex flex-col gap-4 text-lg leading-relaxed text-[#2b3a33]">
-          <p>
-            Nyckeln till herrgårdens hemliga arkiv har försvunnit. Värden är borta, och den sista kända platsen
-            är en låst kista någonstans i huset.
-          </p>
-          <p>
-            Följ tio spår. Lyssna på berättelsen, lös gåtan på varje station och samla ledtråden. Ledtrådarna
-            bildar en kod, men det finns villospår längs vägen.
-          </p>
-          <p>
-            Fastnat? Du kan visa en ledtråd. Den ger ingen poäng, men hjälper dig vidare. Den som löser varje
-            gåta på första försöket utan ledtråd får full poäng.
-          </p>
-        </div>
+        <Dialogue lines={INTRO_LINES} dark={false} />
+        <div className="brass-line my-6" />
+        <p className="text-[#2b3a33]">
+          Din uppgift är att ta reda på vem som tog nyckeln och varför. Tio platser i huset väntar. Varje plats
+          ger en ledtråd, och ledtrådarna bildar tillsammans lösningen.
+        </p>
         <label className="mt-8 flex flex-col gap-2">
           <span className="text-sm font-bold uppercase tracking-widest text-[#7a5a24]">
             Ditt detektivnamn eller lag
@@ -274,9 +291,9 @@ function StationMap() {
 
       <div className="flex flex-wrap items-center gap-4">
         <Button disabled={!allSolved} onClick={() => setScreen('final')}>
-          Gå till kistan
+          Gå till arkivdörren
         </Button>
-        {!allSolved && <p className="text-soft">Lös alla stationer för att öppna kistan.</p>}
+        {!allSolved && <p className="text-soft">Lös alla stationer för att komma till arkivdörren.</p>}
       </div>
     </div>
   );
@@ -308,7 +325,7 @@ function StationView() {
     sfx.wrong();
     registerWrong(i);
     setShake((n) => n + 1);
-    setFeedback({ ok: false, msg: 'Inte riktigt. Läs berättelsen igen eller visa ledtråden.' });
+    setFeedback({ ok: false, msg: 'Inte riktigt. Läs scenen igen eller visa ledtråden.' });
   };
 
   return (
@@ -332,13 +349,13 @@ function StationView() {
       </div>
 
       <div className="rounded-sm border border-brass/20 bg-moss/40 p-6">
-        <p className="text-lg leading-relaxed text-linen/90">{st.story}</p>
+        <Dialogue lines={st.scene} />
         <div className="mt-5 flex flex-wrap gap-3">
           <Button
             variant="secondary"
             onClick={() => {
               sfx.click();
-              speak(st.story);
+              speak(linesToText(st.scene));
             }}
           >
             ▶ Lyssna
@@ -361,26 +378,33 @@ function StationView() {
       </div>
 
       {isSolved ? (
-        <div className="fade-up glow flex flex-col gap-5 rounded-sm border border-brass bg-moss p-6">
-          <div className="flex items-center gap-4">
-            <span className="seal flex h-12 w-12 shrink-0 items-center justify-center rounded-full text-xl">✓</span>
-            <p className="text-lg">
-              Ledtråd insamlad: <b className="font-display text-2xl tracking-wider text-brass">{st.clue}</b>
-            </p>
-          </div>
-          <div>
-            {next < TOTAL ? (
-              <Button
-                onClick={() => {
-                  sfx.click();
-                  openStation(next);
-                }}
-              >
-                Nästa spår – {STATIONS[next].place} →
-              </Button>
-            ) : (
-              <Button onClick={() => setScreen('map')}>Till kartan</Button>
-            )}
+        <div className="fade-up flex flex-col gap-5">
+          {st.after && (
+            <div className="rounded-sm border border-white/10 bg-black/20 p-6">
+              <Dialogue lines={st.after} />
+            </div>
+          )}
+          <div className="glow flex flex-col gap-5 rounded-sm border border-brass bg-moss p-6">
+            <div className="flex items-center gap-4">
+              <span className="seal flex h-12 w-12 shrink-0 items-center justify-center rounded-full text-xl">✓</span>
+              <p className="text-lg">
+                Ledtråd insamlad: <b className="font-display text-2xl tracking-wider text-brass">{st.clue}</b>
+              </p>
+            </div>
+            <div>
+              {next < TOTAL ? (
+                <Button
+                  onClick={() => {
+                    sfx.click();
+                    openStation(next);
+                  }}
+                >
+                  Nästa spår – {STATIONS[next].place} →
+                </Button>
+              ) : (
+                <Button onClick={() => setScreen('map')}>Till kartan</Button>
+              )}
+            </div>
           </div>
         </div>
       ) : (
@@ -443,7 +467,7 @@ function Final() {
   if (!allSolved) {
     return (
       <div className="fade-up mx-auto flex max-w-xl flex-col gap-5 text-center">
-        <h2 className="font-display text-4xl">Kistan är låst</h2>
+        <h2 className="font-display text-4xl">Arkivdörren är låst</h2>
         <p className="text-soft">Du har inte följt alla spår än.</p>
         <div>
           <Button variant="secondary" onClick={() => setScreen('map')}>
@@ -454,34 +478,31 @@ function Final() {
     );
   }
 
-  const digits = STATIONS.map((st, i) => (st.codeDigit ? { digit: st.codeDigit, place: st.place, i } : null)).filter(
-    (x): x is { digit: string; place: string; i: number } => x !== null,
-  );
-
   return (
     <div className="fade-up flex flex-col gap-10">
       <div className="relative aspect-[16/9] overflow-hidden rounded-sm border border-brass/30 shadow-2xl sm:aspect-[21/9]">
-        <img src="img/scene-5.jpg" alt="Antik träkista med kodlås" className="h-full w-full object-cover object-[50%_60%]" />
+        <img src="img/scene-5.jpg" alt="Ett gammalt skrin med kodlås" className="h-full w-full object-cover object-[50%_60%]" />
         <div className="absolute inset-0 bg-gradient-to-t from-forest via-forest/40 to-transparent" />
         <div className="absolute bottom-6 left-6 right-6">
-          <Eyebrow>Den sista hemligheten</Eyebrow>
-          <h2 className="mt-1 font-display text-4xl sm:text-5xl">Den låsta kistan</h2>
+          <Eyebrow>Det sista låset</Eyebrow>
+          <h2 className="mt-1 font-display text-4xl sm:text-5xl">Arkivdörren</h2>
         </div>
       </div>
 
       <div className="grid gap-8 md:grid-cols-[1fr_1.2fr]">
-        <section aria-label="Kodsiffror" className="rounded-sm border border-brass/25 bg-moss/40 p-6">
+        <section aria-label="Ledtrådar" className="rounded-sm border border-brass/25 bg-moss/40 p-6">
           <Eyebrow>Din ledtrådsbok</Eyebrow>
           <ul className="mt-4 flex flex-col gap-3">
-            {digits.map((d) => (
-              <li key={d.i} className="flex items-center justify-between border-b border-white/5 pb-2 text-lg">
-                <span className="text-soft">{d.place}</span>
-                <span className="font-display text-3xl text-brass">{d.digit}</span>
+            {STATIONS.map((st, i) => (
+              <li key={st.place} className="flex items-center justify-between border-b border-white/5 pb-2 text-lg">
+                <span className="text-soft">{st.place}</span>
+                <span className="font-bold tracking-wider text-brass">{st.clue}</span>
               </li>
             ))}
           </ul>
           <p className="mt-5 text-sm text-soft">
-            Siffrorna läses i stationsordning. Kistans lås visar andra siffror, och de är ett villospår.
+            Klockslaget från den gamla trappan är nyckeln till koden. Övriga ledtrådar hjälper dig att förstå
+            vad koden öppnar.
           </p>
         </section>
 
@@ -490,18 +511,18 @@ function Final() {
           className={`flex flex-col gap-5 rounded-sm border border-brass/40 bg-gradient-to-b from-[#1d3b30] to-forest p-6 ${shake ? 'shake' : ''}`}
           onSubmit={(e) => {
             e.preventDefault();
-            if (code === CODE) {
+            if (code === FINAL_CODE) {
               sfx.unlock();
               solveFinal();
             } else {
               sfx.wrong();
               setShake((n) => n + 1);
-              setMsg('Kistan är fortfarande låst. Kontrollera ledtrådsboken och ordningen.');
+              setMsg('Dörren är fortfarande låst. Kontrollera klockslaget och ledtråden du fick där.');
             }
           }}
         >
           <label className="flex flex-col gap-3">
-            <span className="text-xs font-bold uppercase tracking-[0.3em] text-brass/90">Kistans kod</span>
+            <span className="text-xs font-bold uppercase tracking-[0.3em] text-brass/90">Arkivdörrens kod</span>
             <input
               inputMode="numeric"
               autoComplete="off"
@@ -513,7 +534,7 @@ function Final() {
             />
           </label>
           <Button type="submit" disabled={code.length !== 4}>
-            Öppna kistan
+            Öppna dörren
           </Button>
           {msg && (
             <p role="status" className="text-[#f0b8a8]">
@@ -534,7 +555,7 @@ function Result() {
       ? 'Ett perfekt mysterium'
       : score >= TOTAL * 0.6
         ? 'Skarp detektiv'
-        : 'Kistan är öppen';
+        : 'Sanningen är avslöjad';
 
   return (
     <div className="fade-up flex flex-col gap-10">
@@ -545,13 +566,22 @@ function Result() {
         <p className="mx-auto mt-5 max-w-xl text-lg text-linen/85">{REWARD}</p>
       </div>
 
+      <section className="mx-auto w-full max-w-2xl rounded-sm border border-brass/25 bg-moss/40 p-6 sm:p-8">
+        <Eyebrow>Avslöjandet</Eyebrow>
+        <div className="brass-line my-5" />
+        <Dialogue lines={REVEAL_LINES} />
+      </section>
+
       <article className="parchment relative mx-auto w-full max-w-2xl rounded-sm p-8 text-center shadow-2xl sm:p-12 print:shadow-none">
         <div className="absolute inset-3 rounded-sm border border-[#7a5a24]/50" />
         <p className="text-xs font-bold uppercase tracking-[0.4em] text-[#7a5a24]">Diplom</p>
         <h3 className="mt-4 font-display text-5xl text-[#1b2a23]">Mästerdetektiv</h3>
         <p className="mt-6 text-xl text-[#2b3a33]">{team}</p>
         <p className="mt-2 text-[#2b3a33]/80">för att ha löst {TITLE} på {HOTEL}</p>
-        <div className="mt-6 text-2xl tracking-[0.3em] text-[#a3741e]">{'★'.repeat(stars)}{'☆'.repeat(5 - stars)}</div>
+        <div className="mt-6 text-2xl tracking-[0.3em] text-[#a3741e]">
+          {'★'.repeat(stars)}
+          {'☆'.repeat(5 - stars)}
+        </div>
         <div className="mt-6 flex items-center justify-center gap-6">
           <span className="font-display text-4xl text-[#1b2a23]">
             {score} / {TOTAL}
