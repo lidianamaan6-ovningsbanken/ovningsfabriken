@@ -2,12 +2,13 @@ import { useEffect, useMemo, useState, type ButtonHTMLAttributes, type ReactNode
 import { useGame, nextUnsolved } from './store';
 import { FINAL_CODE, INTRO, INTRO_LINES, REVEAL_LINES, REWARD, STATIONS, SUSPECTS, TAGLINE, TITLE, norm, type Line } from './data';
 import { sfx } from './sound';
-import { hotelName, hotelLink } from './hotel';
+import { hotelName, hotelLink, hotelSite } from './hotel';
 import QRCode from 'qrcode';
 
 const TOTAL = STATIONS.length;
 /** Hotellets namn: från länken (?hotel=) eller standardnamnet. */
 const HOTEL = hotelName();
+const SITE = hotelSite();
 
 function speak(text: string) {
   if (!('speechSynthesis' in window)) return;
@@ -142,8 +143,13 @@ function Welcome() {
           <h1 className="font-display text-5xl leading-[1.05] sm:text-7xl">{TITLE}</h1>
           <p className="font-display text-2xl text-brass/90">{TAGLINE}</p>
           <p className="max-w-xl text-lg text-linen/85">{INTRO}</p>
-          <div>
+          <div className="flex flex-wrap items-center gap-5">
             <Button onClick={() => setScreen('briefing')}>Starta mysteriet</Button>
+            {SITE && (
+              <a href={SITE} target="_blank" rel="noopener noreferrer" className="text-brass underline underline-offset-4">
+                Besök {HOTEL}
+              </a>
+            )}
           </div>
         </div>
       </section>
@@ -719,6 +725,11 @@ function Result() {
         <h3 className="mt-4 font-display text-5xl text-[#1b2a23]">Mästerdetektiv</h3>
         <p className="mt-6 text-xl text-[#2b3a33]">{team}</p>
         <p className="mt-2 text-[#2b3a33]/80">för att ha löst {TITLE} på {HOTEL}</p>
+        {SITE && (
+          <a href={SITE} target="_blank" rel="noopener noreferrer" className="mt-2 inline-block text-sm text-[#7a5a24] underline underline-offset-4">
+            {SITE.replace(/^https?:\/\//, '').replace(/\/$/, '')}
+          </a>
+        )}
         <div className="mt-6 text-2xl tracking-[0.3em] text-[#a3741e]">
           {'★'.repeat(stars)}
           {'☆'.repeat(5 - stars)}
@@ -748,7 +759,8 @@ function Result() {
 /** Inställningssida för hotell: skriv namnet, få en länk. Öppnas med #setup. */
 function Setup() {
   const [name, setName] = useState('');
-  const link = name.trim() ? hotelLink(name) : '';
+  const [site, setSite] = useState('');
+  const link = name.trim() ? hotelLink(name, site) : '';
   return (
     <div className="fade-up mx-auto flex max-w-xl flex-col gap-6">
       <Eyebrow>För hotell</Eyebrow>
@@ -763,6 +775,17 @@ function Setup() {
           onChange={(e) => setName(e.target.value)}
           maxLength={80}
           placeholder="Till exempel Hotell Exempel"
+          className="rounded-sm border border-brass/40 bg-moss/50 px-4 py-3 text-linen outline-none focus:border-brass"
+        />
+      </label>
+      <label className="flex flex-col gap-2">
+        <span className="text-sm text-soft/80">Hotellets webbplats (valfritt)</span>
+        <input
+          value={site}
+          onChange={(e) => setSite(e.target.value)}
+          maxLength={200}
+          inputMode="url"
+          placeholder="https://www.exempel.se"
           className="rounded-sm border border-brass/40 bg-moss/50 px-4 py-3 text-linen outline-none focus:border-brass"
         />
       </label>
