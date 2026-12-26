@@ -1,15 +1,7 @@
 /* ===== Egna spelövningar, nionde partiet =====
- * ny98–ny113: egna Övningsfabriken-filmer från användarens uppladdningar. Namnen är bildtexterna i filmen.
- * ny98 och ny99 är dubbletter av ny95 och ny96 (samma bildtext, annan fil). Taxonomifälten är uppskattningar. */
+ * ny100–ny113: egna Övningsfabriken-filmer från användarens uppladdningar. Namnen är bildtexterna i filmen.
+ * Taxonomifälten är uppskattningar. */
 const NYA_ORIG9 = [
-  { id: 'ny98', name: '8 mot 8 matchhantering – ledning sista 10 min', phase: 'Anfall', stage: 'Speluppbyggnad', cat: 'spel', type: 'Matchlikt spel',
-    ages: '13+', level: 'B', min: 16, max: 18, minutes: 15,
-    orig: '8 mot 8 matchhantering – ledning sista 10 min.', org: 'Anfall: Speluppbyggnad.',
-    rules: 'Se filmen för upplägg och poäng.', points: ['Se filmen för coachpunkter'] },
-  { id: 'ny99', name: '6 mot 7 kompakt block', phase: 'Försvar', stage: 'Förhindra speluppbyggnad', cat: 'press', type: 'Smålagsspel',
-    ages: '13+', level: 'B', min: 13, max: 13, minutes: 15,
-    orig: '6 mot 7 kompakt block.', org: 'Försvar: Förhindra speluppbyggnad.',
-    rules: 'Se filmen för upplägg och poäng.', points: ['Se filmen för coachpunkter'] },
   { id: 'ny100', name: '4 mot 5 – fördröj och återerövra', phase: 'Försvar', stage: 'Återerövring', cat: 'press', type: 'Smålagsspel',
     ages: '13+', level: 'B', min: 9, max: 9, minutes: 15,
     orig: '4 mot 5 – fördröj och återerövra.', org: 'Försvar: Återerövring.',
