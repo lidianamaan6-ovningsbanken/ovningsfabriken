@@ -8766,72 +8766,6 @@ restore = function () { const r = __restore24.apply(this, arguments); fixGk(); r
 const __render24 = render;
 render = function () { fixGk(); return __render24.apply(this, arguments); };
 
-/* ---------- v26: SvFF Övningsbanken – 861 övningar (fakta och länk, hela texten finns hos SvFF) ---------- */
-const SVB_ROWS = [["48347","Färdighetsövning: Speluppbyggnad","Speluppbyggnad","Anfallsspel","Färdighetsövning","c","2 lag om 7 spelare (6 utespelare och 1 målvakt). Spelytan cirka 35x20m",13,1,"one",""],["96636","Ö4 - Spelövning 3 - Speluppbyggnad","Speluppbyggnad","Anfallsspel","Spelövning","d","Tre målvakter, tio utespelare, du som tränare; spelplan 45 x 30 meter med två mål; bollar, koner och västar.",10,3,"big","Rörelse|Värdera och variera"],["96620","Ö3 - Färdighetsövning 2 - Blockera skott vid avslut","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","d","Tre målvakter; yta 15 x 10 meter med ett mål; bollar.",0,3,"one","Blockteknik|Palming"],["96632","Ö1 - Förberedelseträning - Speluppbyggnad","Speluppbyggnad","Anfallsspel","Färdighetsövning","d","Tre målvakter, du som tränare (vid start av övningen); yta 20 x 50 meter med ett mål; bollar.",0,3,"one","Mottagning|Passning med insidan|Passning med vristen"],["96633","Ö2 - Spelövning 1 - Speluppbyggnad","Speluppbyggnad","Anfallsspel","Spelövning","d","Tre målvakter, sex utespelare; spelplan 30 x 20 meter med två mål; bollar, koner och västar.",6,3,"big","Spelbarhet|Speldjup|Spelvändning|Mottagning"],["96621","Ö4 - Spelövning 1 - Djupledsspel och frilägen","Förhindra och rädda avslut","Försvarsspel","Spelövning","d","Tre målvakter, sex utespelare; spelplan 30 x 20 meter med två mål; bollar, koner och västar.",6,3,"big","Fånga bollen|Kasta sig och fånga bollen|Blockteknik|Palming"],["96608","Ö3 - Färdighetsövning 2 - Skott","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","c","Fyra målvakter, du som tränare; yta 15 x 15 meter med ett mål; bollar.",0,4,"small","Fånga lägre bollar|Fånga högre bollar|Palming"],["96619","Ö2 - Färdighetsövning 1 - Blockera avslut vid frilägen","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","d","Tre målvakter, du som tränare; yta 10 x 10 meter med två konmål; bollar.",0,3,"small","Blockteknik|Om motspelaren dribblar"],["96683","Ö1 - Förberedelseträning - Skott","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","d","Tre målvakter; tre konmål med 15 meter mellan de yttre målen.",0,3,"small","Lägre bollar|Högre bollar|Bollar vid sidan av målvakten"],["96684","Ö2 - Färdighetsövning 1 - Skott","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","d","Tre målvakter, du som tränare; yta 15 x 15 meter med ett mål; bollar och koner.",0,3,"one","Lägre bollar|Högre bollar|Bollar vid sidan av målvakten"],["96607","Ö2 - Färdighetsövning 1 - Skott","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","c","Fyra målvakter, du som tränare; yta 15 x 20 meter med ett mål; bollar och koner.",0,4,"small","Fånga lägre bollar|Fånga högre bollar|Palming"],["96622","Ö5 - Spelövning 2 - Djupledsspel och frilägen","Förhindra och rädda avslut","Försvarsspel","Spelövning","d","Två målvakter, tio utespelare; spelplan 30 x 35 meter med två mål; bollar, koner och västar.",10,2,"big","Fånga bollen|Kasta sig och fånga bollen|Blockteknik|Palming"],["96635","Ö3 - Spelövning 2 - Speluppbyggnad","Speluppbyggnad","Anfallsspel","Spelövning","d","Tre målvakter, du som tränare, åtta utespelare; spelplan 35 x 25 meter med två mål; bollar, koner och västar.",8,3,"big","Rörelse|Värdera och variera"],["96685","Ö3 - Färdighetsövning 2 - Skott","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","d","Tre målvakter, du som tränare; yta 15 x 15 meter med ett mål; bollar och koner.",0,3,"one","Palming"],["96609","Ö4 - Färdighetsövning 3 - Skott","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","c","Fyra målvakter; yta 12 x 12 meter med två mål; bollar.",0,4,"big","Fånga lägre bollar|Fånga högre bollar|Palming|Benparad"],["96606","Ö1 - Förberedelseträning - Skott","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","c","Fyra målvakter; yta 18 x 12 meter; bollar och koner.",0,4,"small","Lägre bollar|Högre bollar|Bollar vid sidan av målvakten"],["89745","Ö5 – Spelövning 1 – djupledsspel och frilägen","Förhindra och rädda avslut","Försvarsspel","Spelövning","c","Två målvakter, åtta utespelare; spelplan 30 x 25 meter med två mål; bollar, koner och västar.",8,2,"big","Fånga bollen|Kasta sig och fånga bollen|Blockteknik|Palming"],["89744","Ö4 – Färdighetsövning 3 – djupledsspel och frilägen","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","c","Fyra målvakter; yta 20 x 20 meter med två mål; bollar och koner.",0,4,"big","Fånga bollen|Kasta sig och fånga bollen|Blockteknik|Palming"],["89743","Ö3 – Färdighetsövning 2 – blockera avslut vid frilägen","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","c","Fyra målvakter, du som tränare; yta 20 x 25 meter med ett mål; bollar och koner.",0,4,"small","Blockteknik"],["96611","Ö5 - Spelövning 1 - Skott","Förhindra och rädda avslut","Försvarsspel","Spelövning","c","Två målvakter, sex utespelare; spelplan 20 x 20 meter med två mål; bollar, koner och västar.",6,2,"big","Kommunikation|Fånga lägre bollar|Fånga högre bollar|Palming"],["96613","Ö6 - Spelövning 2 - Skott","Förhindra och rädda avslut","Försvarsspel","Spelövning","c","Två målvakter, sex utespelare; spelplan 25 x 15 meter med två mål; bollar, koner och västar.",6,2,"big","Kommunikation|Fånga lägre bollar|Fånga högre bollar|Palming"],["96618","Ö1 - Förberedelseträning - Djupledsspel och frilägen","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","d","Tre målvakter, du som tränare; yta 20 x 20 meter med ett mål; bollar och koner.",0,3,"one","Fånga bollen|Passning"],["96686","Ö4 - Färdighetsövning 3 - Skott","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","d","Tre målvakter, tio utespelare; yta 25 x 20 meter med två mål; bollar och koner.",10,3,"big","Fånga lägre bollar|Fånga högre bollar|Palming|Benparad"],["96687","Ö5 - Spelövning 1 - Skott","Förhindra och rädda avslut","Försvarsspel","Spelövning","d","Tre målvakter, tio utespelare (varav två jokrar som startar i mittzonen); spelplan 25 x 20 meter med två mål; bollar, koner och västar.",10,3,"big","Kommunikation|Fånga lägre bollar|Fånga högre bollar|Palming"],["89742","Ö2 – Färdighetsövning 1 – blockera avslut vid frilägen","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","c","Fyra målvakter; yta 20 x 25 meter med ett mål; bollar och koner.",0,4,"small","Blockteknik|Om motspelaren dribblar"],["89741","Ö1 – Förberedelseträning – djupledsspel och frilägen","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","c","Fyra målvakter, du som tränare; yta 20 x 20 meter med ett mål; bollar och koner.",0,4,"small","Fånga bollen|Passning|Kasta sig och fånga bollen"],["89724","Ö7 – Färdighetsövning 4 - bollstafett","Lek","Fotbollsfys","Fysövning","b","Lag med fyra spelare i varje lag; yta 15 x 5 meter; bollar och koner.",4,0,"","Lägre bollar|Högre bollar"],["89723","Ö6 – Spelövning 2 – skott","Förhindra och rädda avslut","Försvarsspel","Spelövning","b","Åtta spelare; spelplan 20 x 15 meter med två mål; bollar, koner och västar.",8,0,"big","Fånga lägre bollar|Fånga högre bollar|Palming"],["89722","Ö5 – Spelövning 1 – skott","Förhindra och rädda avslut","Försvarsspel","Spelövning","b","Fyra spelare; spelplan 15 x 10 meter med två mål (alternativt konmål); bollar, koner och västar.",4,0,"big","Fånga lägre bollar|Fånga högre bollar|Palming"],["89721","Ö4 – Färdighetsövning 3 – skott","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","b","Fyra spelare; två mål (alternativt konmål) med 15–20 meters avstånd.",4,0,"big","Fånga lägre bollar|Fånga högre bollar|Palming"],["96694","Ö3 - Spelövning 1 - Inlägg","Förhindra och rädda avslut","Försvarsspel","Spelövning","d","Tre målvakter, åtta utespelare; spelplan 30 x 50 meter med två mål; bollar, koner och västar.",8,3,"big","Kommunikation|Upphopp|Fånga bollen|Boxa bollen"],["96695","Ö4 - Spelövning 2 - Inlägg","Förhindra och rädda avslut","Försvarsspel","Spelövning","d","Tre målvakter, tolv utespelare; spelplan 30 x 50 meter med två mål; bollar, koner och västar.",12,3,"big","Kommunikation|Upphopp|Fånga bollen|Boxa bollen"],["96692","Ö1 - Förberedelseträning - Inlägg","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","d","Tre målvakter; yta 18 x 50 meter med två mål; bollar.",0,3,"big","Upphopp|Fånga bollen|Boxa bollen"],["96693","Ö2 - Färdighetsövning 1 - Inlägg","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","d","Tre målvakter, du som tränare; yta 15 x 55 meter med ett mål; bollar.",0,3,"one","Upphopp|Fånga bollen|Boxa bollen"],["89720","Ö3 – Färdighetsövning 2 – kasta sig och fånga bollen","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","b","Två spelare; två mål (alternativt konmål) med 5–8 meters avstånd; bollar.",2,0,"big",""],["89719","Ö2 – Färdighetsövning 1 – fånga bollen","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","b","Två spelare; två mål (alternativt konmål) med 5–8 meters avstånd; bollar.",2,0,"big","Lägre bollar|Högre bollar|Bollar vid sidan av målvakten"],["89718","Ö1 - Förberedelseträning - förhindra och rädda avslut","Fotbollskoordination","Fotbollsfys","Färdighetsövning","b","Alla i träningsgruppen har var sin boll; yta 20 x 20 meter.",0,0,"",""],["198","Målvakt C - 6-9 år - Greppteknik - fånga avslut längs marken (FÖ 2)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","bc","2 barn, 2 mål (alternativt konmål), avstånd 5–8 m och bollar",2,0,"big",""],["191","Målvakt C - 12-14 år - Färdighetsövning - Inlägg","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","de","2 målvakter, 8 utespelare, 1 mål, bollar och koner.",8,2,"big",""],["201","Målvakt C - 6-9 år - Skott - rädda avslut (SÖ 2)","Förhindra och rädda avslut","Försvarsspel","Spelövning","bcde","8 barn, spelplan 25 x 20 meter med 2 mål.\nGör flera planer om ni är många spelare.",8,0,"big",""],["35787","Futsal - Speluppbyggnad vid högt försvarsspel (U16+)","Speluppbyggnad","Anfallsspel","Spelövning","de","1 målvakt, 7 utespelare, spelplan 12 x 20 meter, bollar, västar och koner.",7,1,"one",""],["35694","Futsal - Agilitybana stafett (U11+)","Explosiv träning","Fotbollsfys","Fysövning","de","2–20 spelare, yta 20 x 20 meter, koner och häckar.",20,0,"",""],["35691","Futsal - Bibehålla snabb återhämtningsförmåga fyra mot fyra plus målvakter (U13+)","Förbättra och behålla återhämtningsförmågan mellan fotbollsaktioner","Fotbollsfys","Spelövning","de","2 målvakter, 8 utespelare, spelplan 40 x 20 meter med 2 mål, bollar, koner och västar.",8,2,"big",""],["35684","Futsal (MV) - Spliträddning vid skymd sikt (U13+)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","de","2 målvakter, målvaktstränare, yta 7 x 7 meter med 1 mål, bollar och koner.",0,2,"big",""],["35765","Futsal - Mottagning och avslut av felvänd pivot (U11-U15)","Komma till avslut och göra mål","Anfallsspel","Färdighetsövning","de","2 målvakter, 8 utespelare, yta 20 x 10 meter med 1 mål, bollar och koner.",8,2,"big",""],["35731","Futsal - Pressa och täcka med positionsförsvar (U13+)","Förhindra speluppbyggnad","Försvarsspel","Spelövning","de","12 spelare, spelplan 30 x 20 meter, bollar, koner och västar.",12,0,"",""],["35730","Futsal - Direkt återerövring en mot en (U11+)","Återerövring av bollen","Försvarsspel","Färdighetsövning","de","6 spelare, spelplan 20 x 10 meter, bollar, koner och västar.",6,0,"",""],["35728","Futsal - Övertalighet med direkt återerövring (U13+)","Återerövring av bollen","Försvarsspel","Spelövning","de","9 spelare, spelplan 20 x 20 meter, bollar, koner och västar.",9,0,"",""],["35726","Futsal - Possession med direkt återerövring (U13+)","Återerövring av bollen","Försvarsspel","Spelövning","de","8 spelare, spelplan 20 x 20 meter, bollar, koner och västar.",8,0,"",""],["35724","Futsal - Övertalighet med direkt återerövring med väggar (U13+)","Återerövring av bollen","Försvarsspel","Spelövning","de","10 spelare, spelplan 15 x 10 meter, bollar, koner och västar.",10,0,"",""],["35707","Futsal - Förhindra och rädda avslut en mot två (U13+)","Förhindra och rädda avslut","Försvarsspel","Spelövning","de","2 målvakter, 9 utespelare, spelplan 20 x 20 meter med 1 mål, bollar och koner.",9,2,"big",""],["35703","Futsal - Press, täckning och understöd två mot två (U13+)","Förhindra och rädda avslut","Försvarsspel","Spelövning","de","2 målvakter, 8 utespelare, spelplan 20 x 20 meter med 1 mål, bollar, koner och västar.",8,2,"big",""],["35697","Futsal - Sprint och avslut (U11+)","Explosiv träning","Fotbollsfys","Färdighetsövning","de","2 målvakter, 2–16 utespelare, yta 25 x 20 meter med 2 mål, bollar, koner och västar.",16,2,"big",""],["35696","Futsal - Driva, vända, sprinta (U11+)","Explosiv träning","Fotbollsfys","Färdighetsövning","de","8–20 spelare, yta 25 x 10 meter, bollar och koner.",20,0,"",""],["35693","Futsal - Förbättra återhämtningsförmågan två mot två plus målvakter (U13+)","Förbättra och behålla återhämtningsförmågan mellan fotbollsaktioner","Fotbollsfys","Spelövning","de","2 målvakter, 8 utespelare, spelplan 20 x 10 meter med 2 mål, bollar, koner och västar.",8,2,"big",""],["35692","Futsal - Bibehålla snabb återhämtningsförmåga tre mot tre plus målvakter (U13+)","Förbättra och behålla återhämtningsförmågan mellan fotbollsaktioner","Fotbollsfys","Spelövning","de","2 målvakter, 6 utespelare, spelplan 30 x 15 meter med 2 mål, bollar, koner och västar.",6,2,"big",""],["35687","Futsal (MV) - Palmning, fånga bollen och sidledsförflyttning (U9-U15)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","de","2 målvakter, målvaktstränare, yta 7 x 7 meter med 1 mål, bollar och koner.",0,2,"big",""],["35761","Futsal - Komma till avslut vid fyra mot fyra med väggar (U13+)","Komma till avslut och göra mål","Anfallsspel","Spelövning","de","2 målvakt, 8 utespelare, spelplan 30 x 15 meter bollar, koner och västar.",8,2,"big",""],["35764","Futsal - Skott och skop-pass (U11+)","Komma till avslut och göra mål","Anfallsspel","Färdighetsövning","de","2 målvakter, 6 utespelare, yta 20 x 20 meter med 1 mål, bollar och koner.",6,2,"big",""],["35779","Futsal - Kontringar (U13+)","Kontring","Anfallsspel","Spelövning","de","2 målvakter, 7 utespelare, spelplan 40 x 20 meter, bollar, västar och koner.",7,2,"big",""],["35786","Futsal - Kontring och avslut (U13+)","Kontring","Anfallsspel","Färdighetsövning","de","2 målvakter, 10 utespelare, spelplan 28 x 20 meter, bollar, västar och koner.",10,2,"big",""],["35793","Futsal - Spelvändningar (U13+)","Speluppbyggnad","Anfallsspel","Spelövning","de","12 utespelare, spelplan 20 x 20 meter, bollar, västar och koner.",12,0,"",""],["35799","Futsal - Screen (U16+)","Speluppbyggnad","Anfallsspel","Färdighetsövning","de","8 spelare, yta 10 x 20 meter, bollar och västar.",8,0,"",""],["35807","Futsal - Dummy runs (U11+)","Speluppbyggnad","Anfallsspel","Färdighetsövning","de","6 spelare, yta 5 x 20 meter och bollar.",6,0,"",""],["35673","Futsal MV - Passning och räddning (U9-U15)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","de","2 målvakter, målvaktstränare, yta 7 x 7 meter med 1 mål, bollar och koner.",0,2,"big",""],["34246","Futsal - Förhindra speluppbyggnad med högt försvarsspel (U13+)","Förhindra speluppbyggnad","Försvarsspel","Spelövning","de","2 målvakter, 8 utespelare, spelplan 40 x 20 meter med 2 mål, bollar, koner och västar.",8,2,"big",""],["34243","Futsal - Press en mot en + målvakt (U11+)","Förhindra speluppbyggnad","Försvarsspel","Färdighetsövning","de","2 målvakter, 6 utespelare, spelplan 20 x 20 meter med 2 mål, bollar, koner och västar.",6,2,"big",""],["35791","Futsal - Speluppbyggnad med formation 3-1 (U13+)","Speluppbyggnad","Anfallsspel","Spelövning","de","7 spelare, spelplan 14 x 20 meter, bollar, västar och koner.",7,0,"",""],["140478","Futsal - Doppboll (U7+)","Speluppbyggnad","Anfallsspel","Spelövning","abcde","Spelare, bollar, yta ca 18 x 12 meter, västar och koner.",0,0,"",""],["140456","Futsal - En mot en mot mål (U9+)","Komma till avslut och göra mål","Anfallsspel","Färdighetsövning","bcde","Spelare, bollar, konor, yta 15 x 12 m och mål.",0,0,"",""],["140459","Futsal - Spel mot två mål (U9-U12)","Speluppbyggnad","Anfallsspel","Spelövning","bc","Ca 6 spelare, yta 15x12m, konor (eller småmål), västar och bollar.",6,0,"small",""],["140448","Futsal - Skjuta, rulla och kasta i mål (U7-U12)","Lek","Fotbollsfys","Färdighetsövning","abc","Ca 4 spelare, ett mål och bollar.",4,0,"one",""],["140060","Futsal - Ta bollen (U11-U15)","Återerövring av bollen","Försvarsspel","Färdighetsövning","cd","8 spelare, yta 20 x 12 meter, bollar, platta koner och västar.",8,0,"",""],["69880","Futsal - Avslut vid övertalighet (U13+)","Komma till avslut och göra mål","Anfallsspel","Färdighetsövning","de","1-2 målvakter, minst 6 utespelare, spelplan 20x20, bollar och ett mål.",6,2,"big",""],["140091","Futsal - En mot en med fart mot två mål (U9+)","Komma till avslut och göra mål","Anfallsspel","Färdighetsövning","bcde","Spelare, bollar, yta 15x10 (ca), koner.",0,0,"",""],["140282","Futsal - Attackera med sulan och skjut (U9+)","Komma till avslut och göra mål","Anfallsspel","Färdighetsövning","bcde","2 målvakter, 8-10 utespelare, yta 15 x 20 meter med 1 mål, bollar och koner.",10,2,"big",""],["140288","Futsal - Speluppbyggnad vid högt försvarsspel (U13-U15)","Speluppbyggnad","Anfallsspel","Spelövning","de","1 målvakt, 7 utespelare, spelplan 12 x 20 meter, bollar, västar och koner.",7,1,"one",""],["164624","Futsal - Speluppbyggnad med formation 3-1 vid högt försvarsspel (U16+)","Speluppbyggnad","Anfallsspel","Spelövning","e","7 spelare + Mv, yta 25 x 20 meter, bollar, konor och västar.",7,1,"",""],["164611","Futsal - En mot en på kanten med avslut (U16+)","Komma till avslut och göra mål","Anfallsspel","Färdighetsövning","de","Spelare, bollar, yta 20 x 10 meter och konor.",0,0,"",""],["164779","Futsal (MV) - Blockräddning och slängning efter sidledsförflyttning (U16+)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","de","3 målvakter (eller mv + mv-tränare/utespelare), yta 8 x 8 m, mål, bollar.",0,3,"",""],["164778","Futsal (MV) - Fotarbete och blockräddning (U16+)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","de","2 målvakter (eller mv + mv-tränare/utespelare), yta 8 x 6 m, mål, konor, bollar.",0,2,"big",""],["164777","Futsal (MV) - Fotarbete, blockräddning och spliträddning (U16+)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","de","2 målvakter (eller mv + mv-tränare/utespelare), yta 8 x 6 m, mål, konor, bollar.",0,2,"big",""],["164776","Futsal - Par-jage (U16+)","Lek","Fotbollsfys","Fysövning","de","Spelare, yta 20 x 20 meter (beroende på antal spelare).",0,0,"",""],["164774","Futsal - Tre i rad (stafett) (U16+)","Explosiv träning","Fotbollsfys","Fysövning","de","Spelare, konor, västar, yta cirka 20 x 6 m. Variera längden på löpningarna.",0,0,"",""],["164772","Futsal (MV) - Igångsättning samt rädda avslut (U16+)","Speluppbyggnad","Anfallsspel","Färdighetsövning","de","2 målvakter, 2 utespelare, yta 18 x 14 m (ca), mål, konor, bollar.",2,2,"big",""],["164725","Futsal (MV) - Grundläggande räddningar (U16+)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","de","3 målvakter (eller mv + mv-tränare/utespelare), yta 12 x 8 m, mål, bollar.",0,3,"",""],["164723","Futsal (MV) - Blockräddning, knäslide och passningar (U16+)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","de","3 målvakter (eller mv + mv-tränare/utespelare), yta 25 x 20 m, mål, konor, bollar.",0,3,"",""],["164722","Futsal (MV) - Utkast, utrullning, rädda avslut samt driva, passa och skjuta (U16+)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","de","3 målvakter (eller mv + mv-tränare/utespelare), yta 25 x 20 m, mål, konor, bollar.",0,3,"",""],["164721","Futsal (MV) - Palmning, blockräddning och spliträddning (U16+)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","de","3 målvakter (eller mv + mv-tränare/utespelare), yta 8 x 8 m, mål, bollar.",0,3,"",""],["164720","Futsal (MV) - Palmning och spliträddning efter sidledsförflyttning (U16+)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","de","2 målvakter (eller mv + mv-tränar/utespelare), yta 8 x 8 m, mål, konor, bollar.",0,2,"big",""],["164719","Futsal (MV) - Fånga bollen, palmning och spliträddning samt driva och skjuta (U16+)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","de","3 målvakter (eller mv + mv-tränar/utespelare), yta 20 x 12 m, mål, konor, bollar.",0,3,"",""],["164717","Futsal (MV) - Blockräddning och utrullning/utkast (U16+)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","de","3 målvakter (eller mv + mv-tränar/utespelare), yta 20 x 20 m, mål, bollar.",0,3,"",""],["164716","Futsal (MV) - Spliträddning och palmning (U16+)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","de","3 målvakter (eller mv + mv-tränar/utespelare), yta 8 x 10m, mål, bollar.",0,3,"",""],["164715","Futsal - Fokus på offensiva insparkar (U16+)","Komma till avslut och göra mål","Anfallsspel","Spelövning","e","8 utespelare, 2 målvakter, yta 20 x 20 meter, bollar och västar.",8,2,"big",""],["164714","Futsal - Fokus på hörnor (U16+)","Komma till avslut och göra mål","Anfallsspel","Spelövning","e","9 utespelare, 2 målvakter, yta 20 x 20 meter, bollar och västar.",9,2,"big",""],["164713","Futsal - Fokus på fasta situationer (U16+)","Komma till avslut och göra mål","Anfallsspel","Spelövning","e","8 utespelare, 1-2 målvakter, yta 20 x 20 meter, bollar och västar.",8,2,"big",""],["164712","Futsal - Tre mot tre med väggar för anfallsspel i formationen 4-0 (U16+)","Speluppbyggnad","Anfallsspel","Spelövning","e","10 utespelare, 2 målvakter, yta 28 x 20m, västar, bollar.",10,2,"big",""],["164711","Futsal - Pivotspel två mot två (U16+)","Komma till avslut och göra mål","Anfallsspel","Färdighetsövning","e","Utespelare, målvakter, spelplan 20 x 20 meter, bollar, västar och koner.",0,0,"",""],["164677","Futsal - Komma till avslut och göra mål med hjälp av anfallsvapen (U16+)","Komma till avslut och göra mål","Anfallsspel","Spelövning","e","Utespelare, målvakter, spelplan 20 x 20 meter, bollar, västar och flyttbart mål.",0,0,"",""],["164675","Futsal - Komma till avslut och göra mål vid övertalighet två mot en (U16+)","Komma till avslut och göra mål","Anfallsspel","Färdighetsövning","de","Utespelare, målvakt, spelplan 20 x 20 meter, bollar.",0,0,"",""],["164674","Futsal - Possession med styrda tillslag (U16+)","Speluppbyggnad","Anfallsspel","Spelövning","e","8 spelare, spelplan ca 20 x 13 meter, bollar, västar och koner.",8,0,"",""],["164673","Futsal - Övertalighet med direkt återerövring (U16+)","Återerövring av bollen","Försvarsspel","Spelövning","e","7 spelare, spelplan ca 15 x 12 meter, bollar och västar.",7,0,"",""],["164672","Futsal - Possession med två jokrar (U16+)","Speluppbyggnad","Anfallsspel","Spelövning","de","10 utespelare, spelplan 20 x 20 meter, bollar och västar.",10,0,"",""],["164671","Futsal - Possession med småmål (U16+)","Speluppbyggnad","Anfallsspel","Spelövning","de","8 utespelare, spelplan 20 x 20 meter, bollar, västar och koner.",8,0,"",""],["164670","Futsal - Komma till avslut och göra mål vid övertalighet (16+)","Komma till avslut och göra mål","Anfallsspel","Färdighetsövning","de","Spelare, yta 20 x 20 meter, bollar.",0,0,"",""],["164669","Futsal - Komma till avslut och göra mål vid övertalighet (16+)","Komma till avslut och göra mål","Anfallsspel","Spelövning","e","10 utespelare, 2 målvakter, spelplan 20 x 20 meter, bollar och västar.",10,2,"big",""],["164660","Futsal - Driva med översikt över planen (U16+)","Speluppbyggnad","Anfallsspel","Färdighetsövning","de","Spelare, spelplan 20 x 20 meter (anpassa efter antal spelare), bollar, västar och koner.",0,0,"",""],["164659","Futsal - Tåpaj (U16+)","Komma till avslut och göra mål","Anfallsspel","Färdighetsövning","de","Utespelare, målvakt, yta 20 x 20 m, bollar.",0,0,"",""],["164623","Futsal - Markering (U16+)","Förhindra och rädda avslut","Försvarsspel","Spelövning","de","(9-)12 spelare, yta 20 x 15 meter, bollar, koner och västar.",12,0,"",""],["164622","Futsal - Skott fyra hörn (U16+)","Komma till avslut och göra mål","Anfallsspel","Färdighetsövning","de","Spelare, yta 20 x 20 meter och bollar.",0,0,"",""],["164621","Futsal - En mot en skydda \"slottet\" (U16+)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","e","Spelare, bollar, yta 20 x 12 meter och konor.",0,0,"",""],["164619","Futsal - Mottagning och avslut av felvänd pivot (U16+)","Komma till avslut och göra mål","Anfallsspel","Färdighetsövning","de","Spelare, bollar, yta 20 x 10 meter och konor.",0,0,"",""],["164617","Futsal - Press en mot en (U16+)","Återerövring av bollen","Försvarsspel","Färdighetsövning","de","Spelare, bollar, yta 20 x 10 meter och konor.",0,0,"",""],["164612","Futsal - En mot en centralt med avslut (U16+)","Komma till avslut och göra mål","Anfallsspel","Färdighetsövning","de","Spelare, bollar, yta 20 x 10 meter och konor.",0,0,"",""],["164607","Futsal - En mot en med fart mot två mål (U16+)","Komma till avslut och göra mål","Anfallsspel","Färdighetsövning","de","Spelare, bollar, yta 15x10 (ca), konor.",0,0,"",""],["164605","Futsal - Speluppbyggnad från MV med formationen 4-0 (U16+)","Speluppbyggnad","Anfallsspel","Spelövning","e","9 eller fler spelare, yta 40 x 20 meter, bollar och västar.",0,0,"",""],["164604","Futsal - Speluppbyggnad från MV med formationen 3-1 (U16+)","Speluppbyggnad","Anfallsspel","Färdighetsövning","e","9 eller fler spelare, yta 40 x 20 meter, bollar och västar.",0,0,"",""],["164603","Futsal - Förhindra speluppbyggnad med formationen 1-1-3 (U16+)","Förhindra speluppbyggnad","Försvarsspel","Spelövning","e","9 spelare, yta 30 x 20 meter, bollar och västar.",9,0,"",""],["164602","Futsal - Förhindra speluppbyggnad med formationen 1-1-1-2 (U16+)","Förhindra speluppbyggnad","Försvarsspel","Spelövning","e","8 spelare, yta 30 x 20 meter, bollar och västar.",8,0,"",""],["164601","Futsal - Rotationer i formationen 4-0 (U16+)","Speluppbyggnad","Anfallsspel","Färdighetsövning","e","4 spelare + Mv, yta 30 x 20 meter och bollar.",4,1,"",""],["164600","Futsal - Komma till avslut efter rotation i formationen 3-1 (U16+)","Komma till avslut och göra mål","Anfallsspel","Färdighetsövning","e","4 spelare + Mv, yta 25 x 20 meter och bollar.",4,1,"",""],["164599","Futsal - Rotation på tre spelare (U16+)","Speluppbyggnad","Anfallsspel","Färdighetsövning","e","Valfritt antal spelare, yta 5 m djup och 20 m bredd (per grupp) och bollar.",0,0,"",""],["164598","Futsal - Spelvändning (U16+)","Speluppbyggnad","Anfallsspel","Färdighetsövning","de","Valfritt antal spelare, yta ca. 5 m djup och 20 m bredd (per grupp) och bollar.",0,0,"",""],["164596","Futsal - Passa och ta emot bollen (U16+)","Speluppbyggnad","Anfallsspel","Färdighetsövning","de","Valfritt antal spelare, bollar och koner.",0,0,"",""],["100857","Ö1 - Färdighetsövning - Mottagning och passning","Speluppbyggnad","Anfallsspel","Färdighetsövning","c","Två målvakter, sex utespelare; yta 30 x 20 meter med ett mål; bollar, koner och västar.",6,2,"big","Mottagning|Passning med insidan"],["100858","Ö2 - Spelövning 1 - Grundförutsättningar i anfallsspel","Speluppbyggnad","Anfallsspel","Spelövning","c","Två målvakter, sex utespelare; yta 30 x 20 meter med två mål; bollar, koner och västar.",6,2,"big","Spelbarhet|Speldjup|Spelavstånd|Spelbredd"],["100866","Ö4 - Spelövning 3 - Grundförutsättningar i anfallsspel","Speluppbyggnad","Anfallsspel","Spelövning","c","Två målvakter, du som tränare, tolv utespelare; yta 45 x 28 meter med två mål; bollar, koner och västar.",12,2,"big","Spelbarhet|Speldjup|Spelavstånd|Spelbredd"],["100860","Ö3 - Spelövning 2 - Grundförutsättningar i anfallsspel","Speluppbyggnad","Anfallsspel","Spelövning","c","Två målvakter, du som tränare, sex utespelare; yta 30 x 20 meter med två mål; bollar, koner och västar.",6,2,"big","Spelbarhet|Speldjup|Spelavstånd|Spelbredd"],["140093","Futsal - Fyra sidor (U7-U10)","Speluppbyggnad","Anfallsspel","Färdighetsövning","ab","Yta 10-12 meter X 8-10 meter, spelare, bollar och koner.",0,0,"",""],["140370","Futsal - Boll-jage (U7-U10)","Speluppbyggnad","Anfallsspel","Färdighetsövning","ab","Ca 6 spelare, bollar, yta 15 x 8 meter och västar.",6,0,"",""],["140083","Futsal - Bowling (U7-U10)","Lek","Fotbollsfys","Färdighetsövning","ab","Max 6 spelare, bollar, yta 8x5 m (ca) och koner.",6,0,"",""],["140371","Futsal - En mot en i yta (U7-U8)","Speluppbyggnad","Anfallsspel","Färdighetsövning","a","Spelare, bollar, yta cirka 15x8 meter och koner.",0,0,"",""],["142864","Futsal - Gladiatorerna (U7-U10)","Lek","Fotbollsfys","Fysövning","ab","Spelare, bollar och yta 15x8 (ca).",0,0,"",""],["140364","Futsal - Par-jage (U7+)","Lek","Fotbollsfys","Fysövning","abcde","Minst 6 spelare och yta 10-12x7m (anpassa ytan efter ålder och antal spelare).",6,0,"",""],["140374","Futsal - Svansleken (U7-U12)","Lek","Fotbollsfys","Fysövning","abc","Ca 6 spelare, yta 10-12x7m och västar.",6,0,"",""],["140360","Futsal - Räkor och krabbor (U7-U12)","Speluppbyggnad","Anfallsspel","Färdighetsövning","abc","Ca 6 spelare, yta 10-12x7-8m och bollar.",6,0,"",""],["140359","Futsal - Kängurustafett (U7-U10)","Lek","Fotbollsfys","Fysövning","ab","Ca 6 spelare, ca 5–8 meter lång sträcka (anpassa efter ålder) och koner.",6,0,"",""],["140357","Futsal - Motorikstopp (U7-U12)","Lek","Fotbollsfys","Fysövning","abc","Ca 6 spelare, yta ca 15 x 8 meter och koner.",6,0,"",""],["140356","Futsal - Spel mot många mål (U7-U10)","Speluppbyggnad","Anfallsspel","Spelövning","ab","Ca 6 spelare, bollar, yta ca 15 x 8 meter, västar och koner.",6,0,"",""],["140354","Futsal - Spel mot två mål (U7-U8)","Speluppbyggnad","Anfallsspel","Spelövning","a","Ca 6 spelare, bollar, yta ca 15 x 8 meter, konor/små mål och västar.",6,0,"",""],["140353","Futsal - Nummerspel (U7-U8)","Speluppbyggnad","Anfallsspel","Spelövning","a","Spelare, bollar, yta ca 15 x 8 meter, konor/små mål och västar",0,0,"",""],["142819","Futsal - Vem är rädd för...? (U7-U10)","Lek","Fotbollsfys","Fysövning","ab","Ca 6 spelare, yta 15 x 8 meter och västar.",6,0,"",""],["140076","Futsal - En mot en i yta (U9+)","Speluppbyggnad","Anfallsspel","Färdighetsövning","bcde","Cirka 8 spelare, bollar, yta cirka 15x12 meter och koner.",8,0,"",""],["140444","Futsal - Driva i olika riktningar (U9-U15)","Speluppbyggnad","Anfallsspel","Färdighetsövning","bcd","Yta 12x12 m (ca), spelare, bollar och koner.",0,0,"",""],["140457","Futsal - Driva och skjuta (U7+)","Komma till avslut och göra mål","Anfallsspel","Färdighetsövning","abcde","8-10 spelare (2 målvakter alternativt att spelarna turas om att stå i mål), bollar, yta 20x12m (anpassa efter ålder), koner och mål.",10,2,"big",""],["140449","Futsal - Tre mot tre med målvakt som inte får pressas (U11-U15)","Speluppbyggnad","Anfallsspel","Spelövning","cd","Ca 10 spelare (6-8 utespelare + 2 mv), bollar, yta 20 x 12 meter, koner och västar.",18,2,"",""],["140072","Futsal - Spel med distansskott (U11-U15)","Komma till avslut och göra mål","Anfallsspel","Spelövning","cd","6 utespelare och 2 målvakter, spelplan 20 x 12 meter, mål, bollar, koner och västar.",6,2,"big",""],["140077","Futsal - Knock out (U9-U15)","Speluppbyggnad","Anfallsspel","Färdighetsövning","bcd","Ca 6 spelare, bollar, yta 10x8 (ca), koner och västar. Anpassa storlek efter antal spelare, dock inte för stort.",6,0,"",""],["140455","Futsal - Kvadraten (U9-U12)","Speluppbyggnad","Anfallsspel","Färdighetsövning","bc","4-5 spelare, yta 7-10 x 7-10 m, koner och bollar.",5,0,"",""],["140458","Futsal - En mot en (U7-U15)","Kontring","Anfallsspel","Färdighetsövning","abcd","Spelare, bollar, yta 20x12 och koner.",0,0,"",""],["140441","Futsal - Driva över linje (U9-U15)","Speluppbyggnad","Anfallsspel","Färdighetsövning","bcd","6 spelare, bollar, yta 20x12 (ca), västar och platta koner.",6,0,"",""],["140062","Futsal - Spelbarhet (U9-U15)","Speluppbyggnad","Anfallsspel","Färdighetsövning","bcd","8 spelare, yta 15 x 12 meter, bollar, koner och västar.",8,0,"",""],["140440","Futsal - Spel mot många mål (U11-U15)","Speluppbyggnad","Anfallsspel","Spelövning","cd","Ca 8 spelare, yta 15x12m, västar och koner.",8,0,"",""],["140439","Futsal - Pendelspel (U11-U15)","Speluppbyggnad","Anfallsspel","Spelövning","cd","8 spelare, bollar, yta 20 x 12 meter, västar och platta koner.",8,0,"",""],["141966","Futsal - Kompis kom och hjälp (U7-U12)","Lek","Fotbollsfys","Fysövning","abc","Spelare, yta 12-15 x 7-10 m, bollar och koner.",0,0,"",""],["140092","Futsal - Behålla bollen (U7-U12)","Speluppbyggnad","Anfallsspel","Färdighetsövning","abc","Spelare, yta 12-15 x 7-10 m, bollar och koner.",0,0,"",""],["140480","Futsal - Nummerboll (U9-U12)","Speluppbyggnad","Anfallsspel","Färdighetsövning","bc","Spelare, bollar och yta 15x12 m (ca).",0,0,"",""],["140479","Futsal - Hålla bollen inom laget (U7-U10)","Speluppbyggnad","Anfallsspel","Färdighetsövning","ab","8 spelare, bollar, yta 15 x 12 meter, västar och koner.",8,0,"",""],["140087","Futsal - Pendelspel (grund) (U7-U12)","Speluppbyggnad","Anfallsspel","Färdighetsövning","abc","Spelare, bollar och yta 15x12 m (ca).",0,0,"",""],["140477","Futsal - Springa och driva (stafett) (U7-U10)","Lek","Fotbollsfys","Fysövning","ab","Spelare, bollar och en yta (ca 15x15 m).",0,0,"",""],["140473","Futsal - Reaktionsjage (U7-U10)","Explosiv träning","Fotbollsfys","Fysövning","ab","Spelare, bollar, yta 15 x 15 meter(ca), koner och västar i två färger. Variera längden på löpningarna.",0,0,"",""],["140472","Futsal - Sicksack-stafett (U7-U10)","Fotbollskoordination","Fotbollsfys","Fysövning","ab","Ca 6-8 spelare, bollar och koner. Variera avståndet.",8,0,"",""],["140080","Futsal - Rädd om fötterna (U7-U12)","Lek","Fotbollsfys","Färdighetsövning","abc","Spelare, bollar, yta 15x12 m (ca), västar och koner.",0,0,"",""],["140460","Futsal - Bollstafett (U7-U10)","Lek","Fotbollsfys","Fysövning","ab","Spelare, bollar, yta 15x12 m (ca), västar, koner.",0,0,"",""],["140471","Futsal - Hämta bollar (U7-U12)","Fotbollskoordination","Fotbollsfys","Färdighetsövning","abc","Ca 8 spelare, bollar, 15x12 m (ca), koner och västar.",8,0,"",""],["140057","Futsal - Tjuv och polis (U7-U15)","Speluppbyggnad","Anfallsspel","Färdighetsövning","abcd","Ca 8 barn, yta ca 15 x 15 meter, bollar, koner och västar.",8,0,"",""],["140453","Futsal - Nummerspel (U9-U12)","Speluppbyggnad","Anfallsspel","Spelövning","bc","Spelare, bollar, yta ca 15x12 m, konor/små mål och västar.",0,0,"",""],["140451","Futsal - Trappan (U7-U12)","Speluppbyggnad","Anfallsspel","Spelövning","abc","Ca 6 spelare, yta 15x12m, konor (eller småmål), västar och bollar (med sarg utifrån aktuell spelform).",6,0,"small",""],["69819","Futsal - Passa och ta emot bollen (U9+)","Speluppbyggnad","Anfallsspel","Färdighetsövning","bcde","Spelare och bollar.",0,0,"",""],["140415","Futsal - Kortsida till kortsida (U13+)","Speluppbyggnad","Anfallsspel","Spelövning","de","8-10 spelare, bollar, yta 12-15 x 20 m och västar.",10,0,"",""],["140295","Futsal - Passning och mottagning med spelvändning (U13+)","Speluppbyggnad","Anfallsspel","Färdighetsövning","de","4 spelare, yta 10 x 20 meter och bollar.",4,0,"",""],["140414","Futsal - Kvadraten (U11+)","Speluppbyggnad","Anfallsspel","Färdighetsövning","cde","3-7 spelare, yta 7-10 x 7-10 m, koner och bollar.",7,0,"",""],["140296","Futsal - Rotation med tre spelare (U13+)","Speluppbyggnad","Anfallsspel","Färdighetsövning","de","3 spelare, yta 10 x 20 meter och bollar.",3,0,"",""],["140055","Futsal - Bollstafett (U11+)","Lek","Fotbollsfys","Fysövning","cde","Dela in spelarna i lag med fyra till sex i varje lag och en boll per lag. Spelarna ställer sig på ett led med någon meters mellanrum. Markera med koner där förste och siste spelare ska stå.",0,0,"",""],["140412","Futsal - Sicksack-stafett (U11+)","Fotbollskoordination","Fotbollsfys","Fysövning","cde","8 spelare, bollar och koner. Variera avståndet.",8,0,"",""],["140079","Futsal - Reaktionsjage (U11+)","Explosiv träning","Fotbollsfys","Fysövning","cde","Spelare, bollar, yta 15 x 15 meter(ca), västar i två färger. Variera längden på löpningarna.",0,0,"",""],["140411","Futsal - Springa och driva (stafett) (U11+)","Explosiv träning","Fotbollsfys","Fysövning","cde","Spelare, bollar yta cirka 15 x 15 m. Variera längden på löpningarna.",0,0,"",""],["140410","Futsal - Spel mot två mål (U13+)","Speluppbyggnad","Anfallsspel","Spelövning","de","Ca 6 spelare, yta 12-15 x 20m, 4 små mål, västar och bollar.",6,0,"",""],["140292","Futsal - Possession med joker (U13+)","Speluppbyggnad","Anfallsspel","Spelövning","de","10 utespelare, spelplan 20 x 20 meter, bollar, västar och koner.",10,0,"",""],["140323","Futsal - Possession Två lag mot ett lag (U13+)","Speluppbyggnad","Anfallsspel","Spelövning","de","9-12 spelare, yta 20(-30 m) x 20 meter, bollar, koner och västar.",12,0,"",""],["124187","Svansleken","Speluppbyggnad","Anfallsspel","Färdighetsövning","a","Ca 6 spelare, yta 10-12x7m, bollar, västar",6,0,"",""],["122852","Spel 8v8 (UEFA B)","Speluppbyggnad","Anfallsspel","Spelövning","de","Ca 16 spelare, yta 70x40m, konor, västar, 2 mål, bollar",16,0,"big",""],["122831","Rondo 7v4 (UEFA B)","Speluppbyggnad","Anfallsspel","Färdighetsövning","cde","Ca 11 spelare, yta 25x15 m, konor, 3 färger västar, bollar.",11,0,"",""],["122846","Anfall mot försvar (UEFA B)","Speluppbyggnad","Anfallsspel","Spelövning","de","Ca 13 spelare, yta en planhalva, västar, mål, bollar",13,0,"",""],["122292","Spel med fokus på 1 mot 1-situationer","Komma till avslut och göra mål","Anfallsspel","Spelövning","abcde","8-16 spelare, yta 55x40 m, 2 mål, bollar, västar.",16,0,"big",""],["122289","1 mot 1 med avslut","Komma till avslut och göra mål","Anfallsspel","Färdighetsövning","bcde","6-12 spelare, yta dubbla straffområden coh målgårdsbredd, 2 mål, bollar och konor.",12,0,"big",""],["122286","Spel med olika typer av försvarsspel","Förhindra speluppbyggnad","Försvarsspel","Spelövning","cde","8-12 spelare, yta dubbla straffområden, 2 mål, bollar, konor, västar.",12,0,"big",""],["122278","Spel med understöd","Förhindra speluppbyggnad","Försvarsspel","Färdighetsövning","cde","5-9 spelare, yta ca 20x40m, bollar, västar.",9,0,"",""],["122274","Dubbelkvadrat","Speluppbyggnad","Anfallsspel","Spelövning","bcde","9-12 spelare, yta 40x20 m delat i två planhalvor (20x20), västar, konor, bollar.",12,0,"",""],["122273","Passningsstjärnan","Speluppbyggnad","Anfallsspel","Färdighetsövning","cde","7-11 spelare, yta 15x15m, bollar, konor.",11,0,"",""],["122267","Spel med fokus på avslut","Komma till avslut och göra mål","Anfallsspel","Spelövning","cde","14-22 spelare, yta en planhalva, 2 mål, bollar, västar.",22,0,"big",""],["122266","Possessionspel med kontring","Kontring","Anfallsspel","Spelövning","cde","12-16 spelare, yta, planhalva - straffområdes bredd - mittzon ca 20x20m, 2 mål, bollar, konor, västar.",16,0,"big",""],["122219","Inläggsspel","Förhindra och rädda avslut","Försvarsspel","Spelövning","cde","14-18 spelare, yta dubbla straffområden, västar, konor, bollar.",18,0,"",""],["122218","Avslut med återerövring","Återerövring av bollen","Försvarsspel","Spelövning","cde","10-16 spelare, yta dubbla straffområden, bollar, två mål, västar.",16,0,"big",""],["122212","Press i korridorer","Förhindra speluppbyggnad","Försvarsspel","Spelövning","cde","10-14 spelare, yta 20x20 m, bollar, västar, konor",14,0,"",""],["122210","Possessionspel i numerärt överläge","Speluppbyggnad","Anfallsspel","Färdighetsövning","cde","9-12 spelare, yta 20x15 m, bollar och västar.",12,0,"",""],["48710","Ta bollen (framåt) - (spelform 3v3)","Speluppbyggnad","Anfallsspel","Färdighetsövning","a","6-11 spelare, yta 15x10 m, en boll per spelare",11,0,"",""],["48743","SvFF D - Spelövning - (Spelform 9v9-11v11)","Speluppbyggnad","Anfallsspel","Spelövning","cde","Ca 14 spelare, yta ca 54x24m, mål, bollar, västar.",14,0,"",""],["50864","Ta bollen (framåt) - (spelform 9v9/11v11)","Speluppbyggnad","Anfallsspel","Färdighetsövning","de","7-12 spelare, yta 47-54x41-46m, bollar, västar",12,0,"",""],["48740","SvFF D - Spelövning - (Spelform 7v7)","Speluppbyggnad","Anfallsspel","Spelövning","c","7-12 spelare, yta 36-41x19m, bollar, västar",12,0,"",""],["48738","Ta bollen (framåt) - (Spelform 7v7)","Speluppbyggnad","Anfallsspel","Färdighetsövning","c","7-12 spelare, yta 36-41x19m, bollar, västar",12,0,"",""],["48731","SvFF D - Spelövning - (spelform 5v5)","Speluppbyggnad","Anfallsspel","Spelövning","b","6-11 spelare, yta 20x15m, 2 mål, västar, bollar",11,0,"big",""],["48723","Ta bollen (framåt) - (spelform 5v5)","Speluppbyggnad","Anfallsspel","Färdighetsövning","b","6-11 spelare, yta 20x15m, en boll per varanan spelare, västar",11,0,"",""],["48719","SvFF D - Spelövning - (spelform 3v3)","Speluppbyggnad","Anfallsspel","Spelövning","a","6-11 spelare, yta 15x10 m, bollar, konor, västar",11,0,"",""],["38518","Uppspel från egen planhalva (speluppbyggnad)","Speluppbyggnad","Anfallsspel","Spelövning","d","12–18 spelare, yta en planhalva, bollar, 2 färger västar, 1 mål.",18,0,"one",""],["343","Lek - kompis kom och hjälp","Lek","Fotbollsfys","Fysövning","ab","",0,0,"",""],["344","Lek - förstenad på tid","Lek","Fotbollsfys","Fysövning","ab","",0,0,"",""],["345","Lek - bollstafett","Lek","Fotbollsfys","Fysövning","abc","",0,0,"",""],["346","Koordinationsövningar med boll 9","Fotbollskoordination","Fotbollsfys","Fysövning","abc","",0,0,"",""],["347","Koordinationsövningar med hopprep 9-12 år","Fotbollskoordination","Fotbollsfys","Fysövning","bc","",0,0,"",""],["348","Lek - stafettormen 9-12 år","Lek","Fotbollsfys","Fysövning","abc","",0,0,"",""],["351","Lek - röd och blå","Lek","Fotbollsfys","Fysövning","abc","",0,0,"",""],["352","Lek - alla bär alla","Lek","Fotbollsfys","Fysövning","bc","",0,0,"",""],["353","Lek - jägarboll på två fält","Lek","Fotbollsfys","Fysövning","bc","",0,0,"",""],["322","Färdighetsövning 3 - friläge - rädda avslut (MV)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","c","4 barn, 2 mål (alternativt 2 konmål) avstånd 15–20 meter, bollar och koner.",4,0,"big",""],["334","Spelövning 3 (mellanstort spel) - parfotboll","Speluppbyggnad","Anfallsspel","Spelövning","c","12 barn, spelplan 25 x 20 meter med 2 små mål, bollar, koner och västar.",12,0,"",""],["231","Lek - Sidleds hoppande apa","Lek","Fotbollsfys","Fysövning","ab","Obegränsat antal barn, koner och västar.",0,0,"",""],["288","Färdighetsövning 1 - passa","Speluppbyggnad","Anfallsspel","Färdighetsövning","b","2 barn, yta 10 x 5 meter, bollar och koner.",2,0,"",""],["289","Spelövning 1 (smålagsspel) - passa","Speluppbyggnad","Anfallsspel","Spelövning","bc","5 barn, spelplan 12 x 8 meter, bollar, koner och västar.",5,0,"",""],["307","Lek - Tafatt och blandade övningar","Lek","Fotbollsfys","Fysövning","bc","Obegränsat antal barn, 3 fotbollar, 2 skumgummibollar och koner.",0,0,"",""],["312","Spelövning 1 - skott - rädda avslut (MV)","Förhindra och rädda avslut","Försvarsspel","Spelövning","b","8 barn, spelplan 25 x 20 m med 2 mål, bollar, koner och västar.",8,0,"big",""],["313","Färdighetsövning 1 - uppvärmning och koordination (MV)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","ab","Lika många bollar som barn.",0,0,"",""],["314","Färdighetsövning 2 - fånga avslut - greppteknik (MV)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","bc","2 barn, 2 mål avstånd 5–8 meter och bollar.",2,0,"big",""],["315","Färdighetsövning 3 - kasta sig och fånga avslut längs marken - fallteknik (MV)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","b","2 barn, 2 mål avstånd 5–8 meter och bollar.",2,0,"big",""],["316","Spelövning 2 - skott - rädda avslut (MV)","Förhindra och rädda avslut","Försvarsspel","Spelövning","bc","8 barn, spelplan 25 x 20 meter med 2 mål, bollar, koner och västar.\nGör flera planer om ni är många spelare.",8,0,"big",""],["317","Färdighetsövning 4 - rädda avslut och skott (MV)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","bc","2 barn, 2 mål mitt emot varandra på ett avstånd av 14–18 meter.",2,0,"big",""],["318","Färdighetsövning 1 - fånga djupledspassning (MV)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","bc","Lika många bollar som barn.\nAvgränsa en yta med koner, 15–20 x 25–30 meter.",0,0,"",""],["319","Spelövning 1 - friläge - rädda avslut (MV)","Förhindra och rädda avslut","Försvarsspel","Spelövning","c","4 barn, spelplan cirka 20 x 15 meter, med 2 mål (alternativt 2 konmål), bollar, västar och koner.",4,0,"big",""],["320","Färdighetsövning 2 - djupledsspel - kasta sig och avstyra dribbling (MV)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","c","4 barn, 2 mål avstånd 10–15 meter och bollar.",4,0,"big",""],["321","Spelövning 2 - djupledsspel och frilägen - först till bollen och rädda avslut (MV)","Förhindra och rädda avslut","Försvarsspel","Spelövning","c","10 barn, spelplan 35 x 25 meter med 2 mål, bollar, koner och västar.",10,0,"big",""],["323","Färdighetsövning 1 - spelbredd och speldjup 9-12 år","Speluppbyggnad","Anfallsspel","Färdighetsövning","c","5 barn, yta 30 x 20 meter, bollar och koner.",5,0,"",""],["338","Spelövning 2 (smålagsspel) - väggspel","Komma till avslut och göra mål","Anfallsspel","Spelövning","c","8 barn, spelplan 30 x 20 meter med 2 mål, bollar, koner och västar.",8,0,"big",""],["340","Koordinationsövningar med boll","Fotbollskoordination","Fotbollsfys","Fysövning","ab","",0,0,"",""],["341","Lek - Vem är rädd för...?","Lek","Fotbollsfys","Fysövning","a","",0,0,"",""],["342","Lek - stafett Zick - zack","Lek","Fotbollsfys","Fysövning","ab","",0,0,"",""],["350","Lek stafett, tafatt","Lek","Fotbollsfys","Fysövning","bc","",0,0,"",""],["349","Lek - stafett över - under","Lek","Fotbollsfys","Fysövning","bc","",0,0,"",""],["339","Färdighetsövning 3 - väggspel","Komma till avslut och göra mål","Anfallsspel","Färdighetsövning","c","8 barn, 2 mål, avstånd 30 meter, bollar och västar.",8,0,"big",""],["337","Färdighetsövning 2 - väggspel 9-12 år","Komma till avslut och göra mål","Anfallsspel","Färdighetsövning","c","8 spelare, yta 30 x 20 meter, bollar, koner, västar.",8,0,"","Vid rätt tillfälle"],["336","Spelövning 1 (smålagsspel) - väggspel","Komma till avslut och göra mål","Anfallsspel","Spelövning","c","7 barn, spelplan 25 x 20 meter med 2 mål, bollar, koner och västar.",7,0,"big",""],["335","Färdighetsövning - väggspel 1","Komma till avslut och göra mål","Anfallsspel","Färdighetsövning","c","8 barn, yta 30 x 20 meter, bollar och koner.",8,0,"",""],["333","Spelövning 2 (smålagsspel) - spelbredd och speldjup","Speluppbyggnad","Anfallsspel","Spelövning","c","10 barn, spelplan 40 x 30 meter med 6 konmål, bollar, koner och västar.",10,0,"small",""],["332","Lek - Grodhopp","Lek","Fotbollsfys","Fysövning","bc","Obegränsat antal barn.",0,0,"",""],["331","Lek - skorpionvändning","Lek","Fotbollsfys","Fysövning","bc","Obegränsat antal barn.",0,0,"",""],["330","Lek - bakåthoppande apa","Lek","Fotbollsfys","Fysövning","bc","Obegränsat antal barn.",0,0,"",""],["329","Lek - framåthoppande apa","Lek","Fotbollsfys","Fysövning","bc","Obegränsat antal barn",0,0,"",""],["327","Lek - spegeln","Lek","Fotbollsfys","Fysövning","bc","6 barn, yta 10 x 5 meter, bollar och koner.",6,0,"",""],["325","Färdighetsövning 2 - spelbarhet och speldjup","Speluppbyggnad","Anfallsspel","Färdighetsövning","c","9 barn, yta 25 × 20 meter, bollar, koner och västar.",9,0,"",""],["324","Spelövning 1 (smålagsspel) - spelbredd och speldjup","Speluppbyggnad","Anfallsspel","Spelövning","c","9 barn, spelplan 30 × 30 meter med 4 konmål, bollar, koner och västar.",9,0,"small",""],["306","Spelövning 2 (smålagsspel) - spelbarhet och spelavstånd","Speluppbyggnad","Anfallsspel","Spelövning","c","10 barn, spelplan 30 x 20 meter med 2 mål, bollar koner och västar.",10,0,"big",""],["305","Färdighetsövning 2 - spelbarhet och spelavstånd 9-12 år","Speluppbyggnad","Anfallsspel","Färdighetsövning","c","4 barn, yta 12 x 8 meter, bollar, koner och västar.",4,0,"",""],["304","Spelövning 1 (smålagsspel) - spelbarhet och spelavstånd","Speluppbyggnad","Anfallsspel","Spelövning","c","8 barn, spelplan 25 x 20 meter, bollar, koner och västar.",8,0,"",""],["297","Färdighetsövning - spelbarhet och spelavstånd 1","Speluppbyggnad","Anfallsspel","Färdighetsövning","bc","8 barn, yta 20 x 15 meter, bollar, koner och västar.",8,0,"",""],["296","Färdighetsövning 3 - passa","Speluppbyggnad","Anfallsspel","Färdighetsövning","b","8 barn, yta 20 x 20 m, bollar och koner.",8,0,"",""],["295","Spelövning 2 - markera","Förhindra speluppbyggnad","Försvarsspel","Spelövning","bc","10 barn, spelplan 30 x 20 meter med 2 mål, bollar, koner och västar.",10,0,"big",""],["294","Spelövning 2 (smålagsspel) - passa","Speluppbyggnad","Anfallsspel","Spelövning","bc","10 barn, spelplan 30 x 20 meter med 2 mål, bollar, koner och västar.",10,0,"big",""],["293","Färdighetsövning 2 - markera","Förhindra speluppbyggnad","Försvarsspel","Färdighetsövning","bc","6 barn, spelplan 25 x 20 meter med 1 mål, bollar, koner och västar.",6,0,"one",""],["292","Färdighetsövning 2 - passa","Speluppbyggnad","Anfallsspel","Färdighetsövning","b","5 barn, yta 15 x 15 meter, bollar och koner.",5,0,"",""],["291","Spelövning 1 - markera","Förhindra speluppbyggnad","Försvarsspel","Spelövning","bc","6 barn, spelplan 25 x 15 meter med 2 mål, bollar, koner och västar.",6,0,"big",""],["290","Färdighetsövning 1 - markera","Förhindra speluppbyggnad","Försvarsspel","Färdighetsövning","bc","4 barn, yta 15 x 10 meter, bollar, koner och västar.",4,0,"",""],["287","Färdighetsövning 3 - ta emot bollen och driva","Speluppbyggnad","Anfallsspel","Färdighetsövning","b","8 barn, yta 20 x 20 meter, bollar, koner och västar.",8,0,"",""],["286","Spelövning 2 (smålagsspel) - ta emot bollen","Speluppbyggnad","Anfallsspel","Spelövning","b","10 barn, spelplan 30 x 20 meter med 2 mål, bollar, koner och västar.",10,0,"big",""],["285","Färdighetsövning - ta emot bollen 2","Speluppbyggnad","Anfallsspel","Färdighetsövning","bc","8 barn, yta 20 x 15 meter, bollar, koner och västar.",8,0,"",""],["280","Färdighetsövning 3 - ta bollen","Förhindra speluppbyggnad","Försvarsspel","Färdighetsövning","b","8 barn, yta 15 x 15 meter, bollar, koner och västar.",8,0,"",""],["279","Spelövning 2 - ta bollen","Förhindra speluppbyggnad","Försvarsspel","Spelövning","b","10 barn, spelplan 25 x 20 meter med 2 mål, bollar, koner och västar.",10,0,"big",""],["278","Färdighetsövning 2 - ta bollen","Förhindra speluppbyggnad","Försvarsspel","Färdighetsövning","b","4 barn, yta 20 x 10 meter, bollar, koner och västar.",4,0,"",""],["277","Spelövning 1 - ta bollen","Förhindra speluppbyggnad","Försvarsspel","Spelövning","b","6 barn, spelplan 20 x 15 meter med 2 mål, bollar, koner och västar.",6,0,"big",""],["276","Färdighetsövning 1 - ta bollen","Förhindra speluppbyggnad","Försvarsspel","Färdighetsövning","b","8 barn, yta 15 x 15 meter, bollar, koner och västar.",8,0,"",""],["266","Spelövning 1 (smålagsspel) - ta emot bollen","Speluppbyggnad","Anfallsspel","Spelövning","bc","8 barn, spelplan 25 x 20 meter, bollar, koner och västar.",8,0,"",""],["265","Färdighetsövning 1 - ta emot bollen","Speluppbyggnad","Anfallsspel","Färdighetsövning","b","2 barn, yta 10 x 6 meter, bollar och koner.",2,0,"",""],["263","Färdighetsövning 3 - skjuta","Komma till avslut och göra mål","Anfallsspel","Färdighetsövning","ab","8 barn, yta 20 x 20 meter, bollar, koner och västar.",8,0,"",""],["262","Spelövning 2 (smålagsspel) - skjuta","Komma till avslut och göra mål","Anfallsspel","Spelövning","b","8 barn, spelplan 25 x 20 meter med 2 mål, bollar, koner och västar.",8,0,"big",""],["260","Färdighetsövning 2 - skjuta","Komma till avslut och göra mål","Anfallsspel","Färdighetsövning","b","8 barn, 2 mål avstånd 20 meter, bollar och koner.",8,0,"big",""],["259","Spelövning 1 (smålagsspel) - skjuta","Komma till avslut och göra mål","Anfallsspel","Spelövning","b","6 barn, spelplan 20 x 20 meter med 1 mål och 2 konmål, bollar, koner och västar.",6,0,"small",""],["258","Färdighetsövning 1 - lek, rätt antal kroppsdelar i marken.","Komma till avslut och göra mål","Anfallsspel","Färdighetsövning","ab","Obegränsat antal barn och koner.",0,0,"",""],["257","Färdighetsövning 3 - vända","Speluppbyggnad","Anfallsspel","Färdighetsövning","b","10 barn, yta 25 x 20 meter, bollar och koner.",10,0,"",""],["256","Spelövning 2 (smålagsspel) - vända","Speluppbyggnad","Anfallsspel","Spelövning","b","6 barn, spelplan 25 x 20 meter, 4 små mål, bollar, koner och västar.",6,0,"",""],["252","Färdighetsövning - vända 2","Speluppbyggnad","Anfallsspel","Färdighetsövning","b","8 barn, yta 15 x 15 meter, bollar och koner.",8,0,"",""],["251","Spelövning 1 (smålagsspel) - vända","Speluppbyggnad","Anfallsspel","Spelövning","b","6 barn, spelplan 20 x 20 meter med 4 konmål, bollar, koner och västar.",6,0,"small",""],["249","Färdighetsövning 1 - vända","Speluppbyggnad","Anfallsspel","Färdighetsövning","b","10 barn, yta 25 x 20 meter, bollar och koner.",10,0,"",""],["247","Färdighetsövning - utmana, finta och dribbla 3","Speluppbyggnad","Anfallsspel","Färdighetsövning","ab","10 barn, yta 20 x 20 meter, bollar, koner, västar.",10,0,"",""],["246","Spelövning 2 (smålagsspel) - utmana, finta och dribbla","Speluppbyggnad","Anfallsspel","Spelövning","b","8 barn, spelplan 25 x 20 meter med 2 mål, bollar, koner och västar.",8,0,"big",""],["245","Färdighetsövning 2 - utmana, finta och dribbla","Komma till avslut och göra mål","Anfallsspel","Färdighetsövning","b","6 barn, yta 20 x 10 meter med 2 mål, bollar, koner och västar.",6,0,"big",""],["244","Spelövning 1 (smålagsspel) - utmana, finta och dribbla","Speluppbyggnad","Anfallsspel","Spelövning","b","6 barn, spelplan 20 x 25 meter med 4 små mål, bollar, koner och västar.",6,0,"",""],["243","Lek - Tusenfotingen m fl.","Lek","Fotbollsfys","Fysövning","ab","Obegränsat antal barn och koner.",0,0,"",""],["230","Lek - Krabbgång","Lek","Fotbollsfys","Fysövning","ab","Obegränsat antal barn, koner och västar.",0,0,"",""],["229","Lek - Björngång","Lek","Fotbollsfys","Fysövning","ab","Obegränsat antal barn, koner och västar.",0,0,"",""],["228","Lek - kullek","Lek","Fotbollsfys","Fysövning","ab","Obegränsat antal barn, koner och västar.",0,0,"",""],["227","Spelövning 2 (smålagsspel) - driva 2","Speluppbyggnad","Anfallsspel","Spelövning","b","6 barn, spelplan 25 x 20 meter med 4 små mål, bollar, koner och västar.",6,0,"",""],["225","Färdighetsövning  - driva 2","Speluppbyggnad","Anfallsspel","Färdighetsövning","b","12 barn, yta 20 x 20 meter, bollar, koner och västar.",12,0,"",""],["224","Spelövning (smålagsspel) - driva","Speluppbyggnad","Anfallsspel","Spelövning","b","6 barn, spelplan 20 x 15 meter, bollar, koner och västar.",6,0,"",""],["223","Färdighetsövning  - driva","Speluppbyggnad","Anfallsspel","Färdighetsövning","ab","6 barn, yta 15 x 15 meter, bollar och koner.",6,0,"",""],["69778","Målvaktsträning 11 mot 11, inlägg","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","e","3 spelare, yta 50x60 meter, 2 mål, bollar.",3,0,"big","Inlägget"],["69779","Målvaktsträning 11 mot 11, djupledsspel och friläge","Förhindra speluppbyggnad","Försvarsspel","Färdighetsövning","e","3 spelare, yta 40x30 meter, 2 mål, bollar.",3,0,"big",""],["69807","Målvaktsträning 11 mot 11, igångsättning","Kontring","Anfallsspel","Färdighetsövning","e","3 spelare, yta 60x80 meter, mål, koner/pinnar, bollar.",3,0,"",""],["38980","Försvar i lagdelar","Förhindra speluppbyggnad","Försvarsspel","Spelövning","d","10-18 spelare, yta 18x24m (dubbla straffområden 9 mot 9 plan), bollar, konor, 2 färger västar.",18,0,"",""],["40663","Pendelspel med instick","Komma till avslut och göra mål","Anfallsspel","Spelövning","d","12-18 spelare, yta 54-47x24m, bollar, västar, konor, pinnar.",18,0,"",""],["40666","Anfall mot backlinje (KTAGM)","Komma till avslut och göra mål","Anfallsspel","Spelövning","d","9-16 spelare, yta 36-32x50-55m (planhalva 9 mot 9), bollar, västar, 1 mål.",16,0,"one",""],["40930","Spel 9 mot 9 (KTAGM)","Speluppbyggnad","Anfallsspel","Spelövning","d","18 spelare, yta 65-72x50-55m (9 mot 9 plan), bollar, 2 färger västar, 2 mål",18,0,"big",""],["41004","Skydda bakom","Förhindra och rädda avslut","Försvarsspel","Spelövning","d","6-11 spelare, yta 30x15m, bollar, västar, konor.",11,0,"",""],["41006","Försvara i straffområdet","Förhindra och rädda avslut","Försvarsspel","Spelövning","d","12-18 spelare, yta 32-36x50-55m (planhalva 9 mot 9), bollar, västar, konor, 2 mål.",18,0,"big",""],["41011","Spel 9 mot 9 (FORA)","Förhindra och rädda avslut","Försvarsspel","Spelövning","d","18 spelare, yta 65-72x50-55m (9 mot 9 plan), bollar, 2 färger västar, 2 mål.",18,0,"big",""],["59877","Spel i vinklar - flytta bollen i djupled och sidled","Speluppbyggnad","Anfallsspel","Färdighetsövning","e","4-6 spelare, bollar, yta ca 25x15 m (varje liten yta 5x5m), konor",6,0,"",""],["59883","Spelövning i korridorer","Speluppbyggnad","Anfallsspel","Spelövning","e","15-22 spelare, yta 70x65m (2/3 plan - märk ut korridorerna), mål, bollar, västar, konor.",22,0,"",""],["59884","11 mot 11 - spel (Speluppbyggnad)","Speluppbyggnad","Anfallsspel","Spelövning","e","22 spelare, yta ca 105x65m (11 mot 11 plan), bollar, 2 färger västar, 2 mål.",22,0,"big",""],["60098","Flytta över i korridorer","Förhindra speluppbyggnad","Försvarsspel","Färdighetsövning","e","8-12 spelare, bollar, 25x25m (5 korridorer med 5m bredd), konor, 3 färger västar.",12,0,"",""],["60101","Korridorspel - överflyttning/centrering","Förhindra speluppbyggnad","Försvarsspel","Spelövning","e","12-14 spelare, bollar, yta 50-55x60-65 (en planhalva), västar, koner",14,0,"",""],["60132","11 mot 11 spel (förhindra speluppbyggnad)","Förhindra speluppbyggnad","Försvarsspel","Spelövning","e","22 spelare, yta ca 105x65m (11 mot 11 plan), bollar, 2 färger västar, 2 mål.",22,0,"big",""],["60488","Kontring med uppflyttning","Kontring","Anfallsspel","Färdighetsövning","e","10-14 spelare, yta 36x20 (se skiss), bollar, västar, konor.",14,0,"",""],["60647","Kontring från central tredjedel","Kontring","Anfallsspel","Spelövning","e","15-20 spelare, bollar, yta ca 65x65m, mål, västar, konor",20,0,"",""],["60651","11 mot 11 spel (kontring)","Kontring","Anfallsspel","Spelövning","e","22 spelare, yta ca 105x65m (11 mot 11 plan), bollar, 2 färger västar, 2 mål",22,0,"big",""],["69165","Målvaktsträning 9 mot 9, Djupledsspel och friläge","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","d","3 spelare, yta 35x24 meter (förlängt 9v9 straffområde), mål, bollar.",3,0,"","Målvakten är före motspelaren"],["69457","Målvaktsträning 9 mot 9, igångsättning","Kontring","Anfallsspel","Färdighetsövning","d","3 spelare, yta 36-32x50-55 meter (planhalva 9v9), 1 mål, pinnar/konor, bollar.",3,0,"one",""],["69462","Målvaktsträning 9 mot 9, Rädda avslut efter förflyttning","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","d","3 spelare, 18x24 meter (dubbla 9v9 straffområden), 1 mål, bollar.",3,0,"one","Förflyttningar|Rädda avslut"],["69473","Målvaktsträning, 9 mot 9 inlägg","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","d","3 spelare, yta 36-32x50-55 meter (planhalva 9v9), 1 mål, bollar.",3,0,"one","Inlägget"],["69594","Spel 5 mot 5: Utmana, finta och dribbla - bryta","Speluppbyggnad","Anfallsspel","Spelövning","b","Spelare, bollar, yta 30x15-20m, mål, västar.",0,0,"",""],["69623","Spel 5 mot 5: skjuta - kasta sig och fånga","Speluppbyggnad","Anfallsspel","Spelövning","b","Spelare, bollar, yta 30x15-20m, mål, västar.",0,0,"",""],["70635","Målvaktsträning 11 mot 11, skott","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","e","3 spelare, yta 25x60 meter, mål, bollar.",3,0,"",""],["70639","Målvaktsträning 11 mot 11, Speldjup bakåt","Speluppbyggnad","Anfallsspel","Färdighetsövning","e","3 spelare, yta 60x60 meter, 3 mål (2 mål kan vara mindre tex 7v7 eller 5v5, konor (halvhöga), bollar.",3,0,"big",""],["38392","Possessionspel med spelbarhet och speldjup (kontring)","Kontring","Anfallsspel","Spelövning","c","Ca 7 spelare, yta 25-x15m (1/4 7 mot 7 plan), bollar, västar",7,0,"",""],["38403","Spel i central tredjedel med kontring","Kontring","Anfallsspel","Spelövning","c","Ca 14 spelare, yta 50-55x30-35m (7 mot 7 plan), bollar, 2 färger västar, 2 mål",14,0,"big",""],["38406","7 mot 7 spel (kontring)","Kontring","Anfallsspel","Spelövning","c","14 spelare, yta 50-55x30-35m (7 mot 7 plan), bollar, 2 färger västar, 2 mål.",14,0,"big",""],["38475","3-lagsprincipen 1.0 (återerövring)","Återerövring av bollen","Försvarsspel","Spelövning","c","6-10 spelare, yta 14x12m, bollar, västar, konor",10,0,"",""],["38491","Fylla på framåt (KTAGM)","Komma till avslut och göra mål","Anfallsspel","Spelövning","c","8-12 spelare, yta 21x12m (3 ytor 7x12), bollar, västar, konor.",12,0,"",""],["38480","7 mot 7 Spel (återerövring)","Återerövring av bollen","Försvarsspel","Spelövning","c","14 spelare, yta 50-55x30-35m (7 mot 7 plan), bollar, 2 färger västar, 2 mål.",14,0,"big",""],["38498","Tre zoners spel - fylla på framåt (KTAGM)","Komma till avslut och göra mål","Anfallsspel","Spelövning","c","Ca 14 spelare, yta 50-55x30-35m (7 mot 7 plan), bollar, 2 färger västar, 2 mål",14,0,"big",""],["38516","Spel genom lagdelar (speluppbyggnad)","Speluppbyggnad","Anfallsspel","Färdighetsövning","d","12-18 spelare, yta 54-47x24m (straffområde - straffomårde på 9 mot 9 plan), bollar, 2 färger västar, konor",18,0,"",""],["38520","9 mot 9 Spel (Speluppbyggnad)","Speluppbyggnad","Anfallsspel","Spelövning","d","18 spelare, yta 65-72x50-55m (9 mot 9 plan), bollar, 2 färger västar, 2 mål",18,0,"big",""],["40563","Anfall mot försvar - olika höjd försvarsspel","Förhindra speluppbyggnad","Försvarsspel","Spelövning","d","14-18 spelare, yta 65-72x50-55m (9 mot 9 plan), 1 mål, bollar, konor, 2 färger västar.",18,0,"one",""],["40565","9 mot 9 spel (Förhindra speluppbyggnad)","Förhindra speluppbyggnad","Försvarsspel","Spelövning","d","18 spelare, yta 65-72x50-55m (9 mot 9 plan), bollar, 2 färger västar, 2 mål",18,0,"big",""],["40567","Återerövring i numerärt överläge","Återerövring av bollen","Försvarsspel","Spelövning","d","9-14 spelare, yta 36x15m (använd sidlinje + utsidan av straffområdeslinje), bollar, västar, konor",14,0,"",""],["40576","Återerövring i olika tredjedelar","Återerövring av bollen","Försvarsspel","Spelövning","d","14-18 spelare, yta 32-36x50-55m (planhalva 9 mot 9), 1 mål, bollar, konor, 2 färger västar.",18,0,"one",""],["40600","Spel 9 mot 9 (Återerövring)","Återerövring av bollen","Försvarsspel","Spelövning","d","18 spelare, yta 65-72x50-55m (9 mot 9 plan), bollar, 2 färger västar, 2 mål",18,0,"big",""],["40603","Att vinna yta efter bollvinst","Kontring","Anfallsspel","Spelövning","d","9-12 spelare, yta 20x15m, bollar, västar, konor",12,0,"",""],["45133","Trappan","Speluppbyggnad","Anfallsspel","Spelövning","a","Ca 6 spelare, yta 15x12m, 2 små mål, 2 färger västar",6,0,"",""],["45154","Skjuta, rulla och kasta i mål","Speluppbyggnad","Anfallsspel","Färdighetsövning","a","Ca 6 spelare, ett mål, bollar",6,0,"one",""],["45157","Spel mot två mål","Speluppbyggnad","Anfallsspel","Spelövning","a","Ca 6 spelare, yta 15x12m, 4 små mål, 2 färger västar",6,0,"",""],["45165","Boule","Speluppbyggnad","Anfallsspel","Färdighetsövning","a","Ca 6 spelare, yta 15x20 m, varsin boll, en kona.",6,0,"",""],["45167","Sicksack stafett","Fotbollskoordination","Fotbollsfys","Färdighetsövning","a","Ca 6 spelare, bollar, konor",6,0,"",""],["58231","Behålla bollen","Speluppbyggnad","Anfallsspel","Färdighetsövning","a","Ca 6 spelare, yta 10-12x7 m, bollar, koner, västar.",6,0,"",""],["58342","Rävar och bönder","Speluppbyggnad","Anfallsspel","Färdighetsövning","b","Ca 10 spelare, bollar, yta 20x15m, västar",10,0,"",""],["58343","1 mot 1 mot 3 mål","Speluppbyggnad","Anfallsspel","Spelövning","b","Spelare, bollar, yta 10x15m.",0,0,"",""],["60660","Återerövring och skydda bakom","Återerövring av bollen","Försvarsspel","Spelövning","e","9-16 spelare, yta 36x15m (använd sidlinje + utsidan av straffområdeslinje), bollar, västar, konor.",16,0,"",""],["60661","Återerövring med bevakning bakom","Återerövring av bollen","Försvarsspel","Spelövning","e","15-22 spelare, bollar, yta 70x65m, västar, konor",22,0,"",""],["60662","11 mot 11 spel (Återerövring)","Återerövring av bollen","Försvarsspel","Spelövning","e","22 spelare, yta ca 105x65m (11 mot 11 plan), bollar, 2 färger västar, 2 mål",22,0,"big",""],["60761","11 mot 11 spel (Komma till avslut och göra mål)","Komma till avslut och göra mål","Anfallsspel","Spelövning","e","22 spelare, yta ca 105x65m (11 mot 11 plan), bollar, 2 färger västar, 2 mål",22,0,"big",""],["60782","Pendelspel - försvara straffområdet","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","e","10-18 spelare, bollar, yta ca 52x65m (straffomårdes bredd planhalva), västar, koner, mål",18,0,"",""],["60789","Spelövning - försvara straffområdet","Förhindra och rädda avslut","Försvarsspel","Spelövning","e","16-22 spelare, bollar, yta 52x65m (planhalva), 2 mål, västar, konor",22,0,"big",""],["60790","11 mot 11 spel (Förhindra och rädda avslut)","Förhindra och rädda avslut","Försvarsspel","Spelövning","e","22 spelare, yta ca 105x65m (11 mot 11 plan), bollar, 2 färger västar, 2 mål",22,0,"big",""],["68187","Bollstafett över - under","Fotbollskoordination","Fotbollsfys","Färdighetsövning","a","Ca 6 spelare, bollar",6,0,"",""],["68190","Bollstafett kasta fånga","Fotbollskoordination","Fotbollsfys","Färdighetsövning","a","Ca 6 spelare, bollar",6,0,"",""],["69618","Inte nudda boll","Lek","Fotbollsfys","Färdighetsövning","b","Spelare, bollar, yta 15x12 (ca).",0,0,"","Spelare utan boll|Spelare med boll"],["69614","Spel 5 mot 5: Passa, ta emot - markera","Speluppbyggnad","Anfallsspel","Spelövning","b","Spelare, bollar, yta 30x15-20m, mål, västar.",0,0,"",""],["69603","Gul och blå","Lek","Fotbollsfys","Färdighetsövning","ab","Spelare, bollar, yta 15x12 (ca), koner i två färger.",0,0,"",""],["69504","Spel 5 mot 5: driva , vända - pressa","Speluppbyggnad","Anfallsspel","Spelövning","b","Spelare, bollar, yta 30x15-20m, mål, västar.",0,0,"",""],["69135","Målvaktsträning 7 mot 7, bryta djupledsspel","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","c","3 spelare, yta 40x20 meter, 1 mål, bollar.",3,0,"one","Målvakten är före motsspelaren"],["69132","Målvaktsträning 7 mot 7, Fånga bollen efter förflyttning","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","c","3 spelare, yta 40x20 meter, 1 mål, bollar.",3,0,"one","Förflyttningar|Skott efter marken|Skott i luften"],["69128","Målvaktsträning 7 mot 7, Fånga bollen","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","c","3 spelare, yta 40x 20 meter, 1 mål, bollar",3,0,"one","Rädda avslut|Kasta sig"],["68199","Prickboll","Speluppbyggnad","Anfallsspel","Färdighetsövning","a","Ca 6 spelare, yta 10-12x7m, bollar",6,0,"",""],["68193","Svansleken","Speluppbyggnad","Anfallsspel","Färdighetsövning","a","Ca 6 spelare, yta 10-12x7m, bollar, västar",6,0,"",""],["67868","Vem är rädd för?","Speluppbyggnad","Anfallsspel","Färdighetsövning","a","Ca 6 spelare, yta 15x10-12m, bollar, västar",6,0,"",""],["60757","Inläggsspel","Komma till avslut och göra mål","Anfallsspel","Spelövning","e","16-22 spelare, bollar, yta 52x65m (planhalva), 2 mål, västar, konor",22,0,"big",""],["60753","Pendelspel med löpningar mot straffområde","Komma till avslut och göra mål","Anfallsspel","Färdighetsövning","e","8-12 spelare, bollar, yta ca 52x40m (straffomårdes bredd planhalva), västar, koner, mål",12,0,"",""],["58510","Doppboll 5 mot 5","Lek","Fotbollsfys","Fysövning","b","Spelare, bollar, yta 20x15, västar",0,0,"",""],["58429","Isolerade skott","Komma till avslut och göra mål","Anfallsspel","Färdighetsövning","b","Ca 10 spelare, bollar, yta 15x15m, konor, 2 mål",10,0,"big","Anfallsspelare"],["58423","Distansskott i numerärt överläge","Komma till avslut och göra mål","Anfallsspel","Spelövning","b","Ca 10 spelare, bollar, yta 20x15m, 2 mål, västar",10,0,"big",""],["58419","Nummerboll MV","Speluppbyggnad","Anfallsspel","Färdighetsövning","b","Spelare, bollar, yta 20x15m (ca)",0,0,"","Kasta sig"],["58388","Pendelspel","Speluppbyggnad","Anfallsspel","Färdighetsövning","b","10 spelare (ca), bollar, yta 30x15-20, västar",10,0,"",""],["58384","3 mot 3 med MV som inte får pressas","Speluppbyggnad","Anfallsspel","Spelövning","b","Ca 10 spelare, bollar, yta 30x15m, västar.",10,0,"",""],["58382","Behålla bollen inom laget","Speluppbyggnad","Anfallsspel","Färdighetsövning","b","Ca 10 spelare, bollar, yta 20x15m, västar",10,0,"",""],["58330","Stafett - Springa och driva","Lek","Fotbollsfys","Fysövning","ab","Spelare, bollar yta ca 15x15 m",0,0,"","Utan boll|Med boll"],["58308","Fyra hörn med försvarare","Speluppbyggnad","Anfallsspel","Färdighetsövning","ab","ca 10 spelare, varsin boll, yta 30x20 m, 4 västar",10,0,"",""],["58299","Spel - driva över linje","Speluppbyggnad","Anfallsspel","Spelövning","b","4-7 spelare, bollar, yta 20x15 (ca), 2 färger västar",7,0,"",""],["58288","Vem är rädd för (5 mot 5)","Speluppbyggnad","Anfallsspel","Färdighetsövning","b","6-11 spelare, yta 20x15m, en boll per varanan spelare, västar",11,0,"",""],["58253","Hämta bollar","Fotbollskoordination","Fotbollsfys","Färdighetsövning","a","Ca 6 spelare, bollar, 12x7m (ca), koner, västar",6,0,"",""],["58242","Nummerspel","Speluppbyggnad","Anfallsspel","Spelövning","a","Spelare, bollar, yta ca 15x12 m konor/små mål, västar",0,0,"",""],["45164","Skjuta, kasta och rulla till varandra","Speluppbyggnad","Anfallsspel","Färdighetsövning","a","2 spelare, en boll",2,0,"",""],["45161","Spel mot många mål","Speluppbyggnad","Anfallsspel","Spelövning","a","Ca 6 spelare, yta 15x12m, 2 färger västar, konmål",6,0,"small",""],["45134","Spel 3 mot 3","Speluppbyggnad","Anfallsspel","Spelövning","a","Ca 6 spelare, yta 15x12m, 2 små mål, 2 färger västar",6,0,"",""],["40611","Spel 9 mot 9 (kontring)","Kontring","Anfallsspel","Spelövning","d","18 spelare, yta 65-72x50-55m (9 mot 9 plan), bollar, 2 färger västar, 2 mål",18,0,"big",""],["40608","Spelövning kontring","Kontring","Anfallsspel","Spelövning","d","12-18 spelare, yta 65-72x50-55m (9 mot 9 plan), 2 mål, bollar, västar, konor,",18,0,"big",""],["38510","7 mot 7 spel (FORA)","Förhindra och rädda avslut","Försvarsspel","Spelövning","c","14 spelare, yta 50-55x30-35m (7 mot 7 plan), bollar, 2 färger västar, 2 mål.",14,0,"big",""],["38504","Tre zoners spel - komma på försvarssida (FORA)","Förhindra och rädda avslut","Försvarsspel","Spelövning","c","Ca 14 spelare, yta 50-55x30-35m (7 mot 7 plan), bollar, 2 färger västar, 2 mål",14,0,"big",""],["38501","Komma på försvarssida om passerad (FORA)","Förhindra och rädda avslut","Försvarsspel","Spelövning","c","8-12 spelare, yta 21x12m (3 ytor 7x12), bollar, västar, konor.",12,0,"",""],["38500","7 mot 7 Spel (KTAGM)","Komma till avslut och göra mål","Anfallsspel","Spelövning","c","14 spelare, yta 50-55x30-35m (7 mot 7 plan), bollar, 2 färger västar, 2 mål.",14,0,"big",""],["38387","7 mot 7 spel (förhindra speluppbyggnad)","Förhindra speluppbyggnad","Försvarsspel","Spelövning","c","14 spelare, yta 50-55x30-35m (7 mot 7 plan), bollar, 2 färger västar, 2 mål",14,0,"big",""],["38386","Spel MV till MV","Förhindra speluppbyggnad","Försvarsspel","Spelövning","c","Ca 12-14 spelare, yta 50-55x30-35m (7 mot 7 plan), bollar, 2 färger västar, 2 mål",14,0,"big","Förhindra speluppbyggand"],["38383","Tre zoners spel (fokus fsu)","Förhindra speluppbyggnad","Försvarsspel","Spelövning","c","Ca 14 spelare, yta 25-x15m (1/4 7 mot 7 plan), bollar, 3 färger västar",14,0,"","Förhindra speluppbyggand"],["38382","7 mot 7 spel (speluppbyggnad)","Speluppbyggnad","Anfallsspel","Spelövning","c","14 spelare, yta 50-55x30-35m (7 mot 7 plan), bollar, 2 färger västar, 2 mål",14,0,"big","Förhindra spelauppbyggnad"],["38380","Pendelspel i numerärt överläge","Speluppbyggnad","Anfallsspel","Färdighetsövning","c","Ca 12-14 spelare, yta 50-55x30-35m (7 mot 7 plan), bollar, 2 färger västar, 2 mål",14,0,"big","Förhindra spelauppbyggnad"],["38351","Pendelspel","Speluppbyggnad","Anfallsspel","Spelövning","c","Ca 10 spelare, yta 25-x15m (1/4 7 mot 7 plan), bollar, 2 färger västar",10,0,"",""],["67657","Kopia av: Målvakt C - Färdighetsövning - Distansskott - rädda avslut","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","bc","4 barn, 2 mål avstånd 20-25 m och bollar.",4,0,"big",""],["167","Målvakt C - 12-14 år - Spelövning - Närskott - rädda avslut","Förhindra och rädda avslut","Försvarsspel","Spelövning","cde","2 målvakter, 8 utespelare, spelplan 35 x 25 m med 2 mål, bollar, koner och västar.",8,2,"big",""],["1986","Målvakt C - Lek - Bollstafett","Lek","Fotbollsfys","Fysövning","ab","Det här är en bollstafett med fyra till sex spelare i varje lag.",6,0,"",""],["1987","Målvakt C - Lek - Tågstafett","Lek","Fotbollsfys","Fysövning","ab","I Tågstafett delas barnen in i lag.",0,0,"",""],["1988","Målvakt C - Lek - Bilda kedja","Lek","Fotbollsfys","Fysövning","ab","",0,0,"",""],["1989","Målvakt C - Lek - Killerball","Lek","Fotbollsfys","Fysövning","bc","",0,0,"",""],["1990","Målvakt C - Lek - Kängurustafett","Lek","Fotbollsfys","Fysövning","bc","Barnen bildar lag med fyra deltagare i varje, och varje lag får två bollar.",4,0,"",""],["384","Målvakt C - 12-14 år - Speldjup bakåt – passa och ta emot bollen med fotens insida (FÖ 2)","Speluppbyggnad","Anfallsspel","Färdighetsövning","cd","3 målvakter, 1 mål och bollar.",0,3,"one",""],["385","Målvakt C - 12-14 år - Speldjup bakåt – passa bollen med vristen alternativt med skruv (FÖ 3)","Speluppbyggnad","Anfallsspel","Färdighetsövning","cde","3 målvakter, 2 mål avstånd 40-60 m och bollar.\nMålen något snedställda i förhållande till varandra.",0,3,"big","Passning med vristen|Skruvad passning"],["386","Målvakt C - 12-14 år - Speldjup bakåt – speluppbyggnad (SÖ 1)","Speluppbyggnad","Anfallsspel","Spelövning","cd","3 målvakter (A, B och C), 3 utespelare, spelplan 25 x 20 m med 2 mål, bollar, koner och västar.",3,3,"big",""],["387","Målvakt C - 12-14 år - Speldjup bakåt – speluppbyggnad (SÖ 2)","Speluppbyggnad","Anfallsspel","Spelövning","cd","3 målvakter (A, B och C), 11 utespelare, spelplan 30 x 20 m med 2 mål, bollar, koner och västar.",11,3,"big",""],["388","Målvakt C - 12-14 år. Speldjup bakåt – ta emot och passa bollen med två tillslag (FÖ 4)","Speluppbyggnad","Anfallsspel","Färdighetsövning","cd","3 målvakter, 9 utespelare, bollar och koner. \nVarje lag har yta enligt skiss.",9,3,"",""],["2001","Målvakt C - Koordination 9-12 år, utan redskap 2","Fotbollskoordination","Fotbollsfys","Fysövning","bc","",0,0,"",""],["2002","Målvakt C - Koordination 9-12 år, bollövningar 1","Fotbollskoordination","Fotbollsfys","Fysövning","c","",0,0,"",""],["2003","Målvakt C - Koordination 9-12 år, bollövningar 2","Fotbollskoordination","Fotbollsfys","Fysövning","bc","",0,0,"",""],["2004","Målvakt C - Koordination 9-12 år, bollövningar 3","Fotbollskoordination","Fotbollsfys","Fysövning","c","",0,0,"",""],["381","Målvakt C - 12-14 år - Inlägg – komma före motståndaren","Förhindra och rädda avslut","Försvarsspel","Spelövning","de","3 målvakter, 10 utespelare, spelplan 30 x 60 m med 2 mål, västar och bollar.",10,3,"big",""],["382","Målvakt C - 12-14 år - Inlägg – hoppa högt vid inlägg, spänstträning (FÖ 4)","Fotbollsstyrka","Fotbollsfys","Färdighetsövning","de","16, 20 eller 24 deltagare, 2 hopprep och koner – avstånd 10–15 m mellan kon/hopprep och första paret i respektive lag.",24,0,"",""],["383","Målvakt C - 12-14 år - Speldjup bakåt – passa och ta emot bollen med fotens insida (FÖ 1)","Speluppbyggnad","Anfallsspel","Färdighetsövning","c","3 målvakter, 2 mål avstånd 20–25 m och bollar.",0,3,"big","Passning|Mottagning"],["1983","Målvakt C - Lek - Bilda ringar","Lek","Fotbollsfys","Fysövning","ab","",0,0,"",""],["1984","Målvakt C - Lek - Stopp","Lek","Fotbollsfys","Fysövning","ab","",0,0,"",""],["1985","Målvakt C - Lek - Färgkull","Lek","Fotbollsfys","Fysövning","ab","",0,0,"",""],["1995","Målvakt C - Koordination 6-9 år, bollövningar 1","Fotbollskoordination","Fotbollsfys","Fysövning","bc","",0,0,"",""],["1996","Målvakt C - Koordination 6-9 år, bollövningar 2","Fotbollskoordination","Fotbollsfys","Fysövning","ab","",0,0,"",""],["1997","Målvakt C - Koordination 6-9 år, bollövningar 3","Fotbollskoordination","Fotbollsfys","Fysövning","ab","",0,0,"",""],["1998","Målvakt C - Koordination 6-9 år, bollövningar 4","Fotbollskoordination","Fotbollsfys","Fysövning","bc","",0,0,"",""],["1999","Målvakt C - Koordination 9-12 år, utan redskap 1","Fotbollskoordination","Fotbollsfys","Fysövning","c","",0,0,"",""],["163","Målvakt C - 8-9 år - Färdighetsövning - Distansskott - rädda avslut","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","b","4 barn, 2 mål avstånd 20-25 m och bollar.",4,0,"big",""],["164","Målvakt C - Färdighetsövning - Distansskott - rädda avslut","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","c","8 barn, 2 mål avstånd 20–25 m och bollar.",8,0,"big",""],["165","Målvakt C - Färdighetsövning - Vinkelskott - rädda avslut","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","cd","2 målvakter, 6 utespelare, 1 mål, bollar och koner.",6,2,"big",""],["166","Målvakt C - Spelövning - Skott från olika avstånd - rädda avslut","Förhindra och rädda avslut","Försvarsspel","Spelövning","cde","8 barn, spelplan 25 x 20 m med 2 mål, bollar, koner och västar.",8,0,"big",""],["168","Målvakt C - 9-12 år - Spelövning - Friläge - rädda avslut","Förhindra och rädda avslut","Försvarsspel","Spelövning","cde","6 utespelare och 2 målvakter, 2 mål avstånd 20–25 meter och bollar.",6,2,"big",""],["189","Målvakt C - 12-14 år - Spelövning - Friläge - rädda avslut","Förhindra och rädda avslut","Försvarsspel","Spelövning","cde","2 målvakter, 6 utespelare, spelplan 25 x 18 m med 2 mål, bollar, koner och västar.",6,2,"big",""],["240","Målvakt C - Skott - rädda avslut (FÖ 5)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","bc","2 barn, 2 mål (alternativt konmål) mitt emot varandra på ett avstånd av 14–18 meter.",2,0,"big",""],["241","Målvakt C - 9-12 år - Skott - rädda avslut (FÖ1)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","abc","Alla har var sin boll, västar till jägarna.\nAvgränsa en yta, 20 x 15 m.",0,0,"",""],["364","Målvakt C - 9-12 år - Fallteknik - kasta sig och fånga avslut längs marken (FÖ 4)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","bc","3 barn, 3 konmål avstånd 10 m mellan de yttre målen och bollar.",3,0,"small",""],["365","Målvakt C - 9-12 år - Skott - rädda avslut (SÖ 2)","Förhindra och rädda avslut","Försvarsspel","Spelövning","bc","10 barn, spelplan 25 x 20 m med 2 mål, bollar, koner och västar.",10,0,"big",""],["366","Målvakt C - 9-12 år - Skott - rädda avslut 2 (FÖ 5)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","bc","12 barn (eller flera), 3 fotbollar, 2 skumgummibollar och koner.\nAvgränsa en yta, 30 x 20 meter.",12,0,"",""],["367","Målvakt C - 9-12 år - Djupledsspel och frilägen – fånga djupledspassning - Alternativ 1 (FÖ 1)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","c","Lika många bollar som barn. Avgränsa en yta med koner, 15–20 x 25–30 m.",0,0,"",""],["368","Målvakt C - 9-12 år - Djupledsspel och frilägen – fånga djupledspassning - Alternativ 2 (FÖ 1)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","c","Lika många bollar som barn.\nAvgränsa en yta med koner, 15–20 x 25–30 m.",0,0,"",""],["369","Målvakt C - 9-12 år - Djupledsspel och frilägen – fånga djupledspassning - Alternativ 3 (FÖ 1)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","c","Lika många bollar som barn.\nAvgränsa en yta med koner, 15–20 x 25–30 m.",0,0,"",""],["370","Målvakt C - 9-12 år - Djupledsspel och frilägen – friläge (SÖ 1)","Förhindra och rädda avslut","Försvarsspel","Spelövning","c","4 barn, 2 mål (alternativt 2 konmål), spelplan cirka 20 x 15 m, bollar, västar och koner.",4,0,"big",""],["371","Målvakt C - 9-12 år - Djupledsspel och frilägen – fånga djupledspassning (FÖ 2)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","c","4 barn, 2 par med cirka 15–20 m mellan paren, koner och bollar.",4,0,"",""],["372","Målvakt C - 9-12 år - Djupledsspel och frilägen – kasta sig och avstyra dribbling (FÖ 3)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","cd","4 barn, 2 mål (alternativt 2 konmål) avstånd 10–15 m och bollar.",4,0,"big",""],["373","Målvakt C - 9-12 år - Djupledsspel och frilägen – friläge (FÖ 4)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","cd","4 barn, 2 mål (alternativt 2 konmål) avstånd 15–20 m, bollar och koner.",4,0,"big",""],["374","Målvakt C - 9-12 år - Djupledsspel och frilägen – först till bollen/rädda avslut (SÖ 2)","Förhindra och rädda avslut","Försvarsspel","Spelövning","cde","10 barn, spelplan 25–35 x 15 m med 2 mål, bollar, koner och västar.",10,0,"big",""],["375","Målvakt C - 9-12 år - Djupledsspel och frilägen – fånga djupledspassning (FÖ 5)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","cd","2 barn, spelplan 15x5 m, koner och bollar",2,0,"",""],["377","Målvakt C - 12-14 år - Inlägg – fånga höga bollar (FÖ 1)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","de","3 målvakter med var sin boll.",0,3,"",""],["378","Målvakt C - 12-14 år - Inlägg – hoppa upp och fånga bollen - upphoppsteknik (FÖ 2)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","de","3 målvakter, 2 mål avstånd 10–15 m och 2 bollar.",0,3,"big",""],["379","Målvakt C - 12-14 år - Inlägg – boxa bort bollen med två händer - boxteknik (FÖ 3)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","de","3 målvakter, 2 mål avstånd 10–15 m och bollar.",0,3,"big",""],["380","Målvakt C - 12-14 år - Spelmomentträning - Inlägg – komma före motståndaren","Förhindra och rädda avslut","Försvarsspel","Spelövning","de","3 målvakter, 2 mål avstånd 10–15 m och bollar.",0,3,"big",""],["2012","Målvakt C - Koordination från 12 år, parövningar med boll 1","Fotbollskoordination","Fotbollsfys","Fysövning","cde","",0,0,"",""],["2011","Målvakt C - Koordination från 12 år, bollövningar 3","Fotbollskoordination","Fotbollsfys","Fysövning","cde","",0,0,"",""],["2010","Målvakt C - Koordination från 12 år, bollövningar 2","Fotbollskoordination","Fotbollsfys","Fysövning","de","",0,0,"",""],["2009","Målvakt C - Koordination från 12 år, bollövningar 1","Fotbollskoordination","Fotbollsfys","Fysövning","de","",0,0,"",""],["2007","Målvakt C - Koordination 9-12 år, övningar med hopprep","Fotbollskoordination","Fotbollsfys","Fysövning","c","",0,0,"",""],["2006","Målvakt C - Koordination 9-12 år, parövningar med boll 1","Fotbollskoordination","Fotbollsfys","Fysövning","c","",0,0,"",""],["1994","Målvakt C - Koordination 6-9 år - utan redskap 2","Fotbollskoordination","Fotbollsfys","Fysövning","bc","",0,0,"",""],["1993","Målvakt C - Koordination 6-9 år - utan redskap 1","Fotbollskoordination","Fotbollsfys","Fysövning","ab","",0,0,"",""],["1991","Målvakt C - Lek - Ambulansleken","Lek","Fotbollsfys","Fysövning","bc","I ”Ambulansleken” markerar man tre ytor på tre gånger tre meter. Dessa ytor är ”sjukhus”.",0,0,"",""],["362","Målvakt C - 9-12 år - Greppteknik - fånga avslut i bröst- och ansiktshöjd (FÖ 3)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","bc","3 barn, 3 konmål 10–15 m mellan de yttre målen och bollar.",3,0,"small",""],["361","Målvakt C - 9-12 år - Greppteknik - fånga avslut längs marken (FÖ 2)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","bc","3 barn, 3 konmål avstånd 10–15 m mellan de yttre målen och bollar.",3,0,"small",""],["360","Målvakt C - 9-12 år - Skott - rädda avslut (SÖ 1)","Förhindra och rädda avslut","Försvarsspel","Spelövning","bc","10 barn, spelplan 25 x 20 m med 2 mål, bollar, koner och västar.",10,0,"big",""],["200","Målvakt C - 6-9 år - Fallteknik - kasta sig och fånga avslut längs marken (FÖ 4)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","bc","2 barn, 2 mål (alternativt konmål, avstånd 5–8 m och bollar.",2,0,"big",""],["199","Målvakt C - 6-9 år - Greppteknik - fånga avslut i midjehöjd (FÖ 3)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","bc","2 barn, 2 mål (alternativt konmål), avstånd 5–8m och bollar.",2,0,"big",""],["196","Målvakt C - 6-9 år - Skott - rädda avslut (SÖ1)","Förhindra och rädda avslut","Försvarsspel","Spelövning","bc","8 barn, spelplan 25 x 20 m med 2 mål, bollar, koner och västar.",8,0,"big",""],["195","Målvakt C - 12-14 år - Igångsättning - speluppbyggnad","Speluppbyggnad","Anfallsspel","Spelövning","de","2 målvakter 12 utespelare, spelplan 50 x 60 m med 2 mål, bollar, koner och västar.",12,2,"big",""],["193","Målvakt C - 9-12 år - Spelmomentträning - Igångsättning - speluppbyggnad","Speluppbyggnad","Anfallsspel","Spelövning","c","6 spelare, spelplan 45 x 35 m med 2 mål, bollar och koner.",6,0,"big",""],["192","Målvakt C - 12-14 år - Speldjup bakåt - speluppbyggnad","Speluppbyggnad","Anfallsspel","Spelövning","cde","2 målvakter, 10 utespelare, spelplan 45 x 35 m med 2 mål, bollar, koner och västar.",10,2,"big",""],["190","Målvakt C - 12-14 år - Spelövning - Friläge - rädda avslut","Förhindra och rädda avslut","Försvarsspel","Spelövning","cde","2 målvakter, 6 utespelare, spelplan 30 x 18 m med 2 mål, bollar, koner och västar.",6,2,"big",""],["53157","TU BU praktik 2: Färdighetsövning 2","Speluppbyggnad","Anfallsspel","Färdighetsövning","cde","11-17 spelare, yta 45x15 meter (ytterzoner 20x15, mittzon 5x15), mål, bollar, koner, västar.",17,0,"",""],["48353","TU BU praktik 2: Färdighetsövning 1","Speluppbyggnad","Anfallsspel","Färdighetsövning","cde","11-17 spelare, yta 27x17m, bollar, västar, koner.",17,0,"",""],["48371","TU BU praktik 2: Färdighetsövning 3","Förhindra speluppbyggnad","Försvarsspel","Färdighetsövning","cde","11-17 spelare, yta 35x12 meter (ytterzoner 15x12, mittzon 5x12), mål, bollar, koner, västar.",17,0,"",""],["48372","TU BU praktik 2: spelövning 1","Speluppbyggnad","Anfallsspel","Spelövning","cde","14 spelare, yta 50-55x30-35 (7v7 plan - retreatlinjer markerar 1/3), mål, bollar, konor, västar.\nFormation för Speluppbyggnad: 2-1-3Fortmation för Förhindra speluppbyggnad: 2-3-1",14,0,"",""],["48377","TU BU praktik 2: spelövning 2","Speluppbyggnad","Anfallsspel","Färdighetsövning","cde","Ca 15 spelare (tre lag + målvakter), yta 27,5x17,5 meter, konor, västar, bollar. \nFormation för Speluppbyggnad: 1-3Fortmation för Förhindra speluppbyggnad: 3-1",15,0,"",""],["48378","TU BU praktik 2: spelövning 3","Förhindra speluppbyggnad","Försvarsspel","Spelövning","cde","14 spelare (2 lag med 6 utespelare + målvakt), yta 50-55x30-35 (7v7 plan - markera retreatlinjer/tredjedelar), 2 mål, bollar, konor, västar.\nFormation för Speluppbyggnad: 2-1-3Fortmation för Förhindra speluppbyggnad: 2-3-1",20,0,"big",""],["55327","TU BU Praktik 4: Färdighetsövning 1","Speluppbyggnad","Anfallsspel","Färdighetsövning","cde","11-17 spelare, yta 27x17m, bollar, västar, koner.",17,0,"",""],["56043","TUBU Praktik 1 - Höftaktivering - höftlyft","Aktivering","Fotbollsuppvärmning – förberedelseträning","Fysövning","de","",0,0,"",""],["56044","TUBU Praktik 1 - Bålaktivering - framstupa diagonallyft","Aktivering","Fotbollsuppvärmning – förberedelseträning","Fysövning","de","",0,0,"",""],["56045","TUBU Praktik 1 - Bålaktivering - sidoplanka, benrörelser framåt och bakåt med det övre respektive undre benet","Aktivering","Fotbollsuppvärmning – förberedelseträning","Fysövning","de","",0,0,"",""],["56046","TUBU Praktik 1 - Bålaktivering - handpromenad","Aktivering","Fotbollsuppvärmning – förberedelseträning","Fysövning","de","",0,0,"",""],["56047","TUBU Praktik 1 - Höftaktivering - förflyttning framåt, bakåt och i sidled i upprätt position med miniband runt knäna","Aktivering","Fotbollsuppvärmning – förberedelseträning","Fysövning","de","",0,0,"",""],["56048","TUBU Praktik 1 - Höftaktivering - förflyttning framåt, bakåt och i sidled i splitposition med miniband runt knäna","Aktivering","Fotbollsuppvärmning – förberedelseträning","Fysövning","de","",0,0,"",""],["56049","TUBU Praktik 1 - Dynamisk rörlighet - sidledsförflyttning med rörlighetsövningar","Fotbollsrörlighet","Fotbollsuppvärmning – förberedelseträning","Fysövning","e","",0,0,"",""],["56050","TUBU Praktik 1 - Dynamisk rörlighet - benpendling","Fotbollsrörlighet","Fotbollsuppvärmning – förberedelseträning","Fysövning","e","",0,0,"",""],["56051","TUBU Praktik 1 - Dynamisk rörlighet - rörlighet med boll","Fotbollsrörlighet","Fotbollsuppvärmning – förberedelseträning","Fysövning","e","",0,0,"",""],["56054","TUBU Praktik 1 - Löpteknik framåt, bakåt och i sidled - marschera","Löpteknik","Fotbollsuppvärmning – förberedelseträning","Fysövning","e","",0,0,"",""],["56055","TUBU Praktik 1 - Löpteknik framåt, bakåt och i sidled - skipping","Löpteknik","Fotbollsuppvärmning – förberedelseträning","Fysövning","e","",0,0,"",""],["56083","TUBU Praktik Fotbollsstyrka - Stabilitet och styrka för bålen – diagonallyft","Fotbollsstyrka","Fotbollsfys","Fysövning","cd","",0,0,"",""],["56084","TUBU Praktik Fotbollsstyrka - Bålaktivering - sidoplanka, benrörelser framåt och bakåt med det övre respektive undre benet","Aktivering","Fotbollsuppvärmning – förberedelseträning","Fysövning","e","",0,0,"",""],["56085","TUBU Praktik Fotbollsstyrka - Stabilitet för bålen – antirotation med medicinboll","Fotbollsstyrka","Fotbollsfys","Fysövning","cd","1 medicinboll",0,0,"",""],["48349","Spelövning 1","Speluppbyggnad","Anfallsspel","Spelövning","c","2 lag om 7 spelare (6 utespelare och 1 målvakt i ena laget och 6 utespelare i det andra laget).Målvakt som inte spelar coachar laget.Byt målvakt efter några anfall. Spelytan: 35x30 meter",19,1,"one",""],["48350","Spelövning 2","Speluppbyggnad","Anfallsspel","Spelövning","c","2 lag om 7 spelare. Spelytan är som spelformen 7 mot 7 (50-55 x 30-35 meter).",7,0,"",""],["55590","TU BU praktik 4: Färdighetsövning 2","Speluppbyggnad","Anfallsspel","Färdighetsövning","cde","11-17 spelare, yta 45x15 meter (ytterzoner 20x15, mittzon 5x15), mål, bollar, koner, västar.",17,0,"",""],["55592","TU BU Praktik 4: Färdighetsövning 3","Förhindra speluppbyggnad","Försvarsspel","Färdighetsövning","cde","11-17 spelare, yta 35x12 meter (ytterzoner 15x12, mittzon 5x12), mål, bollar, koner, västar.",17,0,"",""],["55596","TU BU praktik 4: Spelövning 1","Speluppbyggnad","Anfallsspel","Spelövning","cde","14 spelare, yta 50-55x30-35 (7v7 plan - retreatlinjer markerar 1/3), mål, bollar, konor, västar.\nFormation för Speluppbyggnad: 2-1-3Fortmation för Förhindra speluppbyggnad: 2-3-1",14,0,"",""],["55597","TU BU praktik 4: spelövning 2","Speluppbyggnad","Anfallsspel","Spelövning","cde","Ca 15 spelare (tre lag + målvakter), yta 27,5x17,5 meter, konor, västar, bollar. Formation för Speluppbyggnad: 1-3Fortmation för Förhindra speluppbyggnad: 3-1",15,0,"",""],["55598","TU BU Praktik 4: Spelövning 3","Speluppbyggnad","Anfallsspel","Spelövning","cde","14 spelare (2 lag med 6 utespelare + målvakt), yta 50-55x30-35 (7v7 plan - markera retreatlinjer/tredjedelar), 2 mål, bollar, konor, västar.\nFormation för Speluppbyggnad: 2-1-3Fortmation för Förhindra speluppbyggnad: 2-3-1",20,0,"big",""],["56056","TUBU Praktik 1 - Löpteknik framåt, bakåt och i sidled - mångsteg","Löpteknik","Fotbollsuppvärmning – förberedelseträning","Fysövning","e","",0,0,"",""],["56057","TUBU Praktik 1 - Fotarbete - stegkombinationer över en linje","Fotarbete","Fotbollsuppvärmning – förberedelseträning","Fysövning","e","",0,0,"",""],["56058","TUBU Praktik 1 - Hoppa, landa, löp - olika hopp","Hoppa-landa-löp","Fotbollsuppvärmning – förberedelseträning","Fysövning","e","",0,0,"",""],["56059","TUBU Praktik 1 - Hoppa, landa, löp - hopp med duell","Hoppa-landa-löp","Fotbollsuppvärmning – förberedelseträning","Fysövning","e","",0,0,"",""],["56062","TUBU Praktik 1 - Hoppa, landa, löp - motståndsband - sidledförflyttning med fokus på det följande benet","Hoppa-landa-löp","Fotbollsuppvärmning – förberedelseträning","Fysövning","e","",0,0,"",""],["56060","TUBU Praktik 1 - Hoppa, landa, löp - motståndsband - marschera","Hoppa-landa-löp","Fotbollsuppvärmning – förberedelseträning","Fysövning","e","",0,0,"",""],["56061","TUBU Praktik 1 - Hoppa, landa, löp - motståndsband - mångsteg","Hoppa-landa-löp","Fotbollsuppvärmning – förberedelseträning","Fysövning","e","",0,0,"",""],["56063","TUBU Praktik 1 - Hoppa, landa, löp - motståndsband - sidledförflyttning med översteg","Hoppa-landa-löp","Fotbollsuppvärmning – förberedelseträning","Fysövning","e","",0,0,"",""],["56067","TUBU Praktik Fotbollsstyrka - Styrkeövning - utfallssteg framåt, i sidled och bakåt","Fotbollsstyrka","Fotbollsfys","Fysövning","e","",0,0,"",""],["56068","TUBU Praktik Fotbollsstyrka - Styrkeövning - enbensknäböj på bänk","Fotbollsstyrka","Fotbollsfys","Fysövning","e","",0,0,"",""],["56069","TUBU Praktik Fotbollsstyrka - Styrkeövning - enbensknäböj med bakre foten på en bänk","Fotbollsstyrka","Fotbollsfys","Fysövning","e","",0,0,"",""],["56070","TUBU Praktik Fotbollsstyrka - Styrkeövning - knäböj med skivstång fram","Fotbollsstyrka","Fotbollsfys","Fysövning","e","",0,0,"",""],["56071","TUBU Praktik Fotbollsstyrka - Styrkeövning - enarmsdrag med motståndsband","Fotbollsstyrka","Fotbollsfys","Fysövning","e","",0,0,"",""],["56072","TUBU Praktik Fotbollsstyrka - Styrkeövning - hängande rodd och chins","Fotbollsstyrka","Fotbollsfys","Fysövning","e","",0,0,"",""],["56074","TUBU Praktik Fotbollsstyrka - Styrkeövning - hamstringsdrag på balansboll","Fotbollsstyrka","Fotbollsfys","Fysövning","e","",0,0,"",""],["56076","TUBU Praktik Fotbollsstyrka - Höftaktivering - höftlyft","Aktivering","Fotbollsuppvärmning – förberedelseträning","Fysövning","de","",0,0,"",""],["56077","TUBU Praktik Fotbollsstyrka - Dragrörelse med benen – enbensmarklyft med hantelpress","Fotbollsstyrka","Fotbollsfys","Fysövning","cd","1 Hantel eller kettlebell",0,0,"",""],["56078","TUBU Praktik Fotbollsstyrka - Styrketräning - armböjning - push up","Fotbollsstyrka","Fotbollsfys","Fysövning","e","",0,0,"",""],["56079","TUBU Praktik Fotbollsstyrka - Styrkeövning - enarmsbänkpress med hantel","Fotbollsstyrka","Fotbollsfys","Fysövning","e","",0,0,"",""],["56080","TUBU Praktik Fotbollsstyrka - Styrkeövning - enarmspress i joystick","Fotbollsstyrka","Fotbollsfys","Fysövning","e","",0,0,"",""],["56081","TUBU Praktik Fotbollsstyrka - Bålaktivering - handpromenad","Aktivering","Fotbollsuppvärmning – förberedelseträning","Fysövning","e","",0,0,"",""],["56082","TUBU Praktik Fotbollsstyrka - Stabilitet och styrka för bålen – rulla-fällkniv-rulla","Fotbollsstyrka","Fotbollsfys","Fysövning","cd","",0,0,"",""],["56064","TUBU Praktik 1 - Hoppa, landa, löp - fotbollscirkel med hoppa, landa, löpa från fyra håll","Hoppa-landa-löp","Fotbollsuppvärmning – förberedelseträning","Fysövning","e","",0,0,"",""],["412","Färdighetsövning 1 - press och täckning","Förhindra speluppbyggnad","Försvarsspel","Färdighetsövning","cde","8 spelare, yta 30 x 20 meter, bollar, koner och västar.",8,0,"",""],["414","Färdighetsövning 2 - press och täckning","Förhindra speluppbyggnad","Försvarsspel","Färdighetsövning","cde","8 spelare, yta 25 x 15 meter, bollar, koner och västar.",8,0,"",""],["415","Spelövning 2 - press och täckning","Förhindra speluppbyggnad","Försvarsspel","Spelövning","cde","2 målvakter 8 utespelare, spelplan 35x 40 meter med 2 mål, bollar, koner och västar.",8,2,"big",""],["1546","Speluppbyggnad - grundförutsättningar i anfallsspel passningsspel 1","Speluppbyggnad","Anfallsspel","Färdighetsövning","cde","12 spelare, yta 40 x 20 meter, bollar, koner och västar.",12,0,"",""],["413","Spelövning 1 - press och täckning","Förhindra speluppbyggnad","Försvarsspel","Spelövning","cde","2 målvakter, 8 utespelare, spelplan 35 x 20 meter med 2 mål, bollar, koner och västar.",8,2,"big",""],["1548","Speluppbyggnad - grundförutsättningar i anfallsspel passningsspel 2","Speluppbyggnad","Anfallsspel","Spelövning","cde","2 målvakter, 12 utespelare, spelplan 50 x 40 meter med 2 mål, bollar, koner och västar.",12,2,"big",""],["1549","Speluppbyggnad - grundförutsättningar i anfallsspel passningsspel 3","Speluppbyggnad","Anfallsspel","Spelövning","cd","2 målvakter, 16 utespelare, spelplan 70 x 40 meter med 2 mål, bollar, koner och västar.",16,2,"big",""],["1551","Speluppbyggnad - spelbarhet och spelavstånd 2","Speluppbyggnad","Anfallsspel","Färdighetsövning","cde","12 spelare, yta 30 x 25 meter, bollar, koner och västar.",12,0,"",""],["1552","Speluppbyggnad - spelbarhet och spelavstånd 3","Speluppbyggnad","Anfallsspel","Färdighetsövning","cde","8 spelare, yta 25 x 20 meter, bollar, koner och västar.",8,0,"",""],["1553","Speluppbyggnad - speldjup","Speluppbyggnad","Anfallsspel","Färdighetsövning","cd","8 spelare, yta 35 x 20 meter, bollar och koner.",8,0,"",""],["1555","Speluppbyggnad - uppflyttning","Speluppbyggnad","Anfallsspel","Spelövning","cde","12 spelare, spelplan 50 x 40 meter, bollar, koner och västar.",12,0,"",""],["1556","Speluppbyggnad - uppflyttning 2","Speluppbyggnad","Anfallsspel","Spelövning","cde","12 spelare, spelplan 50 x 40 meter med 6 små mål, bollar, koner och västar.",12,0,"",""],["1557","Speluppbyggnad - spelvändning","Speluppbyggnad","Anfallsspel","Färdighetsövning","cde","6 spelare, yta 50 x 40 meter, bollar och koner.",6,0,"",""],["1558","Speluppbyggnad - spelvändning 2","Speluppbyggnad","Anfallsspel","Spelövning","cde","2 målvakter, 12 utespelare, spelplan 50 x 60 meter med 2 mål, bollar, koner och västar.",12,2,"big",""],["207","Spelövning 2 - djupledsspel","Komma till avslut och göra mål","Anfallsspel","Spelövning","cd","2 målvakter, 8 utespelare, spelplan 70 x 40 meter med 2 mål, bollar, koner och västar.",8,2,"big",""],["208","Spelövning 3 - djupledsspel","Komma till avslut och göra mål","Anfallsspel","Spelövning","cde","2 målvakter, 8 utespelare, spelplan 40 x 25 meter med 2 mål, bollar, koner och västar.",8,2,"big",""],["408","Färdighetsövning 1 - press","Förhindra speluppbyggnad","Försvarsspel","Färdighetsövning","cde","4 spelare, yta 20 x 10 meter, bollar, koner och västar.",4,0,"",""],["409","Spelövning 1 - press","Förhindra speluppbyggnad","Försvarsspel","Spelövning","cd","8 spelare, spelplan 25 x 20 meter, bollar, koner och västar.",8,0,"",""],["411","Spelövning 2 - press","Förhindra speluppbyggnad","Försvarsspel","Spelövning","cde","2 målvakter, 8 spelare, spelplan 35 x 40 meter med 2 mål, bollar, koner och västar.",8,2,"big",""],["547","Fotbollsfys - koordination - rytmkänsla","Fotbollskoordination","Fotbollsfys","Fysövning","cd","",0,0,"",""],["548","Fotbollsfys - koordination - öga-hand och öga-fot-koordination","Fotbollskoordination","Fotbollsfys","Fysövning","cd","",0,0,"",""],["550","Fotbollsfys - koordination - balans och fotstyrka","Fotbollskoordination","Fotbollsfys","Fysövning","cd","",0,0,"",""],["552","Fotbollsstyrka - hoppstyrketräning","Fotbollsstyrka","Fotbollsfys","Fysövning","cd","",0,0,"",""],["554","Fotbollsstyrka - hopp med duell","Fotbollsstyrka","Fotbollsfys","Fysövning","cd","",0,0,"",""],["555","Fotbollsstyrka - fånga medicinboll","Fotbollsstyrka","Fotbollsfys","Fysövning","cd","",0,0,"",""],["556","Fotbollsstyrka - kasta medicinboll","Fotbollsstyrka","Fotbollsfys","Fysövning","cd","",0,0,"",""],["410","Färdighetsövning 2 - press","Förhindra speluppbyggnad","Försvarsspel","Färdighetsövning","cde","4 spelare, yta 20 x 10 meter, bollar, koner och västar.",4,0,"",""],["52","Färdighetsövning 2 - överlappning","Komma till avslut och göra mål","Anfallsspel","Färdighetsövning","de","2 målvakter, 12 utespelare, yta 45 x 40 meter med 2 mål, bollar, koner och västar.",12,2,"big",""],["48","Färdighetsövning 2 - väggspel","Komma till avslut och göra mål","Anfallsspel","Färdighetsövning","cd","2 målvakter, 12 utespelare, yta 40 x 25 meter med 2 mål, bollar, koner och västar.",12,2,"big",""],["42","Färdighetsövning 1 - spelbredd och speldjup","Speluppbyggnad","Anfallsspel","Färdighetsövning","cde","12 spelare, yta 45 x 30 meter, bollar och koner.",12,0,"",""],["39","Spelövning 2 - spelbarhet och spelavstånd","Speluppbyggnad","Anfallsspel","Spelövning","cde","2 målvakter, 12 utespelare, spelplan 50 x 40 meter med 2 mål, bollar, koner och västar.",12,2,"big",""],["36","Färdighetsövning 1 - spelbarhet och spelavstånd","Speluppbyggnad","Anfallsspel","Färdighetsövning","cde","6 spelare, yta 12 x 9 meter (9 delytor om vardera 4 x 3 meter), bollar, västar och koner.",6,0,"",""],["1925","Spelövning 1 - kontring","Kontring","Anfallsspel","Spelövning","cde","2 målvakter, 12 utespelare, spelplan 70 x 30 meter, 10 meter djup mittzon, med 2 mål, bollar, koner och västar.",12,2,"big",""],["206","Spelövning 1 - djupledsspel","Komma till avslut och göra mål","Anfallsspel","Spelövning","cde","8 spelare, spelplan 50 x 30 meter, bollar, koner och västar.",8,0,"",""],["205","Färdighetsövning 1 - djupledsspel","Komma till avslut och göra mål","Anfallsspel","Färdighetsövning","cde","8 spelare, yta 30 x 25 meter, bollar och koner.",8,0,"",""],["54","Spelövning 2 - överlappning","Komma till avslut och göra mål","Anfallsspel","Spelövning","de","2 målvakter, 12 utespelare, spelplan 50 x 60 meter med 2 mål, bollar, koner och västar.",12,2,"big",""],["53","Spelövning 1 - överlappning","Komma till avslut och göra mål","Anfallsspel","Spelövning","cd","2 målvakter, 12 utespelare, spelplan 45 x 60 meter med 2 mål, bollar, koner och västar.",12,2,"big",""],["51","Färdighetsövning 1 - överlappning","Komma till avslut och göra mål","Anfallsspel","Färdighetsövning","cd","12 spelare, yta 45 x 30 meter, bollar och koner.",12,0,"",""],["50","Spelövning 2 - väggspel","Komma till avslut och göra mål","Anfallsspel","Spelövning","cde","2 målvakter, 12 utespelare, spelplan 50 x 40 meter med 2 mål, bollar, koner och västar.",12,2,"big",""],["49","Spelövning 1 - väggspel","Komma till avslut och göra mål","Anfallsspel","Spelövning","cde","2 målvakter, 12 utespelare, spelplan 80 x 40 meter med 2 mål, bollar, koner och västar.\nMittzon 40 x 40 meter.",12,2,"big",""],["47","Spelövning 3 - spelbredd och speldjup","Speluppbyggnad","Anfallsspel","Spelövning","cde","2 målvakter, 12 utespelare, spelplan 50 x 60 meter med 2 mål, bollar, koner och västar.",12,2,"big",""],["46","Färdighetsövning 1 - väggspel","Komma till avslut och göra mål","Anfallsspel","Färdighetsövning","cd","6 spelare, yta 25 x 15 meter, bollar, koner och västar.",6,0,"",""],["44","Spelövning 2 - spelbredd och speldjup","Speluppbyggnad","Anfallsspel","Spelövning","cde","2 målvakter, 12 utespelare, spelplan 50 x 60 meter, bollar, koner och västar.",12,2,"big",""],["43","Spelövning 1 - spelbredd och speldjup","Speluppbyggnad","Anfallsspel","Spelövning","cde","12 spelare, spelplan 40 x 30 meter, bollar, koner och västar.",12,0,"",""],["41","Höja explosiviteten i fotbollsaktioner - Fotbollssprint 2","Explosiv träning","Fotbollsfys","Fysövning","cde","10 utespelare, spelplan 20 x 15 meter med 2 små mål vid varje kortsida, bollar och koner.",10,0,"",""],["40","Höja explosiviteten i fotbollsaktioner - Fotbollssprint 1","Explosiv träning","Fotbollsfys","Fysövning","cde","1 målvakt, 10 utespelare, spelplan 50 x 30 meter med 1 mål, 2 små konmål, bollar och koner.",10,1,"small",""],["38","Spelövning 1 - spelbarhet och spelavstånd","Speluppbyggnad","Anfallsspel","Spelövning","cde","12 spelare, spelplan 50 x 40 meter med 9 stycken små mål, bollar, koner och västar.",12,0,"",""],["37","Färdighetsövning 2 - spelbarhet och spelavstånd","Speluppbyggnad","Anfallsspel","Färdighetsövning","cde","12 spelare, yta 35 x 25 meter, bollar, koner och västar.",12,0,"",""],["35701","Futsal - Boxplay - SÖ 3","Förhindra och rädda avslut","Försvarsspel","Spelövning","de","1 målvakt, 9 utespelare, spelplan 20 x 20 meter med 1 mål, bollar, koner och västar.",9,1,"one",""],["35768","Futsal - Göra mål, \"tåpaj\" - FÖ 2","Komma till avslut och göra mål","Anfallsspel","Färdighetsövning","de","2 målvakter, 6 utespelare, yta 20 x 20 meter med 1 mål, bollar och koner.",6,2,"big",""],["35798","Futsal - Speluppbyggnad, ett eller flera tillslag - SÖ 1","Speluppbyggnad","Anfallsspel","Spelövning","de","10 utespelare, spelplan 20 x 20 meter, bollar, västar och koner.",10,0,"",""],["23419","FS teori - Glädje, ansträngning och lärande","","","","abc","",0,0,"",""],["23480","FS teori - Barns och ungdomars villkor","","","","abc","",0,0,"",""],["23413","FS teori - Fair Play","","","","abc","",0,0,"",""],["23484","FS - Spelarna väljer valfri lek","Lek","Fotbollsfys","Fysövning","abc","",0,0,"",""],["8153","FS - Färdighetsövning Driva","Speluppbyggnad","Anfallsspel","Färdighetsövning","abc","6 barn, yta 15 x 15 meter, bollar och koner",6,0,"","Frågeexempel och instruktioner"],["8157","FS - Bollstafett","Lek","Fotbollsfys","Färdighetsövning","abc","Dela in barnen i lag med fyra till sex i varje lag och en boll per lag. Be barnen ställa sig på ett led med någon meters mellanrum. Markera med koner där förste och siste spelare ska stå.",0,0,"",""],["8163","FS - Färdighetsövning skjuta","Komma till avslut och göra mål","Anfallsspel","Färdighetsövning","b","8 barn, 2 mål avstånd 20 meter, bollar och koner.",8,0,"big",""],["11257","FS - Färdighetsövning Driva 2","Speluppbyggnad","Anfallsspel","Färdighetsövning","abc","12 barn, yta 20 x 20 meter, bollar, koner och västar.",12,0,"",""],["11340","FS - Spelövning Rädda distansskott","Förhindra och rädda avslut","Försvarsspel","Spelövning","bc","6 utespelare och 2 målvakter, spelplan 25 x 20 m med 2 mål, bollar, koner och västar.",6,2,"big",""],["11505","FS - Spelövning Ta bollen","Förhindra speluppbyggnad","Försvarsspel","Spelövning","bc","6 barn, spelplan 20 x 15 meter med 2 mål, bollar, koner och västar.",6,0,"big",""],["22966","FS - Pendelspel i två lag","Speluppbyggnad","Anfallsspel","Spelövning","bc","Spelare, 2 bollar, yta 15x12 m (ca), västar.",0,0,"",""],["22973","FS - Passningsspel med High Five","Speluppbyggnad","Anfallsspel","Spelövning","bc","Spelare, 1-2 bollar, yta 15x12 m (ca).",0,0,"",""],["22981","FS - Nummerboll med press","Speluppbyggnad","Anfallsspel","Spelövning","bc","Spelare, 1-2 bollar, yta 15x12 m (ca).",0,0,"",""],["22982","FS - En mot en","Kontring","Anfallsspel","Spelövning","abc","Spelare, bollar, yta 15x12 (ca), konor.",0,0,"","Anfall|Försvar"],["22983","FS - Behålla bollen","Speluppbyggnad","Anfallsspel","Spelövning","abc","Spelare, bollar, yta 15x12 (ca - variera beroende på antal spelare och övningens syfte), konor, västar.",0,0,"",""],["22984","FS - Fyra hörn","Speluppbyggnad","Anfallsspel","Färdighetsövning","abc","Yta 15x12 m (ca), spelare, bollar, konor.",0,0,"",""],["22985","FS - Fotbollstennis","Fotbollskoordination","Fotbollsfys","Färdighetsövning","abc","Spelare och bollar.",0,0,"",""],["23195","FS - Spel 2","Speluppbyggnad","Anfallsspel","Spelövning","abc","Spelare, boll, västar, koner, mål.",0,0,"",""],["23196","FS - Spel 3","Speluppbyggnad","Anfallsspel","Spelövning","abc","Spelare, boll, västar, koner, mål.",0,0,"",""],["23199","FS - Spel 3 vs 3","Speluppbyggnad","Anfallsspel","Spelövning","a","Spelare, boll, västar, koner, mål.",0,0,"",""],["23200","FS - Spel 5 vs 5","Speluppbyggnad","Anfallsspel","Spelövning","b","Spelare, boll, västar, koner, mål.",0,0,"",""],["23201","FS - Spel 7 vs 7","Speluppbyggnad","Anfallsspel","Spelövning","c","Spelare, boll, västar, koner, mål.",0,0,"",""],["10560","FS - Färdighetsövning Tjuv och polis","Speluppbyggnad","Anfallsspel","Färdighetsövning","ab","10 barn, yta 20 x 20 meter, bollar, koner, västar.",10,0,"",""],["11336","FS - Färdighetsövning vända (Rävar och bönder)","Speluppbyggnad","Anfallsspel","Färdighetsövning","abc","10 barn, yta 25 x 20 meter, bollar och koner.",10,0,"",""],["10570","FS - Färdighetsövning Skjuta","Komma till avslut och göra mål","Anfallsspel","Färdighetsövning","abc","8 barn, yta 20 x 20 meter, bollar, koner och västar.",8,0,"",""],["10574","FS - Spelövning Ta bollen","Förhindra speluppbyggnad","Försvarsspel","Spelövning","bc","6 barn, spelplan 20 x 15 meter med 2 mål, bollar, koner och västar.",6,0,"big",""],["10577","FS - Färdighetsövning Ta bollen","Förhindra speluppbyggnad","Försvarsspel","Färdighetsövning","abc","8 barn, yta 15 x 15 meter, bollar, koner och västar.",8,0,"",""],["10620","FS - Färdighetsövning Väggspel","Komma till avslut och göra mål","Anfallsspel","Färdighetsövning","c","8 barn, 2 mål, avstånd 30 meter, bollar och västar.",8,0,"big",""],["10626","FS - Bollstafett","Lek","Fotbollsfys","Fysövning","abc","",0,0,"",""],["10630","FS - Stafett över - under","Lek","Fotbollsfys","Fysövning","abc","",0,0,"",""],["10669","FS - Spelövning Rädda avslut","Förhindra och rädda avslut","Försvarsspel","Spelövning","bc","6 utespelare och 2 målvakter, 2 mål avstånd 20–25 m och bollar.",6,2,"big",""],["10761","FS - Färdighetsövning Rädda avslut och skott","Förhindra och rädda avslut","Försvarsspel","Spelövning","bc","4 barn, 2 mål avstånd 20-25 m och bollar.",4,0,"big",""],["10768","FS - Bollstafett 2","Lek","Fotbollsfys","Fysövning","abc","Det här är en bollstafett med fyra till sex spelare i varje lag.",6,0,"",""],["22862","FS - Spel 1","Speluppbyggnad","Anfallsspel","Spelövning","abc","Spelare, boll, västar, koner, mål.",0,0,"",""],["22863","FS - Inte passa framåt","Speluppbyggnad","Anfallsspel","Spelövning","bc","Spelare, boll, yta cirka 15 x 12 meter, konor och västar.",0,0,"",""],["22958","FS - Fotbollskubb","Lek","Fotbollsfys","Färdighetsövning","abc","2-8 spelare, bollar, yta 15x12 m (ca), konor.",8,0,"",""],["22961","FS - Bowling","Komma till avslut och göra mål","Anfallsspel","Färdighetsövning","abc","2-3 spelare, bollar, yta 10x2 m (ca), konor.",3,0,"",""],["22963","FS - Prickboll","Komma till avslut och göra mål","Anfallsspel","Färdighetsövning","abc","Spelare, bollar, yta 15x12 m (ca).",0,0,"",""],["22965","FS - Inte nudda boll","Hoppa-landa-löp","Fotbollsuppvärmning – förberedelseträning","Färdighetsövning","abc","Spelare, bollar, yta 15x12 (ca).",0,0,"",""],["22979","FS - Nummerboll målvakt","Speluppbyggnad","Anfallsspel","Färdighetsövning","bc","Spelare, 1-2 bollar, yta 15x12 m (ca).",0,0,"",""],["22907","FS - Gul och Blå","Explosiv träning","Fotbollsfys","Färdighetsövning","abc","Spelare, bollar, yta 15x12 (ca), koner i två färger.",0,0,"",""],["23411","FS teori - Hållbart idrottande","","","","abc","",0,0,"",""],["23407","FS teori - Fotboll för alla","","","","abc","",0,0,"",""],["22967","FS - Pendelspel Grund","Speluppbyggnad","Anfallsspel","Spelövning","bc","Spelare, bollar, yta 15x12 m (ca).",0,0,"",""],["22909","FS - Tom och Jerry","Lek","Fotbollsfys","Färdighetsövning","abc","Spelare, bollar, yta 15x12 m (ca), konor, västar.",0,0,"",""],["22908","FS - Rädd om fötterna","Lek","Fotbollsfys","Färdighetsövning","abc","Spelare, bollar, yta 15x12 m (ca), västar, koner.",0,0,"",""],["22905","FS - Fånga eller nicka","","","Färdighetsövning","c","Spelare, bollar.",0,0,"",""],["22904","FS - Knock out","Speluppbyggnad","Anfallsspel","Färdighetsövning","abc","Spelare, bollar, yta 15x12 (ca), konor, västar.",0,0,"",""],["22903","FS - En mot en i yta","Speluppbyggnad","Anfallsspel","Spelövning","abc","Spelare, bollar, yta cirka 15x12 meter, koner.",0,0,"",""],["10615","FS - Parfotboll","Speluppbyggnad","Anfallsspel","Spelövning","bc","12 barn, spelplan 25 x 20 meter med 2 små mål, bollar, koner och västar.",12,0,"",""],["10590","FS - Färdighetsövning Spelbarhet","Speluppbyggnad","Anfallsspel","Färdighetsövning","bc","8 barn, yta 20 x 15 meter, bollar, koner och västar.",8,0,"",""],["10583","FS - Färdighetsövning Markera","Förhindra speluppbyggnad","Försvarsspel","Färdighetsövning","bc","4 barn, yta 15 x 10 meter, bollar, koner och västar.",4,0,"",""],["65534","MV B, Ö10, Mellanstort spel - Inlägg","Förhindra och rädda avslut","Försvarsspel","Spelövning","de","2 målvakter, 9 utespelare, yta 30 x 65 meter med 2 mål, bollar, koner och västar.",9,2,"big",""],["65533","MV B, Ö9, Smålagsspel - Inllägg","Förhindra och rädda avslut","Försvarsspel","Spelövning","de","2 målvakter, 7 utespelare, yta 40 x 65 meter med 2 mål, bollar, koner och västar",7,2,"big",""],["65532","MV B, Ö8, Specialträning - Inlägg","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","de","4 målvakter, yta 30 x 65 meter med 2 mål, bollar, koner och västar.",0,4,"big",""],["65530","MV B, Ö7, Mellanstort spel - Speldjup bakåt / Inspark","Speluppbyggnad","Anfallsspel","Spelövning","de","2 målvakter, 9 utespelare, yta 50 x 25 meter med 2 mål, bollar, koner och västar.",9,2,"big","Rörelse för att|Värdera och variera"],["65529","MV B, Ö6, Specialträning - Speldjup bakåt/inspark","Speluppbyggnad","Anfallsspel","Färdighetsövning","de","4 målvakter, yta 40 x 40 meter med 2 mål och bollar.",0,4,"big","Rörelse för att|Värdera och variera"],["65527","MV B, Ö5, Smålagsspel - Djupledsspel och frilägen","Förhindra och rädda avslut","Försvarsspel","Spelövning","de","2 målvakter, 4 utespelare, yta 40 x 25 meter med 1 mål, bollar, koner och västar.",4,2,"big",""],["65525","MV B, Ö4, Specialträning - Djupledsspel och frilägen","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","de","4 målvakter, yta 16 x 20 meter med 1 mål, bollar, koner och västar.",0,4,"small",""],["65521","MV B, Ö3, Smålagsspel - Skott","Förhindra och rädda avslut","Försvarsspel","Spelövning","de","2 målvakter, yta 30 x 40 meter med 1 mål, bollar, koner och västar.",0,2,"big",""],["65520","MV B, Ö2, Specialträning - Skott","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","cde","4 målvakter, yta 35 x 40 meter med 1 mål, bollar och koner.",0,4,"small",""],["65518","MV B, Ö1, Förberedelseträning - Skott","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","cde","4 målvakter, yta 20 x 20 meter med 1 mål och bollar.",0,4,"small",""],["2118","Målvakt B - Hoppa-landa-löp","Hoppa-landa-löp","Fotbollsuppvärmning – förberedelseträning","Fysövning","de","",0,0,"",""],["2117","Målvakt B - Stegkombinationer över en linje","Fotarbete","Fotbollsuppvärmning – förberedelseträning","Fysövning","de","",0,0,"",""],["2116","Målvakt B - Stegkombinationer i stege","Fotarbete","Fotbollsuppvärmning – förberedelseträning","Fysövning","de","",0,0,"",""],["2112","Målvakt B - Mångsteg","Löpteknik","Fotbollsuppvärmning – förberedelseträning","Fysövning","de","",0,0,"",""],["2111","Målvakt B - Skipping","Löpteknik","Fotbollsuppvärmning – förberedelseträning","Fysövning","de","",0,0,"",""],["2109","Målvakt B - Marschera","Löpteknik","Fotbollsuppvärmning – förberedelseträning","Fysövning","de","",0,0,"",""],["2107","Målvakt B - Klockan med handen","Aktivering","Fotbollsuppvärmning – förberedelseträning","Fysövning","de","",0,0,"",""],["2106","Målvakt B - Handpromenad","Aktivering","Fotbollsuppvärmning – förberedelseträning","Fysövning","de","",0,0,"",""],["2105","Målvakt B - Förflyttning framåt, bakåt och i sidled med gummiband runt knäna","Aktivering","Fotbollsuppvärmning – förberedelseträning","Fysövning","de","1 gummiband per person",0,0,"",""],["2058","Målvakt B - Rörlighet med boll","Fotbollsrörlighet","Fotbollsfys","Fysövning","de","Parvis med en boll per par.",0,0,"",""],["2057","Målvakt B - Häckrörlighet","Fotbollsrörlighet","Fotbollsfys","Fysövning","de","",0,0,"",""],["2056","Målvakt B - Armbåge ner-upp","Fotbollsrörlighet","Fotbollsfys","Fysövning","de","",0,0,"",""],["2055","Målvakt B - Benpendlingar","Fotbollsrörlighet","Fotbollsfys","Fysövning","de","",0,0,"",""],["2053","Målvakt B - Sidledsförflyttning med rörlighetsövningar","Fotbollsrörlighet","Fotbollsfys","Fysövning","de","",0,0,"",""],["2051","Målvakt B - Sidledsförflyttning med fokus på det ledande benet","Explosiv träning","Fotbollsfys","Fysövning","de","1 Motsåndsband, 2 målvakter",0,2,"big",""],["2049","Målvakt B - Sidledsförflyttning med översteg","Explosiv träning","Fotbollsfys","Fysövning","de","1 Motståndsband, 2 målvakter",0,2,"big",""],["2048","Målvakt B - Sidledsförflyttning med fokus på det följande benet","Explosiv träning","Fotbollsfys","Fysövning","de","1 Motståndsband, 2 målvakter",0,2,"big",""],["2047","Målvakt B - Mångsteg","Explosiv träning","Fotbollsfys","Fysövning","de","1 Motståndsband, 2 Målvakter",0,2,"big",""],["2045","Målvakt B - Marschering","Explosiv träning","Fotbollsfys","Fysövning","de","1 Motståndsband, 2 Målvakter",0,2,"big",""],["2042","Målvakt B - Stabilitet för bålen – antirotation med medicinboll","Fotbollsstyrka","Fotbollsfys","Fysövning","de","1 medicinboll",0,0,"",""],["2041","Målvakt B - Stabilitet och styrka för bålen – rulla-fällkniv-rulla","Fotbollsstyrka","Fotbollsfys","Fysövning","de","",0,0,"",""],["2040","Målvakt B - Stabilitet och styrka för bålen – diagonallyft","Fotbollsstyrka","Fotbollsfys","Fysövning","de","",0,0,"",""],["2039","Målvakt B - Dragrörelse med benen – enbensmarklyft med hantelpress","Fotbollsstyrka","Fotbollsfys","Fysövning","de","1 Hantel eller kettlebell",0,0,"",""],["2038","Målvakt B - Dragrörelse med benen – hamstringsdrag på balansboll","Fotbollsstyrka","Fotbollsfys","Fysövning","de","Balansboll",0,0,"",""],["2036","Målvakt B - Pressrörelse med benen – enbensknäböj på bänk","Fotbollsstyrka","Fotbollsfys","Fysövning","de","Hantlar, bänk",0,0,"",""],["2035","Målvakt B - Pressrörelse med benen – utfallssteg framåt och bakåt","Fotbollsstyrka","Fotbollsfys","Fysövning","de","",0,0,"",""],["2034","Målvakt B - Dragrörelser med armarna - hängande rodd och chins","Fotbollsstyrka","Fotbollsfys","Fysövning","de","",0,0,"",""],["2033","Målvakt B - Pressrörelser med armarna","Fotbollsstyrka","Fotbollsfys","Fysövning","de","",0,0,"",""],["2031","Målvakt B - Kasta medicinboll","Fotbollsstyrka","Fotbollsfys","Fysövning","de","1 medicinboll",0,0,"",""],["2029","Målvakt B - Fånga medicinboll","Fotbollsstyrka","Fotbollsfys","Fysövning","de","1 Medicinboll, 2 Målvakter",0,2,"big",""],["2026","Målvakt B - Hoppstyrketräning","Fotbollsstyrka","Fotbollsfys","Fysövning","de","",0,0,"",""],["2024","Målvakt B - Koordination parvis","Fotbollskoordination","Fotbollsfys","Fysövning","cde","Tennisbollar",0,0,"",""],["1928","Målvakt B - Koordination med små bollar","Fotbollskoordination","Fotbollsfys","Fysövning","cde","Mindre bollar exempelvis tennisbollar.",0,0,"",""],["109","Igångsättning - Spelövning 2","Speluppbyggnad","Anfallsspel","Spelövning","de","2 målvakter, 14 utespelare, spelplan 75 x 60 meter med 2 mål, bollar koner och västar.",14,2,"big",""],["108","Igångsättning - Spelövning 1","Speluppbyggnad","Anfallsspel","Spelövning","de","2 målvakter, 14 utespelare, spelplan 70 x 60 meter med 2 mål, bollar, koner och västar.",14,2,"big",""],["107","Igångsättning - Färdighetsövning 2","Speluppbyggnad","Anfallsspel","Färdighetsövning","de","3 målvakter, 25 x 50 meter med 1 mål och bollar.",0,3,"one",""],["106","Igångsättning - Färdighetsövning 1","Speluppbyggnad","Anfallsspel","Färdighetsövning","de","3 målvakter, 50 x 60 meter med 1 mål och bollar.",0,3,"one",""],["105","Speldjup bakåt - Spelövning","Speluppbyggnad","Anfallsspel","Spelövning","cde","2 målvakter, 10 utespelare, spelplan 50 x 40 meter med 2 mål, bollar, västar och koner.",10,2,"big",""],["104","Speldjup bakåt - Spelmomentövning 3","Speluppbyggnad","Anfallsspel","Spelövning","de","3 målvakter, 4 utespelare, spelplan 60 x 60 meter med 2 mål, bollar och koner.",4,3,"big",""],["103","Speldjup bakåt - Spelmomentövning 2","Speluppbyggnad","Anfallsspel","Spelövning","de","3 målvakter, 4 utespelare, 2 mål, avstånd 70–80 meter, bollar, koner och västar.",4,3,"big",""],["102","Speldjup bakåt - Spelmomentövning 1","Speluppbyggnad","Anfallsspel","Spelövning","cde","2 målvakter, 2 utespelare, yta 30 x 30 meter med 2 mål, bollar och koner.",2,2,"big",""],["101","Speldjup bakåt - Färdighetsövning 1","Speluppbyggnad","Anfallsspel","Färdighetsövning","cde","3 målvakter, yta 40 x 40 meter med 2 mål, bollar och koner.",0,3,"big",""],["100","Anfallsspel - Speluppbyggnad/Kontring - Igångsättning - Spelmomentövning","Kontring","Anfallsspel","Spelövning","de","3 målvakter, 14 utespelare, spelplan 70 x 40 meter med 2 mål, bollar, koner och västar.",14,3,"big",""],["99","Anfallsspel - Speluppbyggnad/Kontring - Igångsättning - Spelövning 2","Speluppbyggnad","Anfallsspel","Spelövning","de","2 målvakter, 12 utespelare, spelplan 100 x 40 meter med 2 mål, bollar, koner och västar.",12,2,"big",""],["98","Anfallsspel - Speluppbyggnad/Kontring - Igångsättning - Spelövning 1","Speluppbyggnad","Anfallsspel","Spelövning","cde","2 målvakter, 12 utespelare, spelplan 50 x 60 meter med 2 mål, bollar, koner och västar.",12,2,"big",""],["97","Anfallsspel - Speluppbyggnad/Kontring - Igångsättning - Färdighetsövning 3","Speluppbyggnad","Anfallsspel","Färdighetsövning","de","3 målvakter, 2 mål, avstånd 40–60 meter och bollar.",0,3,"big",""],["95","Anfallsspel - Speluppbyggnad/Kontring - Igångsättning - Färdighetsövning 1","Speluppbyggnad","Anfallsspel","Färdighetsövning","cde","3 målvakter, 2 mål, avstånd 20 meter, bollar och koner.",0,3,"big",""],["96","Anfallsspel - Speluppbyggnad/Kontring - Igångsättning - Färdighetsövning 2","Speluppbyggnad","Anfallsspel","Färdighetsövning","de","3 målvakter, 2 mål avstånd 30–40 meter och bollar.",0,3,"big",""],["94","Anfallsspel - Speluppbyggnad - Speldjup bakåt - Spelövning 2","Speluppbyggnad","Anfallsspel","Spelövning","cde","3 målvakter, 10 utespelare, spelplan 60 x 40 meter med 2 mål , bollar, koner och västar.",10,3,"big",""],["93","Målvakt B - Speldjup bakåt - speluppbyggnad (SÖ 1)","Speluppbyggnad","Anfallsspel","Spelövning","cde","3 målvakter, 10 utespelare, spelplan 60 x 40 meter med 2 mål, bollar, västar och koner.",10,3,"big",""],["92","Målvakt B - Speldjup bakåt - ta emot bollen med låret och passa med vristen (FÖ 3)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","de","3 målvakter, 4 utespelare, spelplan 60 x 60 meter med 2 mål, bollar, koner och väster.",4,3,"big",""],["91","Målvakt B - Speldjup bakåt - ta emot och passa bollen med fotens insida (FÖ 2)","Speluppbyggnad","Anfallsspel","Färdighetsövning","cde","3 målvakter, yta 30 x 30 meter med 2 mål, bollar och koner.",0,3,"big",""],["90","Målvakt B - Speldjup bakåt - ta emot och passa bollen med fotens insida (FÖ 1)","Speluppbyggnad","Anfallsspel","Färdighetsövning","cde","3 målvakter, 2 mål, avstånd 20–30 meter, bollar och koner.",0,3,"big",""],["89","Målvakt B - Rädda avslut - skott - Spelmomentövning 2 - närskott","Förhindra och rädda avslut","Försvarsspel","Spelövning","cde","2 målvakter, 8 utespelare, spelplan 25 x 40 meter, bollar, västar och koner.",8,2,"big",""],["88","Målvakt B - Rädda avslut - skott - Spelmomentövning 1 - vinkelskott","Förhindra och rädda avslut","Försvarsspel","Spelövning","cd","2 målvakter, 8 utespelare, 2 mål, avstånd 35 meter, bollar och koner.",8,2,"big",""],["87","Målvakt B - Rädda avslut - skott - kasta sig och stöta iväg bollen - palming (FÖ 4)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","cd","3 målvakter, 1 mål, bollar och 1 kon.",0,3,"one",""],["86","Målvakt B - Rädda avslut - skott - rädda avslut vid sidan om målvakten och undvika returer (FÖ 3)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","cd","3 målvakter, yta 12 x 12 meter med 2 konmål à 5 meter och bollar.",0,3,"small",""],["85","Målvakt B - Rädda avslut - skott - kasta sig och fånga bollar som går rakt på målvakten (FÖ 2)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","cde","2 målvakter, 2 mål, avstånd 15 meter, och bollar.",0,2,"big",""],["84","Målvakt B - Rädda avslut - skott - fånga bollen efter sidledsförflyttning (FÖ 1)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","cd","3 målvakter, 2 mål, avstånd 10–15 meter, och bollar.",0,3,"big",""],["83","Målvakt B - Inlägg - förhindra och rädda avslut","Förhindra och rädda avslut","Försvarsspel","Spelövning","de","2 målvakter, 10 utespelare, spelplan 50 x 65 meter med 2 mål, bollar, koner och västar.",10,2,"big",""],["82","Målvakt B - Spelmomentövning 2 - Inlägg - förhindra och rädda avslut","Förhindra och rädda avslut","Försvarsspel","Spelövning","cd","2 målvakter, 10 utespelare, spelplan 45 x 65 meter med 2 mål, bollar, koner och västar.",10,2,"big",""],["81","Målvakt B - Spelmomentövning 1 - Inlägg - rädda avslut","Förhindra och rädda avslut","Försvarsspel","Spelövning","cd","2 målvakter, 6 utespelare, 25 x 60 meter med 1 mål, bollar och koner.",6,2,"big",""],["80","Målvakt B - Inlägg - boxa bort bollen med en hand - boxteknik (FÖ 3)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","cd","3 målvakter, yta 25 x 25 meter med 1 mål och bollar.",0,3,"one",""],["79","Målvakt B - Inlägg - boxa bort bollen med två händer - boxteknik (FÖ 2)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","de","3 målvakter, yta 30 x 15 meter med 2 mål, bollar och koner.",0,3,"big",""],["78","Målvakt B - Inlägg - Hoppa upp och fånga bollen - grepp- och upphoppsteknik (FÖ 1)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","de","3 målvakter, yta 25 x 30 meter med 2 mål, bollar och koner.",0,3,"big",""],["76","Målvakt B - Spelmomentövning - Djupledsspel-friläge - rädda avslut","Förhindra och rädda avslut","Försvarsspel","Spelövning","cde","3 målvakter, 9 utespelare, yta 35 x 30 meter med 1 mål, bollar, koner och västar.",9,3,"one",""],["77","Målvakt B - Djupledsspel-friläge - rädda avslut","Förhindra och rädda avslut","Försvarsspel","Spelövning","cde","2 målvakter, 10 utespelare, spelplan 60 x 40 meter med 2 mål, bollar, koner och västar.",10,2,"big",""],["75","Målvakt B - Djupledsspel-friläge - blockera avslut - målvakten står upp (FÖ 4)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","cde","3 målvakter, 2 mål, avstånd 35 meter, bollar och koner.",0,3,"big",""],["74","Målvakt B - Djupledsspel-friläge - kasta sig och avstyra dribbling - fallteknik (FÖ 3)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","cde","3 målvakter, 1 mål, bollar och koner.",0,3,"one",""],["73","Målvakt B - Djupledsspel-friläge - fånga djupledspassning - greppteknik (FÖ 2)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","cde","3 målvakter, 1 mål, bollar och koner.",0,3,"one",""],["72","Målvakt B - Djupledsspel-friläge - fånga djupledspassning - greppteknik (FÖ 1)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","de","3 målvakter, 2 mål, avstånd 30 meter, bollar och koner.",0,3,"big",""],["71","Målvakt B - Skott - rädda avslut (FÖ 3)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","cde","2 målvakter, 2 mål, avstånd 25–30 meter, och bollar.",0,2,"big",""],["70","Målvakt B - Rädda avslut, fånga bollen, samarbete med utespelare (SÖ 2)","Förhindra och rädda avslut","Försvarsspel","Spelövning","cde","3 målvakter, 10 utespelare, spelplan 40 x 40 meter med 2 mål, bollar, koner och västar.",10,3,"big",""],["69","Målvakt B - Skott - rädda avslut (SÖ 1)","Förhindra och rädda avslut","Försvarsspel","Spelövning","cde","3 målvakter, 10 utespelare, spelplan 35 x 30 meter med 2 mål, bollar, koner och västar.",10,3,"big",""],["68","Målvakt B - Spelmomentövning - vinkelskott - rädda avslut","Förhindra och rädda avslut","Försvarsspel","Spelövning","cde","3 målvakter, 10 utespelare, yta 35 x 40 meter med 2 mål, bollar, koner och västar.",10,3,"big",""],["67","Målvakt B - Kasta sig och fånga bollen - fallteknik","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","cde","3 målvakter, yta 15 x 15 meter med 1 mål och bollar.",0,3,"one",""],["66","Målvakt B - Fånga bollen - greppteknik (FÖ 1)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","cde","3 målvakter, yta 10 x 10 meter, koner och bollar.",0,3,"",""],["65","Målvakt B - Inlägg - komma före motspelaren till bollen (FÖ 3)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","de","3 målvakter, 2 mål, avstånd 15-20 meter, och bollar.",0,3,"big",""],["64","Målvakt B - Inlägg - komma före motspelare, samarbeta med medspelarna (SÖ 2)","Förhindra och rädda avslut","Försvarsspel","Spelövning","de","2 målvakter, 14 utespelare, spelplan 50 x 65 meter med 2 mål, bollar, koner och västar.",14,2,"big",""],["63","Målvakt B - Inlägg - komma före motståndaren, samarbeta med medspelarna (SÖ 1)","Förhindra och rädda avslut","Försvarsspel","Spelövning","de","2 målvakter, 12 utespelare, spelplan 40 x 65 meter med 2 mål, bollar, koner och västar.",12,2,"big",""],["62","Målvakt B -  Spelmomentövning 1 - Inlägg - komma före motståndaren till bollen","Förhindra och rädda avslut","Försvarsspel","Spelövning","de","3 målvakter, yta 20 x 60 meter med 1 mål och bollar.",0,3,"one",""],["61","Målvakt B - Hoppa upp och fånga bollen - upphoppsteknik (FÖ 2)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","de","3 målvakter, 1 mål och bollar.",0,3,"one",""],["60","Målvakt B - Uppvärmning - hoppa upp och fånga bollen - upphoppsteknik (FÖ 1)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","de","3 målvakter, 2 mål, avstånd 15 meter, bollar och koner.",0,3,"big",""],["59","Målvakt B - Djupledsspel - friläge - förhindra och rädda avslut (SÖ 2)","Förhindra och rädda avslut","Försvarsspel","Spelövning","de","2 målvakter, 12 utespelare, spelplan 60 x 60 meter med 2 mål, bollar, komer och västar.",12,2,"big",""],["58","Målvakt B - Spelmomentövning - Djupledsspel - friläge - förhindra och rädda avslut","Förhindra och rädda avslut","Försvarsspel","Spelövning","cde","2 målvakter, 12 utespelare, spelplan 40 x 35 meter med 2 mål, bollar, koner och västar.",12,2,"big",""],["57","Målvakt B - Djupledsspel - friläge - förhindra och rädda avslut (SÖ 1)","Förhindra och rädda avslut","Försvarsspel","Spelövning","cd","2 målvakter, 12 utespelare, spelplan 40 x 40 meter med 2 mål, bollar, koner och västar.",12,2,"big",""],["56","Målvakt B - Kasta sig och fånga djupledspassning - fallteknik (FÖ 2)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","cd","3 målvakter, yta 25 X 30 meter med 1 mål, bollar och koner.",0,3,"one",""],["55","Målvakt B - Fånga djupledspassning - greppteknik (FÖ 1)","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","cd","3 målvakter, yta 25 x 15 meter, bollar och koner.",0,3,"",""],["139","Färdighetsövning - kontring passa 3","Kontring","Anfallsspel","Färdighetsövning","e","20 utespelare, yta 100 x 65 meter med 2 mål, bollar, koner och västar.",20,0,"big",""],["138","Spelövning (mellanstort spel) - kollektiv kontring 2","Kontring","Anfallsspel","Spelövning","e","3 målvakter, 16 utespelare, spelplan 50 x 60 meter med 2 mål, bollar, koner och västar.",16,3,"big",""],["39215","passning i 4 kvadrater","Speluppbyggnad","Anfallsspel","Färdighetsövning","bcde","4-5 lag. 4 spelare per lag.",4,0,"",""],["39214","skottmatch","Komma till avslut och göra mål","Anfallsspel","Spelövning","cde","3v1 i dubbla straffområden. Funkar 4v2 också.\n32 m djup plan. Bredden varierar från 25-40 m.",0,0,"",""],["31417","avslut och förbättra expl","Komma till avslut och göra mål","Anfallsspel","Färdighetsövning","cde","1-2 spelare med bollar på resp sida. 1-2 spelare utan bollar på resp sida 20 m från \"backlinjen\". Två grupper i mer komplex övning på andra sidan samtidigt.",4,0,"",""],["30457","skarva vända vinkla - ft","Fotarbete","Fotbollsuppvärmning – förberedelseträning","Färdighetsövning","bcde","5 spelare. 10 x 10 meter.",5,0,"",""],["29376","ledig yta efter passning","Kontring","Anfallsspel","Färdighetsövning","cde","4 per kvadrat. En i mitten, tre på varsin sida. Två bollar.",0,0,"",""],["29370","Dubbelkvadrat","Förhindra speluppbyggnad","Försvarsspel","Spelövning","bcde","3 v 1, eller 4 v 2 i respektive kvadrat.",0,0,"",""],["25740","4 VS 0 KONTRING","Komma till avslut och göra mål","Anfallsspel","Färdighetsövning","cde","Två mv. 12 + 2 enl numrering på bild.",0,2,"",""],["21556","Hitta forwards","Komma till avslut och göra mål","Anfallsspel","Spelövning","de","2-3-2 i anfallande lag mot 3-1 i försvarande plus två plastgubbar som backar. De försvarande täcker en linje och byte sker efter ca 10 avslut.",0,0,"",""],["19389","kvadrat","Förhindra speluppbyggnad","Försvarsspel","Färdighetsövning","de","4 kvadrater med 4 v 2. Övergår i spel två kvadrater tillsammans.",0,0,"",""],["15764","vagga i bredd mot vagga i djup","Speluppbyggnad","Anfallsspel","Färdighetsövning","cde","4-6 spelare per grupp.  2-4 grupper. Om 4 så jobbar två grupper med spelvändning och två med djupledsspel. Byt efter ett tag. \n40 x 20 m i breddvaggan. 20 x 40 m i djupvaggan. Totalt 40 x 40 m.",6,0,"","Vändningen|Djupled"],["10441","spela där de lämnat linjen-försvara linjen","Förhindra speluppbyggnad","Försvarsspel","Spelövning","cde","10-14 spelare. 15x40 m. Två linjer som skyddas av två-tre spelare per linje. Två väggspelare och fyra-fem speluppbyggare.",17,0,"",""],["9696","passningsuppvärmning 8 och 8","Kontring","Anfallsspel","Färdighetsövning","cde","8 spelare, 4 och 4. Två från varje färg i mitten. Två från varje färg utanför kvadraten mittemot varandra.",8,0,"",""],["4419","lagdelar framför","Kontring","Anfallsspel","Färdighetsövning","cde","10x30 meter. 8 spelare. Tre grupper igång bredvid varandra.",8,0,"",""],["4417","skuggspel - hur tar vi oss in i spelyta 3?","Komma till avslut och göra mål","Anfallsspel","Färdighetsövning","cde","I övergången till 7 v 7 ställer två lag upp på fullstor plan för 7 v 7-spel. Tex i en 2-3-1-formation. Bollar i målen.",0,0,"",""],["1","Höftaktivering - höftlyft","Aktivering","Fotbollsuppvärmning – förberedelseträning","Fysövning","de","",0,0,"",""],["4331","Behålla snabb återhämtningsförmåga - stort spel","Förbättra och behålla återhämtningsförmågan mellan fotbollsaktioner","Fotbollsfys","Fysövning","de","2 målvakter, 16 utespelare, spelplan 80 x 48 meter med 2 mål, bollar, koner och västar.",16,2,"big","Vila mellan spelintervallerna"],["4330","Behålla snabb återhämtningsförmåga - mellanstort spel","Förbättra och behålla återhämtningsförmågan mellan fotbollsaktioner","Fotbollsfys","Fysövning","de","2 målvakter, 10 utespelare, spelplan 50 x 30 meter med 2 mål, bollar, koner och västar.",10,2,"big","Vila mellan spelintervallerna"],["4327","Förbättra återhämtningsförmågan mellan fotbollsaktioner - smålagsspel","Förbättra och behålla återhämtningsförmågan mellan fotbollsaktioner","Fotbollsfys","Fysövning","de","2 målvakter, 6 utespelare, spelplan 30 x 18 meter med 2 mål, bollar, koner och västar.",6,2,"big","Vila mellan spelintervallerna"],["4316","Höja eller behålla explosiviteten - agilitybana -stafett","Explosiv träning","Fotbollsfys","Fysövning","e","2–20 spelare, yta 40 x 30 meter, koner och häckar.",20,0,"",""],["4315","Höja eller behålla explosiviteten - spegelövning med sprints och avslut","Explosiv träning","Fotbollsfys","Fysövning","e","1 målvakt, 2–20 utespelare, yta 50 x 60 meter med 1 mål, bollar, koner och västar.",20,1,"one",""],["4314","Höja eller behålla explosiviteten - Driva och vända. Löpning i maximal fart utan boll.","Explosiv träning","Fotbollsfys","Fysövning","de","8–20 spelare, yta 30 x 20 meter, bollar och koner.",20,0,"",""],["4313","Höja eller behålla explosiviteten - sprint i djupled följt av avslut","Explosiv träning","Fotbollsfys","Fysövning","e","2 målvakter, 2–16 utespelare, yta 25-35 x 40 meter med 2 mål, bollar, koner och västar.",16,2,"big",""],["4312","Spelövning (stort spel) - volleyutspark från målvakten","Speluppbyggnad","Anfallsspel","Spelövning","de","2 målvakter, 14 utespelare, spelplan 80 x 60 meter med 2 mål, bollar, koner och västar.",14,2,"big",""],["4309","Spelövning (mellanstort spel) - grundförutsättningar i anfallsspel och kollektiva anfallsmetoder","Speluppbyggnad","Anfallsspel","Spelövning","cde","2 målvakter, 10 utespelare, spelplan 50 x 40 meter med 2 mål, bollar, västar och koner.",10,2,"big",""],["4308","Spelövning (mellanstort spel) - grundförutsättningar i anfallsspel och kollektiva anfallsmetoder","Speluppbyggnad","Anfallsspel","Spelövning","de","2 målvakter, 10 utespelare, spelplan 50 x 40 meter med 2 mål, bollar, västar och koner.",10,2,"big",""],["4306","Spelövning (mellanstort spel) - djupledsspel","Förhindra och rädda avslut","Försvarsspel","Spelövning","de","2 målvakter, 10 utespelare, spelplan 60 x 40 meter med 2 mål, bollar, koner och västar.",10,2,"big",""],["4304","Spelövning (smålagsspel) - närskott","Förhindra och rädda avslut","Försvarsspel","Spelövning","cde","2 målvakter, 8 utespelare, spelplan 25 x 30 meter, bollar, västar och koner.",8,2,"big",""],["4303","Färdighetsövning - hoppa upp och fånga inlägg","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","de","3 målvakter, yta 20 x 60 meter med 1 mål och bollar.",0,3,"one",""],["4300","Färdighetsövning - kasta sig och fånga djupledspassning","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","de","3 målvakter, yta 25 x 30 meter med 1 mål, bollar och koner.",0,3,"one",""],["4299","Färdighetsövning - kasta sig och fånga bollen","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","cde","3 målvakter, yta 15 x 15 meter med 1 mål och bollar.",0,3,"one",""],["4298","Spelövning (stort spel) - indirekt återeröving","Förhindra och rädda avslut","Försvarsspel","Spelövning","e","1 målvakt, 16 utespelare, spelplan 70 x 60 meter med 1 mål, bollar, koner och västar.",16,1,"one",""],["4297","Spelövning (stort spel) - försvar mot inlägg","Förhindra och rädda avslut","Försvarsspel","Spelövning","de","2 målvakter, 13 utespelare, spelplan 50 x 60 meter med 1 mål, bollar, koner och västar.",13,2,"big",""],["2134","Spelövning (mellanstort spel) - press och täckning plus målvaktsspel","Förhindra och rädda avslut","Försvarsspel","Spelövning","de","2 målvakter, 8 utespelare, spelplan 45 x 30 meter med 2 mål, bollar, koner och västar.",8,2,"big",""],["2133","Spelövning (smålagsspel) - press och täckning plus målvaktsspel","Förhindra och rädda avslut","Försvarsspel","Spelövning","de","målvakter, 6 utespelare, spelplan 30 x 18 meter med 2 mål, bollar, koner och västar.",6,0,"big",""],["2067","Färdighetsövning - försvar mot inlägg","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","de","2 målvakter, 12 utespelare, spelplan 40 x 60 meter med 2 mål, bollar, koner och västar.",12,2,"big",""],["2064","Färdighetsövning - 1 mot 1 plus målvakt","Förhindra och rädda avslut","Försvarsspel","Färdighetsövning","cde","2 målvakter, 6 utespelare, spelplan 32 x 25 meter med 2 mål, bollar, koner och västar.",6,2,"big",""],["2063","Spelövning (stort spel) - zonmarkering","Förhindra speluppbyggnad","Försvarsspel","Spelövning","e","2 målvakter, 16 utespelare, spelplan 70 x 60 meter, bollar, koner och västar.",16,2,"big",""],["2062","Spelövning (stort spel) - press och täckning","Förhindra speluppbyggnad","Försvarsspel","Spelövning","de","2 målvakter, 18 utespelare, spelplan 80 x 60 meter med 2 mål, bollar, koner och västar.",18,2,"big",""],["2061","Spelövning (stort spel) - pressa","Förhindra speluppbyggnad","Försvarsspel","Spelövning","de","2 målvakter, 16 utespelare, spelplan 80 x 48 meter, bollar, koner och västar.",16,2,"big",""],["2060","Spelövning (mellanstort spel) - positionsförsvar","Förhindra speluppbyggnad","Försvarsspel","Spelövning","de","2 målvakter, 14 utespelare, spelplan 60 x 40 meter med 2 mål, bollar, koner och västar.",14,2,"big",""],["2046","Spelövning (mellanstort spel) - kollektiva försvarsmetoder","Förhindra speluppbyggnad","Försvarsspel","Spelövning","de","2 målvakter, 14 utespelare, spelplan 52 x 40 meter, bollar, koner och västar.",14,2,"big",""],["2043","Spelövning (mellanstort spel) - press och understöd","Förhindra speluppbyggnad","Försvarsspel","Spelövning","de","1 målvakt, 16 utespelare, spelplan 50 x 50 meter med 1 mål och 2 konmål, bollar, koner, och västar.",16,1,"small",""],["2030","Spelövning (mellanstort spel) - press och täckning","Förhindra speluppbyggnad","Försvarsspel","Spelövning","de","2 målvakter, 12 utespelare, spelplan 60 x 40 meter med 2 mål , bollar, koner och västar.",12,2,"big",""],["2028","Spelövning (mellanstort spel) - markera","Förhindra speluppbyggnad","Försvarsspel","Spelövning","de","2 målvakter, 12 utespelare, spelplan 60 x 36 meter med 2 mål, bollar, koner och västar.",12,2,"big",""],["2027","Spelövning (smålagsspel) - markeringsförsvar","Förhindra speluppbyggnad","Försvarsspel","Spelövning","de","2 målvakter, 8 utespelare, spelplan 30 x 24 meter med 2 mål, bollar, koner och västar.",8,2,"big",""],["2025","Färdighetsövning - understöd","Förhindra speluppbyggnad","Försvarsspel","Färdighetsövning","de","8 spelare, yta 20 x 12 meter, bollar, koner och västar.",8,0,"",""],["2014","Färdighetsövning - täckning och överflyttning","Förhindra speluppbyggnad","Försvarsspel","Färdighetsövning","de","12 spelare, spelplan 23 x 12 meter, bollar, koner och västar.",12,0,"",""],["2008","Färdighetsövning - markera","Förhindra speluppbyggnad","Försvarsspel","Färdighetsövning","de","14 spelare, yta 60 x 36 meter, bollar, koner och västar.",14,0,"",""],["2005","Färdighetsövning - press och täckning","Förhindra speluppbyggnad","Försvarsspel","Färdighetsövning","de","6 spelare, yta 10 x 10 meter, bollar, koner och västar.",6,0,"",""],["1992","Spelövning (smålagsspel) - förhindra speluppbyggnad - press och täckning","Förhindra speluppbyggnad","Försvarsspel","Spelövning","de","8 spelare, spelplan 15 x 20 meter, bollar, koner och västar.",8,0,"",""],["518","Styrkeövning - hamstringsdrag på balansboll","Fotbollsstyrka","Fotbollsfys","Fysövning","e","",0,0,"",""],["517","Styrkeövning - knäböj med skivstång fram","Fotbollsstyrka","Fotbollsfys","Fysövning","e","",0,0,"",""],["516","Styrkeövning - enbensknäböj med bakre foten på en bänk","Fotbollsstyrka","Fotbollsfys","Fysövning","e","",0,0,"",""],["515","Styrkeövning - enbensknäböj på bänk","Fotbollsstyrka","Fotbollsfys","Fysövning","e","",0,0,"",""],["514","Styrkeövning - utfallssteg framåt, i sidled och bakåt","Fotbollsstyrka","Fotbollsfys","Fysövning","e","",0,0,"",""],["513","Styrkeövning - enarmsdrag med motståndsband","Fotbollsstyrka","Fotbollsfys","Fysövning","e","",0,0,"",""],["512","Styrkeövning - enbensstående drag med hantel eller kettlebell","Fotbollsstyrka","Fotbollsfys","Fysövning","e","",0,0,"",""],["511","Styrkeövning - hängande rodd och chins","Fotbollsstyrka","Fotbollsfys","Fysövning","e","",0,0,"",""],["510","Styrkeövning - enarmspress i joystick","Fotbollsstyrka","Fotbollsfys","Fysövning","e","",0,0,"",""],["508","Styrkeövning - enarmsbänkpress med hantel","Fotbollsstyrka","Fotbollsfys","Fysövning","e","",0,0,"",""],["507","Styrketräning - armböjning - push up","Fotbollsstyrka","Fotbollsfys","Fysövning","e","",0,0,"",""],["188","Färdighetsövning - kollektiva försvarsmetoder","Förhindra speluppbyggnad","Försvarsspel","Färdighetsövning","de","10 spelare, spelplan 35 x 24 meter med 2 mål, bollar, koner och västar.",10,0,"big",""],["187","Spelövning (smålagsspel) - kollektiva försvarsmetoder","Förhindra speluppbyggnad","Försvarsspel","Spelövning","de","2 målvakter, 8 utespelare, spelplan 35 x 20 meter med 2 mål, bollar, koner och västar.",8,2,"big",""],["186","Spelövning (smålagsspel) - press och täckning","Förhindra speluppbyggnad","Försvarsspel","Spelövning","cde","2 målvakter, 8 utespelare, spelplan 30 x 20 meter med 2 mål, bollar, koner och västar.",8,2,"big",""],["185","Färdighetsövning - pressa","Förhindra speluppbyggnad","Försvarsspel","Färdighetsövning","cde","2 spelare, yta 10 x 8 meter, bollar, koner och västar.",2,0,"",""],["183","Spelövning (stort spel) - återerövring","Återerövring av bollen","Försvarsspel","Spelövning","e","2 målvakter, 18 utespelare, spelplan 90 x 50 meter med 2 mål, bollar, koner och västar.",18,2,"big",""],["182","Spelövning (stort spel) - indirekt återerövring","Återerövring av bollen","Försvarsspel","Spelövning","e","1 målvakt, 18 utespelare, spelplan 70 x 60 meter med 1 mål, bollar, koner, och västar.",18,1,"one",""],["181","Färdighetsövning - förberedelse för indirekt återerövring","Återerövring av bollen","Försvarsspel","Färdighetsövning","e","1 målvakt, 18 utespelare, spelplan 70 x 60 meter med 1 mål, bollar, koner, och västar.",18,1,"one","Vid defensiv omställning"],["180","Spelövning (mellanstort spel) - direkt återerövring 3","Återerövring av bollen","Försvarsspel","Spelövning","de","1 målvakt, 16 utespelare, spelplan 45 x 60 meter med 1 mål, bollar, koner och västar.",16,1,"one",""],["179","Spelövning (mellanstort spel) - indirekt återerövring 3","Återerövring av bollen","Försvarsspel","Spelövning","de","2 målvakter, 16 utespelare, spelplan 50 x 35 meter med 2 mål, bollar, koner och västar.",16,2,"big",""],["178","Spelövning (mellanstort spel) - indirekt återerövring 2","Återerövring av bollen","Försvarsspel","Spelövning","e","2 målvakter, 16 utespelare, spelplan 40 x 25 meter med 2 mål, bollar, koner och västar.",16,2,"big",""],["177","Spelövning (mellanstort spel) - indirekt återerövring","Återerövring av bollen","Försvarsspel","Spelövning","e","2 målvakter, 14 utespelare, spelplan 60 x 40 meter med 2 mål, bollar, koner och västar.",14,2,"big",""],["176","Spelövning (mellanstort spel) - direkt återerövring 2","Återerövring av bollen","Försvarsspel","Spelövning","de","16 spelare, spelplan 60 x 36 meter, bollar, koner och västar.",16,0,"",""],["175","Spelövning (mellanstort spel) - direkt återerövring","Återerövring av bollen","Försvarsspel","Spelövning","de","16 spelare, spelplan 50 x 40 meter, bollar, koner och västar.",16,0,"",""],["174","Färdighetsövning - direkt återerövring","Återerövring av bollen","Försvarsspel","Färdighetsövning","e","16 spelare, yta 40 x 40 meter, bollar, koner och västar.",16,0,"",""],["173","Spelövning (smålagsspel) - direkt återerövring 2","Återerövring av bollen","Försvarsspel","Spelövning","cde","Agera omedelbart vid defensiv omställning.\nLöp med hög fart mot bollhållaren.",0,0,"",""],["172","Spelövning (smålagsspel) - direkt återerövring","Återerövring av bollen","Försvarsspel","Spelövning","cde","9 spelare, spelplan 30 x 20 meter, bollar, koner och västar.",9,0,"",""],["171","Spelövning (smålagsspel) - indirekt återerövring","Återerövring av bollen","Försvarsspel","Spelövning","e","2 målvakter, 8 utespelare, spelplan 30 x 18 meter med 2 mål, bollar,",8,2,"big",""],["170","Färdighetsövning - återerövring","Återerövring av bollen","Försvarsspel","Färdighetsövning","de","10 spelare, yta 20 x 15 meter med 2 små mål vid varje kortsida, bollar, koner och västar.",10,0,"",""],["154","Spelövning (stort spel) - komma till avslut - genombrott","Komma till avslut och göra mål","Anfallsspel","Spelövning","e","2 målvakter, 20 utespelare, spelplan 70 x 60 meter med 1 mål, bollar, koner och västar.",20,2,"big",""],["153","Spelövning (stort spel) - komma till avslut - inlägg","Komma till avslut och göra mål","Anfallsspel","Spelövning","de","2 målvakter, 14 utespelare, spelplan 70 x 60 meter med 2 mål, bollar, koner och västar.",14,2,"big",""],["152","Färdighetsövning - komma till avslut - skjuta 2","Komma till avslut och göra mål","Anfallsspel","Färdighetsövning","de","3 målvakter, 8 utespelare, yta 32 x 40 meter med 2 mål, bollar och koner.",8,3,"big",""],["151","Spelövning (mellanstort spel) - genombrott","Komma till avslut och göra mål","Anfallsspel","Spelövning","de","3 målvakter, 11 utespelare, spelplan 50 x 50 meter med 2 mål, bollar, koner och västar.",11,3,"big",""],["150","Färdighetsövning - komma till avslut - skjuta och nicka","Komma till avslut och göra mål","Anfallsspel","Färdighetsövning","de","2 målvakter, 8 utespelare, yta 32 x 60 meter med 1 mål, bollar och koner.",8,2,"big",""],["149","Spelövning (smålagsspel) - distans- och närskott","Komma till avslut och göra mål","Anfallsspel","Spelövning","de","2 målvakter, 8 utespelare, spelplan 30 x 20 meter med 2 mål, bollar, koner och västar.",8,2,"big",""],["140","Spelövning (stort spel) - kontring","Kontring","Anfallsspel","Spelövning","e","2 målvakter, 20 utespelare, spelplan 100 x 65 meter med 2 mål, bollar, koner och västar.",20,2,"big",""],["137","Spelövning (mellanstort spel) - klassisk kontring 2","Kontring","Anfallsspel","Spelövning","de","2 målvakter, 14 utespelare, spelplan 60 x 40 meter med 2 mål, bollar, koner och västar.",14,2,"big",""],["136","Spelövning (mellanstort spel) - klassisk kontring","Kontring","Anfallsspel","Spelövning","de","14 spelare, spelplan 60 x 40 meter, bollar, koner och västar.",14,0,"",""],["135","Spelövning (mellanstort spel) - kollektiv kontring","Kontring","Anfallsspel","Spelövning","de","2 målvakter, 16 utespelare, spelplan 52 x 40 meter med 2 mål, bollar, koner och västar.",16,2,"big",""],["134","Färdighetsövning - kontring passa 2","Kontring","Anfallsspel","Färdighetsövning","e","8 spelare, yta 60 x 40 meter, bollar och koner, alternativt plastdockor.",8,0,"",""],["133","Spelövning (smålagsspel) - kollektiv kontring","Kontring","Anfallsspel","Spelövning","de","2 målvakter, 16 utespelare, spelplan 30 x 20 meter med 2 mål, bollar, koner och västar.",16,2,"big",""],["132","Spelövning (smålagsspel) - kontring","Kontring","Anfallsspel","Spelövning","cde","12 spelare, spelplan 40 x 20 meter, bollar, koner och västar.",12,0,"",""],["131","Färdighetsövning - kontring passa","Kontring","Anfallsspel","Färdighetsövning","cde","9 spelare, yta 35 x 15 meter, bollar och koner.",9,0,"",""],["130","Spelövning (stort spel) - kollektiva anfallsmetoder","Speluppbyggnad","Anfallsspel","Spelövning","e","2 målvakter, 16 utespelare, spelplan 100 x 60 meter med 2 mål, bollar och koner (plastdockor).",16,2,"big",""],["129","Färdighetsövning - passa 5","Speluppbyggnad","Anfallsspel","Färdighetsövning","cde","8 spelare, yta 35 x 60 meter och bollar.",8,0,"",""],["128","Spelövning (stort spel) - spelvändning","Speluppbyggnad","Anfallsspel","Spelövning","de","1 målvakt, 16 utespelare, spelplan 52 x 60 meter med 1 mål, bollar, koner och västar.",16,1,"one",""],["127","Spelövning (mellanstort spel) - kollektiva anfallsmetoder","Speluppbyggnad","Anfallsspel","Spelövning","de","16 spelare, spelplan 36 x 60 meter med 6 konmål, bollar, koner och västar.",16,0,"small",""],["126","Spelövning (mellanstort spel) - djupledsspel","Speluppbyggnad","Anfallsspel","Spelövning","de","2 målvakter, 12 utespelare, spelplan 60 x 40 meter med 2 mål, bollar, koner och västar.",12,2,"big","Bollhållare|Medspelare"],["125","Spelövning (mellanstort spel) - anfallsvapen","Speluppbyggnad","Anfallsspel","Spelövning","e","2 målvakter, 12 utespelare, spelplan 60 x 40 meter med 2 mål, bollar, koner och västar.",12,2,"big",""],["124","Spelövning (mellanstort spel) - spelbarhet och anfallsvapen","Speluppbyggnad","Anfallsspel","Spelövning","de","14 spelare, yta 60 x 40 meter, bollar, koner och västar.",14,0,"",""],["121","Spelövning (mellanstort spel) - spelavstånd","Speluppbyggnad","Anfallsspel","Spelövning","de","18 spelare, spelplan 60 x 36 meter, bollar, koner och västar.",18,0,"",""],["120","Färdighetsövning - spelavstånd","Speluppbyggnad","Anfallsspel","Färdighetsövning","cde","8 spelare, yta 40 x 20 meter, bollar och koner.",8,0,"",""],["119","Spelövning (mellanstort spel) - spelbredd","Speluppbyggnad","Anfallsspel","Spelövning","de","2 målvakter, 16 utespelare, spelplan 50 x 60 meter med 2 mål, bollar, koner och västar.",16,2,"big",""],["118","Färdighetsövning - passa 4","Speluppbyggnad","Anfallsspel","Färdighetsövning","cde","6 spelare, yta 35 x 50 meter, bollar och koner.",6,0,"",""],["117","Spelövning (mellanstort spel) - spelbarhet","Speluppbyggnad","Anfallsspel","Spelövning","cde","10 spelare, spelplan 35 x 40 meter, bollar, koner och västar.",10,0,"",""],["116","Färdighetsövning - spelbarhet","Speluppbyggnad","Anfallsspel","Färdighetsövning","cde","10 spelare, yta 35 x 40 meter, bollar, koner och västar.",10,0,"",""],["115","Spelövning (mellanstort spel) - speldjup","Speluppbyggnad","Anfallsspel","Spelövning","cde","2 målvakter, 12 utespelare, spelplan 60 x 40 meter med 2 mål, bollar, koner och västar.",12,2,"big",""],["113","Färdighetsövning - passa 3","Speluppbyggnad","Anfallsspel","Färdighetsövning","cde","16 spelare, yta 35 x 60 meter, bollar och koner.",16,0,"",""],["35","Spelövning (smålagsspel) - djupledsspel","Speluppbyggnad","Anfallsspel","Spelövning","cde","2 målvakter, 8 utespelare, spelplan 30 x 20 meter, bollar, koner och västar.",8,2,"big",""],["34","Spelövning (smålagsspel) - spelbarhet","Speluppbyggnad","Anfallsspel","Spelövning","cde","8 spelare, spelplan 20 x 20 meter, bollar, koner och västar.",8,0,"",""],["33","Spelövning (smålagsspel) - spelavstånd","Speluppbyggnad","Anfallsspel","Spelövning","cde","8 spelare, spelplan 45 x 10 meter, bollar, koner och västar.",8,0,"",""],["32","Färdighetsövning - passa 2","Speluppbyggnad","Anfallsspel","Färdighetsövning","cde","8 spelare, yta 35 x 20 meter, bollar och koner.",8,0,"",""],["29","Dynamisk rörlighet - rörlighet med boll","Fotbollsrörlighet","Fotbollsuppvärmning – förberedelseträning","Fysövning","e","",0,0,"",""],["28","Dynamisk rörlighet - häckrörlighet - fyra varianter","Fotbollsrörlighet","Fotbollsuppvärmning – förberedelseträning","Fysövning","e","",0,0,"",""],["27","Hoppa, landa, löp - motståndsband - ickey shuffle framåt och bakåt","Hoppa-landa-löp","Fotbollsuppvärmning – förberedelseträning","Fysövning","e","",0,0,"",""],["26","Hoppa, landa, löp - motståndsband - sidledförflyttning med översteg","Hoppa-landa-löp","Fotbollsuppvärmning – förberedelseträning","Fysövning","e","",0,0,"",""],["25","Hoppa, landa, löp - motståndsband - sidledförflyttning med fokus på det följande benet","Hoppa-landa-löp","Fotbollsuppvärmning – förberedelseträning","Fysövning","e","",0,0,"",""],["24","Hoppa, landa, löp - motståndsband - mångsteg","Hoppa-landa-löp","Fotbollsuppvärmning – förberedelseträning","Fysövning","e","",0,0,"",""],["23","Hoppa, landa, löp - motståndsband - marschera","Hoppa-landa-löp","Fotbollsuppvärmning – förberedelseträning","Fysövning","e","",0,0,"",""],["22","Hoppa, landa, löp - medicinboll - marklyftskast","Hoppa-landa-löp","Fotbollsuppvärmning – förberedelseträning","Fysövning","e","",0,0,"",""],["21","Hoppa, landa, löp - medicinboll - kasta medicinboll","Hoppa-landa-löp","Fotbollsuppvärmning – förberedelseträning","Fysövning","e","",0,0,"",""],["20","Hoppa, landa, löp - medicinboll - fånga medicinboll","Hoppa-landa-löp","Fotbollsuppvärmning – förberedelseträning","Fysövning","e","",0,0,"",""],["18","Hoppa, landa, löp - hopp med duell","Hoppa-landa-löp","Fotbollsuppvärmning – förberedelseträning","Fysövning","e","",0,0,"",""],["17","Hoppa, landa, löp - olika hopp","Hoppa-landa-löp","Fotbollsuppvärmning – förberedelseträning","Fysövning","e","",0,0,"",""],["16","Fotarbete - stegkombinationer över en linje","Fotarbete","Fotbollsuppvärmning – förberedelseträning","Fysövning","e","",0,0,"",""],["15","Löpteknik framåt, bakåt och i sidled - mångsteg","Löpteknik","Fotbollsuppvärmning – förberedelseträning","Fysövning","e","",0,0,"",""],["14","Löpteknik framåt, bakåt och i sidled - skipping","Löpteknik","Fotbollsuppvärmning – förberedelseträning","Fysövning","e","",0,0,"",""],["13","Löpteknik framåt, bakåt och i sidled - marschera","Löpteknik","Fotbollsuppvärmning – förberedelseträning","Fysövning","e","",0,0,"",""],["12","Dynamisk rörlighet - benpendling","Fotbollsrörlighet","Fotbollsuppvärmning – förberedelseträning","Fysövning","e","",0,0,"",""],["11","Dynamisk rörlighet - sidledsförflyttning med rörlighetsövningar","Fotbollsrörlighet","Fotbollsuppvärmning – förberedelseträning","Fysövning","e","",0,0,"",""],["10","Bålaktivering - skaka medicinboll","Aktivering","Fotbollsuppvärmning – förberedelseträning","Fysövning","e","",0,0,"",""],["9","Bålaktivering - handpromenad","Aktivering","Fotbollsuppvärmning – förberedelseträning","Fysövning","e","",0,0,"",""],["8","Bålaktivering - sidoplanka, benrörelser framåt och bakåt med det övre respektive undre benet","Aktivering","Fotbollsuppvärmning – förberedelseträning","Fysövning","e","",0,0,"",""],["7","Bålaktivering - framstupa diagonallyft","Aktivering","Fotbollsuppvärmning – förberedelseträning","Fysövning","e","",0,0,"",""],["5","Höftaktivering - knälyft med press – nedåt, åt vänster och åt höger","Aktivering","Fotbollsuppvärmning – förberedelseträning","Fysövning","e","",0,0,"",""],["4","Höftaktivering - förflyttning framåt, bakåt och i sidled i splitposition med miniband runt knäna","Aktivering","Fotbollsuppvärmning – förberedelseträning","Fysövning","e","",0,0,"",""],["3","Höftaktivering - förflyttning framåt, bakåt och i sidled i upprätt position med miniband runt knäna","Aktivering","Fotbollsuppvärmning – förberedelseträning","Fysövning","e","",0,0,"",""],["2","Höftaktivering - förflyttning framåt, bakåt och i sidled i försvarsställning med miniband runt knäna","Aktivering","Fotbollsuppvärmning – förberedelseträning","Fysövning","e","",0,0,"",""],["67869","Räkor och krabbor","Speluppbyggnad","Anfallsspel","Färdighetsövning","a","Ca 6 spelare, yta 10-12x7-8m, bollar.",6,0,"",""],["38478","Spel i central tredjedel (återerövring)","Återerövring av bollen","Försvarsspel","Spelövning","c","Ca 14 spelare, yta 50-55x30-35m (7 mot 7 plan), bollar, 2 färger västar, 2 mål",14,0,"big",""],["58344","1 mot 1 mot mål","Speluppbyggnad","Anfallsspel","Färdighetsövning","b","Spelare, bollar, yta 20x10 m, 1 mål",0,0,"one",""],["30","Färdighetsövning - passa","Speluppbyggnad","Anfallsspel","Färdighetsövning","cde","7 spelare, yta 35 x 15 meter, bollar, koner och västar.",7,0,"",""],["29374","FCK","Speluppbyggnad","Anfallsspel","Färdighetsövning","bcde","4 spelare utanför kvadraten, 3 spelare inne i kvadraten, två av dom med boll.",7,0,"",""],["31","Spelövning (smålagsspel) - korta passningar från spelyta till spelyta","Speluppbyggnad","Anfallsspel","Spelövning","de","2 målvakter, 6 utespelare, spelplan 30 x 20 meter med 2 mål, bollar, koner och västar.",6,2,"big",""],["142","skuggspel","Förhindra speluppbyggnad","Försvarsspel","Spelövning","de","1/2 plan 8 v 8 + mv",0,1,"",""],["19","Hoppa, landa, löp - fotbollscirkel med hoppa, landa, löpa från fyra håll","Hoppa-landa-löp","Fotbollsuppvärmning – förberedelseträning","Fysövning","e","",0,0,"",""]];
-
-/* SvFF Övningsbanken: bygg bankposter av raderna (id, titel, skede, fas, typ, spelformer, organisation, spelare, målvakter, mål, fokus) */
-SOURCES.svb = { org: 'Svenska Fotbollförbundet – Övningsbanken', title: 'Övningsbanken (861 övningar)', url: 'https://ovningsbanken.svenskfotboll.se/fotboll/tranare/ovningsbanken/ovningar/' };
-STYLES.svb = { label: 'SvFF Övningsbanken', short: 'SvFF Övningsbanken', text: '' };
-const SVB_URL = id => 'https://ovningsbanken.svenskfotboll.se/fotboll/tranare/ovningsbanken/ovningar/ShowExercise/?exerciseId=' + id;
-const SVB_SF = { a: 3, b: 5, c: 7, d: 9, e: 11 };
-const SVB_AGE = { 3: 6, 5: 8, 7: 10, 9: 13, 11: 15 };
-const SVB_STAGE = { 'Återerövring av bollen': 'Återerövring' };
-const SVB_PTS = {
-  'Speluppbyggnad': ['Spelbarhet – sök fri yta', 'Speldjup framåt och bakåt', 'Spelvändning när det är stängt'],
-  'Kontring': ['Snabbt framåt efter bollvinst', 'Löp i djupled', 'Avsluta innan försvaret är på plats'],
-  'Komma till avslut och göra mål': ['Våga avsluta', 'Rätt tillslag för läget', 'Följ upp returer'],
-  'Återerövring': ['Pressa direkt efter bollförlust', 'Närmaste pressar, nästa täcker', 'Vinn tillbaka som lag'],
-  'Förhindra speluppbyggnad': ['Styr motståndaren mot en kant', 'Press med täckning', 'Kompakt lag'],
-  'Förhindra och rädda avslut': ['Försvarssida mellan boll och mål', 'Blockera skott', 'Målvaktens position'],
-};
-CATS.push(['fys', 'Fotbollsfys och förberedelse', 'Fotbollsfys från SvFF: förberedelseträning, koordination, styrka, rörlighet och explosiv träning.']);
-(function () {
-  SVB_ROWS.forEach(r => {
-    const [sid, t, sk0, ph0, ty0, sfc, org, np, gk, goals, labs] = r;
-    const sk = SVB_STAGE[sk0] || sk0; const sf = String(sfc || '').split('').map(c => SVB_SF[c]).filter(Boolean);
-    const isFys = ty0 === 'Fysövning' || /Fotbollsfys|förberedelse/i.test(ph0) || !PHASES.att.stages.concat(PHASES.def.stages, PHASES.tra.stages).includes(sk);
-    const phase = ph0 === 'Försvarsspel' ? 'Försvar' : ph0 === 'Anfallsspel' ? 'Anfall' : 'Förberedelse';
-    const stage = isFys ? '' : sk;
-    const isGame = ty0 === 'Spelövning';
-    let cat, type;
-    if (sk0 === 'Lek') { cat = 'lek'; type = 'Lek med boll'; }
-    else if (isFys) { cat = 'fys'; type = /uppvärmning|förberedelse/i.test(ph0) ? 'Skadeförebyggande uppvärmning' : 'Fys och koordination'; }
-    else if (isGame) { type = 'Smålagsspel'; cat = stage === 'Speluppbyggnad' ? 'poss' : stage === 'Komma till avslut och göra mål' ? 'fin' : stage === 'Kontring' ? 'spel' : stage === 'Förhindra och rädda avslut' ? 'def' : 'press'; }
-    else { cat = stage === 'Speluppbyggnad' ? 'pass' : stage === 'Komma till avslut och göra mål' || stage === 'Kontring' ? 'fin' : stage === 'Förhindra och rädda avslut' ? 'def' : 'duel';
-      type = cat === 'pass' ? 'Passningsövning' : cat === 'fin' ? 'Avslutsövning' : 'Duell (1 mot 1, 2 mot 2)'; }
-    const minSf = sf.length ? Math.min(...sf) : 9; let ages = (SVB_AGE[minSf] || 10) + '+';
-    const uAge = /\bU(\d{1,2})\b/.exec(t);   // namnets ålder (t.ex. futsal ”U11+”) är mer exakt än spelformen
-    if (uAge) ages = [15, 13, 10, 8, 6].find(a => a <= Number(uAge[1])) + '+';
-    const tot = np + gk; const min = tot ? Math.max(1, tot - 2) : 4; const max = tot ? tot + 6 : 24;
-    const pts = labs ? labs.split('|') : (SVB_PTS[stage] || ['Hög aktivitet', 'Kvalitet före antal', 'Tydlig organisation från start']);
-    const id = 'svb' + sid;
-    BANK.push({ id, name: t, style: 'svb', src: 'svb', cat, phase, stage, type, ages, level: minSf >= 9 ? 'B' : 'C', min, max, sfx: sf, url: SVB_URL(sid),
-      orig: org || '', org: '',
-      rules: labs ? 'Fokus: ' + labs.split('|').join(', ') + '.' : '', points: pts });   // inga hänvisningar till SvFF
-    const half = Math.max(2, Math.min(8, Math.round((np || 8) / 2)));
-    try {
-      /* v29: välj mall efter vad organisationen faktiskt beskriver, inte bara övningstypen */
-      const all = t + ' ' + (org || ''); const cnt = ssgCount(all);
-      const gkIn = /målvakt/i.test(all) && !/utan målvakt|ingen målvakt/i.test(all);
-      const gKind = /små mål|småmål|minimål|konmål|små konmål/i.test(org || '') ? 'small' : /2 mål|två mål|mål i varje|stora mål|mål på varje/i.test(org || '') ? 'big' : /\bmål\b/i.test(org || '') ? 'one' : (goals || 'none');
-      const ballEach = /varsin boll|egen boll|alla (har |med )(en )?boll|en boll var/i.test(all);
-      const teamGame = (cnt && cnt.a + cnt.b >= 4) || /\d\s*lag om|två lag|tre lag/i.test(all);
-      const capsG = [stage || sk || t, pts[0] || '', pts[1] || '', pts[2] || '', gKind === 'none' ? 'Poäng' : 'Mål'];
-      if (/^målvakt/i.test(t)) TPL.shoot(id, { caps: [t.replace(/^Målvakt\s*[A-C]?\s*-\s*/i, '') || 'Målvaktsträning', pts[0] || 'Grundposition', pts[1] || 'Rädda', 'Nästa'] });
-      else if (teamGame && !/stafett/i.test(all)) TPL.ssg(id, { na: cnt ? cnt.a : half, nb: cnt ? cnt.b : Math.max(2, Math.min(8, (np || 8) - half)), jok: cnt && cnt.j ? cnt.j : 0, gk: gkIn || gk > 0, goals: gKind === 'one' && gkIn ? 'big' : gKind, caps: capsG });
-      else if (gkIn && /\bmål\b/i.test(org || '') && !ballEach) TPL.shoot(id, { caps: [stage || sk || t, pts[0] || 'Ta emot', pts[1] || 'Avslut', 'Nästa'] });
-      else if (isFys || ballEach) TPL.lek(id, { n: Math.max(4, Math.min(10, np || 8)), chasers: 0, ball: ballEach ? 'all' : undefined, caps: [sk || t || 'Förberedelseträning', pts[0] || 'Följ instruktionen', pts[1] || 'Kvalitet i rörelsen', 'Vila och upprepa'] });
-      else if (isGame) TPL.ssg(id, { na: half, nb: Math.max(2, Math.min(8, (np || 8) - half)), gk: gk > 0, goals: goals || 'big', caps: [stage, pts[0] || '', pts[1] || '', pts[2] || '', 'Mål'] });
-      else if (cat === 'fin') TPL.shoot(id, { caps: [stage, pts[0] || 'Ta emot', pts[1] || 'Avslut', 'Nästa'] });
-      else if (cat === 'pass') TPL.pass(id, { pts: [[30, 44], [50, 22], [70, 44]], seq: [0, 1, 2, 0], follow: true, caps: [stage, pts[0] || 'Passa', pts[1] || 'Ta emot', pts[2] || 'Följ passningen'] });
-      else TPL.duel(id, { to: stage === 'Förhindra och rädda avslut' ? 'goal' : 'line', caps: [stage, pts[0] || '', pts[1] || '', 'Byt roller'] });
-    } catch (e) { }
-  });
-})();
-
-/* SvFF-övningar som vi läst i sin helhet (PDF från Övningsbanken): egna ord, rätt kategori och spelform 3 mot 3 */
-const SVB_FAKTA = {"svb45157": {"stage": "Speluppbyggnad", "org": "Tre mot tre på en yta cirka 15 × 12 m med ett litet mål i varje hörn. Varje lag anfaller två mål och försvarar två.", "rules": "Spela 3 mot 3. Ta dig förbi motståndare med bollen – driv, vänd, utmana, finta eller dribbla. Tappar du bollen, vinn tillbaka den direkt och driv bort från motståndaren. Progression: byt spelriktning, eller färre spelare på planen med snabba byten där de vilande hejar.", "points": ["Passera med bollen", "Bryt och vinn tillbaka direkt", "Driv bort efter bollvinst"], "phase": "Anfall", "type": "Smålagsspel", "cat": "poss", "sv_kalla": "pdf"}, "svb122292": {"stage": "Komma till avslut och göra mål", "org": "Två lag med målvakter, 8–16 spelare, yta cirka 55 × 40 m med två mål.", "rules": "Spela enligt spelformens regler med fokus på 1 mot 1. Utespelare: bli rättvänd, utmana med riktningsförändring och tempoväxling, pressa sidställd och bryt mellan motståndarens tillslag. Målvakter: styr försvararna så att bollhållaren pressas bort från mål, fånga eller stöt bort bollen.", "points": ["Bli rättvänd", "Utmana – ändra riktning och tempo", "Pressa sidställd och bryt"], "phase": "Anfall", "type": "Smålagsspel", "cat": "fin", "sv_kalla": "pdf"}, "svb48719": {"stage": "Speluppbyggnad", "org": "6–11 spelare på en yta cirka 15 × 10 m med konmål. Två matcher pågår samtidigt i ytan.", "rules": "Spela 1 mot 1 mot konmål – två matcher i samma yta. Byt spelare när bollen går ur spel. Progression: 2 mot 2 i samma yta där lagen försvarar två mål var.", "points": ["Anfall och försvar i matchsituation", "Driv genom konmålet", "Progression 2 mot 2"], "phase": "Anfall", "type": "Smålagsspel", "cat": "poss", "sv_kalla": "pdf"}, "svb140353": {"stage": "Speluppbyggnad", "org": "Två lag där varje spelare har ett nummer. Yta cirka 15 × 8 m med konmål i båda ändar.", "rules": "Tränaren ropar ett eller flera nummer. De spelarna springer in och spelar tills det blir mål eller bollen går ur spel. Mål görs genom att driva genom ett konmål – båda lagen kan göra mål åt båda hållen. Byt nummer efter en stund.", "points": ["Titta upp – vilket mål är ledigt?", "Vänd spelet till fri yta", "Försvaret: ta bollen och driv till fri yta"], "phase": "Anfall", "type": "Smålagsspel", "cat": "poss", "sv_kalla": "pdf"}, "svb140478": {"stage": "Speluppbyggnad", "org": "Två lag på en yta cirka 18 × 12 m med ett målområde i varje ände.", "rules": "Lagen kastar bollen till varandra med handbollskast och ska ta sig framåt. Bollen måste studsa i golvet före varje passning, och man får inte springa med bollen. Mål görs genom att kasta till en lagkamrat i målområdet. Försvararna får bara bryta passningar, inte slå bollen ur händerna.", "points": ["Rörelse och spelbarhet", "Fånga med båda händerna, kroppen bakom", "Bryt och ställ om snabbt"], "phase": "Anfall", "type": "Smålagsspel", "cat": "poss", "sv_kalla": "pdf"}, "svb45133": {"stage": "Speluppbyggnad", "org": "Cirka 6 spelare, yta 15 × 12 m med två små mål.", "rules": "Spela 3 mot 3. Var halvminut ändras antalet spelare på planen: 3v3 – 3v2 – 3v1 – 3v2 – 3v3 – 2v3 – 1v3 – 2v3 – 3v3. Kör två varv och låt olika spelare vara på planen i underläget.", "points": ["Passera med bollen i överläge", "Bryt och vinn tillbaka i underläge", "Driv bort efter bollvinst"], "phase": "Anfall", "type": "Smålagsspel", "cat": "poss", "sv_kalla": "pdf"}, "svb140451": {"stage": "Speluppbyggnad", "org": "Cirka 6 spelare, yta 15 × 12 m med konmål eller småmål.", "rules": "Spela 3 mot 3. Var halvminut ändras antalet: 3v3 – 3v2 – 3v1 – 3v2 – 3v3 – 2v3 – 1v3 – 2v3 – 3v3. Två varv. I överläge: använd hela planen i anfall och pressa tillsammans i försvar. I underläge: styr och fördröj i försvar, var kreativ i anfall.", "points": ["Överläge: använd planens storlek", "Underläge: styr och fördröj", "Underläge i anfall: utmana kreativt"], "phase": "Anfall", "type": "Smålagsspel", "cat": "poss", "sv_kalla": "pdf"}, "svb140356": {"stage": "Speluppbyggnad", "org": "Två lag, cirka 6 spelare, yta cirka 15 × 8 m med många konmål.", "rules": "Först har alla varsin boll och driver genom så många konmål som möjligt. Sedan spelar lagen mot varandra och gör mål genom att driva igenom valfritt konmål.", "points": ["Driv, finta och ändra riktning", "Titta upp – fria ytor och tomma mål", "Bryt och ställ om snabbt"], "phase": "Anfall", "type": "Smålagsspel", "cat": "poss", "sv_kalla": "pdf"}, "svb140354": {"stage": "Speluppbyggnad", "org": "Cirka 6 spelare, yta cirka 15 × 8 m med två konmål eller små mål på varje sida.", "rules": "Spela 3 mot 3. Laget med bollen försöker göra mål genom att driva, finta och passa förbi motspelarna. Laget utan boll ska vinna bollen och ställa om till anfall. Progression: byt spelriktning så att planen blir bredare och kortare.", "points": ["Titta upp – vilket mål är bäst?", "Vänd spelet", "Erövra bollen och ställ om"], "phase": "Anfall", "type": "Smålagsspel", "cat": "poss", "sv_kalla": "pdf"}, "svb45134": {"stage": "Speluppbyggnad", "type": "Smålagsspel", "cat": "poss", "org": "Cirka 6 spelare, yta 15 × 12 m med två små mål.", "rules": "Spela 3 mot 3 enligt spelformens regler. Ta dig förbi motståndare med bollen – driv, vänd, utmana, finta eller dribbla. Bryt för att vinna bollen, ta tillbaka den direkt om du tappar den och driv bort efter bollvinst. Variera gärna med färre spelare och mindre yta – då får varje spelare fler bollkontakter.", "points": ["Passera med bollen", "Ta tillbaka bollen direkt", "Driv bort efter bollvinst"], "phase": "Anfall", "sv_kalla": "pdf"}, "svb23199": {"stage": "Speluppbyggnad", "type": "Smålagsspel", "cat": "poss", "org": "Två lag om tre, mål, koner och västar.", "rules": "Spel 3 mot 3 som förberedelse inför match. Spela i åldersgruppens spelform eller mindre, så nära spelformen som förutsättningarna tillåter. Anpassa instruktionerna efter träningens tema.", "points": ["Matchlikt spel", "Anpassa efter dagens tema", "Spelformens regler"], "phase": "Anfall", "sv_kalla": "pdf"}, "svb22903": {"stage": "Speluppbyggnad", "type": "Duell (1 mot 1, 2 mot 2)", "cat": "duel", "org": "Spelarna två och två med en boll per par. Yta cirka 15 × 12 m.", "rules": "Spelaren med boll försöker behålla den, spelaren utan boll försöker erövra den. Vinner försvararen bollen byts rollerna. Stegring: två lag – erövra motståndarnas bollar. Laget som först har alla bollar vinner.", "points": ["Täck bollen med kroppen", "Vänd, utmana, finta och dribbla", "Byt roll direkt vid bollvinst"], "phase": "Anfall", "sv_kalla": "pdf"}, "svb45161": {"stage": "Speluppbyggnad", "type": "Smålagsspel", "cat": "poss", "org": "Cirka 6 spelare, yta 15 × 12 m med konmål.", "rules": "Börja med en boll per spelare och driv genom så många konmål som möjligt. Progression 1: två lika stora lag spelar mot varandra och gör mål genom att driva genom valfritt konmål. Progression 2: färre spelare på planen – de vilande uppmuntrar och byts efter 30 sekunder.", "points": ["Passera med bollen", "Titta upp – fria konmål", "Ta tillbaka och driv bort"], "phase": "Anfall", "sv_kalla": "pdf"}, "svb22862": {"stage": "Speluppbyggnad", "type": "Smålagsspel", "cat": "poss", "org": "Två lag, mål, målvakter, koner och västar.", "rules": "Spel som förberedelse inför match, i åldersgruppens spelform eller mindre. Exempel: vanligt spel med mål och målvakter, driva över motståndarnas kortlinje, skjuta ner bollar från koner på kortlinjen, spel mot flera konmål eller driva genom konmål.", "points": ["Matchlikt spel", "Anpassa efter dagens tema", "Variera sättet att göra mål"], "phase": "Anfall", "sv_kalla": "pdf"}, "svb23195": {"stage": "Speluppbyggnad", "type": "Smålagsspel", "cat": "poss", "org": "Två lag, koner och västar. Mål på kortlinjerna.", "rules": "Spel som förberedelse inför match, i åldersgruppens spelform eller mindre. Exempel: driva över motståndarnas kortlinje, skjuta ner bollar från koner på kortlinjen, spel mot flera konmål, driva genom konmål eller vanligt spel med målvakter.", "points": ["Matchlikt spel", "Driv över linjen", "Variera sättet att göra mål"], "phase": "Anfall", "sv_kalla": "pdf"}, "svb58242": {"stage": "Speluppbyggnad", "type": "Smålagsspel", "cat": "poss", "org": "Två lag där varje spelare har ett nummer. Yta cirka 15 × 12 m med konmål eller små mål.", "rules": "Tränaren ropar ett eller flera nummer. De spelarna springer in och spelar tills det blir mål eller bollen går ur spel. Mål görs genom att driva genom konmålen, och båda lagen kan göra mål åt båda hållen. Byt nummer och motståndare efter en stund. Progression: alla spelare på planen hela tiden.", "points": ["Passera med bollen", "Bryt och driv bort", "Spela i olika numerär"], "phase": "Anfall", "sv_kalla": "pdf"}, "svb22983": {"stage": "Speluppbyggnad", "type": "Smålagsspel", "cat": "poss", "org": "Alla utom en eller två spelare har varsin boll. Yta cirka 15 × 12 m.", "rules": "Spelarna utan boll försöker erövra en boll. Den som erövrar en boll behåller den så länge som möjligt. Den som tappar sin boll blir försvarare och försöker vinna en boll så fort som möjligt. Med små barn kan försvararna hålla en väst i handen.", "points": ["Driv mot fria ytor, bollen nära foten", "Bryt när bollen kommer för långt från foten", "Ställ om snabbt när bollen byter ägare"], "phase": "Anfall", "sv_kalla": "pdf"}, "svb22982": {"stage": "Kontring", "type": "Duell (1 mot 1, 2 mot 2)", "cat": "duel", "org": "Yta cirka 15 × 12 m med koner. Bollhållare, anfallare och försvarare.", "rules": "Bollhållaren spelar in till anfallaren. När bollen lämnar foten får försvararen lämna kortlinjen och försvara. Anfallaren försöker driva över försvararens linje. Vid brytning försöker den nya anfallaren driva över den andra kortsidan. Spela tills bollen är ur spel och rotera: bollhållare – anfallare – försvarare.", "points": ["Första tillslaget – upp i fart", "Finter, riktning och tempo", "Snabb omställning vid bollvinst och bollförlust"], "phase": "Anfall", "sv_kalla": "pdf"}, "svb140080": {"phase": "Förberedelse", "stage": "", "type": "Lek med boll", "cat": "lek", "org": "Alla spelare har varsin boll. Yta cirka 15 × 12 m.", "rules": "Alla driver runt med sin boll under kontroll och försöker samtidigt träffa en motspelares fötter med en passning under knähöjd. Den som blir träffad eller tappar bollen utanför linjerna ställer sig bredbent med bollen över huvudet. En kompis räddar genom att krypa mellan benen. Den som kryper kan inte bli tagen.", "points": ["Bollen nära foten", "Titta upp – vem behöver hjälp?", "Precision i passningen"], "sv_kalla": "pdf"}, "svb48710": {"phase": "Anfall", "stage": "Speluppbyggnad", "type": "Duell (1 mot 1, 2 mot 2)", "cat": "duel", "org": "6–11 spelare, yta 15 × 10 m, en boll per spelare.", "rules": "Alla står på ena kortlinjen med varsin boll och driver till motsatt kortlinje på signal. Progression 1: mötas på halva vägen. Progression 2: på signal byt riktning – höger, vänster eller bakåt. Progression 3: en eller två försvarare startar bakom mittlinjen, bryter och driver över anfallarnas kortlinje. Den som tappar bollen försöker ta tillbaka den. Progression 4: kasta och fånga, eller rulla bollen framåt och ta upp den.", "points": ["Driv mot fri yta", "Ändra riktning och öka farten", "Bryt mellan tillslagen"], "sv_kalla": "pdf"}, "svb140471": {"phase": "Förberedelse", "stage": "", "type": "Fys och koordination", "cat": "fys", "org": "Cirka 8 spelare i två lag, bollar, yta cirka 15 × 12 m, västar som svansar.", "rules": "Laget som hämtar bollar har en väst som svans. Spelarna springer över till andra sidan, hämtar en boll och tar den tillbaka. Det andra laget försöker ta svansarna. Den som blir av med svansen går utfallsgång tillbaka till linjen och gör ett nytt försök. Hämta så många bollar som möjligt på en viss tid, till exempel en och en halv minut.", "points": ["Spring till fria ytor", "Byt riktning och öka farten", "Jagarna samarbetar"], "sv_kalla": "pdf"}, "svb140087": {"phase": "Anfall", "stage": "Speluppbyggnad", "type": "Passningsövning", "cat": "pass", "org": "En spelare på varje kortsida och två spelare i mitten per lag. En boll per lag, yta cirka 15 × 12 m.", "rules": "Bollen spelas från kortsida till kortsida via spelarna i mitten. Mittspelarna orienterar sig åt alla håll och möter bollen halvt rättvända.", "points": ["Orientera dig åt alla håll", "Möt bollen halvt rättvänd", "Ta emot med bortre foten och sulan"], "sv_kalla": "pdf"}, "svb140057": {"phase": "Anfall", "stage": "Speluppbyggnad", "type": "Duell (1 mot 1, 2 mot 2)", "cat": "duel", "org": "Cirka 8 barn i par med varsin boll. Yta cirka 15 × 15 m.", "rules": "Tjuven driver fritt och polisen skuggar så nära som möjligt. Tjuven fintar och försöker springa ifrån. På tränarens signal stannar alla. Är polisen inom en armlängd vinner polisen, annars tjuven. Byt uppgifter. Variant: polisen utan boll.", "points": ["Tydliga finter", "Riktningsförändring och tempoväxling", "Polisen: hänga med"], "sv_kalla": "pdf"}, "svb140479": {"phase": "Anfall", "stage": "Speluppbyggnad", "type": "Passningsövning", "cat": "pass", "org": "8 spelare i två lag om fyra, en boll per lag, yta 15 × 12 m.", "rules": "Lagen passar inom laget. Efter passningen gör passaren high five med en spelare i andra laget. Byt uppgift efter en stund, till exempel knäböj eller upphopp. Progression: possession 6 mot 2 – försvararna erövrar och behåller bollen, de andra återerövrar tillsammans.", "points": ["Rörelse till lediga ytor", "Sulan vid mottagning", "Spänd fot vid passning"], "sv_kalla": "pdf"}, "svb313": {"phase": "Försvar", "stage": "Förhindra och rädda avslut", "type": "Fys och koordination", "cat": "def", "org": "Lika många bollar som barn.", "rules": "Rör dig framåt med bollen: spela handbandy, rulla iväg bollen och plocka upp den innan den stannar, studsa och fånga, kasta upp och fånga, kasta från hand till hand över huvudet, sparka upp och fånga. Studsa med en hand och jogga, galoppera eller gör hoppsasteg.", "points": ["Följsamma rörelser", "Rytm", "Fånga med båda händerna eller en"], "sv_kalla": "pdf"}, "svb263": {"phase": "Anfall", "stage": "Komma till avslut och göra mål", "type": "Avslutsövning", "cat": "fin", "org": "8 barn i två lag, yta 20 × 20 m, bollar på koner i mitten.", "rules": "Lag A har varsin boll och skjuter ner bollarna som ligger på konerna. Sedan är det lag B:s tur.", "points": ["Titta upp innan skottet", "Titta på bollen när du skjuter", "Spänn foten och träffa hårt"], "sv_kalla": "pdf"}, "svb124187": {"phase": "Anfall", "stage": "Speluppbyggnad", "type": "Lek med boll", "cat": "lek", "org": "Cirka 6 spelare med en väst som svans, yta 10–12 × 7 m.", "rules": "Alla har en väst som svans. Två eller fler försvarare försöker ta västarna, och den som blir av med sin väst blir försvarare. Fortsätt tills alla är tagna. Progression: varsin boll – försvararna försöker ta bollarna och driva ut dem ur ytan. Den som tappar bollen kan ta tillbaka den tills den är utdriven.", "points": ["Spring och driv mot fria ytor", "Byt riktning och öka farten", "Ta tillbaka bollen"], "sv_kalla": "pdf"}, "svb68193": {"phase": "Anfall", "stage": "Speluppbyggnad", "type": "Lek med boll", "cat": "lek", "org": "Cirka 6 spelare med en väst som svans, yta 10–12 × 7 m.", "rules": "Alla har en väst som svans. Två eller fler försvarare försöker ta västarna, och den som blir av med sin väst blir försvarare. Fortsätt tills alla är tagna. Progression: varsin boll – försvararna försöker ta bollarna och driva ut dem ur ytan. Den som tappar bollen kan ta tillbaka den tills den är utdriven.", "points": ["Spring och driv mot fria ytor", "Byt riktning och öka farten", "Ta tillbaka bollen"], "sv_kalla": "pdf"}, "svb140370": {"phase": "Anfall", "stage": "Speluppbyggnad", "type": "Duell (1 mot 1, 2 mot 2)", "cat": "duel", "org": "Cirka 6 spelare, yta 15 × 8 m. Alla utom en eller två har varsin boll.", "rules": "Spelarna med boll driver runt i ytan. Spelarna utan boll försöker ta bollarna och driva ut dem ur ytan. Den som tappar sin boll försöker ta tillbaka den innan den är utdriven. Lyckas jagaren driva ut bollen hjälper den som tappade till att jaga.", "points": ["Driv mot fria ytor, ändra riktning och tempo", "Bryt mellan bollhållarens tillslag", "Snabb omställning"], "sv_kalla": "pdf"}, "svb140457": {"phase": "Anfall", "stage": "Komma till avslut och göra mål", "type": "Avslutsövning", "cat": "fin", "org": "8–10 spelare i två led vid varsitt mål, två målvakter. Yta 20 × 12 m med koner.", "rules": "En spelare åt gången driver fram till konan, utmanar, fintar eller gör en riktningsförändring och skjuter mot målet. Efter skottet ställer sig spelaren sist i ledet bakom målet den sköt mot. Byt stolpe efter en stund och skjut med andra foten. Målvakterna fångar eller stöter bort.", "points": ["Bollen nära foten – öka farten", "Stödjefoten bredvid bollen, spänd fot", "Målvakt: båda händerna, kroppen bakom"], "sv_kalla": "pdf"}, "svb140371": {"phase": "Anfall", "stage": "Speluppbyggnad", "type": "Duell (1 mot 1, 2 mot 2)", "cat": "duel", "org": "Spelarna två och två med en boll. Yta cirka 15 × 8 m.", "rules": "Bollhållaren försöker behålla bollen genom att täcka, driva och finta. Bryter försvararen och tar bollen byts rollerna. Byt motspelare efter en stund. Progression: två lag – laget med flest bollar under kontroll efter en viss tid vinner.", "points": ["Kroppen mellan motspelaren och bollen", "Snedställd – använd sulan", "Finta för att skapa tid"], "sv_kalla": "pdf"}, "svb140092": {"phase": "Anfall", "stage": "Speluppbyggnad", "type": "Duell (1 mot 1, 2 mot 2)", "cat": "duel", "org": "Spelarna två och två med en boll per par. Yta 12–15 × 7–10 m.", "rules": "Spelaren med bollen försöker behålla den genom att driva bort från motspelaren, skydda den och hitta fria ytor. Lyckas den andra ta bollen byts rollerna – den nya bollhållaren tar sig snabbt till en fri yta. Byt par efter en stund.", "points": ["Skydda bollen med kroppen", "Riktningsförändring och tempoökning", "Bryt mellan tillslagen"], "sv_kalla": "pdf"}, "svb140093": {"phase": "Anfall", "stage": "Speluppbyggnad", "type": "Lek med boll", "cat": "lek", "org": "Alla spelare har varsin boll. Yta 10–12 × 8–10 m med fyra namngivna sidor.", "rules": "Spelarna ger de fyra sidorna namn, till exempel landslagsspelare eller lag. Tränaren ropar ett namn och alla driver bollen till den sidan. Progression: tränaren ropar ett nytt namn innan spelarna kommit fram – vänd med sulan, insidan eller utsidan.", "points": ["Bollen nära foten", "Stoppa med sulan", "Titta upp"], "sv_kalla": "pdf"}, "svb140448": {"phase": "Förberedelse", "stage": "", "type": "Lek med boll", "cat": "lek", "org": "Cirka 4 spelare med varsin boll framför ett mål.", "rules": "Spelarna skjuter mot mål från lagom avstånd. Bollen ska gå i mål utan att studsa före mållinjen. Variera avståndet. Träna även på att kasta (handbollskast) och rulla bollen som en målvakt.", "points": ["Skjuta: stödjefot bredvid, spänd fot", "Kasta med en hand", "Rulla: kliv fram, böj knät"], "sv_kalla": "pdf"}, "svb140083": {"phase": "Förberedelse", "stage": "", "type": "Lek med boll", "cat": "lek", "org": "Max 6 spelare, yta cirka 8 × 5 m. Sex bollar på koner i en triangel.", "rules": "Spelarna står bakom en linje och rullar sin boll för att slå ner bollarna på konerna. Två försök per spelare och omgång. Alla ner på första försöket är strike, på andra försöket spärr. Variera: kasta, passa eller skjut.", "points": ["Bollen mellan handen och underarmen", "Utfallssteg med motsatt ben", "Precision"], "sv_kalla": "pdf"}, "svb140360": {"phase": "Anfall", "stage": "Speluppbyggnad", "type": "Lek med boll", "cat": "lek", "org": "Cirka 6 spelare, yta 10–12 × 7–8 m. Räkor med boll, krabbor utan.", "rules": "Räkorna driver bollen från kortsida till kortsida utan att krabborna tar den. Krabborna rör sig i krabbställning. En räka som tappar bollen blir krabba nästa omgång. Variant: krabborna hoppar på ett ben, eller nuddar räkorna (lättare).", "points": ["Bollen nära foten", "Titta upp efter lediga ytor", "God bollkontroll"], "sv_kalla": "pdf"}, "svb68199": {"phase": "Anfall", "stage": "Speluppbyggnad", "type": "Lek med boll", "cat": "lek", "org": "Cirka 6 spelare i två lag på var sin sida, yta 10–12 × 7 m. En boll i mitten.", "rules": "Lagen skjuter sina bollar på bollen i mitten så att den rullar över motståndarnas linje. Progression 1: rulla bollarna. Progression 2: kasta bollarna.", "points": ["Stödjefoten bredvid bollen, spänd fot", "Rulla: kliv fram med motsatt ben, böj knät", "Kasta: i en båge över huvudet"], "sv_kalla": "pdf"}, "svb22907": {"phase": "Förberedelse", "stage": "", "type": "Fys och koordination", "cat": "fys", "org": "Spelare två och två, bollar, yta cirka 15 × 12 m, koner i två färger.", "rules": "Spelarna står två och två mittemot varandra med en gul kona bakom den ena och en blå kona bakom den andra. Ropar ledaren ”gul” springer spelaren närmast den gula konan förbi den innan den andra hinner nudda ryggen. Stegring 1: vid ”gul” springer i stället den blåa spelaren. Stegring 2: varsin boll mellan benen – den som ska till konan driver förbi den, jagaren springer utan boll.", "points": ["Uppmärksam på signal", "Korta steg först, sedan längre", "Driv med vristen eller utsidan"], "sv_kalla": "pdf"}, "svb69603": {"phase": "Förberedelse", "stage": "", "type": "Lek med boll", "cat": "lek", "org": "Spelare två och två, bollar, yta cirka 15 × 12 m, koner i två färger.", "rules": "Spelarna står två och två mittemot varandra med en gul kona bakom den ena och en blå kona bakom den andra. Ropar ledaren ”gul” springer spelaren närmast den gula konan förbi den innan den andra hinner nudda ryggen. Progression 1: byt håll – vid ”gul” springer den blåa. Progression 2: med boll – den som ska till konan driver förbi den, jagaren springer utan boll.", "points": ["Agera snabbt på signal", "Korta steg först, sedan längre", "Driv med vristen eller utsidan"], "sv_kalla": "pdf"}, "svb22909": {"phase": "Förberedelse", "stage": "", "type": "Lek med boll", "cat": "lek", "org": "Bollar i mitten av en yta cirka 15 × 12 m. En eller två katter (Tom), resten möss (Jerry) i två lag med väst som svans.", "rules": "Jerry hämtar bollar i mitten och bär dem bakom sin linje utan att bli av med svansen. Blir man tagen lämnar man tillbaka en av lagets bollar. Man kan inte bli tagen bakom sin linje eller i bollytan. Flest bollar när mitten är tom vinner. Stegring: bollarna drivs tillbaka, inga händer.", "points": ["Samarbeta – spring åt olika håll", "Orientera dig åt alla håll", "Tempoväxling och riktningsförändring"], "sv_kalla": "pdf"}, "svb22958": {"phase": "Förberedelse", "stage": "", "type": "Lek med boll", "cat": "lek", "org": "2–8 spelare i två lag bakom var sin linje, bollar på koner, en kung i mitten. Yta cirka 15 × 12 m.", "rules": "Lagen prickar motståndarnas bollar på konerna enligt vanliga kubbregler. Laget som skjuter ner kungen efter att först ha skjutit ner alla motståndarnas bollar vinner. Stegring 1: rulla bollarna. Stegring 2: kasta som ett målvaktsutkast.", "points": ["Sikta med stödjefoten", "Spänd fot mitt på bollen", "Rulla: bollen mellan hand och underarm"], "sv_kalla": "pdf"}, "svb22961": {"phase": "Anfall", "stage": "Komma till avslut och göra mål", "type": "Avslutsövning", "cat": "fin", "org": "2–3 spelare, yta cirka 10 × 2 m. Minst sex bollar på koner i en triangel.", "rules": "Spelarna står bakom en linje och rullar sin boll på bollarna på konerna. Två försök per spelare och omgång. Alla ner på första försöket är strike, på andra spärr. Stegring 1: kasta. Stegring 2: skjut eller passa.", "points": ["Sikta med stödjefoten", "Spänd fot mitt på bollen", "Rulla med utfallssteg"], "sv_kalla": "pdf"}, "svb22965": {"phase": "Förberedelse", "stage": "", "type": "Skadeförebyggande uppvärmning", "cat": "fys", "org": "Spelare på ena kortsidan, ledare med bollar längs långsidorna. Yta cirka 15 × 12 m.", "rules": "På signal springer spelarna till andra kortsidan utan att bli träffade. Ledarna passar med bredsidan och träff räknas bara från knät och nedåt. Den som träffas blir ledare nästa omgång. Fortsätt tills alla är träffade. Stegring: ledarna rullar bollarna.", "points": ["Orientera dig åt alla håll", "Ändra tempo och riktning, hoppa", "Ledare: sikta strax framför spelaren"], "sv_kalla": "pdf"}, "svb68190": {"phase": "Förberedelse", "stage": "", "type": "Fys och koordination", "cat": "fys", "org": "Cirka 6 spelare på ett led, bollar.", "rules": "Den första spelaren står vänd mot de andra med bollen. Bollen kastas till nästa spelare som kastar tillbaka och sätter sig ner, och så vidare. Spelaren längst bak springer med bollen till första platsen. Upprepa tills alla är tillbaka. Ta tid. Progression: längre avstånd, stå på ett ben, två lag tävlar.", "points": ["Fånga med hela händerna", "Spring så fort du kan", "Slå er egen tid"], "sv_kalla": "pdf"}, "svb68187": {"phase": "Förberedelse", "stage": "", "type": "Fys och koordination", "cat": "fys", "org": "Cirka 6 spelare på ett led, bollar.", "rules": "Bollen transporteras genom ledet – varannan spelare lämnar över den över huvudet, varannan mellan benen. Den sista spelaren springer fram och ställer sig först. Upprepa tills alla är tillbaka. Ta tid. Progression 1: sista spelaren dribblar slalom tillbaka. Progression 2: två lag tävlar.", "points": ["Fånga med hela händerna", "Rör dig smidigt", "Spring så fort du kan"], "sv_kalla": "pdf"}, "svb10577": {"phase": "Försvar", "stage": "Förhindra speluppbyggnad", "type": "Duell (1 mot 1, 2 mot 2)", "cat": "duel", "org": "8 barn i två lag om fyra. Yta 15 × 15 m i tre zoner: A, B och C.", "rules": "Blått lag hämtar var sin boll i zon A och driver in i zon B. Rött lag erövrar bollarna i zon B och driver in dem i zon C. Blått hämtar nya bollar. Inga passningar. Hur lång tid tar det att erövra alla bollar? Byt uppgifter.", "points": ["Kom så nära som möjligt", "Styr mot den fot där bollen är", "Driv in i zon C efter bollvinst"], "sv_kalla": "pdf"}, "svb223": {"phase": "Anfall", "stage": "Speluppbyggnad", "type": "Lek med boll", "cat": "lek", "org": "6 barn med var sin boll, yta 15 × 15 m.", "rules": "Barnen driver var sin boll mellan kvadratens sidor. Stegring: alla driver runt i kvadraten och ett barn är jägare. Den som blir kullad blir ny jägare.", "points": ["Sträck på foten", "Titta upp ofta", "Bollen nära foten"], "sv_kalla": "pdf"}, "svb45154": {"phase": "Anfall", "stage": "Speluppbyggnad", "type": "Lek med boll", "cat": "lek", "org": "Cirka 6 spelare med varsin boll, ett mål.", "rules": "Skjut bollen i mål utan att den studsar före mållinjen. Variera avståndet och fot. Progression 1: kasta mot målet med höger och vänster hand. Progression 2: rulla så att bollen rullar över mållinjen längs marken.", "points": ["Stödjefoten bredvid bollen, spänd fot", "Kasta i en båge över huvudet", "Rulla: kliv fram, böj knät"], "sv_kalla": "pdf"}, "svb58231": {"phase": "Anfall", "stage": "Speluppbyggnad", "type": "Duell (1 mot 1, 2 mot 2)", "cat": "duel", "org": "Cirka 6 spelare två och två, yta 10–12 × 7 m, bollar och västar.", "rules": "Den ena spelaren i paret ska kulla den andra – kullad betyder ombytta roller. Byt par efter en stund. Progression 1: paren försöker ta bollen från varandra. Progression 2: två lag mot varandra – kan ett lag ha alla bollar samtidigt?", "points": ["Spring och driv mot fria ytor", "Täck bollen med kroppen", "Ta tillbaka och driv bort"], "sv_kalla": "pdf"}, "svb247": {"phase": "Anfall", "stage": "Speluppbyggnad", "type": "Duell (1 mot 1, 2 mot 2)", "cat": "duel", "org": "10 barn i par med var sin boll, yta 20 × 20 m.", "rules": "A (tjuven) driver fritt och B (polisen) skuggar så nära som möjligt. Tjuven fintar och försöker springa ifrån. På signal stannar alla – är polisen inom en armlängd vinner polisen. Byt uppgift.", "points": ["Finta åt ett håll först", "Riktningsförändring", "Polisen: hänga med"], "sv_kalla": "pdf"}, "svb45165": {"phase": "Anfall", "stage": "Speluppbyggnad", "type": "Lek med boll", "cat": "lek", "org": "Cirka 6 spelare med varsin boll, yta 15 × 20 m, en kona.", "rules": "Bollen ska stanna så nära konan som möjligt. Variera avståndet. Varianter: skott med höger och vänster fot, rulla och kasta med höger och vänster hand.", "points": ["Stödjefoten bredvid, vristen mitt på bollen", "Rulla: kliv fram, böj knät", "Kasta i en båge"], "sv_kalla": "pdf"}, "svb45167": {"phase": "Förberedelse", "stage": "", "type": "Fys och koordination", "cat": "fys", "org": "Cirka 6 spelare, bollar och konor.", "rules": "En spelare springer sicksack mellan konorna och rakt tillbaka, sedan nästa. Klart när alla sprungit. Ta tid. Progression 1: med boll. Progression 2: två lag tävlar.", "points": ["Riktningsförändring", "Tempoväxling", "Titta på bollen"], "sv_kalla": "pdf"}, "svb89719": {"phase": "Försvar", "stage": "Förhindra och rädda avslut", "type": "Duell (1 mot 1, 2 mot 2)", "cat": "def", "org": "Två spelare i två mål (eller konmål) 5–8 m isär, bollar.", "rules": "MV1 skjuter mot MV2 som fångar bollen, sedan tvärtom. Avsluten är förutbestämda – målvakten vet i vilken höjd bollen kommer. Alternativ: vid högre bollar kastar spelarna till varandra.", "points": ["Lägre bollar: händerna under bollen", "Högre bollar: greppa framför kroppen", "Vid sidan: flytta i sidled, kom bakom bollen"], "sv_kalla": "pdf"}, "svb89720": {"phase": "Försvar", "stage": "Förhindra och rädda avslut", "type": "Duell (1 mot 1, 2 mot 2)", "cat": "def", "org": "Två spelare i två mål (eller konmål) 5–8 m isär, bollar.", "rules": "MV1 skjuter bollen vid sidan om MV2 som kastar sig och fångar, sedan tvärtom. Avsluten är förutbestämda – målvakten vet hörn och om bollen kommer på marken eller i luften. Alternativ: vid högre bollar kastar målvakterna till varandra.", "points": ["Lägre bollar: landa på sidan, kroppen bakom bollen", "Möt bollen med båda händerna", "Högre bollar: frånskjut med foten närmast bollen"], "sv_kalla": "pdf"}, "svb89721": {"phase": "Försvar", "stage": "Förhindra och rädda avslut", "type": "Duell (1 mot 1, 2 mot 2)", "cat": "def", "org": "Fyra spelare, två mål (eller konmål) 15–20 m isär.", "rules": "Målvakten i det ena målet rullar ut bollen till medspelaren som avslutar mot det andra målet. Upprepa från det andra målet. Spelarna byter uppgifter efter varje skott.", "points": ["Lägre bollar: händerna under bollen", "Högre bollar: möt bollen framför kroppen", "Palming: stöt bollen mot långsidan"], "sv_kalla": "pdf"}, "svb89722": {"phase": "Försvar", "stage": "Förhindra och rädda avslut", "type": "Smålagsspel", "cat": "def", "org": "Fyra spelare i två lag, spelplan 15 × 10 m med två mål (eller konmål), bollar, koner och västar.", "rules": "Spel 2 mot 2 med avslut så ofta som möjligt. Byt målvakter.", "points": ["Lägre bollar: händerna under bollen", "Högre bollar: möt bollen framför kroppen", "Kasta sig eller palma"], "sv_kalla": "pdf"}, "svb89723": {"phase": "Försvar", "stage": "Förhindra och rädda avslut", "type": "Smålagsspel", "cat": "def", "org": "Åtta spelare, spelplan 20 × 15 m med två mål, bollar, koner och västar.", "rules": "Spel 4 mot 4. Spelarna strävar efter många avslut, men avslutar först när de är på motståndarnas planhalva. Byt uppgift så att alla får vara målvakt.", "points": ["Lägre bollar: händerna under bollen", "Högre bollar: möt bollen framför kroppen", "Kasta sig eller palma"], "sv_kalla": "pdf"}, "svb89724": {"phase": "Förberedelse", "stage": "", "type": "Lek med boll", "cat": "lek", "org": "Lag med fyra spelare, yta 15 × 5 m, bollar och koner.", "rules": "Bollhållaren driver till linjen och skjuter längs marken till X1 som fångar, och ställer sig sedan bakom X3. X1 driver till linjen och skjuter till X3 som fångar, och så vidare. Laget är klart när alla är tillbaka på sina platser. Progression: spring fram med bollen i händerna och kasta i luften till lagkamraten.", "points": ["Lägre bollar: händerna under bollen", "Högre bollar: greppa framför kroppen", "Fart och precision"], "sv_kalla": "pdf"}, "svb89718": {"phase": "Förberedelse", "stage": "", "type": "Fys och koordination", "cat": "fys", "org": "Alla har var sin boll, yta 20 × 20 m.", "rules": "Spelarna springer runt i ytan och studsar, kastar och fångar bollen i olika höjd: över huvudet, i brösthöjd, i knähöjd och så nära marken som möjligt. Sedan i par med en boll: kasta eller rulla till varandra längs marken, i luften och med studs.", "points": ["Följsamma rörelser", "Rytm", "Fånga i olika höjd"], "sv_kalla": "pdf"}, "svb201": {"phase": "Försvar", "stage": "Förhindra och rädda avslut", "type": "Smålagsspel", "cat": "def", "org": "8 barn, spelplan 25 × 20 m med två mål. Gör flera planer om ni är många.", "rules": "Spel 3 mot 3 med målvakter. Byt målvakt efter några minuter.", "points": ["Hindra motståndarna att göra mål", "Fånga eller lås bollen mot kroppen", "Byt målvakt"], "sv_kalla": "pdf"}, "svb198": {"phase": "Försvar", "stage": "Förhindra och rädda avslut", "type": "Duell (1 mot 1, 2 mot 2)", "cat": "def", "org": "2 barn, två mål (eller konmål) 5–8 m isär, bollar.", "rules": "A skjuter bollen längs marken till B som fångar, sedan tvärtom. Försök undvika returer.", "points": ["Nå marken med händerna", "Lås bollen mot överkroppen", "Bra balans"], "sv_kalla": "pdf"}, "svb140364": {"phase": "Förberedelse", "stage": "", "type": "Lek med boll", "cat": "lek", "org": "Minst 6 spelare, yta 10–12 × 7 m.", "rules": "Två jägare håller varandra i händerna och jagar tillsammans. Den som blir tagen eller springer utanför ytan håller också i handen och jagar. När jägarna är fyra delar de sig i två par. Den som är ensam kvar vinner.", "points": ["Rör dig mot fria ytor", "Riktningsförändring och fart", "Jägarna: kommunicera och samarbeta"], "sv_kalla": "pdf"}, "svb140357": {"phase": "Förberedelse", "stage": "", "type": "Lek med boll", "cat": "lek", "org": "Cirka 6 spelare, yta cirka 15 × 8 m.", "rules": "Spelarna springer i ytan. Tränaren ropar en siffra: 1 – stå på ett ben, 2 – spring vidare, 3 – hoppa jämfota, 4 – lägg dig på rygg. Hitta gärna på egna rörelser tillsammans med barnen. Variant: tränaren visar färger i stället, så att barnen måste titta upp.", "points": ["Lyssna och reagera", "Grundmotorik", "Titta upp"], "sv_kalla": "pdf"}, "svb140374": {"phase": "Förberedelse", "stage": "", "type": "Lek med boll", "cat": "lek", "org": "Cirka 6 spelare med en väst som svans, yta 10–12 × 7 m.", "rules": "En spelare jagar och försöker dra loss de andras svansar. Den som blir av med svansen hjälper till att jaga.", "points": ["Spring till fria ytor", "Byt riktning och öka farten", "Jägarna samarbetar"], "sv_kalla": "pdf"}, "svb140359": {"phase": "Förberedelse", "stage": "", "type": "Lek med boll", "cat": "lek", "org": "Lag om tre–fyra, två bollar per lag, sträcka 5–8 m med en kon.", "rules": "Den första spelaren har en boll mellan knäna och en i händerna, hoppar jämfota som en känguru runt konen och tillbaka. Tappar man en boll tar man upp den och fortsätter. Sedan nästa i laget.", "points": ["Koordination", "Spänst", "Ha kul"], "sv_kalla": "pdf"}, "svb142864": {"phase": "Förberedelse", "stage": "", "type": "Lek med boll", "cat": "lek", "org": "Spelare på ena kortsidan, ledare med bollar längs långsidorna. Yta cirka 15 × 8 m.", "rules": "På signal springer spelarna till andra kortsidan utan att bli träffade. Ledarna passar med bredsidan och träff räknas bara från knät och nedåt. Den som blir träffad är med ledarna nästa omgång. Fortsätt tills en spelare är kvar. Variant: rulla bollarna.", "points": ["Orientera dig", "Ändra riktning och fart, hoppa", "Ledare: sikta lite framför"], "sv_kalla": "pdf"}, "svb122289": {"phase": "Anfall", "stage": "Komma till avslut och göra mål", "type": "Avslutsövning", "cat": "fin", "org": "6–12 spelare, yta dubbla straffområden, två mål med målvakter.", "rules": "Bollhållaren passar till motsatt sida där en spelare tar in bollen och utmanar en mot en. Försvararen får gå in när passningen slås. Spela tills bollen går ur spel, sedan nya spelare. Försvaret erövrar och ställer om till anfall.", "points": ["Utmana med riktningsförändring och tempo", "Pressa sidställd och bryt", "Målvakten styr och fångar"], "sv_kalla": "pdf"}, "svb48731": {"phase": "Anfall", "stage": "Speluppbyggnad", "type": "Smålagsspel", "cat": "poss", "org": "6–11 spelare, yta 20 × 15 m, två mål.", "rules": "Spel 2 mot 2 med målvakter och 5 mot 5-regler, med mittlinjen som retreatlinje. Byten efter 1–2 minuter.", "points": ["Ta bollen framåt mot fria ytor", "Pressa, bryt och markera", "Målvakten spelar till fri medspelare"], "sv_kalla": "pdf"}, "svb122274": {"phase": "Anfall", "stage": "Speluppbyggnad", "type": "Smålagsspel", "cat": "poss", "org": "9–12 spelare i tre lag, yta 40 × 20 m delad i två halvor.", "rules": "Två lag spelar mot varandra och det tredje är jokrar utanför ytan, alltid med laget som har bollen (max två tillslag). Laget med bollen håller den på sin planhalva och återerövrar efter bollförlust. Försvarande lag erövrar bollen och flyttar spelet till andra planhalvan.", "points": ["Orientera dig före mottagningen", "Första tillslaget i passningsriktningen", "Passa när medspelaren är redo"], "sv_kalla": "pdf"}, "svb289": {"phase": "Anfall", "stage": "Speluppbyggnad", "type": "Smålagsspel", "cat": "poss", "org": "5 barn, spelplan 12 × 8 m.", "rules": "Spel 4 mot 1. Byt försvarsspelare. Tävling: hur många passningar innan försvararen bryter?", "points": ["Titta upp innan du får bollen", "Passa när du har kontroll", "Medspelaren ska vara beredd"], "sv_kalla": "pdf"}, "svb312": {"phase": "Försvar", "stage": "Förhindra och rädda avslut", "type": "Smålagsspel", "cat": "def", "org": "8 barn i två lag, spelplan 25 × 20 m med två mål.", "rules": "Spela 3 mot 3 med målvakter. Gör fler planer om ni är många, så att alla har hög aktivitet. Byt målvakt efter några minuter.", "points": ["Stå upp och fånga längs marken", "Lås bollen mot kroppen", "Kasta dig och fånga"], "sv_kalla": "pdf"}, "svb288": {"phase": "Anfall", "stage": "Speluppbyggnad", "type": "Passningsövning", "cat": "pass", "org": "2 barn, yta 10 × 5 m.", "rules": "A passar till B som tar emot, sedan tillbaka. Stegring 1: passa i rörelse. Stegring 2: större yta och fler par som springer runt och passar.", "points": ["Titta på bollen när du slår", "Pendla bakåt, sedan framåt med fart", "Ta emot med kontroll"], "sv_kalla": "pdf"}, "svb69819": {"phase": "Anfall", "stage": "Speluppbyggnad", "type": "Passningsövning", "cat": "pass", "org": "Tre och tre med en boll, 6–8 m mellan leden.", "rules": "De två som står först passar 4–5 gånger, sedan joggar den som har någon bakom sig över och ställer sig bakom den som står ensam. Varianter: ett tillslag, eller två tillslag med sulan och andra foten.", "points": ["Mottagning med sulan", "Spänd fot mitt på bollen", "Båda fötterna"], "sv_kalla": "pdf"}, "svb48723": {"phase": "Anfall", "stage": "Speluppbyggnad", "type": "Duell (1 mot 1, 2 mot 2)", "cat": "duel", "org": "6–11 spelare, yta 20 × 15 m, en boll per par.", "rules": "Paren tar sig med bollen till andra kortsidan, passa eller driv. Progression 1: hälften av paren från varje sida. Progression 2: byt riktning på signal. Progression 3: två försvarare bakom mittlinjen bryter och driver över anfallarnas kortsida. Progression 4: rulla och fånga.", "points": ["Ta bollen framåt mot fri yta", "Tempoväxla och riktningsförändra", "Ta tillbaka bollen"], "sv_kalla": "pdf"}, "svb140477": {"phase": "Förberedelse", "stage": "", "type": "Lek med boll", "cat": "lek", "org": "Spelare i led, bollar, yta cirka 15 × 15 m.", "rules": "Den första springer till linjen och tillbaka, sedan tar nästa över. Klart när alla sprungit. Ta tid eller tävla mot andra lag. Progression: driv en boll fram och tillbaka.", "points": ["Korta steg först, sedan längre", "Främre delen av foten", "Vänd med sulan"], "sv_kalla": "pdf"}, "svb140480": {"phase": "Anfall", "stage": "Speluppbyggnad", "type": "Passningsövning", "cat": "pass", "org": "Grupper om fyra med nummer, yta cirka 15 × 12 m.", "rules": "Spelarna passar i nummerordning. De utan boll rör sig och gör sig spelbara. Byt nummerordning efter en stund. Progression: den som passar pressar direkt mottagaren.", "points": ["Mottagning med sulan", "Kommunicera", "Backa ut och bli spelbar"], "sv_kalla": "pdf"}, "svb140453": {"phase": "Anfall", "stage": "Speluppbyggnad", "type": "Smålagsspel", "cat": "poss", "org": "Två lag med nummer, yta cirka 15 × 12 m med konmål eller små mål.", "rules": "Tränaren ropar ett eller flera nummer som springer in och spelar tills mål eller boll ur spel. Mål genom att driva genom konmålen, åt båda hållen. Byt nummer efter en stund. Progression: alla på planen.", "points": ["Titta upp – vilket mål är ledigt?", "Vänd spelet", "Driv till fri yta efter bollvinst"], "sv_kalla": "pdf"}, "svb140473": {"phase": "Förberedelse", "stage": "", "type": "Fys och koordination", "cat": "fys", "org": "Spelare två och två, halva röd och halva blå, koner bakom. Yta cirka 15 × 15 m.", "rules": "Ropar ledaren ”röd” springer den röda förbi konen bakom sig innan den blåa hinner nudda ryggen. Progression: den uppropade jagar i stället. Progression: med boll mellan benen – den som ska till konen driver förbi den.", "points": ["Uppmärksam på signal", "Korta steg först, sedan längre", "Driv med vristen eller utsidan"], "sv_kalla": "pdf"}, "svb141966": {"phase": "Förberedelse", "stage": "", "type": "Lek med boll", "cat": "lek", "org": "Spelare, yta 12–15 × 7–10 m, en eller två jägare med väst i handen.", "rules": "Jägarna kullar de andra, som kan bli säkra genom att ta en kompis i handen. Jägaren kan klappa ett par fem gånger på ryggen – då måste de skiljas. Den som blir kullad blir ny jägare.", "points": ["Rör dig mot fria ytor", "Riktningsförändring och tempo", "Hjälp dina lagkompisar"], "sv_kalla": "pdf"}, "svb140455": {"phase": "Anfall", "stage": "Speluppbyggnad", "type": "Passningsövning", "cat": "pass", "org": "4–5 spelare, yta 7–10 × 7–10 m.", "rules": "Starta med 4 mot 0 med koner i mitten, stegra till 4 mot 1. Variera ytan och antal tillslag. Bryter försvararen byter hen plats med den som tappade bollen.", "points": ["Mottagning med sulan", "Öppen kroppsställning", "Kommunicera"], "sv_kalla": "pdf"}, "svb140077": {"phase": "Anfall", "stage": "Speluppbyggnad", "type": "Lek med boll", "cat": "lek", "org": "Cirka 6 spelare med varsin boll, yta cirka 10 × 8 m.", "rules": "Alla driver runt med kontroll, skyddar sin boll och försöker slå ut de andras. Den som blir av med bollen hoppar på ett ben och hämtar den, och på andra benet tillbaka in.", "points": ["Kroppen mellan motspelare och boll", "Sulan för kontroll", "Våga ta chansen"], "sv_kalla": "pdf"}, "svb140441": {"phase": "Anfall", "stage": "Speluppbyggnad", "type": "Smålagsspel", "cat": "poss", "org": "6 spelare, yta cirka 20 × 12 m, platta koner.", "rules": "Spel 3 mot 3. Mål genom att driva bollen med kontroll över motspelarnas kortsida. Laget utan boll vinner den och ställer om. Progression: byt spelriktning så att planen blir bredare och kortare.", "points": ["Hitta och attackera fria ytor", "Vänd spelet", "Ta tillbaka bollen"], "sv_kalla": "pdf"}, "svb140076": {"phase": "Anfall", "stage": "Speluppbyggnad", "type": "Duell (1 mot 1, 2 mot 2)", "cat": "duel", "org": "Cirka 8 spelare två och två, yta cirka 15 × 12 m.", "rules": "Bollhållaren behåller bollen genom att täcka, driva och finta. Bryter försvararen byts rollerna. Byt motspelare efter en stund. Progression: två lag – flest bollar under kontroll vinner.", "points": ["Kroppen mellan motspelaren och bollen", "Snedställd, sulan för kontroll", "Finta för att skapa tid"], "sv_kalla": "pdf"}, "svb142819": {"phase": "Förberedelse", "stage": "", "type": "Lek med boll", "cat": "lek", "org": "Cirka 6 spelare, yta 15 × 8 m. En eller två jägare i mitten.", "rules": "Jägarna ropar ”Vem är rädd för …?” och spelarna svarar ”Inte jag!” och springer till andra kortsidan utan att bli kullade. Den som blir kullad blir jägare nästa omgång. Fortsätt tills alla är tagna.", "points": ["Riktningsförändring och finter", "Snabbhet", "Jägarna: kom upp i fart"], "sv_kalla": "pdf"}, "svb140458": {"phase": "Anfall", "stage": "Kontring", "type": "Duell (1 mot 1, 2 mot 2)", "cat": "duel", "org": "Två led – anfallare och försvarare. Yta 20 × 12 m med koner.", "rules": "Tränaren passar till anfallaren och försvararen startar när bollen lämnar tränarens fot. Anfallaren driver över försvararens linje. Vid brytning driver försvararen över andra kortsidan. Spela tills bollen är ur spel, sedan byt uppgifter.", "points": ["Attackera bollen med sulan – direkt fart", "Finta och tempoväxla", "Snabb omställning"], "sv_kalla": "pdf"}, "svb140444": {"phase": "Anfall", "stage": "Speluppbyggnad", "type": "Lek med boll", "cat": "lek", "org": "Alla med varsin boll på ytans fyra sidor, yta cirka 12 × 12 m.", "rules": "Spelarna driver åt det håll tränaren säger: framåt, bakåt, höger eller vänster.", "points": ["Bollen nära foten", "Vänd med sulan, utsidan eller insidan", "Blicken uppe"], "sv_kalla": "pdf"}};
-BANK.forEach(b => { const f = SVB_FAKTA[b.id]; if (!f) return; Object.assign(b, f, { orig: f.org }); });
 /* Rätt spelform direkt från SvFF */
 const __sfFitList19 = sfFitList;
 sfFitList = function (b) { return b && b.sfx && b.sfx.length ? b.sfx.map(n => n + 'v' + n) : __sfFitList19(b); };
@@ -17503,6 +17437,6948 @@ render = function () {
 /* Stillbilder för övningsfilmer som bara fanns på detaljsidan.
  * Korten i övningsbanken läser OF_FILM_POSTERS; utan den här listan fick 194 filmer textomslag. */
 Object.assign(OF_FILM_POSTERS, {"svb48723":"ta-bollen-framat-spelform-5v5-svb48723.jpg","svb140477":"futsal-springa-och-driva-stafett-u7-u10-svb140477.jpg","svb140480":"futsal-nummerboll-u9-u12-svb140480.jpg","svb140453":"futsal-nummerspel-u9-u12-svb140453.jpg","svb140473":"futsal-reaktionsjage-u7-u10-svb140473.jpg","svb141966":"futsal-kompis-kom-och-hjalp-u7-u12-svb141966.jpg","svb140455":"futsal-kvadraten-u9-u12-svb140455.jpg","svb140077":"futsal-knock-out-u9-u15-svb140077.jpg","svb140441":"futsal-driva-over-linje-u9-u15-svb140441.jpg","svb140076":"futsal-en-mot-en-i-yta-u9-svb140076.jpg","svb142819":"futsal-vem-ar-radd-for-u7-u10-svb142819-v2.jpg","svb140458":"futsal-en-mot-en-u7-u15-svb140458.jpg","svb140444":"futsal-driva-i-olika-riktningar-u9-u15-svb140444.jpg","svb89718":"o1-forberedelsetraning-forhindra-och-radda-avslut-svb89718.jpg","svb198":"malvakt-c-6-9-ar-greppteknik-fanga-avslut-langs-marken-svb198.jpg","svb140364":"futsal-par-jage-u7-svb140364.jpg","svb140357":"futsal-motorikstopp-u7-u12-svb140357.jpg","svb140374":"futsal-svansleken-u7-u12-svb140374.jpg","svb140359":"futsal-kangurustafett-u7-u10-svb140359.jpg","svb142864":"futsal-gladiatorerna-u7-u10-svb142864.jpg","svb122289":"1-mot-1-med-avslut-svb122289.jpg","svb48731":"spelovning-spelform-5v5-svb48731.jpg","svb122274":"dubbelkvadrat-svb122274.jpg","svb289":"spelovning-1-smalagsspel-passa-svb289.jpg","svb288":"fardighetsovning-1-passa-svb288.jpg","svb69819":"futsal-passa-och-ta-emot-bollen-u9-svb69819.jpg","svb201":"malvakt-c-6-9-ar-skott-radda-avslut-so-2-svb201.jpg","svb312":"spelovning-1-skott-radda-avslut-mv-svb312.jpg","svb89721":"o4-fardighetsovning-3-skott-svb89721.jpg","svb89722":"o5-spelovning-1-skott-svb89722.jpg","svb89723":"o6-spelovning-2-skott-svb89723.jpg","svb89724":"o7-fardighetsovning-4-bollstafett-svb89724.jpg","svb89719":"o2-fardighetsovning-1-fanga-bollen-svb89719.jpg","svb89720":"o3-fardighetsovning-2-kasta-sig-och-fanga-bollen-svb89720.jpg","svb68199":"prickboll-svb68199.jpg","svb22909":"fs-tom-och-jerry-svb22909.jpg","svb22958":"fs-fotbollskubb-svb22958.jpg","svb22961":"fs-bowling-svb22961.jpg","svb22965":"fs-inte-nudda-boll-svb22965.jpg","svb10577":"fs-fardighetsovning-ta-bollen-svb10577.jpg","svb223":"fardighetsovning-driva-svb223.jpg","svb45154":"skjuta-rulla-och-kasta-i-mal-svb45154.jpg","svb58231":"behalla-bollen-svb58231.jpg","svb247":"fardighetsovning-utmana-finta-och-dribbla-3-svb247.jpg","svb45165":"boule-svb45165.jpg","svb45167":"sicksack-stafett-svb45167.jpg","svb22907":"fs-gul-och-bla-svb22907.jpg","svb69603":"gul-och-bla-svb69603.jpg","svb68190":"bollstafett-kasta-fanga-svb68190.jpg","svb68187":"bollstafett-over-under-svb68187.jpg","svb140370":"futsal-boll-jage-u7-u10-svb140370.jpg","svb140457":"futsal-driva-och-skjuta-u7-svb140457.jpg","svb140093":"futsal-fyra-sidor-u7-u10-svb140093.jpg","svb140448":"futsal-skjuta-rulla-och-kasta-i-mal-u7-u12-svb140448.jpg","svb140083":"futsal-bowling-u7-u10-svb140083.jpg","svb140360":"futsal-rakor-och-krabbor-u7-u12-svb140360.jpg","svb140371":"futsal-en-mot-en-i-yta-u7-u8-svb140371.jpg","svb140092":"futsal-behalla-bollen-u7-u12-svb140092.jpg","svb140080":"futsal-radd-om-fotterna-u7-u12-svb140080.jpg","svb48710":"ta-bollen-framat-spelform-3v3-svb48710.jpg","svb140471":"futsal-hamta-bollar-u7-u12-svb140471.jpg","svb140087":"futsal-pendelspel-grund-u7-u12-svb140087.jpg","svb140057":"futsal-tjuv-och-polis-u7-u15-svb140057.jpg","svb140479":"futsal-halla-bollen-inom-laget-u7-u10-svb140479.jpg","svb313":"fardighetsovning-1-uppvarmning-och-koordination-mv-svb313.jpg","svb263":"fardighetsovning-3-skjuta-svb263.jpg","svb124187":"svansleken-svb124187.jpg","svb68193":"svansleken-svb68193.jpg","svb45134":"spel-3-mot-3-svb45134.jpg","svb23199":"fs-spel-3-vs-3-svb23199.jpg","svb22903":"fs-en-mot-en-i-yta-svb22903.jpg","svb45161":"spel-mot-manga-mal-svb45161.jpg","svb22862":"fs-spel-1-svb22862.jpg","svb23195":"fs-spel-2-svb23195.jpg","svb58242":"nummerspel-svb58242.jpg","svb22983":"fs-behalla-bollen-svb22983.jpg","svb22982":"fs-en-mot-en-svb22982.jpg","svb45157":"spel-mot-tva-mal-3v3-svb45157.jpg","svb122292":"spel-med-fokus-pa-1-mot-1-situationer-svb122292.jpg","svb48719":"spelovning-spelform-3v3-svb48719.jpg","svb140353":"futsal-nummerspel-u7-u8-svb140353.jpg","svb140478":"futsal-doppboll-u7-svb140478.jpg","svb140356":"futsal-spel-mot-manga-mal-u7-u10-svb140356.jpg","svb140354":"futsal-spel-mot-tva-mal-u7-u8-svb140354.jpg","svb45133":"trappan-3v3-svb45133.jpg","svb140451":"futsal-trappan-u7-u12-svb140451.jpg","pl09":"defensiva-trianglar-3-mot-3.jpg","pl10":"markeringsavstand.jpg","pl11":"djupledslopningar-start-i-ratt-tid.jpg","pl12":"djupledsspel-5-mot-4.jpg","pl13":"tredje-man-passningsmonster.jpg","pl14":"tredje-man-i-rondo.jpg","pl15":"vinn-andra-bollen.jpg","pl16":"dra-till-dig-och-spela-vidare.jpg","pl17":"bjud-in-pressen-via-malvakten.jpg","pl18":"offensiv-markering-sakra-bakom.jpg","pl19":"kontrapress-eller-retreat.jpg","pl20":"spindelspelet.jpg","pl21":"pacman.jpg","pl22":"fran-rondo-till-match-progressionsspel.jpg","ps10":"konmalspassningar-i-par.jpg","ps11":"linjebollen-vand-spelet.jpg","ps13":"speluppbyggnad-tre-passningar-innan-mitten.jpg","ps14":"vaggspel-och-avslut-i-tva-led.jpg","ps15":"kungen-av-planen-3-mot-3.jpg","ps16":"2-mot-1-overlapp-eller-inspel.jpg","pl01":"orienterad-mottagning-i-rondo.jpg","pl02":"orienterad-mottagning-spel-mot-linje.jpg","pl03":"spela-den-fria-spelaren.jpg","pl04":"fri-spelare-mellan-linjerna-smalagsspel.jpg","pl05":"nodstod-alltid-tva-vinklar.jpg","pl06":"tala-genom-bollen.jpg","pl07":"forsvara-vaggspel.jpg","pl08":"press-och-tackning-2-mot-2-byt-roller.jpg","cl01":"hem-pa-signal-organiserad-retratt.jpg","cl02":"rondo-med-pivot-i-mitten.jpg","cl03":"kantpressen-3-mot-2.jpg","cl04":"z-passningen-kort-lang-kort.jpg","cl05":"yo-yo-med-boll.jpg","ps01":"riktningsrondo-med-malzon.jpg","ps02":"fargkon-reaktion-till-1-mot-1.jpg","ps03":"alla-bar-alla-bollstafett.jpg","ps04":"doppboll-med-frislapp.jpg","ps05":"vaggspelsmatchen.jpg","ps06":"nummermatchen.jpg","ps07":"tre-rondos-med-vandrande-forsvarare.jpg","ps08":"fyra-kvadrater-1-mot-1-med-jokrar.jpg","ps09":"innelag-och-utelag.jpg","ct07":"nummerkedjan-i-rorelse.jpg","ct08":"konskogen-passa-utan-att-nudda.jpg","ea01":"skill-game-maltavlan.jpg","ea02":"skill-game-portjakten-mot-klockan.jpg","ea03":"skill-game-passningsmalen.jpg","ea04":"skill-game-hall-porten-stangd.jpg","ag01":"aldersstegen-6-7-ar-bollkalaset.jpg","ag02":"aldersstegen-14-ar-vand-och-avsluta-under-press.jpg","xn01":"stela-haxan-befria-med-vaggspel.jpg","xn02":"snurra-och-skjut.jpg","xn03":"reaktorn-2-mot-2.jpg","dd01":"bollmastaren-20-20.jpg","dd02":"snabba-fotter-till-avslut.jpg","dd03":"forsta-touchen-bort-fran-pressen.jpg","t39":"avslutsovning-fran-kanterna.jpg","t40":"Avslut-inlagg-fran-bada-kanter.jpg","t41":"Tavling-1-mot-1-plus-avslut.jpg","t42":"Avslut-pa-djupled.jpg","t43":"avslut-dubbel-variant.jpg","t45":"3-mot-2-med-kontring-till-smamal.jpg","t46":"6-mot-4-till-6-mot-6.jpg","t07":"Rolig-avslutsovning-i-par.jpg","t13":"Djupledspassningar-med-baglopning.jpg","t18":"Y-passning-dubbel-med-avslut.jpg","t30":"Avslutstraning-med-forsvar.jpg","t31":"Avsluta-med-fel-fot.jpg","t32":"Kombination-runt-dockor-dubbel.jpg","t33":"3-mot-5-anfallsspel.jpg","t34":"Overlapp-med-avslut.jpg","t35":"Avslut-efter-inlagg-A-B-C.jpg","t36":"Anfallsovning-med-ytterbackar.jpg","t37":"avslutsovning-med-fyra-spelare.jpg","t38":"avslutsovning-mellan-dockorna.jpg","e04":"2-mot-2-plus-2-jokrar-fyra-mal-fg.jpg","g05":"4-mot-2-forst-till-mal-vinner-fg.jpg","g07":"3-mot-3-till-fyra-smamal-fg.jpg","i02":"valfria-anfall-i-overlagsenhet-fg.jpg","i07":"4-mot-4-plus-2-jokrar-med-avslut-fg.jpg","t06":"Doppboll-malzoner.jpg","b08":"1-mot-3-med-stodspelare-och-avslut-fg.jpg","b09":"3-mot-2-med-flytande-spelare-fg.jpg","b10":"4-mot-4-i-boxen-bara-mal-pa-inlagg-fg.jpg","b11":"bryta-ner-ett-lagt-forsvar-fg.jpg","b12":"Mottag-driv-och-avsluta-tre-stationer.jpg","b13":"2-mot-2-at-bada-hallen-fg.jpg","fu5":"pressfallan-vid-kanten-5-mot-4.jpg","ae1":"kontrapress-3-mot-1-plus-3.jpg","ff20":"tidig-press-alla-med-fram.jpg","svb35731":"futsal-pressa-och-tacka-u13.jpg","svb34243":"futsal-press-en-mot-en-mv-u11.jpg","svb164617":"futsal-press-en-mot-en-u16.jpg","svb122212":"press-i-korridorer.jpg","svb1992":"smalagsspel-press-och-tackning.jpg","b19":"pressvag-mot-uppbyggnad-fg.jpg","w44":"pressa-i-par-mot-kanten.jpg","w45":"motpress-4-mot-2-vinn-och-driv-ut.jpg","w46":"pressa-malvaktens-uppspel.jpg","fu2":"pressa-i-par-2-mot-3-fg.jpg","b21":"tre-lag-press-mot-spelvandning-852675ebaef4.jpg","b14":"kontrapress-efter-bollforlust.jpg","b15":"press-for-poang-i-tredjedelar.jpg","oa2":"forsta-passningen-framat-0372683f64b6.jpg","b28":"snabba-omstallningar-med-neutrala-ff623c6658f1.jpg","w06":"fanga-konen-f4021daa9be4.jpg","s03":"tre-rondos-med-reaktionslek-cd548b35a34e.jpg","w21":"1-mot-1-och-avslut-cc2f809ca519.jpg"});
+/* Grunddata för Övningsfabrikens egna versioner (469 st): skede, typ, kategori, ålder och nivå.
+ * Texten ligger i 63-egna-versioner.js. Detta är taxonomi, inte SvFF:s text. */
+const OF_GRUND = {
+ "svb48347": {
+  "name": "Målvakt till målvakt med mittjoker",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "10+",
+  "level": "C",
+  "min": 12,
+  "max": 16,
+  "sfx": [
+   7
+  ]
+ },
+ "svb96636": {
+  "name": "Kantjokrar i 6 mot 6",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 12,
+  "max": 16,
+  "sfx": [
+   9
+  ]
+ },
+ "svb96620": {
+  "name": "Blockera skott efter dribbling genom port",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "13+",
+  "level": "B",
+  "min": 3,
+  "max": 6,
+  "sfx": [
+   9
+  ]
+ },
+ "svb96632": {
+  "name": "Målvaktsuppbyggnad mot pressande tränare",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "13+",
+  "level": "B",
+  "min": 3,
+  "max": 4,
+  "sfx": [
+   9
+  ]
+ },
+ "svb96633": {
+  "name": "3 mot 3 + joker med tre målvakter",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 9,
+  "max": 12,
+  "sfx": [
+   9
+  ]
+ },
+ "svb96621": {
+  "name": "Djupledsspel 4 mot 2 med djupjoker",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 9,
+  "max": 12,
+  "sfx": [
+   9
+  ]
+ },
+ "svb96608": {
+  "name": "Skarv i djupled med returlöpare",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "10+",
+  "level": "C",
+  "min": 4,
+  "max": 6,
+  "sfx": [
+   7
+  ]
+ },
+ "svb96619": {
+  "name": "Blockera friläget – dubbel duell",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "13+",
+  "level": "B",
+  "min": 3,
+  "max": 5,
+  "sfx": [
+   9
+  ]
+ },
+ "svb96683": {
+  "name": "Skott-triangel med riktningsbyte",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "13+",
+  "level": "B",
+  "min": 3,
+  "max": 4,
+  "sfx": [
+   9
+  ]
+ },
+ "svb96684": {
+  "name": "Kontrollerad sidledsförflyttning från stolpen",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "13+",
+  "level": "B",
+  "min": 3,
+  "max": 5,
+  "sfx": [
+   9
+  ]
+ },
+ "svb96607": {
+  "name": "Sidledsräddning från tre vinklar med utkast",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "10+",
+  "level": "C",
+  "min": 4,
+  "max": 6,
+  "sfx": [
+   7
+  ]
+ },
+ "svb96622": {
+  "name": "5 mot 5 i tre zoner med mittjoker",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 11,
+  "max": 16,
+  "sfx": [
+   9
+  ]
+ },
+ "svb96635": {
+  "name": "Uppbyggnad genom tre zoner med sidojoker",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 10,
+  "max": 14,
+  "sfx": [
+   9
+  ]
+ },
+ "svb96685": {
+  "name": "Långa eller korta hörnet – tränaren ropar",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "13+",
+  "level": "B",
+  "min": 3,
+  "max": 5,
+  "sfx": [
+   9
+  ]
+ },
+ "svb96609": {
+  "name": "Målvaktsmatch med skottzon och blockpoäng",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "10+",
+  "level": "C",
+  "min": 4,
+  "max": 6,
+  "sfx": [
+   7
+  ]
+ },
+ "svb96606": {
+  "name": "Fånga och passa med två bollar",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "10+",
+  "level": "C",
+  "min": 4,
+  "max": 8,
+  "sfx": [
+   7
+  ]
+ },
+ "svb89745": {
+  "name": "4 mot 4 med kantjokrar och löpning in i anfallszonen",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 10,
+  "max": 14,
+  "sfx": [
+   7
+  ]
+ },
+ "svb89744": {
+  "name": "Målvaktsmatch med tre passningar och nedräkning",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "10+",
+  "level": "C",
+  "min": 4,
+  "max": 6,
+  "sfx": [
+   7
+  ]
+ },
+ "svb89743": {
+  "name": "Blockera friläget med jagande försvarare",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "10+",
+  "level": "C",
+  "min": 4,
+  "max": 6,
+  "sfx": [
+   7
+  ]
+ },
+ "svb96611": {
+  "name": "3 mot 1 på varje halva med returpoäng",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 8,
+  "max": 12,
+  "sfx": [
+   7
+  ]
+ },
+ "svb96613": {
+  "name": "4 mot 4 + joker med långskottspoäng",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 10,
+  "max": 13,
+  "sfx": [
+   7
+  ]
+ },
+ "svb96618": {
+  "name": "Djupledsbollar med utspel genom port",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "13+",
+  "level": "B",
+  "min": 3,
+  "max": 5,
+  "sfx": [
+   9
+  ]
+ },
+ "svb96686": {
+  "name": "Vägg och avslut med utkast till nästa led",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "13+",
+  "level": "B",
+  "min": 9,
+  "max": 14,
+  "sfx": [
+   9
+  ]
+ },
+ "svb96687": {
+  "name": "3 mot 3 med mittjokrar och snabb omställning",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 11,
+  "max": 15,
+  "sfx": [
+   9
+  ]
+ },
+ "svb89742": {
+  "name": "Blockera eller bryt dribblingen – två portar",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "10+",
+  "level": "C",
+  "min": 4,
+  "max": 6,
+  "sfx": [
+   7
+  ]
+ },
+ "svb89741": {
+  "name": "Bryt djupledspassningen – tränaren ropar sida",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "10+",
+  "level": "C",
+  "min": 4,
+  "max": 6,
+  "sfx": [
+   7
+  ]
+ },
+ "svb96694": {
+  "name": "Inlägg med tidig-zon och kontring",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 9,
+  "max": 13,
+  "sfx": [
+   9
+  ]
+ },
+ "svb96695": {
+  "name": "Inläggsmatch med snabbt utkast",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 13,
+  "max": 17,
+  "sfx": [
+   9
+  ]
+ },
+ "svb96692": {
+  "name": "Fånga eller boxa till sidozon",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "13+",
+  "level": "B",
+  "min": 3,
+  "max": 5,
+  "sfx": [
+   9
+  ]
+ },
+ "svb96693": {
+  "name": "Inlägg med rop \"Min!\" och tränare vid främre stolpen",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "13+",
+  "level": "B",
+  "min": 3,
+  "max": 5,
+  "sfx": [
+   9
+  ]
+ },
+ "svb191": {
+  "name": "Inlägg från två sidor med försvarare i straffområdet",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "13+",
+  "level": "B",
+  "min": 8,
+  "max": 12,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb35787": {
+  "name": "Futsal: uppbyggnad 4 + MV mot 3 med splitpassning",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "15+",
+  "level": "B",
+  "min": 8,
+  "max": 10,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb35684": {
+  "name": "Futsal: spliträddning med rörlig skymmare",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "13+",
+  "level": "B",
+  "min": 2,
+  "max": 4,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb35765": {
+  "name": "Felvänd pivot med väggjoker",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Avslutsövning",
+  "ages": "10+",
+  "level": "B",
+  "min": 9,
+  "max": 13,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb35730": {
+  "name": "Futsal: 1 mot 1 till målzon med kontringsbonus",
+  "cat": "duel",
+  "phase": "Försvar",
+  "stage": "Återerövring",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "10+",
+  "level": "B",
+  "min": 4,
+  "max": 10,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb35728": {
+  "name": "Futsal: 5 mot 4 med återerövringspoäng",
+  "cat": "press",
+  "phase": "Försvar",
+  "stage": "Återerövring",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 8,
+  "max": 11,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb35726": {
+  "name": "Futsal: 4 mot 4 possession med hörnzoner",
+  "cat": "press",
+  "phase": "Försvar",
+  "stage": "Återerövring",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 8,
+  "max": 10,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb35724": {
+  "name": "Futsal: 4 mot 3 med väggar och poäng till kortsidan",
+  "cat": "press",
+  "phase": "Försvar",
+  "stage": "Återerövring",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 10,
+  "max": 12,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb35707": {
+  "name": "Futsal: 2 mot 1 som blir 2 mot 2",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 8,
+  "max": 12,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb35703": {
+  "name": "Futsal: 3 mot 3 med kontringsport",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 8,
+  "max": 10,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb35687": {
+  "name": "Futsal: dubbel räddning – palma och flytta",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "8+",
+  "level": "B",
+  "min": 2,
+  "max": 4,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb35761": {
+  "name": "Futsal: 4 mot 4 + väggar med byte efter mål",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 10,
+  "max": 12,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb35764": {
+  "name": "Futsal: skop-pass och avslut i hörnzon",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Avslutsövning",
+  "ages": "10+",
+  "level": "B",
+  "min": 6,
+  "max": 10,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb35779": {
+  "name": "Futsal: kontringsvågor med nedräkning",
+  "cat": "spel",
+  "phase": "Anfall",
+  "stage": "Kontring",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 9,
+  "max": 11,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb35786": {
+  "name": "Futsal: kontring 2 mot 0 med inspel",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Kontring",
+  "type": "Avslutsövning",
+  "ages": "13+",
+  "level": "B",
+  "min": 8,
+  "max": 14,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb35793": {
+  "name": "Futsal: spelvändning via jokrar på tre passningar",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 10,
+  "max": 12,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb35799": {
+  "name": "Futsal: screen och genombrott till port",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "15+",
+  "level": "B",
+  "min": 6,
+  "max": 10,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb35807": {
+  "name": "Futsal: dummy runs mot passiv försvarare",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "10+",
+  "level": "B",
+  "min": 5,
+  "max": 9,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb35673": {
+  "name": "Futsal MV: tillbakaspel, förflyttning och dubbelräddning",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "8+",
+  "level": "B",
+  "min": 2,
+  "max": 6,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb34246": {
+  "name": "Futsal: hög press 4 mot 4 med joker bakåt",
+  "cat": "press",
+  "phase": "Försvar",
+  "stage": "Förhindra speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 9,
+  "max": 13,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb35791": {
+  "name": "Futsal: 3 mot 3 + jokrar på kortsidorna",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 8,
+  "max": 12,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb140456": {
+  "name": "Futsal: 1 mot 1 + MV med kontring till konport",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Avslutsövning",
+  "ages": "8+",
+  "level": "C",
+  "min": 5,
+  "max": 13,
+  "sfx": [
+   5,
+   7,
+   9,
+   11
+  ]
+ },
+ "svb140459": {
+  "name": "Futsal: 3 mot 3 + joker mot två mål",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "8+",
+  "level": "C",
+  "min": 7,
+  "max": 9,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb140060": {
+  "name": "Futsal: ta bollen – med genombrottspoäng",
+  "cat": "duel",
+  "phase": "Försvar",
+  "stage": "Återerövring",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "10+",
+  "level": "C",
+  "min": 6,
+  "max": 10,
+  "sfx": [
+   7,
+   9
+  ]
+ },
+ "svb69880": {
+  "name": "Futsal: vågor 1–2–3 med kontring till konportar",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Avslutsövning",
+  "ages": "13+",
+  "level": "B",
+  "min": 7,
+  "max": 14,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb140091": {
+  "name": "Futsal: 1 mot 1 med fart – olika poäng per mål",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Avslutsövning",
+  "ages": "8+",
+  "level": "C",
+  "min": 4,
+  "max": 12,
+  "sfx": [
+   5,
+   7,
+   9,
+   11
+  ]
+ },
+ "svb140282": {
+  "name": "Futsal: attackera med sulan – skott förbi passiv försvarare",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Avslutsövning",
+  "ages": "8+",
+  "level": "C",
+  "min": 8,
+  "max": 13,
+  "sfx": [
+   5,
+   7,
+   9,
+   11
+  ]
+ },
+ "svb140288": {
+  "name": "Futsal: 4 + MV mot 3 – snabbt till målzonen",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 8,
+  "max": 10,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb164624": {
+  "name": "Futsal: 3-1 mot hög press – vägg via pivoten",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "15+",
+  "level": "B",
+  "min": 8,
+  "max": 10,
+  "sfx": [
+   11
+  ]
+ },
+ "svb164611": {
+  "name": "Futsal: 1 mot 1 på kanten med väggspelare",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Avslutsövning",
+  "ages": "15+",
+  "level": "B",
+  "min": 6,
+  "max": 12,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb164779": {
+  "name": "Futsal MV: blockräddning och slängning – läs avslutet",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "15+",
+  "level": "B",
+  "min": 3,
+  "max": 6,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb164778": {
+  "name": "Futsal MV: fotarbete och blockräddning på rop",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "15+",
+  "level": "B",
+  "min": 2,
+  "max": 6,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb164777": {
+  "name": "Futsal MV: konflytt, block med fotpass och spliträddning",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "15+",
+  "level": "B",
+  "min": 2,
+  "max": 6,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb164776": {
+  "name": "Par-jage med frizoner",
+  "cat": "lek",
+  "phase": "Förberedelse",
+  "stage": "",
+  "type": "Lek med boll",
+  "ages": "15+",
+  "level": "B",
+  "min": 8,
+  "max": 20,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb164772": {
+  "name": "Futsal MV: snabb igångsättning efter räddning",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "15+",
+  "level": "B",
+  "min": 4,
+  "max": 6,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb164725": {
+  "name": "Futsal MV: grundräddningar – tre avslutsalternativ",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "15+",
+  "level": "B",
+  "min": 3,
+  "max": 6,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb164723": {
+  "name": "Futsal MV: block, knäslide och snabb utrullning",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "15+",
+  "level": "B",
+  "min": 3,
+  "max": 6,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb164722": {
+  "name": "Futsal MV: utkast, räddning och avslut – poängtävling",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "15+",
+  "level": "B",
+  "min": 3,
+  "max": 6,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb164721": {
+  "name": "Futsal MV: palmning, block och split – okänd ordning",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "15+",
+  "level": "B",
+  "min": 3,
+  "max": 6,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb164720": {
+  "name": "Futsal MV: palmning och split + avslutande blockräddning",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "15+",
+  "level": "B",
+  "min": 2,
+  "max": 6,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb164719": {
+  "name": "Futsal MV: fånga och kontra – poäng för räddningen",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "15+",
+  "level": "B",
+  "min": 3,
+  "max": 6,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb164717": {
+  "name": "Futsal MV: block och utkast till målzon",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "15+",
+  "level": "B",
+  "min": 3,
+  "max": 6,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb164716": {
+  "name": "Futsal MV: split och palmning – sida på signal",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "15+",
+  "level": "B",
+  "min": 3,
+  "max": 6,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb164715": {
+  "name": "Futsal: offensiva insparkar – direktmål ger 2",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Smålagsspel",
+  "ages": "15+",
+  "level": "B",
+  "min": 10,
+  "max": 12,
+  "sfx": [
+   11
+  ]
+ },
+ "svb164714": {
+  "name": "Futsal: hörnor med screen-variant",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Smålagsspel",
+  "ages": "15+",
+  "level": "B",
+  "min": 11,
+  "max": 13,
+  "sfx": [
+   11
+  ]
+ },
+ "svb164713": {
+  "name": "Futsal: fasta situationer – poängjakt",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Smålagsspel",
+  "ages": "15+",
+  "level": "B",
+  "min": 8,
+  "max": 10,
+  "sfx": [
+   11
+  ]
+ },
+ "svb164712": {
+  "name": "Futsal: 3 mot 3 + väggar i 4-0 – anfallsvapen ger 2",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "15+",
+  "level": "B",
+  "min": 12,
+  "max": 14,
+  "sfx": [
+   11
+  ]
+ },
+ "svb164711": {
+  "name": "Futsal: pivotspel 2 mot 2 – avläggning ger 2",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Avslutsövning",
+  "ages": "15+",
+  "level": "B",
+  "min": 6,
+  "max": 8,
+  "sfx": [
+   11
+  ]
+ },
+ "svb164677": {
+  "name": "Futsal: 2 mot 2 – ropa anfallsvapnet",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Smålagsspel",
+  "ages": "15+",
+  "level": "B",
+  "min": 6,
+  "max": 8,
+  "sfx": [
+   11
+  ]
+ },
+ "svb164675": {
+  "name": "Futsal: 2 mot 1 som blir 2 mot 2",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Avslutsövning",
+  "ages": "15+",
+  "level": "B",
+  "min": 7,
+  "max": 13,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb164674": {
+  "name": "Futsal: possession med styrda tillslag och poängkedja",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "15+",
+  "level": "B",
+  "min": 8,
+  "max": 10,
+  "sfx": [
+   11
+  ]
+ },
+ "svb164673": {
+  "name": "Futsal: 4 mot 3 med återerövringspoäng",
+  "cat": "press",
+  "phase": "Försvar",
+  "stage": "Återerövring",
+  "type": "Smålagsspel",
+  "ages": "15+",
+  "level": "B",
+  "min": 7,
+  "max": 9,
+  "sfx": [
+   11
+  ]
+ },
+ "svb164672": {
+  "name": "Futsal: possession med jokrar på sidorna",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "15+",
+  "level": "B",
+  "min": 10,
+  "max": 12,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb164671": {
+  "name": "Futsal: possession med småmål – byt mål",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "15+",
+  "level": "B",
+  "min": 8,
+  "max": 10,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb164670": {
+  "name": "Futsal: övertalsvågor som slutar 4 mot 3",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Avslutsövning",
+  "ages": "13+",
+  "level": "B",
+  "min": 8,
+  "max": 14,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb164669": {
+  "name": "Futsal: 3 mot 3 med byte efter avslut – övertalsmål ger 2",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Smålagsspel",
+  "ages": "15+",
+  "level": "B",
+  "min": 10,
+  "max": 14,
+  "sfx": [
+   11
+  ]
+ },
+ "svb164660": {
+  "name": "Futsal: driva med översikt – färger och byt boll",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "15+",
+  "level": "B",
+  "min": 6,
+  "max": 16,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb164659": {
+  "name": "Futsal: tåpaj före försvararen",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Avslutsövning",
+  "ages": "15+",
+  "level": "B",
+  "min": 6,
+  "max": 12,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb164623": {
+  "name": "Futsal: markering med väggpoäng",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Smålagsspel",
+  "ages": "15+",
+  "level": "B",
+  "min": 9,
+  "max": 12,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb164622": {
+  "name": "Futsal: skott från fyra hörn förbi passiv försvarare",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Avslutsövning",
+  "ages": "15+",
+  "level": "B",
+  "min": 8,
+  "max": 14,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb164621": {
+  "name": "Futsal: 1 mot 1 skydda slottet – kontra till småmål",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "15+",
+  "level": "B",
+  "min": 5,
+  "max": 12,
+  "sfx": [
+   11
+  ]
+ },
+ "svb164619": {
+  "name": "Futsal: felvänd pivot – vända eller lägga tillbaka",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Avslutsövning",
+  "ages": "15+",
+  "level": "B",
+  "min": 6,
+  "max": 12,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb164612": {
+  "name": "Futsal: 1 mot 1 centralt på tid",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Avslutsövning",
+  "ages": "15+",
+  "level": "B",
+  "min": 5,
+  "max": 12,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb164607": {
+  "name": "Futsal: 1 mot 1 mot två mål – passning från olika håll",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Avslutsövning",
+  "ages": "15+",
+  "level": "B",
+  "min": 4,
+  "max": 12,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb164605": {
+  "name": "Futsal: uppbyggnad i 4-0 mot hög press – rotationspoäng",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "15+",
+  "level": "B",
+  "min": 9,
+  "max": 11,
+  "sfx": [
+   11
+  ]
+ },
+ "svb164604": {
+  "name": "Futsal: uppbyggnad i 3-1 från MV – avläggning på tid",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "15+",
+  "level": "B",
+  "min": 10,
+  "max": 12,
+  "sfx": [
+   11
+  ]
+ },
+ "svb164603": {
+  "name": "Futsal: förhindra uppbyggnad i 1-1-3 – bollvinst högt ger 2",
+  "cat": "press",
+  "phase": "Försvar",
+  "stage": "Förhindra speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "15+",
+  "level": "B",
+  "min": 9,
+  "max": 11,
+  "sfx": [
+   11
+  ]
+ },
+ "svb164602": {
+  "name": "Futsal: förhindra uppbyggnad i 1-1-1-2 – stäng pivoten",
+  "cat": "press",
+  "phase": "Försvar",
+  "stage": "Förhindra speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "15+",
+  "level": "B",
+  "min": 8,
+  "max": 11,
+  "sfx": [
+   11
+  ]
+ },
+ "svb164601": {
+  "name": "Futsal: rotationer i 4-0 mot två passiva försvarare",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "15+",
+  "level": "B",
+  "min": 7,
+  "max": 9,
+  "sfx": [
+   11
+  ]
+ },
+ "svb164600": {
+  "name": "Futsal: avslut efter rotation i 3-1 – markerad pivot",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Avslutsövning",
+  "ages": "15+",
+  "level": "B",
+  "min": 7,
+  "max": 9,
+  "sfx": [
+   11
+  ]
+ },
+ "svb164599": {
+  "name": "Futsal: rotation på tre spelare – attackera ytan",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "15+",
+  "level": "B",
+  "min": 3,
+  "max": 18,
+  "sfx": [
+   11
+  ]
+ },
+ "svb164598": {
+  "name": "Futsal: spelvändning efter försvararens position",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "15+",
+  "level": "B",
+  "min": 4,
+  "max": 16,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb164596": {
+  "name": "Futsal: passa och ta emot – 30-sekundersutmaning",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "15+",
+  "level": "B",
+  "min": 3,
+  "max": 18,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb100857": {
+  "name": "Pendelspel genom tredjedelarna – på passningar",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "10+",
+  "level": "C",
+  "min": 8,
+  "max": 10,
+  "sfx": [
+   7
+  ]
+ },
+ "svb100858": {
+  "name": "5 mot 3 med målvakter – passningspoäng och återerövring",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 8,
+  "max": 10,
+  "sfx": [
+   7
+  ]
+ },
+ "svb100866": {
+  "name": "7 mot 7 + joker – speluppbyggnad från målvakten",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 14,
+  "max": 16,
+  "sfx": [
+   7
+  ]
+ },
+ "svb100860": {
+  "name": "2 mot 1 på varje planhalva + joker på mittlinjen",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 8,
+  "max": 10,
+  "sfx": [
+   7
+  ]
+ },
+ "svb140449": {
+  "name": "Futsal: 3 mot 3 med fredad målvakt – snabbt anfall ger dubbelt",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 8,
+  "max": 10,
+  "sfx": [
+   7,
+   9
+  ]
+ },
+ "svb140072": {
+  "name": "Futsal: distansskott i 2 mot 1 – skott från egen halva ger 2",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 8,
+  "max": 10,
+  "sfx": [
+   7,
+   9
+  ]
+ },
+ "svb140062": {
+  "name": "Futsal: spelbarhet med två bollar och en joker",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "8+",
+  "level": "C",
+  "min": 8,
+  "max": 10,
+  "sfx": [
+   5,
+   7,
+   9
+  ]
+ },
+ "svb140440": {
+  "name": "Futsal: spel mot fyra konmål – driv igenom och passa",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 6,
+  "max": 8,
+  "sfx": [
+   7,
+   9
+  ]
+ },
+ "svb140439": {
+  "name": "Futsal: pendelspel genom tre zoner – fram och tillbaka",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 8,
+  "max": 10,
+  "sfx": [
+   7,
+   9
+  ]
+ },
+ "svb140460": {
+  "name": "Futsal: bollstafett – slalom tillbaka till starten",
+  "cat": "lek",
+  "phase": "Förberedelse",
+  "stage": "",
+  "type": "Lek med boll",
+  "ages": "6+",
+  "level": "C",
+  "min": 8,
+  "max": 12,
+  "sfx": [
+   3,
+   5
+  ]
+ },
+ "svb140415": {
+  "name": "Futsal: kortsida till kortsida – två touch innan väggen",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 8,
+  "max": 10,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb140295": {
+  "name": "Futsal: spelvändning i mitten – inom tre tillslag",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "13+",
+  "level": "B",
+  "min": 4,
+  "max": 8,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb140414": {
+  "name": "Futsal: kvadraten 3 + joker mot 1",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "10+",
+  "level": "C",
+  "min": 5,
+  "max": 7,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb140296": {
+  "name": "Futsal: rotation med tre – varannan rotation direktspel",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "13+",
+  "level": "B",
+  "min": 3,
+  "max": 9,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb140055": {
+  "name": "Futsal: bollstafett med fötterna – runt konen och först",
+  "cat": "lek",
+  "phase": "Förberedelse",
+  "stage": "",
+  "type": "Lek med boll",
+  "ages": "10+",
+  "level": "C",
+  "min": 8,
+  "max": 12,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb140410": {
+  "name": "Futsal: 3 mot 3 mot fyra småmål – vänd spelet",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 6,
+  "max": 8,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb140292": {
+  "name": "Futsal: possession 4 mot 4 + 2 jokrar – lång passning ger poäng",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 10,
+  "max": 12,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb140323": {
+  "name": "Futsal: två lag mot ett – passning mellan lagen räknas",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 9,
+  "max": 12,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb122852": {
+  "name": "Spel 8 mot 8 – överläge på kanten ger poäng",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 16,
+  "max": 18,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb122831": {
+  "name": "Rondo 7 mot 4 – spelvändning ger dubbelt",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "10+",
+  "level": "C",
+  "min": 11,
+  "max": 12,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb122846": {
+  "name": "Anfall mot försvar + joker – djupledspassning ger dubbelt",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 13,
+  "max": 14,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb122286": {
+  "name": "Spel med olika försvarsspel – hög bollvinst ger dubbelt",
+  "cat": "press",
+  "phase": "Försvar",
+  "stage": "Förhindra speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 8,
+  "max": 12,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb122278": {
+  "name": "Spel med understöd 2 mot 2 – snabb bollvinst ger dubbelt",
+  "cat": "duel",
+  "phase": "Försvar",
+  "stage": "Förhindra speluppbyggnad",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "10+",
+  "level": "C",
+  "min": 5,
+  "max": 9,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb122273": {
+  "name": "Passningsstjärnan – vänd till ny sida",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "10+",
+  "level": "C",
+  "min": 7,
+  "max": 11,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb122267": {
+  "name": "Spel med fokus på avslut – direktavslut ger dubbelt",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 14,
+  "max": 16,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb122266": {
+  "name": "Possessionspel med kontring – kontra på åtta sekunder",
+  "cat": "spel",
+  "phase": "Anfall",
+  "stage": "Kontring",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 12,
+  "max": 16,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb122219": {
+  "name": "Inläggsspel – rensning ger försvaret poäng",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 14,
+  "max": 18,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb122218": {
+  "name": "Avslut med återerövring – vinn tillbaka högt",
+  "cat": "press",
+  "phase": "Försvar",
+  "stage": "Återerövring",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 10,
+  "max": 16,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb122210": {
+  "name": "Possessionspel i överläge – via målvakten",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "10+",
+  "level": "C",
+  "min": 9,
+  "max": 12,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb48743": {
+  "name": "Spel 7 mot 7 med offside – timad djupledslöpning",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 14,
+  "max": 16,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb50864": {
+  "name": "Ta bollen framåt – djupledspassning över mittlinjen",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "13+",
+  "level": "B",
+  "min": 7,
+  "max": 12,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb48740": {
+  "name": "Spel 5 mot 5 + MV med retreatlinje – snabbt till mitten",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 12,
+  "max": 14,
+  "sfx": [
+   7
+  ]
+ },
+ "svb48738": {
+  "name": "Ta bollen framåt – passa förbi pressaren",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "10+",
+  "level": "C",
+  "min": 7,
+  "max": 12,
+  "sfx": [
+   7
+  ]
+ },
+ "svb38518": {
+  "name": "Uppspel från egen planhalva – byt kant först",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 12,
+  "max": 18,
+  "sfx": [
+   9
+  ]
+ },
+ "svb343": {
+  "name": "Lek: kompis kom och hjälp – med boll",
+  "cat": "lek",
+  "phase": "Förberedelse",
+  "stage": "",
+  "type": "Lek med boll",
+  "ages": "6+",
+  "level": "C",
+  "min": 8,
+  "max": 20,
+  "sfx": [
+   3,
+   5
+  ]
+ },
+ "svb344": {
+  "name": "Lek: förstenad på tid – med boll",
+  "cat": "lek",
+  "phase": "Förberedelse",
+  "stage": "",
+  "type": "Lek med boll",
+  "ages": "6+",
+  "level": "C",
+  "min": 8,
+  "max": 20,
+  "sfx": [
+   3,
+   5
+  ]
+ },
+ "svb345": {
+  "name": "Lek: bollstafett i sicksack – passa längs marken",
+  "cat": "lek",
+  "phase": "Förberedelse",
+  "stage": "",
+  "type": "Lek med boll",
+  "ages": "6+",
+  "level": "C",
+  "min": 8,
+  "max": 12,
+  "sfx": [
+   3,
+   5,
+   7
+  ]
+ },
+ "svb348": {
+  "name": "Lek: stafettormen – slalom runt tre koner",
+  "cat": "lek",
+  "phase": "Förberedelse",
+  "stage": "",
+  "type": "Lek med boll",
+  "ages": "6+",
+  "level": "C",
+  "min": 8,
+  "max": 16,
+  "sfx": [
+   3,
+   5,
+   7
+  ]
+ },
+ "svb351": {
+  "name": "Lek: röd och blå – dribbla hem",
+  "cat": "lek",
+  "phase": "Förberedelse",
+  "stage": "",
+  "type": "Lek med boll",
+  "ages": "6+",
+  "level": "C",
+  "min": 8,
+  "max": 16,
+  "sfx": [
+   3,
+   5,
+   7
+  ]
+ },
+ "svb352": {
+  "name": "Lek: alla bär alla – med bollen på magen",
+  "cat": "lek",
+  "phase": "Förberedelse",
+  "stage": "",
+  "type": "Lek med boll",
+  "ages": "8+",
+  "level": "C",
+  "min": 10,
+  "max": 20,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb353": {
+  "name": "Lek: jägarboll på två fält – passa längs marken",
+  "cat": "lek",
+  "phase": "Förberedelse",
+  "stage": "",
+  "type": "Lek med boll",
+  "ages": "8+",
+  "level": "C",
+  "min": 8,
+  "max": 20,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb322": {
+  "name": "Målvaktsmatch: friläge – gå ut och möt",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "10+",
+  "level": "C",
+  "min": 4,
+  "max": 8,
+  "sfx": [
+   7
+  ]
+ },
+ "svb334": {
+  "name": "Parfotboll – båda i paret rör bollen",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 12,
+  "max": 12,
+  "sfx": [
+   7
+  ]
+ },
+ "svb231": {
+  "name": "Lek: sidleds hoppande apa – boll mellan fötterna",
+  "cat": "lek",
+  "phase": "Förberedelse",
+  "stage": "",
+  "type": "Lek med boll",
+  "ages": "6+",
+  "level": "C",
+  "min": 1,
+  "max": 30,
+  "sfx": [
+   3,
+   5
+  ]
+ },
+ "svb307": {
+  "name": "Lek: tafatt – fri med bollen vid foten",
+  "cat": "lek",
+  "phase": "Förberedelse",
+  "stage": "",
+  "type": "Lek med boll",
+  "ages": "8+",
+  "level": "C",
+  "min": 6,
+  "max": 30,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb314": {
+  "name": "Målvakt: fånga avslut – fem i rad",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "8+",
+  "level": "C",
+  "min": 2,
+  "max": 12,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb315": {
+  "name": "Målvakt: kasta sig från knä – höger eller vänster",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "8+",
+  "level": "C",
+  "min": 2,
+  "max": 12,
+  "sfx": [
+   5
+  ]
+ },
+ "svb316": {
+  "name": "Spel 3 mot 3 med målvakter – räddningar ger poäng",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Smålagsspel",
+  "ages": "8+",
+  "level": "C",
+  "min": 8,
+  "max": 8,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb317": {
+  "name": "Målvakt: skott och räddning – två tillslag",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "8+",
+  "level": "C",
+  "min": 2,
+  "max": 12,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb318": {
+  "name": "Målvakt: fånga djupledspassningen i farten",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "8+",
+  "level": "C",
+  "min": 6,
+  "max": 20,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb319": {
+  "name": "2 mot 1 med målvakt – väggpass ger dubbelt",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 4,
+  "max": 8,
+  "sfx": [
+   7
+  ]
+ },
+ "svb320": {
+  "name": "Målvakt: avstyr dribblingen – ta bollen med händerna",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "10+",
+  "level": "C",
+  "min": 4,
+  "max": 8,
+  "sfx": [
+   7
+  ]
+ },
+ "svb321": {
+  "name": "Djupledsspel – målvakten först till bollen",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 10,
+  "max": 10,
+  "sfx": [
+   7
+  ]
+ },
+ "svb323": {
+  "name": "Spelbredd och speldjup – halvt rättvänd mottagning",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "10+",
+  "level": "C",
+  "min": 5,
+  "max": 10,
+  "sfx": [
+   7
+  ]
+ },
+ "svb338": {
+  "name": "Smålagsspel: väggspel med ett tillslag",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 8,
+  "max": 8,
+  "sfx": [
+   7
+  ]
+ },
+ "svb341": {
+  "name": "Lek: vem är rädd för...? – kullade på mittlinjen",
+  "cat": "lek",
+  "phase": "Förberedelse",
+  "stage": "",
+  "type": "Lek med boll",
+  "ages": "6+",
+  "level": "C",
+  "min": 6,
+  "max": 30,
+  "sfx": [
+   3
+  ]
+ },
+ "svb342": {
+  "name": "Lek: stafett zick-zack – alla med boll",
+  "cat": "lek",
+  "phase": "Förberedelse",
+  "stage": "",
+  "type": "Lek med boll",
+  "ages": "6+",
+  "level": "C",
+  "min": 12,
+  "max": 24,
+  "sfx": [
+   3,
+   5
+  ]
+ },
+ "svb350": {
+  "name": "Lek: stafett-tafatt – kulla med passning",
+  "cat": "lek",
+  "phase": "Förberedelse",
+  "stage": "",
+  "type": "Lek med boll",
+  "ages": "8+",
+  "level": "C",
+  "min": 10,
+  "max": 10,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb349": {
+  "name": "Lek: stafett över–under – med bollhämtning",
+  "cat": "lek",
+  "phase": "Förberedelse",
+  "stage": "",
+  "type": "Lek med boll",
+  "ages": "8+",
+  "level": "C",
+  "min": 10,
+  "max": 25,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb339": {
+  "name": "Väggspel 1 mot 1 med vägg – målvakt i målen",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Avslutsövning",
+  "ages": "10+",
+  "level": "C",
+  "min": 8,
+  "max": 12,
+  "sfx": [
+   7
+  ]
+ },
+ "svb337": {
+  "name": "Väggspel genom två zoner",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Avslutsövning",
+  "ages": "10+",
+  "level": "C",
+  "min": 6,
+  "max": 12,
+  "sfx": [
+   7
+  ]
+ },
+ "svb336": {
+  "name": "Smålagsspel 2 mot 2 + joker – väggspel med jokern",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 7,
+  "max": 9,
+  "sfx": [
+   7
+  ]
+ },
+ "svb335": {
+  "name": "Väggspel förbi passiv försvarare – genom konport",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Avslutsövning",
+  "ages": "10+",
+  "level": "C",
+  "min": 8,
+  "max": 12,
+  "sfx": [
+   7
+  ]
+ },
+ "svb333": {
+  "name": "Smålagsspel 4 mot 4 + joker – tre mål att anfalla",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 9,
+  "max": 12,
+  "sfx": [
+   7
+  ]
+ },
+ "svb332": {
+  "name": "Lek: grodhoppsstafett",
+  "cat": "lek",
+  "phase": "Förberedelse",
+  "stage": "",
+  "type": "Lek med boll",
+  "ages": "8+",
+  "level": "C",
+  "min": 6,
+  "max": 30,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb331": {
+  "name": "Lek: skorpionvändning med boll",
+  "cat": "lek",
+  "phase": "Förberedelse",
+  "stage": "",
+  "type": "Lek med boll",
+  "ages": "8+",
+  "level": "C",
+  "min": 4,
+  "max": 30,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb330": {
+  "name": "Lek: bakåthoppande apa i par",
+  "cat": "lek",
+  "phase": "Förberedelse",
+  "stage": "",
+  "type": "Lek med boll",
+  "ages": "8+",
+  "level": "C",
+  "min": 4,
+  "max": 30,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb329": {
+  "name": "Lek: framåthoppande apa – hämta bollen",
+  "cat": "lek",
+  "phase": "Förberedelse",
+  "stage": "",
+  "type": "Lek med boll",
+  "ages": "8+",
+  "level": "C",
+  "min": 4,
+  "max": 30,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb327": {
+  "name": "Lek: spegeln med frys",
+  "cat": "lek",
+  "phase": "Förberedelse",
+  "stage": "",
+  "type": "Lek med boll",
+  "ages": "8+",
+  "level": "C",
+  "min": 6,
+  "max": 12,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb325": {
+  "name": "Spelbarhet och speldjup: 3 mot 3 + 3 – tio passningar",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "10+",
+  "level": "C",
+  "min": 9,
+  "max": 12,
+  "sfx": [
+   7
+  ]
+ },
+ "svb324": {
+  "name": "Smålagsspel 4 mot 4 + joker – passa genom målen",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 9,
+  "max": 12,
+  "sfx": [
+   7
+  ]
+ },
+ "svb306": {
+  "name": "Smålagsspel 3 mot 3 + 2 väggar – tre passningar",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 10,
+  "max": 12,
+  "sfx": [
+   7
+  ]
+ },
+ "svb305": {
+  "name": "Spelbarhet 3 mot 1 – fem passningar i vinkel",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "10+",
+  "level": "C",
+  "min": 4,
+  "max": 12,
+  "sfx": [
+   7
+  ]
+ },
+ "svb304": {
+  "name": "Spelbarhet 3 mot 3 + 2 – joker till joker",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 8,
+  "max": 12,
+  "sfx": [
+   7
+  ]
+ },
+ "svb297": {
+  "name": "Spelbarhet och spelavstånd – försvarare som får bryta",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "8+",
+  "level": "C",
+  "min": 8,
+  "max": 12,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb296": {
+  "name": "Träffa bollen – skottlinje och egen bollhämtning",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Passningsövning",
+  "ages": "8+",
+  "level": "C",
+  "min": 8,
+  "max": 16,
+  "sfx": [
+   5
+  ]
+ },
+ "svb295": {
+  "name": "Smålagsspel 4 mot 4 – markera och vinn poäng",
+  "cat": "press",
+  "phase": "Försvar",
+  "stage": "Förhindra speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "8+",
+  "level": "C",
+  "min": 10,
+  "max": 12,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb294": {
+  "name": "Smålagsspel 3 mot 3 + 2 – inspel från kortsidan",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "8+",
+  "level": "C",
+  "min": 10,
+  "max": 12,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb293": {
+  "name": "Markera 2 + 1 mot 2 – uppgivaren går in",
+  "cat": "duel",
+  "phase": "Försvar",
+  "stage": "Förhindra speluppbyggnad",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "8+",
+  "level": "C",
+  "min": 6,
+  "max": 8,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb292": {
+  "name": "Passa och följ – sex barn i femhörning",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "8+",
+  "level": "C",
+  "min": 6,
+  "max": 8,
+  "sfx": [
+   5
+  ]
+ },
+ "svb291": {
+  "name": "Markera 1 mot 1 med vägg på långsidan",
+  "cat": "press",
+  "phase": "Försvar",
+  "stage": "Förhindra speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "8+",
+  "level": "C",
+  "min": 7,
+  "max": 10,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb290": {
+  "name": "Markera – stoppa passningen till D",
+  "cat": "duel",
+  "phase": "Försvar",
+  "stage": "Förhindra speluppbyggnad",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "8+",
+  "level": "C",
+  "min": 4,
+  "max": 8,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb287": {
+  "name": "Innelag passar – utelag driver i par",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "8+",
+  "level": "C",
+  "min": 8,
+  "max": 12,
+  "sfx": [
+   5
+  ]
+ },
+ "svb286": {
+  "name": "Smålagsspel 4 mot 4 + joker – vänd med första touchen",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "8+",
+  "level": "C",
+  "min": 11,
+  "max": 12,
+  "sfx": [
+   5
+  ]
+ },
+ "svb285": {
+  "name": "Ta emot och passa – två bollar per lag",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "8+",
+  "level": "C",
+  "min": 8,
+  "max": 12,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb280": {
+  "name": "Ta bollen – två erövrare och poäng för genombrott",
+  "cat": "duel",
+  "phase": "Försvar",
+  "stage": "Förhindra speluppbyggnad",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "8+",
+  "level": "C",
+  "min": 8,
+  "max": 12,
+  "sfx": [
+   5
+  ]
+ },
+ "svb279": {
+  "name": "Smålagsspel 4 mot 4 – ta bollen och driv över mitten",
+  "cat": "press",
+  "phase": "Försvar",
+  "stage": "Förhindra speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "8+",
+  "level": "C",
+  "min": 10,
+  "max": 12,
+  "sfx": [
+   5
+  ]
+ },
+ "svb278": {
+  "name": "Ta bollen – löpduell från sidan",
+  "cat": "duel",
+  "phase": "Försvar",
+  "stage": "Förhindra speluppbyggnad",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "8+",
+  "level": "C",
+  "min": 4,
+  "max": 8,
+  "sfx": [
+   5
+  ]
+ },
+ "svb277": {
+  "name": "Smålagsspel 1 mot 1 – snabb bollvinst ger dubbelt",
+  "cat": "press",
+  "phase": "Försvar",
+  "stage": "Förhindra speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "8+",
+  "level": "C",
+  "min": 6,
+  "max": 8,
+  "sfx": [
+   5
+  ]
+ },
+ "svb276": {
+  "name": "Ta bollen – tre bollar till fyra",
+  "cat": "duel",
+  "phase": "Försvar",
+  "stage": "Förhindra speluppbyggnad",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "8+",
+  "level": "C",
+  "min": 8,
+  "max": 12,
+  "sfx": [
+   5
+  ]
+ },
+ "svb266": {
+  "name": "Ta emot 3 mot 3 + 2 – jokrarna ett tillslag",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "8+",
+  "level": "C",
+  "min": 8,
+  "max": 12,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb265": {
+  "name": "Ta emot genom konporten",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "8+",
+  "level": "C",
+  "min": 2,
+  "max": 12,
+  "sfx": [
+   5
+  ]
+ },
+ "svb262": {
+  "name": "Smålagsspel 3 mot 3 – poäng för skott på mål",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Smålagsspel",
+  "ages": "8+",
+  "level": "C",
+  "min": 8,
+  "max": 10,
+  "sfx": [
+   5
+  ]
+ },
+ "svb260": {
+  "name": "Skjuta efter snettpassning förbi passiv försvarare",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Avslutsövning",
+  "ages": "8+",
+  "level": "C",
+  "min": 8,
+  "max": 12,
+  "sfx": [
+   5
+  ]
+ },
+ "svb259": {
+  "name": "Snabbt avslut 3 mot 2 – sex sekunder",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Smålagsspel",
+  "ages": "8+",
+  "level": "C",
+  "min": 6,
+  "max": 8,
+  "sfx": [
+   5
+  ]
+ },
+ "svb258": {
+  "name": "Lek: rätt antal kroppsdelar – med boll",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Avslutsövning",
+  "ages": "6+",
+  "level": "C",
+  "min": 4,
+  "max": 30,
+  "sfx": [
+   3,
+   5
+  ]
+ },
+ "svb257": {
+  "name": "Lek: rävarna i hönsgården – tåtouch för att komma tillbaka",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "8+",
+  "level": "C",
+  "min": 8,
+  "max": 20,
+  "sfx": [
+   5
+  ]
+ },
+ "svb256": {
+  "name": "Smålagsspel 3 mot 3 – vänd och byt anfallsmål",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "8+",
+  "level": "C",
+  "min": 6,
+  "max": 8,
+  "sfx": [
+   5
+  ]
+ },
+ "svb252": {
+  "name": "Vända vid mittkonen – passa sista biten",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "8+",
+  "level": "C",
+  "min": 8,
+  "max": 12,
+  "sfx": [
+   5
+  ]
+ },
+ "svb251": {
+  "name": "Smålagsspel 3 mot 3 – driv in i ett nytt mål",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "8+",
+  "level": "C",
+  "min": 6,
+  "max": 8,
+  "sfx": [
+   5
+  ]
+ },
+ "svb249": {
+  "name": "Vända vid konerna – passiva försvarare",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "8+",
+  "level": "C",
+  "min": 8,
+  "max": 12,
+  "sfx": [
+   5
+  ]
+ },
+ "svb246": {
+  "name": "Smålagsspel 3 mot 3 – poäng för dribbling",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "8+",
+  "level": "C",
+  "min": 8,
+  "max": 10,
+  "sfx": [
+   5
+  ]
+ },
+ "svb245": {
+  "name": "Dribbla och avsluta – försvararen får hjälp vid bollvinst",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Avslutsövning",
+  "ages": "8+",
+  "level": "C",
+  "min": 6,
+  "max": 8,
+  "sfx": [
+   5
+  ]
+ },
+ "svb244": {
+  "name": "Smålagsspel 3 mot 3 – dribbla på motståndarnas halva",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "8+",
+  "level": "C",
+  "min": 6,
+  "max": 8,
+  "sfx": [
+   5
+  ]
+ },
+ "svb243": {
+  "name": "Lek: tusenfotingen med boll",
+  "cat": "lek",
+  "phase": "Förberedelse",
+  "stage": "",
+  "type": "Lek med boll",
+  "ages": "6+",
+  "level": "C",
+  "min": 5,
+  "max": 30,
+  "sfx": [
+   3,
+   5
+  ]
+ },
+ "svb230": {
+  "name": "Lek: krabbfotboll",
+  "cat": "lek",
+  "phase": "Förberedelse",
+  "stage": "",
+  "type": "Lek med boll",
+  "ages": "6+",
+  "level": "C",
+  "min": 6,
+  "max": 20,
+  "sfx": [
+   3,
+   5
+  ]
+ },
+ "svb229": {
+  "name": "Lek: björnstafett med boll",
+  "cat": "lek",
+  "phase": "Förberedelse",
+  "stage": "",
+  "type": "Lek med boll",
+  "ages": "6+",
+  "level": "C",
+  "min": 6,
+  "max": 30,
+  "sfx": [
+   3,
+   5
+  ]
+ },
+ "svb228": {
+  "name": "Lek: kullek med boll – befria med en passning",
+  "cat": "lek",
+  "phase": "Förberedelse",
+  "stage": "",
+  "type": "Lek med boll",
+  "ages": "6+",
+  "level": "C",
+  "min": 6,
+  "max": 30,
+  "sfx": [
+   3,
+   5
+  ]
+ },
+ "svb227": {
+  "name": "Smålagsspel 3 mot 3 – driv in i målet",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "8+",
+  "level": "C",
+  "min": 6,
+  "max": 8,
+  "sfx": [
+   5
+  ]
+ },
+ "svb225": {
+  "name": "Driva och byta ruta genom porten",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "8+",
+  "level": "C",
+  "min": 8,
+  "max": 16,
+  "sfx": [
+   5
+  ]
+ },
+ "svb224": {
+  "name": "Smålagsspel 3 mot 3 – driv över linjen efter passning",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "8+",
+  "level": "C",
+  "min": 6,
+  "max": 8,
+  "sfx": [
+   5
+  ]
+ },
+ "svb69778": {
+  "name": "Målvaktsträning: inlägg med två anfallare",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "15+",
+  "level": "B",
+  "min": 4,
+  "max": 6,
+  "sfx": [
+   11
+  ]
+ },
+ "svb69779": {
+  "name": "Målvaktsträning: djupledsboll – målvakten från linjen",
+  "cat": "duel",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "15+",
+  "level": "B",
+  "min": 4,
+  "max": 6,
+  "sfx": [
+   11
+  ]
+ },
+ "svb69807": {
+  "name": "Målvaktsträning: igångsättning till den fria",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Kontring",
+  "type": "Avslutsövning",
+  "ages": "15+",
+  "level": "B",
+  "min": 5,
+  "max": 6,
+  "sfx": [
+   11
+  ]
+ },
+ "svb38980": {
+  "name": "Försvar i lagdelar + joker",
+  "cat": "press",
+  "phase": "Försvar",
+  "stage": "Förhindra speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 11,
+  "max": 19,
+  "sfx": [
+   9
+  ]
+ },
+ "svb40663": {
+  "name": "Pendelspel med instick – ett tillslag för mottagaren",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 12,
+  "max": 18,
+  "sfx": [
+   9
+  ]
+ },
+ "svb40666": {
+  "name": "Anfall mot backlinje – två poäng för inspel bakom",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 9,
+  "max": 16,
+  "sfx": [
+   9
+  ]
+ },
+ "svb40930": {
+  "name": "Matchspel 9 mot 9 – fem passningar ger dubbelt",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 14,
+  "max": 18,
+  "sfx": [
+   9
+  ]
+ },
+ "svb41004": {
+  "name": "Skydda bakom – joker i bakre ytan",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 8,
+  "max": 11,
+  "sfx": [
+   9
+  ]
+ },
+ "svb41006": {
+  "name": "Försvara i straffområdet – en fri mittfältare",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 12,
+  "max": 18,
+  "sfx": [
+   9
+  ]
+ },
+ "svb41011": {
+  "name": "Matchspel 9 mot 9 – kort utspel från målvakten",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 14,
+  "max": 18,
+  "sfx": [
+   9
+  ]
+ },
+ "svb59877": {
+  "name": "Spel i vinklar – högst två tillslag",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "15+",
+  "level": "B",
+  "min": 4,
+  "max": 6,
+  "sfx": [
+   11
+  ]
+ },
+ "svb59883": {
+  "name": "Spel i korridorer – två poäng efter överflyttning",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "15+",
+  "level": "B",
+  "min": 11,
+  "max": 22,
+  "sfx": [
+   11
+  ]
+ },
+ "svb59884": {
+  "name": "Matchspel på stor plan – spelvändning ger dubbelt",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "15+",
+  "level": "B",
+  "min": 18,
+  "max": 22,
+  "sfx": [
+   11
+  ]
+ },
+ "svb60098": {
+  "name": "Flytta över i korridorer – först till fem",
+  "cat": "duel",
+  "phase": "Försvar",
+  "stage": "Förhindra speluppbyggnad",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "15+",
+  "level": "B",
+  "min": 8,
+  "max": 12,
+  "sfx": [
+   11
+  ]
+ },
+ "svb60101": {
+  "name": "Korridorspel – en försvarare faller ner",
+  "cat": "press",
+  "phase": "Försvar",
+  "stage": "Förhindra speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "15+",
+  "level": "B",
+  "min": 11,
+  "max": 14,
+  "sfx": [
+   11
+  ]
+ },
+ "svb60132": {
+  "name": "Matchspel på stor plan – högt bollvinst ger dubbelt",
+  "cat": "press",
+  "phase": "Försvar",
+  "stage": "Förhindra speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "15+",
+  "level": "B",
+  "min": 18,
+  "max": 22,
+  "sfx": [
+   11
+  ]
+ },
+ "svb60488": {
+  "name": "Kontring med uppflyttning – avslut inom sex sekunder",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Kontring",
+  "type": "Avslutsövning",
+  "ages": "15+",
+  "level": "B",
+  "min": 10,
+  "max": 14,
+  "sfx": [
+   11
+  ]
+ },
+ "svb60647": {
+  "name": "Kontring från mittredjedelen – avslut inom åtta sekunder",
+  "cat": "spel",
+  "phase": "Anfall",
+  "stage": "Kontring",
+  "type": "Smålagsspel",
+  "ages": "15+",
+  "level": "B",
+  "min": 15,
+  "max": 20,
+  "sfx": [
+   11
+  ]
+ },
+ "svb60651": {
+  "name": "Matchspel på stor plan – snabb kontring ger dubbelt",
+  "cat": "spel",
+  "phase": "Anfall",
+  "stage": "Kontring",
+  "type": "Smålagsspel",
+  "ages": "15+",
+  "level": "B",
+  "min": 18,
+  "max": 22,
+  "sfx": [
+   11
+  ]
+ },
+ "svb69165": {
+  "name": "Målvaktsträning – djupledspassning, först till fem",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "13+",
+  "level": "B",
+  "min": 3,
+  "max": 4,
+  "sfx": [
+   9
+  ]
+ },
+ "svb69457": {
+  "name": "Målvaktsträning – igångsättning med markering",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Kontring",
+  "type": "Avslutsövning",
+  "ages": "13+",
+  "level": "B",
+  "min": 4,
+  "max": 5,
+  "sfx": [
+   9
+  ]
+ },
+ "svb69462": {
+  "name": "Målvaktsträning – avslut efter förflyttning och retur",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "13+",
+  "level": "B",
+  "min": 3,
+  "max": 4,
+  "sfx": [
+   9
+  ]
+ },
+ "svb69473": {
+  "name": "Målvaktsträning – inlägg mot två anfallare",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "13+",
+  "level": "B",
+  "min": 5,
+  "max": 6,
+  "sfx": [
+   9
+  ]
+ },
+ "svb69594": {
+  "name": "Spel 5 mot 5 – dribbling ger dubbelt",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "8+",
+  "level": "C",
+  "min": 8,
+  "max": 12,
+  "sfx": [
+   5
+  ]
+ },
+ "svb69623": {
+  "name": "Spel 5 mot 5 – långskott ger dubbelt",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "8+",
+  "level": "C",
+  "min": 8,
+  "max": 12,
+  "sfx": [
+   5
+  ]
+ },
+ "svb70635": {
+  "name": "Målvaktsträning – skott, försvarare och två anfallare",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "15+",
+  "level": "B",
+  "min": 4,
+  "max": 5,
+  "sfx": [
+   11
+  ]
+ },
+ "svb70639": {
+  "name": "Målvaktsträning – speldjup bakåt på tre sekunder",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "15+",
+  "level": "B",
+  "min": 3,
+  "max": 4,
+  "sfx": [
+   11
+  ]
+ },
+ "svb38392": {
+  "name": "Possessionsspel – spelbarhet och speldjup mot en försvarare",
+  "cat": "spel",
+  "phase": "Anfall",
+  "stage": "Kontring",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 7,
+  "max": 9,
+  "sfx": [
+   7
+  ]
+ },
+ "svb38403": {
+  "name": "Spel i mittredjedelen med joker – kontra i undertal",
+  "cat": "spel",
+  "phase": "Anfall",
+  "stage": "Kontring",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 13,
+  "max": 16,
+  "sfx": [
+   7
+  ]
+ },
+ "svb38406": {
+  "name": "Spel 7 mot 7 – kontring med högst tre passningar",
+  "cat": "spel",
+  "phase": "Anfall",
+  "stage": "Kontring",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 12,
+  "max": 16,
+  "sfx": [
+   7
+  ]
+ },
+ "svb38475": {
+  "name": "Trelagsspel – återerövra inom fem sekunder",
+  "cat": "press",
+  "phase": "Försvar",
+  "stage": "Återerövring",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 6,
+  "max": 10,
+  "sfx": [
+   7
+  ]
+ },
+ "svb38491": {
+  "name": "Fylla på framåt – genom tre zoner på tio sekunder",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 6,
+  "max": 12,
+  "sfx": [
+   7
+  ]
+ },
+ "svb38480": {
+  "name": "Spel 7 mot 7 – återerövring ger poäng",
+  "cat": "press",
+  "phase": "Försvar",
+  "stage": "Återerövring",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 12,
+  "max": 16,
+  "sfx": [
+   7
+  ]
+ },
+ "svb38498": {
+  "name": "Tre zoners spel – fyll på mot en extra försvarare",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 14,
+  "max": 16,
+  "sfx": [
+   7
+  ]
+ },
+ "svb38516": {
+  "name": "Spel genom lagdelar – högst åtta passningar",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "13+",
+  "level": "B",
+  "min": 12,
+  "max": 18,
+  "sfx": [
+   9
+  ]
+ },
+ "svb38520": {
+  "name": "Matchspel lag mot lag – speluppbyggnad ger poäng",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 16,
+  "max": 18,
+  "sfx": [
+   9
+  ]
+ },
+ "svb40563": {
+  "name": "Anfall mot försvar – tränaren ropar höjden",
+  "cat": "press",
+  "phase": "Försvar",
+  "stage": "Förhindra speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 14,
+  "max": 18,
+  "sfx": [
+   9
+  ]
+ },
+ "svb40565": {
+  "name": "Matchspel lag mot lag – bollvinst högt ger poäng",
+  "cat": "press",
+  "phase": "Försvar",
+  "stage": "Förhindra speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 16,
+  "max": 18,
+  "sfx": [
+   9
+  ]
+ },
+ "svb40567": {
+  "name": "Återerövring i överläge – åtta sekunder",
+  "cat": "press",
+  "phase": "Försvar",
+  "stage": "Återerövring",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 9,
+  "max": 14,
+  "sfx": [
+   9
+  ]
+ },
+ "svb40576": {
+  "name": "Återerövring i sista tredjedelen – snabb vinst ger dubbelt",
+  "cat": "press",
+  "phase": "Försvar",
+  "stage": "Återerövring",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 13,
+  "max": 18,
+  "sfx": [
+   9
+  ]
+ },
+ "svb40600": {
+  "name": "Matchspel lag mot lag – vinn tillbaka före mittlinjen",
+  "cat": "press",
+  "phase": "Försvar",
+  "stage": "Återerövring",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 16,
+  "max": 18,
+  "sfx": [
+   9
+  ]
+ },
+ "svb40603": {
+  "name": "Vinna yta efter bollvinst – sex sekunder",
+  "cat": "spel",
+  "phase": "Anfall",
+  "stage": "Kontring",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 9,
+  "max": 12,
+  "sfx": [
+   9
+  ]
+ },
+ "svb58342": {
+  "name": "Rävar och bönder – ta tillbaka bollen",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "8+",
+  "level": "C",
+  "min": 8,
+  "max": 12,
+  "sfx": [
+   5
+  ]
+ },
+ "svb58343": {
+  "name": "1 mot 1 mot tre mål – med joker",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "8+",
+  "level": "C",
+  "min": 3,
+  "max": 6,
+  "sfx": [
+   5
+  ]
+ },
+ "svb60660": {
+  "name": "Återerövring och skydda bakåt – två i mitten",
+  "cat": "press",
+  "phase": "Försvar",
+  "stage": "Återerövring",
+  "type": "Smålagsspel",
+  "ages": "15+",
+  "level": "B",
+  "min": 10,
+  "max": 16,
+  "sfx": [
+   11
+  ]
+ },
+ "svb60661": {
+  "name": "Återerövring med bevakning bakom – sex sekunder",
+  "cat": "press",
+  "phase": "Försvar",
+  "stage": "Återerövring",
+  "type": "Smålagsspel",
+  "ages": "15+",
+  "level": "B",
+  "min": 15,
+  "max": 22,
+  "sfx": [
+   11
+  ]
+ },
+ "svb60662": {
+  "name": "Matchspel på stor plan – återerövring ger poäng",
+  "cat": "press",
+  "phase": "Försvar",
+  "stage": "Återerövring",
+  "type": "Smålagsspel",
+  "ages": "15+",
+  "level": "B",
+  "min": 18,
+  "max": 22,
+  "sfx": [
+   11
+  ]
+ },
+ "svb60761": {
+  "name": "Matchspel på stor plan – mål på inlägg ger dubbelt",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Smålagsspel",
+  "ages": "15+",
+  "level": "B",
+  "min": 18,
+  "max": 22,
+  "sfx": [
+   11
+  ]
+ },
+ "svb60782": {
+  "name": "Pendelspel – försvara straffområdet och flytta upp",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "15+",
+  "level": "B",
+  "min": 10,
+  "max": 18,
+  "sfx": [
+   11
+  ]
+ },
+ "svb60789": {
+  "name": "Spelövning – försvara straffområdet, inlägg ger dubbelt",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Smålagsspel",
+  "ages": "15+",
+  "level": "B",
+  "min": 16,
+  "max": 22,
+  "sfx": [
+   11
+  ]
+ },
+ "svb60790": {
+  "name": "Matchspel på stor plan – räddningar och blockar ger poäng",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Smålagsspel",
+  "ages": "15+",
+  "level": "B",
+  "min": 18,
+  "max": 22,
+  "sfx": [
+   11
+  ]
+ },
+ "svb69618": {
+  "name": "Inte nudda boll – spring över med egen boll",
+  "cat": "lek",
+  "phase": "Förberedelse",
+  "stage": "",
+  "type": "Lek med boll",
+  "ages": "8+",
+  "level": "C",
+  "min": 6,
+  "max": 20,
+  "sfx": [
+   5
+  ]
+ },
+ "svb69614": {
+  "name": "Spel 5 mot 5 – fyra passningar ger dubbelt",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "8+",
+  "level": "C",
+  "min": 8,
+  "max": 12,
+  "sfx": [
+   5
+  ]
+ },
+ "svb69504": {
+  "name": "Spel 5 mot 5 – vändning ger dubbelt",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "8+",
+  "level": "C",
+  "min": 8,
+  "max": 12,
+  "sfx": [
+   5
+  ]
+ },
+ "svb69135": {
+  "name": "Målvaktsträning – bryta djupled eller rädda skott",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "10+",
+  "level": "C",
+  "min": 3,
+  "max": 4,
+  "sfx": [
+   7
+  ]
+ },
+ "svb69132": {
+  "name": "Målvaktsträning – fånga efter förflyttning, två skyttar",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "10+",
+  "level": "C",
+  "min": 4,
+  "max": 5,
+  "sfx": [
+   7
+  ]
+ },
+ "svb69128": {
+  "name": "Målvaktsträning – fånga och starta inom två sekunder",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "10+",
+  "level": "C",
+  "min": 3,
+  "max": 4,
+  "sfx": [
+   7
+  ]
+ },
+ "svb67868": {
+  "name": "Vem är rädd för? – tagare hand i hand",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "6+",
+  "level": "C",
+  "min": 6,
+  "max": 12,
+  "sfx": [
+   3
+  ]
+ },
+ "svb60757": {
+  "name": "Inläggsspel – mål på inspel bakåt ger dubbelt",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Smålagsspel",
+  "ages": "15+",
+  "level": "B",
+  "min": 16,
+  "max": 22,
+  "sfx": [
+   11
+  ]
+ },
+ "svb60753": {
+  "name": "Pendelspel med löpningar – in i gyllene zonen på tre passningar",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Avslutsövning",
+  "ages": "15+",
+  "level": "B",
+  "min": 8,
+  "max": 12,
+  "sfx": [
+   11
+  ]
+ },
+ "svb58510": {
+  "name": "Doppboll med joker",
+  "cat": "lek",
+  "phase": "Förberedelse",
+  "stage": "",
+  "type": "Lek med boll",
+  "ages": "8+",
+  "level": "C",
+  "min": 8,
+  "max": 12,
+  "sfx": [
+   5
+  ]
+ },
+ "svb58429": {
+  "name": "Isolerade skott – målvakten ropar foten",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Avslutsövning",
+  "ages": "8+",
+  "level": "C",
+  "min": 6,
+  "max": 12,
+  "sfx": [
+   5
+  ]
+ },
+ "svb58423": {
+  "name": "Distansskott i överläge – direktskott ger dubbelt",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Smålagsspel",
+  "ages": "8+",
+  "level": "C",
+  "min": 10,
+  "max": 12,
+  "sfx": [
+   5
+  ]
+ },
+ "svb58419": {
+  "name": "Nummerboll för målvakter – två bollar",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "8+",
+  "level": "C",
+  "min": 4,
+  "max": 8,
+  "sfx": [
+   5
+  ]
+ },
+ "svb58388": {
+  "name": "Pendelspel med joker mot två försvarare",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "8+",
+  "level": "C",
+  "min": 8,
+  "max": 12,
+  "sfx": [
+   5
+  ]
+ },
+ "svb58384": {
+  "name": "3 mot 3 med målvakter – spel via målvakten ger dubbelt",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "8+",
+  "level": "C",
+  "min": 8,
+  "max": 10,
+  "sfx": [
+   5
+  ]
+ },
+ "svb58382": {
+  "name": "Behålla bollen – rör en kona efter passningen",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "8+",
+  "level": "C",
+  "min": 8,
+  "max": 12,
+  "sfx": [
+   5
+  ]
+ },
+ "svb58330": {
+  "name": "Stafett – driv och vänd med sulan",
+  "cat": "lek",
+  "phase": "Förberedelse",
+  "stage": "",
+  "type": "Lek med boll",
+  "ages": "6+",
+  "level": "C",
+  "min": 6,
+  "max": 16,
+  "sfx": [
+   3,
+   5
+  ]
+ },
+ "svb58308": {
+  "name": "Fyra hörn – tränaren visar riktningen",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "6+",
+  "level": "C",
+  "min": 8,
+  "max": 14,
+  "sfx": [
+   3,
+   5
+  ]
+ },
+ "svb58299": {
+  "name": "Spel – driv över linjen efter två passningar",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "8+",
+  "level": "C",
+  "min": 4,
+  "max": 7,
+  "sfx": [
+   5
+  ]
+ },
+ "svb58288": {
+  "name": "Vem är rädd för? – med fristad",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "8+",
+  "level": "C",
+  "min": 6,
+  "max": 11,
+  "sfx": [
+   5
+  ]
+ },
+ "svb45164": {
+  "name": "Skjuta, kasta och rulla genom en port",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "6+",
+  "level": "C",
+  "min": 2,
+  "max": 2,
+  "sfx": [
+   3
+  ]
+ },
+ "svb40611": {
+  "name": "Matchspel lag mot lag – kontring på fyra passningar",
+  "cat": "spel",
+  "phase": "Anfall",
+  "stage": "Kontring",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 16,
+  "max": 18,
+  "sfx": [
+   9
+  ]
+ },
+ "svb40608": {
+  "name": "Spelövning kontring – avslut inom tio sekunder",
+  "cat": "spel",
+  "phase": "Anfall",
+  "stage": "Kontring",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 12,
+  "max": 18,
+  "sfx": [
+   9
+  ]
+ },
+ "svb38510": {
+  "name": "Spel 7 mot 7 – blockar och räddningar ger poäng",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 12,
+  "max": 16,
+  "sfx": [
+   7
+  ]
+ },
+ "svb38504": {
+  "name": "Tre zoners spel – på försvarssida inom fem sekunder",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 14,
+  "max": 16,
+  "sfx": [
+   7
+  ]
+ },
+ "svb38501": {
+  "name": "Komma på försvarssida om passerad – två poäng för brytning",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 8,
+  "max": 12,
+  "sfx": [
+   7
+  ]
+ },
+ "svb38500": {
+  "name": "Spel 7 mot 7 – direktavslut ger dubbelt",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 12,
+  "max": 16,
+  "sfx": [
+   7
+  ]
+ },
+ "svb38387": {
+  "name": "Spel 7 mot 7 – bollvinst högt ger poäng",
+  "cat": "press",
+  "phase": "Försvar",
+  "stage": "Förhindra speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 12,
+  "max": 16,
+  "sfx": [
+   7
+  ]
+ },
+ "svb38386": {
+  "name": "Spel målvakt till målvakt – sex passningar ger dubbelt",
+  "cat": "press",
+  "phase": "Försvar",
+  "stage": "Förhindra speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 12,
+  "max": 14,
+  "sfx": [
+   7
+  ]
+ },
+ "svb38383": {
+  "name": "Tre zoners spel – joker i mitten",
+  "cat": "press",
+  "phase": "Försvar",
+  "stage": "Förhindra speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 13,
+  "max": 16,
+  "sfx": [
+   7
+  ]
+ },
+ "svb38382": {
+  "name": "Spel 7 mot 7 – uppbyggnad längs marken ger dubbelt",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 12,
+  "max": 16,
+  "sfx": [
+   7
+  ]
+ },
+ "svb38380": {
+  "name": "Pendelspel i överläge – högst två tillslag",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "10+",
+  "level": "C",
+  "min": 12,
+  "max": 14,
+  "sfx": [
+   7
+  ]
+ },
+ "svb38351": {
+  "name": "Pendelspel – alla ska ha rört bollen",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 8,
+  "max": 12,
+  "sfx": [
+   7
+  ]
+ },
+ "svb67657": {
+  "name": "Målvakt – distansskott, först till fem räddningar",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "8+",
+  "level": "C",
+  "min": 4,
+  "max": 4,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb167": {
+  "name": "Målvakt – närskott, rulla eller kasta ut",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 10,
+  "max": 10,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb1986": {
+  "name": "Bollstafett för målvakter – fånga i W-grepp",
+  "cat": "lek",
+  "phase": "Förberedelse",
+  "stage": "",
+  "type": "Lek med boll",
+  "ages": "6+",
+  "level": "C",
+  "min": 8,
+  "max": 12,
+  "sfx": [
+   3,
+   5
+  ]
+ },
+ "svb1987": {
+  "name": "Tågstafett – fånga för att koppla på",
+  "cat": "lek",
+  "phase": "Förberedelse",
+  "stage": "",
+  "type": "Lek med boll",
+  "ages": "6+",
+  "level": "C",
+  "min": 8,
+  "max": 12,
+  "sfx": [
+   3,
+   5
+  ]
+ },
+ "svb1988": {
+  "name": "Bilda kedja – bollen gör dig fri",
+  "cat": "lek",
+  "phase": "Förberedelse",
+  "stage": "",
+  "type": "Lek med boll",
+  "ages": "6+",
+  "level": "C",
+  "min": 8,
+  "max": 16,
+  "sfx": [
+   3,
+   5
+  ]
+ },
+ "svb1989": {
+  "name": "Killerball – fånga och rädda en kompis",
+  "cat": "lek",
+  "phase": "Förberedelse",
+  "stage": "",
+  "type": "Lek med boll",
+  "ages": "8+",
+  "level": "C",
+  "min": 8,
+  "max": 16,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb1990": {
+  "name": "Kängurustafett – kasta och fånga vid konen",
+  "cat": "lek",
+  "phase": "Förberedelse",
+  "stage": "",
+  "type": "Lek med boll",
+  "ages": "8+",
+  "level": "C",
+  "min": 8,
+  "max": 12,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb384": {
+  "name": "Speldjup bakåt – vänd bort från pressen",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "10+",
+  "level": "C",
+  "min": 3,
+  "max": 3,
+  "sfx": [
+   7,
+   9
+  ]
+ },
+ "svb385": {
+  "name": "Speldjup bakåt – långa passningar mot målzon",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "10+",
+  "level": "C",
+  "min": 3,
+  "max": 3,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb386": {
+  "name": "Speldjup bakåt – C ska vara med",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 6,
+  "max": 6,
+  "sfx": [
+   7,
+   9
+  ]
+ },
+ "svb387": {
+  "name": "Speldjup bakåt – linjespelare med ett tillslag",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 14,
+  "max": 14,
+  "sfx": [
+   7,
+   9
+  ]
+ },
+ "svb388": {
+  "name": "Speldjup bakåt – första tillslaget åt sidan",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "10+",
+  "level": "C",
+  "min": 12,
+  "max": 12,
+  "sfx": [
+   7,
+   9
+  ]
+ },
+ "svb381": {
+  "name": "Inlägg – fånga i luften ger poäng",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 13,
+  "max": 13,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb383": {
+  "name": "Speldjup bakåt – passa genom porten",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "10+",
+  "level": "C",
+  "min": 3,
+  "max": 3,
+  "sfx": [
+   7
+  ]
+ },
+ "svb1983": {
+  "name": "Bilda ringar – bollen runt ringen",
+  "cat": "lek",
+  "phase": "Förberedelse",
+  "stage": "",
+  "type": "Lek med boll",
+  "ages": "6+",
+  "level": "C",
+  "min": 8,
+  "max": 16,
+  "sfx": [
+   3,
+   5
+  ]
+ },
+ "svb1984": {
+  "name": "Stopp – med boll i händerna",
+  "cat": "lek",
+  "phase": "Förberedelse",
+  "stage": "",
+  "type": "Lek med boll",
+  "ages": "6+",
+  "level": "C",
+  "min": 8,
+  "max": 16,
+  "sfx": [
+   3,
+   5
+  ]
+ },
+ "svb1985": {
+  "name": "Färgkull – kulla med bollen",
+  "cat": "lek",
+  "phase": "Förberedelse",
+  "stage": "",
+  "type": "Lek med boll",
+  "ages": "6+",
+  "level": "C",
+  "min": 9,
+  "max": 18,
+  "sfx": [
+   3,
+   5
+  ]
+ },
+ "svb163": {
+  "name": "Distansskott – låga skott och korgen",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "8+",
+  "level": "C",
+  "min": 4,
+  "max": 4,
+  "sfx": [
+   5
+  ]
+ },
+ "svb164": {
+  "name": "Distansskott – direktskott",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "10+",
+  "level": "C",
+  "min": 8,
+  "max": 8,
+  "sfx": [
+   7
+  ]
+ },
+ "svb165": {
+  "name": "Vinkelskott – flytta till rätt vinkel",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "10+",
+  "level": "C",
+  "min": 8,
+  "max": 8,
+  "sfx": [
+   7,
+   9
+  ]
+ },
+ "svb166": {
+  "name": "Skott från olika avstånd – långskott ger dubbelt",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 8,
+  "max": 8,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb168": {
+  "name": "Friläge – avslut inom fem sekunder",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 8,
+  "max": 8,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb189": {
+  "name": "Friläge – målvakten spelar med ute",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 8,
+  "max": 8,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb240": {
+  "name": "Skott mot varandra – tillbaka på tre sekunder",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "8+",
+  "level": "C",
+  "min": 2,
+  "max": 2,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb241": {
+  "name": "Tunnelkull – jägarna dribblar också",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "6+",
+  "level": "C",
+  "min": 8,
+  "max": 16,
+  "sfx": [
+   3,
+   5,
+   7
+  ]
+ },
+ "svb364": {
+  "name": "Fallteknik – upp och vänd på två sekunder",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "8+",
+  "level": "C",
+  "min": 3,
+  "max": 3,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb365": {
+  "name": "Spel 4 mot 4 – målskytten går i mål",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Smålagsspel",
+  "ages": "8+",
+  "level": "C",
+  "min": 10,
+  "max": 10,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb366": {
+  "name": "Fånga och bli fri – skicka vidare på tre sekunder",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "8+",
+  "level": "C",
+  "min": 12,
+  "max": 16,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb367": {
+  "name": "Plocka bollen – gå ner bakom den",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "10+",
+  "level": "C",
+  "min": 8,
+  "max": 16,
+  "sfx": [
+   7
+  ]
+ },
+ "svb368": {
+  "name": "Ropa och rulla ut",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "10+",
+  "level": "C",
+  "min": 8,
+  "max": 16,
+  "sfx": [
+   7
+  ]
+ },
+ "svb369": {
+  "name": "Passa framför – fånga innan den stannar",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "10+",
+  "level": "C",
+  "min": 8,
+  "max": 16,
+  "sfx": [
+   7
+  ]
+ },
+ "svb370": {
+  "name": "Friläge 2 mot 1 – avslut inne i zonen",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 4,
+  "max": 4,
+  "sfx": [
+   7
+  ]
+ },
+ "svb371": {
+  "name": "Fånga djupledspassningen – rulla ut",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "10+",
+  "level": "C",
+  "min": 4,
+  "max": 4,
+  "sfx": [
+   7
+  ]
+ },
+ "svb372": {
+  "name": "Avstyra dribbling – poäng till målvakten",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "10+",
+  "level": "C",
+  "min": 4,
+  "max": 4,
+  "sfx": [
+   7,
+   9
+  ]
+ },
+ "svb373": {
+  "name": "Friläge – högst två tillslag",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "10+",
+  "level": "C",
+  "min": 4,
+  "max": 4,
+  "sfx": [
+   7,
+   9
+  ]
+ },
+ "svb374": {
+  "name": "Först till bollen – joker i mittzonen",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 11,
+  "max": 11,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb375": {
+  "name": "Fånga volleyn – ovanför huvudet",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "10+",
+  "level": "C",
+  "min": 2,
+  "max": 2,
+  "sfx": [
+   7,
+   9
+  ]
+ },
+ "svb377": {
+  "name": "Fånga höga bollar – titta på tränaren",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "13+",
+  "level": "B",
+  "min": 3,
+  "max": 3,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb378": {
+  "name": "Upphoppsteknik – ansatssteg och knät upp",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "13+",
+  "level": "B",
+  "min": 3,
+  "max": 3,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb379": {
+  "name": "Boxteknik – boxa till zonen",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "13+",
+  "level": "B",
+  "min": 3,
+  "max": 3,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb380": {
+  "name": "Inlägg – ropa \"Min!\" först",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 3,
+  "max": 3,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb1991": {
+  "name": "Ambulansleken – bara ett sjukhus öppet",
+  "cat": "lek",
+  "phase": "Förberedelse",
+  "stage": "",
+  "type": "Lek med boll",
+  "ages": "8+",
+  "level": "C",
+  "min": 10,
+  "max": 16,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb362": {
+  "name": "Greppteknik bröst- och ansiktshöjd – från kast till skott",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "8+",
+  "level": "C",
+  "min": 3,
+  "max": 3,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb361": {
+  "name": "Greppteknik längs marken – rulla tillbaka genom målet",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "8+",
+  "level": "C",
+  "min": 3,
+  "max": 3,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb360": {
+  "name": "Spel 4 mot 4 – låga mål räknas dubbelt",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Smålagsspel",
+  "ages": "8+",
+  "level": "C",
+  "min": 10,
+  "max": 10,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb200": {
+  "name": "Fallteknik från knä – först med förvarning",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "8+",
+  "level": "C",
+  "min": 2,
+  "max": 2,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb199": {
+  "name": "Greppteknik midjehöjd – varannan med studs",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "8+",
+  "level": "C",
+  "min": 2,
+  "max": 2,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb196": {
+  "name": "Spel 3 mot 3 – alla ska ha rört bollen",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Smålagsspel",
+  "ages": "8+",
+  "level": "C",
+  "min": 8,
+  "max": 8,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb195": {
+  "name": "Igångsättning – utkast och spel framåt",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 14,
+  "max": 14,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb193": {
+  "name": "Igångsättning – utkast inom tre sekunder",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 6,
+  "max": 6,
+  "sfx": [
+   7
+  ]
+ },
+ "svb192": {
+  "name": "Speldjup bakåt – målvakten två tillslag",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 12,
+  "max": 12,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb190": {
+  "name": "Friläge 4 mot 2 – avslut inom tio sekunder",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 8,
+  "max": 8,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb53157": {
+  "name": "Tre zoner – via jokern ger dubbelt",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "10+",
+  "level": "C",
+  "min": 12,
+  "max": 17,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb48353": {
+  "name": "Två lag mot ett – högst två tillslag",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "10+",
+  "level": "C",
+  "min": 11,
+  "max": 17,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb48371": {
+  "name": "Tre zoner – passningen längs marken",
+  "cat": "duel",
+  "phase": "Försvar",
+  "stage": "Förhindra speluppbyggnad",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "10+",
+  "level": "C",
+  "min": 11,
+  "max": 17,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb48372": {
+  "name": "Speluppbyggnad 7 mot 7 – via målvakten",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 14,
+  "max": 14,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb48377": {
+  "name": "Speluppbyggnad 1-3 – fyra passningar",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "10+",
+  "level": "C",
+  "min": 15,
+  "max": 15,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb48378": {
+  "name": "Speluppbyggnad 7 mot 7 – snabb kontring dubbelt",
+  "cat": "press",
+  "phase": "Försvar",
+  "stage": "Förhindra speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 14,
+  "max": 14,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb55327": {
+  "name": "Speluppbyggnad mot högt försvar – via kanten",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "10+",
+  "level": "C",
+  "min": 11,
+  "max": 17,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb48349": {
+  "name": "Stort mål mot konmål – tränaren väljer konmål",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 13,
+  "max": 14,
+  "sfx": [
+   7
+  ]
+ },
+ "svb48350": {
+  "name": "Spel 7 mot 7 – tränaren väljer återstart",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 14,
+  "max": 14,
+  "sfx": [
+   7
+  ]
+ },
+ "svb55590": {
+  "name": "Tre zoner – mittlaget räknar bollvinster",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "10+",
+  "level": "C",
+  "min": 11,
+  "max": 17,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb55592": {
+  "name": "Tre zoner – högst tre passningar",
+  "cat": "duel",
+  "phase": "Försvar",
+  "stage": "Förhindra speluppbyggnad",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "10+",
+  "level": "C",
+  "min": 11,
+  "max": 17,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb55596": {
+  "name": "Speluppbyggnad 7 mot 7 – högst åtta passningar",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 14,
+  "max": 14,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb55597": {
+  "name": "Speluppbyggnad 1-3 – kort start från målvakten",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 15,
+  "max": 15,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb55598": {
+  "name": "Speluppbyggnad 7 mot 7 – inkast och tillbaka",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 14,
+  "max": 14,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb412": {
+  "name": "Press och täckning 2 mot 2 – med joker på sidan",
+  "cat": "duel",
+  "phase": "Försvar",
+  "stage": "Förhindra speluppbyggnad",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "10+",
+  "level": "C",
+  "min": 9,
+  "max": 13,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb414": {
+  "name": "Press och styrning – sex sekunder på sig",
+  "cat": "duel",
+  "phase": "Försvar",
+  "stage": "Förhindra speluppbyggnad",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "10+",
+  "level": "C",
+  "min": 8,
+  "max": 12,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb415": {
+  "name": "Spel 4 mot 4 – dubbla mål efter hög bollvinst",
+  "cat": "press",
+  "phase": "Försvar",
+  "stage": "Förhindra speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 10,
+  "max": 12,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb1546": {
+  "name": "Långa passningen via joker i mittzonen",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "10+",
+  "level": "C",
+  "min": 13,
+  "max": 16,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb413": {
+  "name": "Spel 2 mot 2 – sex sekunder till avslut",
+  "cat": "press",
+  "phase": "Försvar",
+  "stage": "Förhindra speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 10,
+  "max": 12,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb1548": {
+  "name": "Spel 6 mot 6 – via målvakten innan mittlinjen",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 14,
+  "max": 16,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb1549": {
+  "name": "Tre zoner 70 × 40 – genom mitten med direktspel",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 18,
+  "max": 20,
+  "sfx": [
+   7,
+   9
+  ]
+ },
+ "svb1551": {
+  "name": "Spelbarhet – försvararen får vinna bollen",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "10+",
+  "level": "C",
+  "min": 12,
+  "max": 14,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb1552": {
+  "name": "Spel 4 mot 3 – poäng efter sex passningar",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "10+",
+  "level": "C",
+  "min": 8,
+  "max": 10,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb1553": {
+  "name": "Speldjup – med passiv försvarare i mitten",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "10+",
+  "level": "C",
+  "min": 7,
+  "max": 9,
+  "sfx": [
+   7,
+   9
+  ]
+ },
+ "svb1555": {
+  "name": "Uppflyttning 6 mot 6 – ta emot bakom linjen",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 12,
+  "max": 14,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb1556": {
+  "name": "Uppflyttning – mittmålet ger två poäng",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 12,
+  "max": 14,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb1557": {
+  "name": "Spelvändning – driv genom konporten",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "10+",
+  "level": "C",
+  "min": 6,
+  "max": 8,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb1558": {
+  "name": "Spelvändning 6 mot 6 – dubbla mål via båda korridorerna",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 14,
+  "max": 16,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb207": {
+  "name": "Djupledsspel i tre zoner – två löpare in",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 10,
+  "max": 12,
+  "sfx": [
+   7,
+   9
+  ]
+ },
+ "svb208": {
+  "name": "Spel 4 mot 4 – djupledsmål räknas dubbelt",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 10,
+  "max": 12,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb408": {
+  "name": "Press 1 mot 1 – styr mot ett av två konmål",
+  "cat": "duel",
+  "phase": "Försvar",
+  "stage": "Förhindra speluppbyggnad",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "10+",
+  "level": "C",
+  "min": 4,
+  "max": 8,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb409": {
+  "name": "Press 3 mot 3 – bollvinst inom fem sekunder",
+  "cat": "press",
+  "phase": "Försvar",
+  "stage": "Förhindra speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 8,
+  "max": 10,
+  "sfx": [
+   7,
+   9
+  ]
+ },
+ "svb411": {
+  "name": "Press 4 mot 4 – dubbla bollhållaren",
+  "cat": "press",
+  "phase": "Försvar",
+  "stage": "Förhindra speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 10,
+  "max": 12,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb410": {
+  "name": "Felvänd 1 mot 1 – tillbakaspel ger 2 mot 1",
+  "cat": "duel",
+  "phase": "Försvar",
+  "stage": "Förhindra speluppbyggnad",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "10+",
+  "level": "C",
+  "min": 4,
+  "max": 8,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb52": {
+  "name": "Överlappning med avslut – försvararen kontrar",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Avslutsövning",
+  "ages": "13+",
+  "level": "B",
+  "min": 12,
+  "max": 16,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb48": {
+  "name": "Väggspel och avslut – försvararen jagar",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Avslutsövning",
+  "ages": "10+",
+  "level": "C",
+  "min": 12,
+  "max": 16,
+  "sfx": [
+   7,
+   9
+  ]
+ },
+ "svb42": {
+  "name": "Spelbredd och speldjup – djupledspassning genom port",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "10+",
+  "level": "C",
+  "min": 10,
+  "max": 14,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb39": {
+  "name": "Spel 6 mot 6 – fem passningar ger dubbla mål",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 14,
+  "max": 16,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb36": {
+  "name": "Spel 4 mot 2 i nio rutor – byt ruta efter passningen",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "10+",
+  "level": "C",
+  "min": 6,
+  "max": 8,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb1925": {
+  "name": "Kontring via mittzonen – snabbt mål räknas dubbelt",
+  "cat": "spel",
+  "phase": "Anfall",
+  "stage": "Kontring",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 14,
+  "max": 16,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb206": {
+  "name": "Djupledsspel 4 mot 4 – tre passningar först",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 8,
+  "max": 10,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb205": {
+  "name": "Djupledsspel – ta emot i zonen",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Avslutsövning",
+  "ages": "10+",
+  "level": "C",
+  "min": 8,
+  "max": 10,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb54": {
+  "name": "Spel 6 mot 6 – mål efter överlappning räknas dubbelt",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 14,
+  "max": 16,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb53": {
+  "name": "Överlappning med kantspelare – inlägg direkt",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 14,
+  "max": 16,
+  "sfx": [
+   7,
+   9
+  ]
+ },
+ "svb51": {
+  "name": "Överlappning – avslut på konmål",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Avslutsövning",
+  "ages": "10+",
+  "level": "C",
+  "min": 12,
+  "max": 14,
+  "sfx": [
+   7,
+   9
+  ]
+ },
+ "svb50": {
+  "name": "Väggspel ger poäng – med joker",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 15,
+  "max": 17,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb49": {
+  "name": "Väggspel i mittzonen – avslut inom fem sekunder",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 14,
+  "max": 16,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb47": {
+  "name": "Spelbredd och speldjup – tre konmål att välja på",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 14,
+  "max": 16,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb46": {
+  "name": "Väggspel – X2 väljer vägg eller vändning",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Avslutsövning",
+  "ages": "10+",
+  "level": "C",
+  "min": 6,
+  "max": 8,
+  "sfx": [
+   7,
+   9
+  ]
+ },
+ "svb44": {
+  "name": "Mellan målvakterna – via korridoren",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 14,
+  "max": 16,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb43": {
+  "name": "Byt yta – fem sekunder till bortre väggen",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 11,
+  "max": 12,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb38": {
+  "name": "Nio små mål – två mål i rad ger bonus",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 12,
+  "max": 14,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb37": {
+  "name": "Possession 8 mot 4 – åtta passningar ger poäng",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "10+",
+  "level": "C",
+  "min": 12,
+  "max": 12,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb35701": {
+  "name": "Futsal boxplay – snabbt mål i tomma målet",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 10,
+  "max": 12,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb35768": {
+  "name": "Futsal tåpaj – vändning runt konen",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Avslutsövning",
+  "ages": "13+",
+  "level": "B",
+  "min": 8,
+  "max": 10,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb35798": {
+  "name": "Futsal possession – fem passningar ger poäng",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 10,
+  "max": 10,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb23484": {
+  "name": "Barnen väljer lek – tre stationer",
+  "cat": "lek",
+  "phase": "Förberedelse",
+  "stage": "",
+  "type": "Lek med boll",
+  "ages": "6+",
+  "level": "C",
+  "min": 6,
+  "max": 18,
+  "sfx": [
+   3,
+   5,
+   7
+  ]
+ },
+ "svb8153": {
+  "name": "Driva boll – jägaren har också boll",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "6+",
+  "level": "C",
+  "min": 6,
+  "max": 8,
+  "sfx": [
+   3,
+   5,
+   7
+  ]
+ },
+ "svb8157": {
+  "name": "Bollstafett – sista barnet driver fram",
+  "cat": "lek",
+  "phase": "Förberedelse",
+  "stage": "",
+  "type": "Lek med boll",
+  "ages": "6+",
+  "level": "C",
+  "min": 8,
+  "max": 12,
+  "sfx": [
+   3,
+   5,
+   7
+  ]
+ },
+ "svb8163": {
+  "name": "Skjuta – slalom innan avslutet",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Avslutsövning",
+  "ages": "8+",
+  "level": "C",
+  "min": 8,
+  "max": 10,
+  "sfx": [
+   5
+  ]
+ },
+ "svb11257": {
+  "name": "Driva boll – byt rektangel genom porten",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "6+",
+  "level": "C",
+  "min": 10,
+  "max": 12,
+  "sfx": [
+   3,
+   5,
+   7
+  ]
+ },
+ "svb11340": {
+  "name": "Rädda distansskott – poäng för räddning",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Smålagsspel",
+  "ages": "8+",
+  "level": "C",
+  "min": 8,
+  "max": 10,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb11505": {
+  "name": "Ta bollen 1 mot 1 – målvakten är med",
+  "cat": "press",
+  "phase": "Försvar",
+  "stage": "Förhindra speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "8+",
+  "level": "C",
+  "min": 6,
+  "max": 8,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb22966": {
+  "name": "Pendelspel – högst tre passningar",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "8+",
+  "level": "C",
+  "min": 8,
+  "max": 12,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb22973": {
+  "name": "Passningsspel – high five med andra laget",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "8+",
+  "level": "C",
+  "min": 6,
+  "max": 12,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb22981": {
+  "name": "Nummerboll – passaren pressar direkt",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "8+",
+  "level": "C",
+  "min": 4,
+  "max": 10,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb22984": {
+  "name": "Fyra sidor – två sidor i rad",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "6+",
+  "level": "C",
+  "min": 4,
+  "max": 12,
+  "sfx": [
+   3,
+   5,
+   7
+  ]
+ },
+ "svb23196": {
+  "name": "Spel 3 mot 3 – driv genom konmålen",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "6+",
+  "level": "C",
+  "min": 6,
+  "max": 8,
+  "sfx": [
+   3,
+   5,
+   7
+  ]
+ },
+ "svb23200": {
+  "name": "Spel 5 mot 5 – skjut ner bollarna",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "8+",
+  "level": "C",
+  "min": 10,
+  "max": 10,
+  "sfx": [
+   5
+  ]
+ },
+ "svb23201": {
+  "name": "Spel 7 mot 7 – mål efter inlägg räknas dubbelt",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 14,
+  "max": 14,
+  "sfx": [
+   7
+  ]
+ },
+ "svb10560": {
+  "name": "Tjuv och polis – byt roll utan att stanna",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "6+",
+  "level": "C",
+  "min": 6,
+  "max": 12,
+  "sfx": [
+   3,
+   5
+  ]
+ },
+ "svb11336": {
+  "name": "Rävar och bönder – tillbaka via konen",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "6+",
+  "level": "C",
+  "min": 10,
+  "max": 12,
+  "sfx": [
+   3,
+   5,
+   7
+  ]
+ },
+ "svb10570": {
+  "name": "Skjut ner bollarna – längre bort ger två poäng",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Avslutsövning",
+  "ages": "6+",
+  "level": "C",
+  "min": 8,
+  "max": 8,
+  "sfx": [
+   3,
+   5,
+   7
+  ]
+ },
+ "svb10574": {
+  "name": "Ta bollen 1 mot 1 – försvararen rundar konen",
+  "cat": "press",
+  "phase": "Försvar",
+  "stage": "Förhindra speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "8+",
+  "level": "C",
+  "min": 6,
+  "max": 8,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb10620": {
+  "name": "Väggspel 2 mot 1 – mål efter vägg ger två",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Avslutsövning",
+  "ages": "10+",
+  "level": "C",
+  "min": 8,
+  "max": 8,
+  "sfx": [
+   7
+  ]
+ },
+ "svb10626": {
+  "name": "Bollstafett – över hela vägen, under tillbaka",
+  "cat": "lek",
+  "phase": "Förberedelse",
+  "stage": "",
+  "type": "Lek med boll",
+  "ages": "6+",
+  "level": "C",
+  "min": 8,
+  "max": 12,
+  "sfx": [
+   3,
+   5,
+   7
+  ]
+ },
+ "svb10630": {
+  "name": "Stafett över–under med boll i händerna",
+  "cat": "lek",
+  "phase": "Förberedelse",
+  "stage": "",
+  "type": "Lek med boll",
+  "ages": "6+",
+  "level": "C",
+  "min": 12,
+  "max": 12,
+  "sfx": [
+   3,
+   5,
+   7
+  ]
+ },
+ "svb10669": {
+  "name": "Rädda avslut – skytten följer upp returen",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Smålagsspel",
+  "ages": "8+",
+  "level": "C",
+  "min": 8,
+  "max": 10,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb10761": {
+  "name": "Rädda och skjuta – målvakten pekar",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Smålagsspel",
+  "ages": "8+",
+  "level": "C",
+  "min": 4,
+  "max": 4,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb10768": {
+  "name": "Bollstafett 2 – sitt ner efter passningen",
+  "cat": "lek",
+  "phase": "Förberedelse",
+  "stage": "",
+  "type": "Lek med boll",
+  "ages": "6+",
+  "level": "C",
+  "min": 8,
+  "max": 12,
+  "sfx": [
+   3,
+   5,
+   7
+  ]
+ },
+ "svb22863": {
+  "name": "Inte passa framåt – bonus för dribbling",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "8+",
+  "level": "C",
+  "min": 6,
+  "max": 10,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb22963": {
+  "name": "Prickboll – två stora bollar i mitten",
+  "cat": "fin",
+  "phase": "Anfall",
+  "stage": "Komma till avslut och göra mål",
+  "type": "Avslutsövning",
+  "ages": "6+",
+  "level": "C",
+  "min": 6,
+  "max": 12,
+  "sfx": [
+   3,
+   5,
+   7
+  ]
+ },
+ "svb22979": {
+  "name": "Nummerboll målvakt – två bollar samtidigt",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "8+",
+  "level": "C",
+  "min": 4,
+  "max": 10,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb22967": {
+  "name": "Pendelspel grund – via båda mittspelarna",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "8+",
+  "level": "C",
+  "min": 4,
+  "max": 8,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb22908": {
+  "name": "Rädd om fötterna – rädda med en passning",
+  "cat": "lek",
+  "phase": "Förberedelse",
+  "stage": "",
+  "type": "Lek med boll",
+  "ages": "6+",
+  "level": "C",
+  "min": 8,
+  "max": 12,
+  "sfx": [
+   3,
+   5,
+   7
+  ]
+ },
+ "svb22904": {
+  "name": "Knock out – poäng med egen boll kvar",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "6+",
+  "level": "C",
+  "min": 6,
+  "max": 12,
+  "sfx": [
+   3,
+   5,
+   7
+  ]
+ },
+ "svb10615": {
+  "name": "Parfotboll – båda i paret ska röra bollen",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "8+",
+  "level": "C",
+  "min": 12,
+  "max": 12,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb10590": {
+  "name": "Spelbarhet – passa och byt plats",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "8+",
+  "level": "C",
+  "min": 8,
+  "max": 8,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb10583": {
+  "name": "Markera – tre sekunder på sig",
+  "cat": "duel",
+  "phase": "Försvar",
+  "stage": "Förhindra speluppbyggnad",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "8+",
+  "level": "C",
+  "min": 4,
+  "max": 4,
+  "sfx": [
+   5,
+   7
+  ]
+ },
+ "svb65534": {
+  "name": "Inlägg på mellanstor plan – målvakten ropar",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 11,
+  "max": 13,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb65533": {
+  "name": "Inlägg i smålagsspel – snabb igångsättning",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 9,
+  "max": 11,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb65532": {
+  "name": "Målvakter: inlägg och duell – inlägg före konlinjen",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "13+",
+  "level": "B",
+  "min": 4,
+  "max": 4,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb65530": {
+  "name": "Speldjup bakåt och inspark – Y har två touch",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 11,
+  "max": 11,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb65529": {
+  "name": "Målvakter: speldjup bakåt – passa och flytta",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "13+",
+  "level": "B",
+  "min": 4,
+  "max": 4,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb65527": {
+  "name": "Djupledsspel och frilägen – högst fyra passningar",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 6,
+  "max": 6,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb65525": {
+  "name": "Målvakter: skydda konerna – högst tre passningar",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "13+",
+  "level": "B",
+  "min": 4,
+  "max": 4,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb65521": {
+  "name": "Skott i smålagsspel – X4 skjuter direkt",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 9,
+  "max": 9,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb65520": {
+  "name": "Målvakter: skott – MvB har tre touch",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "10+",
+  "level": "C",
+  "min": 4,
+  "max": 4,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb65518": {
+  "name": "Målvakter: skott i rotation – tre höjder",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "10+",
+  "level": "C",
+  "min": 4,
+  "max": 4,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb109": {
+  "name": "Igångsättning – kontra med högst två touch",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 16,
+  "max": 16,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb108": {
+  "name": "Igångsättning – volley till kanten, in inom tre sekunder",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 16,
+  "max": 16,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb107": {
+  "name": "Målvakter: igångsättning i triangel – utan studs",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "13+",
+  "level": "B",
+  "min": 3,
+  "max": 3,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb106": {
+  "name": "Målvakter: utspark och mottagning – ett touch",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "13+",
+  "level": "B",
+  "min": 3,
+  "max": 3,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb105": {
+  "name": "Speldjup bakåt – högst tre touch",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 12,
+  "max": 12,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb104": {
+  "name": "Speldjup bakåt under press – tre sekunder",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 7,
+  "max": 7,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb103": {
+  "name": "Speldjup bakåt – skruvad passning framför löparen",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 7,
+  "max": 7,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb102": {
+  "name": "Speldjup bakåt under press – två touch",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 4,
+  "max": 4,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb101": {
+  "name": "Målvakter: passa och följ – längs marken",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "10+",
+  "level": "C",
+  "min": 3,
+  "max": 3,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb100": {
+  "name": "Igångsättning med utkast – avslut inom fem sekunder",
+  "cat": "spel",
+  "phase": "Anfall",
+  "stage": "Kontring",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 17,
+  "max": 17,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb99": {
+  "name": "Kontring från inlägg – avslut inom åtta sekunder",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Kontring",
+  "type": "Smålagsspel",
+  "ages": "13+",
+  "level": "B",
+  "min": 15,
+  "max": 15,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb98": {
+  "name": "Utkast till ytterzonen – två touch efter utkastet",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 14,
+  "max": 14,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb97": {
+  "name": "Målvakter: djupledspass och utspark – utan studs",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "13+",
+  "level": "B",
+  "min": 3,
+  "max": 3,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb95": {
+  "name": "Målvakter: skott, utrullning och driv – två höjder",
+  "cat": "pass",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Passningsövning",
+  "ages": "10+",
+  "level": "C",
+  "min": 3,
+  "max": 3,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb96": {
+  "name": "Målvakter: inläggskast och utkast – högsta punkten",
+  "cat": "pass",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Passningsövning",
+  "ages": "13+",
+  "level": "B",
+  "min": 3,
+  "max": 3,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb94": {
+  "name": "Speluppbyggnad via målvakten – dubbla mål",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 13,
+  "max": 13,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb93": {
+  "name": "Speldjup bakåt – poäng med ett tillslag",
+  "cat": "poss",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Smålagsspel",
+  "ages": "10+",
+  "level": "C",
+  "min": 13,
+  "max": 13,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb92": {
+  "name": "Speldjup bakåt – låret och vristen, två touch",
+  "cat": "def",
+  "phase": "Försvar",
+  "stage": "Förhindra och rädda avslut",
+  "type": "Duell (1 mot 1, 2 mot 2)",
+  "ages": "13+",
+  "level": "B",
+  "min": 7,
+  "max": 7,
+  "sfx": [
+   9,
+   11
+  ]
+ },
+ "svb91": {
+  "name": "Målvakter: passa till ytan framför",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "10+",
+  "level": "C",
+  "min": 3,
+  "max": 3,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ },
+ "svb90": {
+  "name": "Målvakter: insidespassningar – första touchen åt sidan",
+  "cat": "pass",
+  "phase": "Anfall",
+  "stage": "Speluppbyggnad",
+  "type": "Passningsövning",
+  "ages": "10+",
+  "level": "C",
+  "min": 3,
+  "max": 3,
+  "sfx": [
+   7,
+   9,
+   11
+  ]
+ }
+};
+Object.keys(OF_GRUND).forEach(id => { if (!BANK.some(b => b.id === id)) BANK.push(Object.assign({ id, style: 'of', src: 'of', url: '' }, OF_GRUND[id])); });
 /* Övningsfabrikens egna versioner av tidigare SvFF-övningar (genereras av verktyg/omgjorda_till_js.py – ändra i omgjorda.json).
  * Egen text, ändrat upplägg och egen film. Visas som Övningsfabrikens övningar. */
 const OF_EGNA = {"svb100":{"name":"Igångsättning med utkast – avslut inom fem sekunder","org":"Spelplan cirka 70 × 40 meter med två mål. Tre målvakter och fjorton utespelare. Bollar, koner och västar.","rules":"Mv1 slår bollen som ett inlägg till Mv2. X1, X2 och X3 löper i djupled. Mv2 kastar ut till någon av dem, och anfallarna avslutar mot Mv3 och försvararen O1 inom fem sekunder. Övningen vänder med boll från Mv1 till Mv3, och nästa grupp anfaller mot O2 och Mv2. Målvakterna byter uppgift.","points":["Fånga och kasta direkt","Kasta framför löparen","Löp i djupled","Snabbt avslut"],"min":17,"max":17,"fmt":"3 MV + 14 utespelare","kit":{"a":7,"b":7,"j":0,"gk":3,"goals":2,"cones":10,"balls":8,"players":17}},"svb100857":{"name":"Pendelspel genom tredjedelarna – på passningar","org":"Två målvakter och två lag om tre. Yta cirka 30 × 20 m indelad i tre tredjedelar med koner.","rules":"Målvakterna har var sin boll. Mv1 passar närmaste spelare i lag X, Mv2 närmaste i lag O. Laget passar inom laget och till motsatt målvakt. Alla utespelare ska röra bollen och bollen ska passera alla tre tredjedelar. Högst sex passningar ger 1 poäng.","points":["Rikta stödjebenet dit mottagningen ska","Passa med insidan – vrid ut foten","Rör dig till ny tredjedel efter passningen","Snabbt men exakt"],"min":8,"max":10,"fmt":"Pendelspel: 3 + 3 + 2 MV","kit":{"a":3,"b":3,"j":0,"gk":2,"goals":2,"cones":6,"balls":6,"players":8}},"svb100858":{"name":"5 mot 3 med målvakter – passningspoäng och återerövring","org":"Två målvakter och två lag om tre. Yta cirka 30 × 20 m med två mål.","rules":"Lag X och målvakterna spelar 5 mot 3 mot lag O och håller bollen. Åtta passningar ger 1 poäng. Om lag O erövrar bollen går målvakterna över till dem. Återerövring inom fem sekunder ger 1 poäng. Progression: bollvinst – avsluta mot valfritt mål.","points":["Spelbarhet: sök fri yta","Speldjup: bollhållaren kan spela framåt och bakåt","Spelavstånd: inte för nära, inte för långt","Ställ om direkt vid bolltapp"],"min":8,"max":10,"fmt":"Smålagsspel: 3 + 2 MV mot 3","kit":{"a":3,"b":3,"j":0,"gk":2,"goals":2,"cones":4,"balls":6,"players":8}},"svb100860":{"name":"2 mot 1 på varje planhalva + joker på mittlinjen","org":"Två målvakter, en joker på mittlinjen, lag X med fyra spelare och lag O med två. Yta cirka 30 × 20 m med två mål och en mittlinje.","rules":"Tränaren spelar till X1 och O1 pressar. X1 passar Mv1, och sedan spelar lag X fram bollen till X3 och X4 på motståndarnas planhalva, direkt eller via jokern. X3 och X4 ska göra mål. Erövrar lag O bollen anfaller de mot Mv1. Spelarna byter uppgift så att alla får vara anfallare.","points":["Spelbarhet: sök fri yta","Speldjup: använd målvakten bakåt","Jokern: var spelbar mellan halvorna","Anfallarna: rör er isär för spelbredd"],"min":8,"max":10,"fmt":"Smålagsspel: 4 + joker + 2 MV mot 2","kit":{"a":4,"b":2,"j":1,"gk":2,"goals":2,"cones":6,"balls":8,"players":9}},"svb100866":{"name":"7 mot 7 + joker – speluppbyggnad från målvakten","org":"Två målvakter, en joker och två lag om sex utespelare. Yta cirka 45 × 28 m med två mål och tredjedelar markerade med koner.","rules":"Spelet startar med att tränaren passar en back i lag X. Backen spelar till målvakten medan lag O går fram från retreatlinjen och pressar. Jokern spelar alltid med laget som har bollen. När bollen går ut startar tränaren med en passning till det andra laget. Mål ger 1 poäng, och en passning genom alla tre tredjedelar längs marken ger 1 poäng.","points":["Använd målvakten i trånga lägen","Spela från tredjedel till tredjedel, helst på marken","Jokern söker fri yta mellan motståndarna","Håll ihop laget – flytta upp tillsammans"],"min":14,"max":16,"fmt":"Smålagsspel: 6 + 6 + joker + 2 MV","kit":{"a":6,"b":6,"j":1,"gk":2,"goals":2,"cones":8,"balls":10,"players":15}},"svb101":{"name":"Målvakter: passa och följ – längs marken","org":"Yta cirka 40 × 40 meter med två mål. Tre målvakter. Bollar och koner.","rules":"Mv1 passar till Mv2, som tar emot och passar till Mv3. Mv1 och Mv2 följer bollen efter passningarna. Mv3 driver bollen till Mv1:s startplats och passar till Mv1, som passar till Mv2. Byt riktning.","points":["Passa längs marken","Följ din passning","Öppen kropp vid mottagningen","Driv med blicken uppe"],"min":3,"max":3,"fmt":"3 målvakter","kit":{"a":0,"b":0,"j":0,"gk":3,"goals":2,"cones":6,"balls":3,"players":3}},"svb102":{"name":"Speldjup bakåt under press – två touch","org":"Yta cirka 30 × 30 meter med två mål. Två målvakter och två utespelare. Bollar och koner.","rules":"Mv1 passar längs marken till Mv2. A pressar Mv2. Mv2 tar emot och gör ett kort uppspel till B, som avslutar mot Mv1. Sedan passar Mv2 till Mv1, B pressar och Mv1 spelar upp till A, som avslutar mot Mv2.","points":["Titta före bollen kommer","Ta emot bort från pressen","Kort och snabbt uppspel","Grundposition före skottet"],"min":4,"max":4,"fmt":"MV + 1 mot 1 + MV","kit":{"a":1,"b":1,"j":0,"gk":2,"goals":2,"cones":4,"balls":6,"players":4}},"svb103":{"name":"Speldjup bakåt – skruvad passning framför löparen","org":"Två mål cirka 70–80 meter isär. Tre målvakter och fyra utespelare. Bollar, koner och västar.","rules":"Mv1 spelar bollen framför X1. X1 passar till Mv2, som slår en passning med skruv framför X2. X2 passar till Mv1, som spelar bollen framför X2 igen. Sedan fortsätter samma mönster via Mv3. Målvakterna byter uppgift.","points":["Passa framför löparen","Skruva bollen runt","Ta emot i fart","Titta upp före passningen"],"min":7,"max":7,"fmt":"3 MV + 4 utespelare","kit":{"a":4,"b":0,"j":0,"gk":3,"goals":2,"cones":8,"balls":6,"players":7}},"svb104":{"name":"Speldjup bakåt under press – tre sekunder","org":"Spelplan cirka 60 × 60 meter med två mål. Tre målvakter och fyra utespelare. Bollar och koner.","rules":"Mv1 passar till Mv2. Samtidigt pressar A och B Mv2. Mv2 läser pressen och spelar upp till C eller D inom tre sekunder. Den som får bollen slår ett inlägg mot Mv3, och den andra anfaller. Övningen vänder när Mv1 passar till Mv3 och C och D pressar.","points":["Läs pressen","Titta upp före bollen kommer","Spela bort från pressen","Snabbt uppspel"],"min":7,"max":7,"fmt":"3 MV + 2 mot 2","kit":{"a":2,"b":2,"j":0,"gk":3,"goals":2,"cones":8,"balls":6,"players":7}},"svb105":{"name":"Speldjup bakåt – högst tre touch","org":"Spelplan cirka 50 × 40 meter med två mål. Två målvakter och tio utespelare. Bollar, västar och koner.","rules":"X, Y och de två målvakterna håller bollen inom laget mot O. Passning till en målvakt följt av ett lyckat uppspel ger en poäng. Erövrar O bollen får laget Y och målvakterna som medspelare. Variant: erövrar O bollen får laget göra mål i valfritt mål.","points":["Använd målvakten","Skapa en vinkel","Målvakten spelar upp direkt","Gör planen stor"],"min":12,"max":12,"fmt":"MV + 3 + 3 mot 4 + MV","kit":{"a":3,"b":4,"j":3,"gk":2,"goals":2,"cones":8,"balls":6,"players":12}},"svb10560":{"name":"Tjuv och polis – byt roll utan att stanna","org":"Yta cirka 20 × 20 meter. Barnen i par, alla med var sin boll. Koner och västar.","rules":"Tjuven driver fritt och polisen skuggar så nära som möjligt. Tjuven fintar och försöker komma ifrån. På tränarens signal byter paren roller direkt. På signalen 'stopp' stannar alla, och polisen vinner om den är inom armlängds avstånd.","points":["Finta","Byt riktning","Titta upp","Lyssna på signalen"],"min":6,"max":12,"fmt":"Par med boll","kit":{"a":10,"b":0,"j":0,"gk":0,"goals":0,"cones":4,"balls":10,"players":10}},"svb10570":{"name":"Skjut ner bollarna – längre bort ger två poäng","org":"Yta cirka 20 × 20 meter med fyra koner med bollar på och skjutkoner på två avstånd. Bollar, koner och västar.","rules":"Lag A har var sin boll och väljer om de vill skjuta från nära eller långt håll mot bollarna på konerna. Sedan är det lag B:s tur. Laget som har flest poäng efter några omgångar vinner.","points":["Titta på målet","Fot vid sidan av bollen","Träffa mitt på bollen","Välj ditt avstånd"],"min":8,"max":8,"fmt":"Två lag om fyra","kit":{"a":4,"b":4,"j":0,"gk":0,"goals":0,"cones":10,"balls":8,"players":8}},"svb10574":{"name":"Ta bollen 1 mot 1 – försvararen rundar konen","org":"Spelplan cirka 20 × 15 meter med två mål och en kon vid varje mål. Sex barn: två utespelare och två målvakter åt gången. Bollar, koner och västar.","rules":"Målvakten i lag A rullar ut bollen till sin medspelare. Samtidigt springer försvararen runt konen och försöker hinna ikapp. Sedan 1 mot 1. Byt utespelare och målvakter efter mål eller efter en viss tid.","points":["Anfall direkt","Fart mot mål","Försvarare: spring snabbt runt","Ta bollen"],"min":6,"max":8,"fmt":"1 + MV mot 1 + MV","kit":{"a":2,"b":2,"j":0,"gk":2,"goals":2,"cones":8,"balls":6,"players":6}},"svb10583":{"name":"Markera – tre sekunder på sig","org":"Yta cirka 15 × 10 meter. Fyra barn. Bollar, koner och västar.","rules":"A passar till B. C markerar B och försöker hindra passningen till D, som B ska slå inom tre sekunder. Sedan omvänd ordning: D passar till C och B markerar. Byt uppgifter.","points":["Vänd snabbt","Skydda bollen","Markera tätt","Läs passningen"],"min":4,"max":4,"fmt":"2 mot 1 + 1","kit":{"a":2,"b":2,"j":0,"gk":0,"goals":0,"cones":4,"balls":2,"players":4}},"svb10590":{"name":"Spelbarhet – passa och byt plats","org":"Yta cirka 20 × 15 meter. Sex barn med tre bollar och två passiva försvarare. Bollar, koner och västar.","rules":"De sex barnen passar de tre bollarna till varandra. Efter passningen springer passaren till en ny plats. De två försvararna är passiva och täcker bort spelare utan boll. Byt försvarare.","points":["Passa och spring","Hitta en fri yta","Visa dig","Titta upp"],"min":8,"max":8,"fmt":"6 + 2 passiva","kit":{"a":6,"b":2,"j":0,"gk":0,"goals":0,"cones":8,"balls":3,"players":8}},"svb106":{"name":"Målvakter: utspark och mottagning – ett touch","org":"Yta cirka 50 × 60 meter med ett mål. Tre målvakter. Bollar och koner.","rules":"Mv1 skjuter mot Mv2 i mål. Mv2 fångar och sparkar ut till Mv3. Mv3 tar emot med fötterna och passar tillbaka till Mv1. Sedan flyttar Mv3 till en ny plats. Byt uppgifter.","points":["Fånga och sparka direkt","Sikta på medspelaren","Ta emot med fötterna","Flytta efter passningen"],"min":3,"max":3,"fmt":"3 målvakter","kit":{"a":0,"b":0,"j":0,"gk":3,"goals":1,"cones":4,"balls":4,"players":3}},"svb10615":{"name":"Parfotboll – båda i paret ska röra bollen","org":"Spelplan cirka 25 × 20 meter med två små mål. Tolv barn i par. Bollar, koner och västar.","rules":"Spel tre par mot tre par där varje par håller varandra i händerna. Släpper paret taget går bollen över till motståndarna. Mål räknas när båda i paret har rört bollen.","points":["Håll i handen","Prata med din kompis","Passa till varandra","Skjut tillsammans"],"min":12,"max":12,"fmt":"3 par mot 3 par","kit":{"a":6,"b":6,"j":0,"gk":0,"goals":0,"cones":8,"balls":4,"players":12}},"svb10620":{"name":"Väggspel 2 mot 1 – mål efter vägg ger två","org":"Två mål cirka 30 meter från varandra. Två lag om fyra i led. Bollar och västar.","rules":"En spelare i lag A utmanar en försvarare från lag B och kan spela vägg med en medspelare eller dribbla själv och skjuta. Sedan startar lag B. Rotation: bollhållaren blir försvarare, väggen går sist i sitt led och försvararen blir vägg. Lagen tävlar om flest poäng under en viss tid.","points":["Utmana försvararen","Passa när den kliver","Spring förbi","Skjut direkt"],"min":8,"max":8,"fmt":"2 mot 1","kit":{"a":4,"b":4,"j":0,"gk":0,"goals":2,"cones":4,"balls":6,"players":8}},"svb10626":{"name":"Bollstafett – över hela vägen, under tillbaka","org":"Lag om fyra till sex barn som står på led med någon meters mellanrum. En boll per lag och koner i början och slutet.","rules":"Första barnet lämnar bollen bakåt över huvudet, och den går över huvudet hela vägen till sista barnet. Sedan rullas den mellan benen hela vägen fram. Laget som först har bollen tillbaka hos första barnet vinner. Byt plats i ledet och kör igen.","points":["Armarna upp","Benen isär","Snabbt men säkert","Heja på laget"],"min":8,"max":12,"fmt":"Lag om 4–6","kit":{"a":10,"b":0,"j":0,"gk":0,"goals":0,"cones":4,"balls":2,"players":10}},"svb10630":{"name":"Stafett över–under med boll i händerna","org":"Lag om sex barn med cirka två meters avstånd. En boll per lag.","rules":"Vartannat barn står bredbent och vartannat som bock. Den sista i laget kryper under och hoppar över kamraterna med bollen i händerna och ställer sig först. Sedan börjar nästa. Laget är klart när alla är tillbaka på sina platser.","points":["Håll bollen","Under och över","Försiktigt","Heja på laget"],"min":12,"max":12,"fmt":"Lag om sex","kit":{"a":12,"b":0,"j":0,"gk":0,"goals":0,"cones":4,"balls":2,"players":12}},"svb10669":{"name":"Rädda avslut – skytten följer upp returen","org":"Två mål cirka 20–25 meter från varandra. Sex utespelare och två målvakter. Bollar.","rules":"A passar till B som tar emot och skjuter mot målvakt 1, och följer sedan upp en eventuell retur. B ställer sig sist bakom E. D passar till A som skjuter mot målvakt 2. Spelarna byter uppgift så att alla får vara målvakt.","points":["Målvakt: fånga eller slå bort","Skytt: träffa målet","Följ upp returen","Snabbt nästa"],"min":8,"max":10,"fmt":"6 + 2 MV","kit":{"a":6,"b":0,"j":0,"gk":2,"goals":2,"cones":4,"balls":8,"players":8}},"svb107":{"name":"Målvakter: igångsättning i triangel – utan studs","org":"Yta cirka 25 × 50 meter med ett mål. Tre målvakter. Bollar och koner.","rules":"Mv1 skjuter längs marken mot Mv2 i mål. Mv2 fångar och rullar ut längs marken till Mv3. Mv3 fångar och slår en sidvolley till Mv1. Upprepa och byt uppgifter.","points":["Fånga säkert","Rulla ut mjukt","Träffa med sidvolleyn","Titta på målet för bollen"],"min":3,"max":3,"fmt":"3 målvakter","kit":{"a":0,"b":0,"j":0,"gk":3,"goals":1,"cones":4,"balls":4,"players":3}},"svb10761":{"name":"Rädda och skjuta – målvakten pekar","org":"Två mål cirka 20–25 meter från varandra. Fyra barn och bollar.","rules":"Målvakt A rullar ut till B och pekar åt vänster eller höger. B vänder åt det hållet och skjuter mot målvakt C. Sedan rullar C ut till D på samma sätt, och D skjuter mot A. Byt uppgifter efter tio skott.","points":["Titta på målvakten","Vänd åt rätt håll","Skjut direkt","Målvakt: grundposition"],"min":4,"max":4,"fmt":"4 barn","kit":{"a":2,"b":0,"j":0,"gk":2,"goals":2,"cones":4,"balls":6,"players":4}},"svb10768":{"name":"Bollstafett 2 – sitt ner efter passningen","org":"Lag om fyra till sex barn. Spelare A står några meter framför sitt lag. En boll per lag.","rules":"A passar till sina lagkamrater i tur och ordning och de passar tillbaka. Efter sin passning sätter sig barnet ner. När alla sitter tar sista barnet bollen och springer fram till A:s plats, och A ställer sig först i ledet. Klart när alla står på sina ursprungliga platser. Variant: volleyspark.","points":["Passa med insidan","Ta emot med foten","Sitt ner snabbt","Heja på laget"],"min":8,"max":12,"fmt":"Lag om 4–6","kit":{"a":10,"b":0,"j":0,"gk":0,"goals":0,"cones":4,"balls":2,"players":10}},"svb108":{"name":"Igångsättning – volley till kanten, in inom tre sekunder","org":"Spelplan cirka 70 × 60 meter med två mål och kantzoner. Två målvakter och fjorton utespelare. Bollar, koner och västar.","rules":"Mv1 spelar bollen på volley till X1, som är fri i kantzonen. X1 tar in bollen i anfallszonen inom tre sekunder och spelar med X2–X4 mot O1, O2 och Mv2. Efter avslutat anfall eller brytning spelar Mv2 på volley till O3, och lag O anfaller åt andra hållet. Variant: alla anfall startar med utspark och sedan fritt spel tills anfallet är slut.","points":["Träffa medspelaren","Snabbt in i planen","Bredd i anfallet","Målvakten styr igångsättningen"],"min":16,"max":16,"fmt":"MV + 7 mot 7 + MV","kit":{"a":7,"b":7,"j":0,"gk":2,"goals":2,"cones":10,"balls":6,"players":16}},"svb109":{"name":"Igångsättning – kontra med högst två touch","org":"Spelplan cirka 75 × 60 meter med två mål. Två målvakter och fjorton utespelare. Bollar, koner och västar.","rules":"Mv1 spelar ut bollen till motsatt planhalva, där det blir spel 7 mot 6. En försvarare stannar vid mittlinjen som kontringsspelare. Fångar Mv2 bollen kontrar laget med en lång utspark till kontringsspelaren. Kontringsspelaren får inte göra mål själv utan passar till en medspelare som löper i djupled. Försvararna får springa hem när kontringsspelaren tagit emot bollen.","points":["Långt och träffsäkert utspark","Snabb omställning","Löp i djupled","Två touch"],"min":16,"max":16,"fmt":"MV + 7 mot 7 + MV","kit":{"a":7,"b":7,"j":0,"gk":2,"goals":2,"cones":10,"balls":6,"players":16}},"svb11257":{"name":"Driva boll – byt rektangel genom porten","org":"Yta cirka 20 × 20 meter delad i två rektanglar med två konportar i mittlinjen. Tolv barn med var sin boll, koner och västar.","rules":"Sex barn driver sin boll i den ena rektangeln och sex i den andra. Vid signal driver alla genom en port till den andra rektangeln. Stegring: fyra kvadrater med tre barn i varje, och vid signal byter barnen kvadrat.","points":["Titta upp","Hitta porten","Boll nära foten","Fart när du byter"],"min":10,"max":12,"fmt":"12 barn","kit":{"a":12,"b":0,"j":0,"gk":0,"goals":0,"cones":8,"balls":12,"players":12}},"svb11336":{"name":"Rävar och bönder – tillbaka via konen","org":"Yta cirka 25 × 20 meter (hönsgården) med några koner utanför. Åtta rävar med var sin boll och två bönder utan boll.","rules":"Rävarna driver fritt i hönsgården. Bönderna försöker sparka ut rävarnas bollar. Den som blir av med bollen hämtar den, driver runt en kon utanför och kommer tillbaka in. Variant: inga bollar, bönderna kullar rävarna.","points":["Skydda bollen","Vänd bort från bonden","Titta upp","Snabbt tillbaka"],"min":10,"max":12,"fmt":"8 rävar + 2 bönder","kit":{"a":8,"b":2,"j":0,"gk":0,"goals":0,"cones":8,"balls":8,"players":10}},"svb11340":{"name":"Rädda distansskott – poäng för räddning","org":"Spelplan cirka 25 × 20 meter med två mål och en mittlinje. Sex utespelare och två målvakter. Bollar, koner och västar.","rules":"Spel 2 mot 1 på varje planhalva. Målvakt 1 spelar ut till A eller B som skjuter från egen halva mot målvakt 2. C tar returer på andra halvan. Bryter D spelas bollen till E eller F som skjuter mot målvakt 1. Varje räddning ger målvakten en poäng. Variant: A eller B passar till C som avslutar på nära håll.","points":["Målvakt: grundposition","Fånga bollen","Skytt: träffa målet","Ta returen"],"min":8,"max":10,"fmt":"2 mot 1 + MV på varje halva","kit":{"a":3,"b":3,"j":0,"gk":2,"goals":2,"cones":6,"balls":6,"players":8}},"svb11505":{"name":"Ta bollen 1 mot 1 – målvakten är med","org":"Spelplan cirka 20 × 15 meter med två mål. Sex barn: två utespelare och två målvakter åt gången. Bollar, koner och västar.","rules":"Målvakten i lag A rullar ut bollen till sin medspelare och sedan spelas 1 mot 1. Den med bollen får spela tillbaka till sin målvakt och få den igen. Byt utespelare och målvakter efter mål eller efter en viss tid.","points":["Skydda bollen","Använd målvakten","Våga utmana","Ta bollen tillbaka"],"min":6,"max":8,"fmt":"1 + MV mot 1 + MV","kit":{"a":2,"b":2,"j":0,"gk":2,"goals":2,"cones":6,"balls":6,"players":6}},"svb122210":{"name":"Possessionspel i överläge – via målvakten","org":"Ett lag om sex och ett om tre, plus en målvakt på varje kortsida. Yta cirka 20 × 15 m.","rules":"Det övertaliga laget behåller bollen och återerövrar den vid bollförlust. Tio passningar i rad med minst en via målvakt ger 1 poäng. Det undertaliga laget erövrar bollen och driver ut den genom en kortsida för 1 poäng. Progression: försvarande lag får pressa målvakterna.","points":["Använd målvakten som speldjup","Spelbredd – gör ytan stor","Snabb återerövring vid bolltapp","Undertaliga: samarbeta och styr"],"min":9,"max":12,"fmt":"Passningsövning: 6 + 2 MV mot 3","kit":{"a":6,"b":3,"j":0,"gk":2,"goals":0,"cones":4,"balls":6,"players":11}},"svb122218":{"name":"Avslut med återerövring – vinn tillbaka högt","org":"Två lag och två målvakter. Yta dubbla straffområden med två mål och en mittlinje. Båda lagen har numerärt överläge på sin egen halva.","rules":"Spelarna byter inte planhalva i uppställt spel. Det övertaliga laget avslutar från egen planhalva. Efter avslutet får de springa in på motståndarnas halva och återerövra bollen där, vilket ger 1 poäng om det sker inom fem sekunder. Det undertaliga laget bryter och gör mål. Målvakterna deltar i speluppbyggnaden.","points":["Följ upp avslutet direkt","Närmaste spelare pressar","Stäng passningsvägar bakåt","Målvakten: spela snabbt för att undvika pressen"],"min":10,"max":16,"fmt":"Smålagsspel: 3 + 2 per halva + 2 MV","kit":{"a":5,"b":5,"j":0,"gk":2,"goals":2,"cones":4,"balls":10,"players":12}},"svb122219":{"name":"Inläggsspel – rensning ger försvaret poäng","org":"Två lag med lika många spelare och målvakter, och en joker på varje långsida. Yta dubbla straffområden.","rules":"Laget med boll ska göra mål, och det försvarande laget ska förhindra mål och erövra bollen. Lagen kan gå direkt på avslut eller spela till en joker, som inte får pressas och har högst två tillslag. En rensning av ett inlägg ut ur straffområdet ger försvaret 1 poäng. Byt jokrar efter en tid.","points":["Försvar: se både boll och motståndare","Attackera bollen i luften","Rensa högt, brett och långt","Målvakten styr – ropa tidigt"],"min":14,"max":18,"fmt":"Smålagsspel: lag mot lag + 2 jokrar","kit":{"a":7,"b":7,"j":2,"gk":2,"goals":2,"cones":4,"balls":10,"players":18}},"svb122266":{"name":"Possessionspel med kontring – kontra på åtta sekunder","org":"Två lag om fyra i en mittzon på cirka 20 × 20 m. Det bollhållande laget har en spelare och en målvakt bakom båda kortsidorna, och det försvarande laget har en spelare bakom båda kortsidorna. Två mål.","rules":"Det anfallande laget behåller bollen i ytan och använder spelarna utanför som understöd. Det försvarande laget erövrar bollen och kontrar mot valfritt mål. De får lämna ytan och använda sina spelare utanför. Mål inom åtta sekunder ger 2 poäng. Efter avslutet vänder övningen.","points":["Första passningen framåt efter bollvinst","Spring i djupled direkt","Avsluta snabbt – innan försvaret är tillbaka","Bollhållande lag: återerövra direkt"],"min":12,"max":16,"fmt":"Smålagsspel: 4 + 2 + 2 MV mot 4 + 2","kit":{"a":6,"b":6,"j":0,"gk":2,"goals":2,"cones":8,"balls":8,"players":14}},"svb122267":{"name":"Spel med fokus på avslut – direktavslut ger dubbelt","org":"Två lag med lika många spelare och en målvakt var. Yta en planhalva med två mål.","rules":"Lagen spelar mot varandra med spelformens regler. Laget med boll ska göra mål och laget utan boll ska förhindra mål. Mål på direktavslut ger 2 poäng.","points":["Sök avslutsläget tidigt","Rätt timing in i ytan","Direktavslut – placera, inte bara hårt","Försvar: täck skottlinjen"],"min":14,"max":16,"fmt":"Smålagsspel: 6 + MV mot 6 + MV","kit":{"a":6,"b":6,"j":0,"gk":2,"goals":2,"cones":4,"balls":10,"players":14}},"svb122273":{"name":"Passningsstjärnan – vänd till ny sida","org":"Tre spelare i mitten, två av dem med boll, och en spelare utanför varje sida. Yta cirka 15 × 15 m.","rules":"Bollarna spelas ut från ytan till valfri spelare och sedan in igen. Spelarna följer sin passning och byter plats. Det finns alltid minst en fri spelare i mitten. Passa in först när den spelaren är redo. Mittspelaren vänder med sulan och spelar till en ny sida.","points":["Passa när mottagaren är redo","Följ bollen efter passningen","Vänd med sulan – öppen kropp","Ny sida varje gång"],"min":7,"max":11,"fmt":"Passningsövning: 3 i mitten + 4 ute","kit":{"a":7,"b":0,"j":0,"gk":0,"goals":0,"cones":4,"balls":2,"players":7}},"svb122278":{"name":"Spel med understöd 2 mot 2 – snabb bollvinst ger dubbelt","org":"Två lag om två och en joker med boll bakom ytan. Yta cirka 20 × 40 m.","rules":"Jokern startar genom att passa det anfallande laget, och kan användas för tillbakaspel med högst tre tillslag. Anfallarna ska driva bollen över motsatt kortlinje. Försvararna bryter och passar jokern: först genom att markera, efter en tid genom att täcka. Bollvinst inom tre passningar ger 2 poäng.","points":["Närmaste spelare pressar bollhållaren","Markera sidoställd mellan mål och motståndare","Täck bakom den som pressar","Ingen passning mellan er"],"min":5,"max":9,"fmt":"Duell: 2 mot 2 + joker","kit":{"a":2,"b":2,"j":1,"gk":0,"goals":0,"cones":4,"balls":6,"players":5}},"svb122286":{"name":"Spel med olika försvarsspel – hög bollvinst ger dubbelt","org":"Två lag med lika många spelare och målvakter. Yta dubbla straffområden med två mål och en mittlinje.","rules":"Anfallande lag ska göra mål. Försvarande lag markerar varsin motståndare på offensiv planhalva och täcker ytor på egen planhalva. Mål efter bollvinst på offensiv planhalva ger 2 poäng.","points":["Närmaste spelare pressar bollhållaren","Offensiv halva: markera sidoställd nära","Egen halva: täck bakom den som pressar","Målvakten täcker ytan bakom backlinjen"],"min":8,"max":12,"fmt":"Smålagsspel: 5 + MV mot 5 + MV","kit":{"a":5,"b":5,"j":0,"gk":2,"goals":2,"cones":6,"balls":8,"players":12}},"svb122831":{"name":"Rondo 7 mot 4 – spelvändning ger dubbelt","org":"Två lag om fyra, två målvakter på kortsidorna och en joker. Yta cirka 25 × 15 m.","rules":"Inled med att lagen har varsin boll och spelar från den ena målvakten till den andra. Jokern deltar i båda lagen. Stegra sedan till spel där jokern och målvakterna är med laget som har bollen: 7 mot 4. Laget utan boll erövrar och spelar till en målvakt. Från målvakt till målvakt ger 1 poäng, och med spelvändning på vägen 2 poäng.","points":["Skapa överläge på kanterna","Ta bollen framåt när det går","Målvakten: speldjup bakåt","Försvar: kompakt 1-2-1 och flytta över"],"min":11,"max":12,"fmt":"Passningsövning: 4 + joker + 2 MV mot 4","kit":{"a":4,"b":4,"j":1,"gk":2,"goals":0,"cones":4,"balls":4,"players":11}},"svb122846":{"name":"Anfall mot försvar + joker – djupledspassning ger dubbelt","org":"En planhalva med ett mål och en målvakt. Ett anfallande lag om sex plus en joker och ett försvarande lag om fem. Mittlinjen är offsidelinje.","rules":"Övningen startar hos målvakten. Anfallande lag driver över mittlinjen (1 poäng) eller passar till en djupledslöpare som tar emot bakom mittlinjen (2 poäng). Försvarande lag erövrar bollen och förhindrar spel över mittlinjen. Vid bollvinst ska de göra mål.","points":["Skapa numerärt överläge","Ta bollen framåt när det går","Djupledslöpning i rätt ögonblick","Försvar: kompakt och flytta över"],"min":13,"max":14,"fmt":"Smålagsspel: 6 + joker + MV mot 5","kit":{"a":6,"b":5,"j":1,"gk":1,"goals":1,"cones":6,"balls":8,"players":13}},"svb122852":{"name":"Spel 8 mot 8 – överläge på kanten ger poäng","org":"Två lag om sju utespelare och en målvakt var. Yta cirka 70 × 40 m med två mål och sista tredjedelen markerad.","rules":"Spel med vanliga matchregler. Laget med boll bygger upp i formation 4-2-1 och laget utan boll försvarar kompakt i 2-4-1. Ett uppspel med 2 mot 1 på kanten in i sista tredjedelen ger 1 poäng.","points":["Skapa överläge mot forward och på kanterna","Ta bollen framåt när det går","Målvakten: speldjup bakåt","Försvar: kompakt och flytta över"],"min":16,"max":18,"fmt":"Spel: 7 + MV mot 7 + MV","kit":{"a":7,"b":7,"j":0,"gk":2,"goals":2,"cones":8,"balls":10,"players":16}},"svb140055":{"name":"Futsal: bollstafett med fötterna – runt konen och först","org":"Lag om fyra till sex spelare med en boll per lag. Spelarna står på led med någon meters mellanrum. Koner markerar första och sista plats och en vändkon framför laget.","rules":"Nummer ett passar bollen bakåt mellan benen med sulan till nummer två, och så vidare. Den sista spelaren driver bollen längs utsidan, runt vändkonen och ställer sig först. Resten tar ett steg bakåt. Laget är klart när alla har varit först och sitter på sina ursprungliga platser.","points":["Sulan – kort och exakt","Kommunicera i ledet","Nära bollen runt konen","Hjälp varandra till rätt plats"],"min":8,"max":12,"fmt":"Lek: lag om 4–6","kit":{"a":5,"b":5,"j":0,"gk":0,"goals":0,"cones":6,"balls":2,"players":10}},"svb140060":{"name":"Futsal: ta bollen – med genombrottspoäng","org":"Åtta spelare i två lag. Yta cirka 20 × 12 m indelad i tre zoner: A, B (större mittzon) och C.","rules":"Anfallarna hämtar var sin boll i zon A och driver in i zon B. Försvararna erövrar bollar och driver in dem i zon C. Anfallaren som tar sig igenom till zon C med bollen ger sitt lag 1 poäng. Inga passningar. Ta tid tills alla bollar ligger i zon C, byt sedan uppgifter.","points":["Kroppen mellan boll och motståndare, gärna snedställd","Kontrollera bollen med sulan","Försvarare: kom nära och bryt mellan tillslagen","Ställ om direkt vid bollvinst"],"min":6,"max":10,"fmt":"Futsal: 4 mot 4 i tre zoner","kit":{"a":4,"b":4,"j":0,"gk":0,"goals":0,"cones":8,"balls":8,"players":8}},"svb140062":{"name":"Futsal: spelbarhet med två bollar och en joker","org":"Sex anfallare, en joker och två passiva försvarare. Yta cirka 15 × 12 m med två bollar.","rules":"Anfallarna passar två bollar mellan sig. De två försvararna täcker bort spelare utan boll. Var tredje passning går via jokern. Byt försvarare efter en stund. Progression: försvararna pressar hårdare och får 1 poäng när de driver ut en boll.","points":["Sök lediga ytor för att bli spelbar","Ta emot med sulan bort från försvararen","Jokern: ständigt i rörelse","Kommunicera vem som har nästa boll"],"min":8,"max":10,"fmt":"Futsal: 6 + joker mot 2","kit":{"a":6,"b":2,"j":1,"gk":0,"goals":0,"cones":4,"balls":2,"players":9}},"svb140072":{"name":"Futsal: distansskott i 2 mot 1 – skott från egen halva ger 2","org":"Två målvakter och två lag om tre utespelare. Yta cirka 20 × 12 m med två mål och en mittlinje.","rules":"Spelet är 2 mot 1 på varje planhalva. Målvakten rullar ut till en av anfallarna på egen halva. Anfallarna och målvakten spelar sig fram till skottläge och skjuter från egen planhalva. Anfallaren på offensiv halva följer upp returer. Bryter försvararen bollen spelas den tillbaka till medspelarna, som anfaller från distans.","points":["Utnyttja 3 mot 1 med målvakten","Sulmottagning – ta bollen framåt","Skjut tidigt när skottläget finns","Följ upp returen"],"min":8,"max":10,"fmt":"Futsal: 3 + MV mot 3 + MV","kit":{"a":3,"b":3,"j":0,"gk":2,"goals":2,"cones":6,"balls":10,"players":8}},"svb140091":{"name":"Futsal: 1 mot 1 med fart – olika poäng per mål","org":"Två led i var sitt hörn och en tränare med bollar. Yta cirka 15 × 10 m med ett mål i hörnet av kortsidan och ett mitt på långsidan.","rules":"Tränaren passar till anfallaren och försvararen får samtidigt lämna sitt hörn. Anfallaren attackerar bollen och driver in den i ett av målen: hörnmålet 1 poäng, långsidesmålet 2 poäng. Bryter försvararen driver hen över motsatt kortsida för 1 poäng. Byt led efter varje försök.","points":["Ta fart redan i mottagningen","Finta försvararen ur balans","Försvararen: få ner farten, bryt vid rätt tillfälle","Välj mål efter hur försvararen står"],"min":4,"max":12,"fmt":"Futsal: 1 mot 1 mot två mål","kit":{"a":4,"b":4,"j":0,"gk":0,"goals":2,"cones":6,"balls":8,"players":8}},"svb140282":{"name":"Futsal: attackera med sulan – skott förbi passiv försvarare","org":"Två målvakter, två led med utespelare och en passiv försvarare. Yta cirka 15 × 20 m med ett mål.","rules":"Passaren spelar upp bollen. Skytten möter, attackerar bollen med sulan bort från försvararen och skjuter. Mål med foten längst bort från försvararen ger 2 poäng, annars 1 poäng. Spelarna byter led, målvakterna byts efter 3–4 avslut och försvararen byts varannan minut.","points":["Möt bollen och attackera den med sulan","Ta med bollen bort från försvararen","Stödjefoten bredvid bollen – balans i skottet","Skjut snabbt efter mottagningen"],"min":8,"max":13,"fmt":"Futsal: avslut, 2 MV + passiv försvarare","kit":{"a":8,"b":1,"j":0,"gk":2,"goals":1,"cones":6,"balls":10,"players":11}},"svb140288":{"name":"Futsal: 4 + MV mot 3 – snabbt till målzonen","org":"En målvakt och sju utespelare: fyra anfallare och tre försvarare. Plan cirka 12 × 20 m med en målzon i bortre änden och ett mål vid målvakten.","rules":"Målvakten gör utkast längs marken till valfri medspelare. Anfallarna ska nå medspelaren i målzonen: inom åtta sekunder 2 poäng, senare 1 poäng. Bryter försvararna ska de avsluta mot målet inom fem sekunder. Lagen byter uppgift efter tio anfall.","points":["Håll spelbredd","Dummy runs skapar yta","Ta emot med sulan in i fri yta","Rättvänd eller halvt rättvänd – se målzonen"],"min":8,"max":10,"fmt":"Futsal: 4 + MV mot 3","kit":{"a":4,"b":3,"j":0,"gk":1,"goals":1,"cones":6,"balls":7,"players":8}},"svb140292":{"name":"Futsal: possession 4 mot 4 + 2 jokrar – lång passning ger poäng","org":"Två lag om fyra och två jokrar. Yta cirka 20 × 20 m.","rules":"Laget med boll och de två jokrarna håller bollen inom laget. När det andra laget erövrar bollen går jokrarna över till dem. Minst tre korta passningar följda av en lång passning längs marken till en joker ger 1 poäng. Stegring: från fritt antal tillslag till högst två eller tre.","points":["Spelbredd, speldjup, olika spelavstånd","Byt position – öppna yta för medspelare","Sulmottagning till fri yta","Korta, korta – sedan lång förbi pressen"],"min":10,"max":12,"fmt":"Futsal: 4 + 2 jokrar mot 4","kit":{"a":4,"b":4,"j":2,"gk":0,"goals":0,"cones":4,"balls":6,"players":10}},"svb140295":{"name":"Futsal: spelvändning i mitten – inom tre tillslag","org":"Fyra spelare, två på varje sida. Yta cirka 10 × 20 m.","rules":"Spelaren utan boll springer in i mitten och får en passning. Hen tar emot med sulan, tar med bollen framåt och snett bakåt, vänder och spelar över till motsatt sida inom tre tillslag. Sedan backar hen ut till sidan hen inte passade till. Nästa spelare springer in. Variant: stoppa med sulan och kliv över bollen i samma rörelse.","points":["Använd foten längst från tänkt motspelare","Sulmottagning","Lock åt ena sidan – vänd till den andra","Högst tre tillslag"],"min":4,"max":8,"fmt":"Passningsövning: 4 spelare","kit":{"a":4,"b":0,"j":0,"gk":0,"goals":0,"cones":4,"balls":2,"players":4}},"svb140296":{"name":"Futsal: rotation med tre – varannan rotation direktspel","org":"Tre spelare med en boll: en libero och två vingar. Yta cirka 10 × 20 m.","rules":"Vinge 1 passar snett bakåt till liberon, som spelar över till vinge 2. Vinge 1 rör sig in i mitten och blir spelbar. Liberon backar ut mot motsatt sida. Vinge 2 passar liberon och rör sig mot liberons utgångsposition, och rotationen fortsätter. Varannan rotation spelas med ett tillslag.","points":["Alla mottagningar med sulan","Tajma rörelsen","Välj antal tillslag","Gör dig spelbar för två"],"min":3,"max":9,"fmt":"Passningsövning: 3 spelare","kit":{"a":3,"b":0,"j":0,"gk":0,"goals":0,"cones":4,"balls":1,"players":3}},"svb140323":{"name":"Futsal: två lag mot ett – passning mellan lagen räknas","org":"Tre lag om tre spelare. Yta cirka 20–30 × 20 m.","rules":"Två lag håller bollen mot ett jagande lag. Bara passningar från det ena bollhållande laget till det andra räknas, och sex i rad ger 1 poäng. Byt jagande lag efter bestämd tid. Progression: laget som tappar bollen blir jagande lag direkt, och antalet tillslag begränsas.","points":["Gör dig spelbar för andra laget","Sulmottagning till fri yta","Lång passning förbi pressen","Jagarna: samarbeta och styr"],"min":9,"max":12,"fmt":"Futsal: 3 + 3 mot 3","kit":{"a":6,"b":3,"j":0,"gk":0,"goals":0,"cones":4,"balls":6,"players":9}},"svb140410":{"name":"Futsal: 3 mot 3 mot fyra småmål – vänd spelet","org":"Två lag om tre spelare. Yta cirka 12–15 × 20 m med två småmål på varje kortsida.","rules":"Spel 3 mot 3 med två mål på varje sida. Anfallarna passerar motståndarna genom att driva, vända, finta eller passa, och väljer det mål som är bäst. Mål efter en spelvändning ger 2 poäng. Variation: byt spelriktning så att planen blir bredare och kortare.","points":["Locka över motståndarna åt ena sidan","Vänd spelet till fri yta","Ta tillbaka bollen direkt vid bolltapp","Försvar: hjälps åt och styr"],"min":6,"max":8,"fmt":"Futsal: 3 mot 3","kit":{"a":3,"b":3,"j":0,"gk":0,"goals":4,"cones":4,"balls":6,"players":6}},"svb140414":{"name":"Futsal: kvadraten 3 + joker mot 1","org":"Tre spelare och en joker runt en kvadrat, en spelare i mitten. Yta 7–10 × 7–10 m med koner i hörnen.","rules":"Spelarna på sidorna håller bollen utan att mittspelaren bryter. Inga passningar rakt igenom kvadraten. Jokern spelar alltid med bollhållarna och får bara ett tillslag. Tio passningar i rad ger 1 poäng. Bryter mittspelaren byter hen plats med den som tappade bollen.","points":["Gör dig spelbar åt båda sidor","Öppen kroppsställning","Sulmottagning","Titta upp och kommunicera"],"min":5,"max":7,"fmt":"Passningsövning: 3 + joker mot 1","kit":{"a":3,"b":1,"j":1,"gk":0,"goals":0,"cones":4,"balls":4,"players":5}},"svb140415":{"name":"Futsal: kortsida till kortsida – två touch innan väggen","org":"Två lag om tre spelare och en vägg på varje kortsida. Yta cirka 12–15 × 20 m.","rules":"Lagen spelar mot varandra och försöker passa bollen från kortsida till kortsida. Väggarna spelar med båda lagen och använder få tillslag. Minst två spelare ska röra bollen innan passningen till andra väggen. Den som passar väggen byter plats med hen, och väggen driver in med bollen.","points":["Möt bollen halvt rättvänd","Sulmottagning","Passa på foten längst från motspelaren","Ta med bollen i den riktning du vill"],"min":8,"max":10,"fmt":"Futsal: 3 mot 3 + 2 väggar","kit":{"a":3,"b":3,"j":2,"gk":0,"goals":0,"cones":4,"balls":6,"players":8}},"svb140439":{"name":"Futsal: pendelspel genom tre zoner – fram och tillbaka","org":"Två lag om tre och två målvakter (utespelare) som väggar på kortsidorna. Yta cirka 20 × 12 m delad i tre lika stora zoner med en spelare per lag i varje zon.","rules":"Lagen har en boll var och spelar från MV till MV via spelarna i zonerna och tillbaka. Ett helt varv ger 1 poäng. Progression: en boll – lagen spelar mot varandra och försöker spela sig från MV till MV utan att motspelarna bryter.","points":["Orientera dig åt alla håll","Möt bollen halvt rättvänd","Ta med bollen i rätt riktning","Kommunicera med zonspelarna"],"min":8,"max":10,"fmt":"Futsal: 3 mot 3 + 2 väggmålvakter","kit":{"a":3,"b":3,"j":2,"gk":0,"goals":0,"cones":8,"balls":4,"players":8}},"svb140440":{"name":"Futsal: spel mot fyra konmål – driv igenom och passa","org":"Två lag om tre spelare. Yta cirka 15 × 12 m med fyra konmål utspridda på ytan.","rules":"Uppvärmning: alla har en boll och driver genom så många konmål som möjligt. Sedan spelar lagen mot varandra. Mål görs genom att driva igenom valfritt konmål. Driv igenom och passa direkt till en medspelare ger 2 poäng.","points":["Driv, finta, ändra riktning","Titta upp – hitta tomt mål","Utan boll: gör dig spelbar på andra sidan målet","Försvar: bryt och ställ om direkt"],"min":6,"max":8,"fmt":"Futsal: 3 mot 3","kit":{"a":3,"b":3,"j":0,"gk":0,"goals":0,"cones":8,"balls":6,"players":6}},"svb140449":{"name":"Futsal: 3 mot 3 med fredad målvakt – snabbt anfall ger dubbelt","org":"Två målvakter och två lag om tre utespelare. Yta cirka 20 × 12 m med en målvaktszon på 4 m framför varje mål.","rules":"Bara målvakten får vara i målvaktszonen, och hen får inte pressas. Det är tillåtet att passa till sin egen målvakt. Spelarna försöker komma till avslut, eller ta bollen och ställa om till anfall. Ett mål inom tre passningar efter målvaktens igångsättning ger 2 poäng.","points":["Möt bollen halvt rättvänd","Ta emot med sulan på liten yta","Använd målvakten som speldjup","Ställ om direkt vid bollvinst"],"min":8,"max":10,"fmt":"Futsal: 3 + MV mot 3 + MV","kit":{"a":3,"b":3,"j":0,"gk":2,"goals":2,"cones":8,"balls":6,"players":8}},"svb140456":{"name":"Futsal: 1 mot 1 + MV med kontring till konport","org":"Två led, en målvakt och ett mål. Yta cirka 15 × 12 m med två konportar vid mittlinjen.","rules":"Målvakten kastar eller rullar till anfallaren. Samtidigt springer en försvarare ut och det blir 1 mot 1 + MV. Mål ger anfallaren 1 poäng. Bollvinst eller räddning: försvararen eller målvakten kontrar genom en konport för 1 poäng. Byt led efter varje försök.","points":["Attackera bollen med sulan","Tempoväxling och riktningsförändring förbi försvararen","Försvararen: bryt mellan tillslagen","Målvakten: fånga med kroppen bakom och starta kontringen"],"min":5,"max":13,"fmt":"Futsal: 1 mot 1 + MV","kit":{"a":4,"b":4,"j":0,"gk":1,"goals":1,"cones":8,"balls":8,"players":9}},"svb140459":{"name":"Futsal: 3 mot 3 + joker mot två mål","org":"Sju spelare: två lag om tre och en joker. Yta cirka 15 × 12 m med två små mål på varje kortsida.","rules":"3 mot 3 + joker. Varje lag anfaller två små mål. Vanligt mål ger 1 poäng. Spelar laget bollen från ena kanten till den andra och gör mål i målet på andra sidan ger det 2 poäng. Variera genom att vända planen så att den blir bred och kort.","points":["Titta upp – vilket mål är öppet?","Vänd spelet när motståndarna klumpar ihop sig","Ta tillbaka bollen direkt efter bollförlust","Jokern: spela bort från trycket"],"min":7,"max":9,"fmt":"Futsal: 3 mot 3 + joker","kit":{"a":3,"b":3,"j":1,"gk":0,"goals":4,"cones":8,"balls":6,"players":7}},"svb140460":{"name":"Futsal: bollstafett – slalom tillbaka till starten","org":"Lag om fyra till sex spelare med en boll per lag. Spelarna står på led med någon meters mellanrum. Koner markerar första och sista plats. Yta cirka 15 × 12 m.","rules":"Nummer ett lämnar bollen över huvudet till nummer två, som lämnar den mellan benen till nummer tre, och så vidare. Den sista spelaren dribblar i slalom mellan lagkamraterna och ställer sig först, medan resten tar ett steg bakåt. Laget är klart när alla varit först och sitter på sina ursprungliga platser.","points":["Kommunicera – ropa när bollen kommer","Rätt avstånd i ledet","Små touch i slalomen","Hjälp varandra till rätt plats"],"min":8,"max":12,"fmt":"Lek: lag om 4–6","kit":{"a":5,"b":5,"j":0,"gk":0,"goals":0,"cones":4,"balls":2,"players":10}},"svb1546":{"name":"Långa passningen via joker i mittzonen","org":"Yta cirka 40 × 20 meter delad i tre zoner. Tre lag om fyra och en joker i mittzonen. Bollar, koner och västar.","rules":"Lag X spelar 4 mot 2 mot två spelare från mittlaget. Efter minst tre passningar spelar laget bollen till andra ytterzonen, direkt eller via jokern. De två mittspelarna som är kvar försöker bryta. Sedan vänder övningen. Byt mittlag efter ett antal brytningar eller efter en viss tid.","points":["Gör ytan stor","Titta upp efter jokern","Jokern: spela direkt","Mittlaget: läs den långa bollen"],"min":13,"max":16,"fmt":"4 mot 2 + joker","kit":{"a":8,"b":4,"j":1,"gk":0,"goals":0,"cones":8,"balls":4,"players":13}},"svb1548":{"name":"Spel 6 mot 6 – via målvakten innan mittlinjen","org":"Spelplan cirka 50 × 40 meter med en mittlinje och två mål. Två lag om sex och två målvakter. Bollar, koner och västar.","rules":"Anfallande lag startar från målvakten och spelar bollen på egen halva. Minst en passning ska gå tillbaka till målvakten innan bollen spelas in på motståndarnas halva. Forwards stannar på motståndarnas halva, övriga spelare får vara på hela planen.","points":["Använd målvakten","Byt sida","Spelbar framåt","Spela in när det öppnar sig"],"min":14,"max":16,"fmt":"6 + MV mot 6 + MV","kit":{"a":6,"b":6,"j":0,"gk":2,"goals":2,"cones":8,"balls":6,"players":14}},"svb1549":{"name":"Tre zoner 70 × 40 – genom mitten med direktspel","org":"Spelplan cirka 70 × 40 meter delad i tre zoner. Zon 1: målvakt och 2 mot 2. Zon 2: 3 mot 3 och två jokrar. Zon 3: 2 mot 2 och målvakt. Två mål, bollar, koner och västar.","rules":"Laget bygger upp från målvakten i zon 1 och spelar in bollen i zon 2. Jokrarna spelar med det bollhållande laget och spelar direkt. När bollen spelas in i zon 3 får en spelare från zon 2 följa med och skapa 3 mot 2 plus målvakt.","points":["Hitta spelaren i mitten","Jokrar: spela direkt","Följ med in i zon 3","Avsluta snabbt"],"min":18,"max":20,"fmt":"7 + MV mot 7 + MV + 2 J","kit":{"a":7,"b":7,"j":2,"gk":2,"goals":2,"cones":10,"balls":6,"players":18}},"svb1551":{"name":"Spelbarhet – försvararen får vinna bollen","org":"Yta cirka 30 × 25 meter. Fyra spelare med boll, fyra medspelare utan boll och fyra försvarare. Bollar, koner och västar.","rules":"Varje bollhållare har en medspelare som ska göra sig spelbar. Försvararna täcker anfallarna utan boll. När medspelaren tydligt gjort sig fri passar bollhållaren. Bryter försvararen passningen byter de två roller direkt. Byt uppgifter efter en stund.","points":["Rör dig bort och kom tillbaka","Visa dig tydligt","Passa i rätt ögonblick","Försvarare: läs passningen"],"min":12,"max":14,"fmt":"4 + 4 mot 4","kit":{"a":8,"b":4,"j":0,"gk":0,"goals":0,"cones":8,"balls":4,"players":12}},"svb1552":{"name":"Spel 4 mot 3 – poäng efter sex passningar","org":"Yta cirka 25 × 20 meter. Två lag om fyra; spelarna numreras 1–4. Bollar, koner och västar.","rules":"Spel 4 mot 3 där det försvarande laget har nummer 1 som avbytare. Sex passningar i rad ger en poäng. Vinner försvararna bollen görs ett kort uppehåll: nummer 1 i laget som tappade går ut och nummer 1 i laget som vann bollen kommer in.","points":["Gör ytan stor","Spelavstånd","Vinkla dig","Räkna högt"],"min":8,"max":10,"fmt":"4 mot 3","kit":{"a":4,"b":4,"j":0,"gk":0,"goals":0,"cones":8,"balls":4,"players":8}},"svb1553":{"name":"Speldjup – med passiv försvarare i mitten","org":"Yta cirka 35 × 20 meter. Två spelare i mitten, två i varje ände och en passiv försvarare. Bollar och koner.","rules":"X1 möter X3 men får ingen passning. X3 passar till X2 som spelar tillbaka till X1. X1 passar framför X4, som spelar vidare till X5. X3 och X4 byter sida. Sedan startar X5 och X6 åt andra hållet. Försvararen flyttar sig långsamt och tar inte bollen. Byt spelare i mitten.","points":["Kolla över axeln","Möt och ta avstånd","Spela framför löparen","Byt försvarare ofta"],"min":7,"max":9,"fmt":"6 + 1 passiv","kit":{"a":6,"b":0,"j":0,"gk":0,"goals":0,"cones":8,"balls":4,"players":6}},"svb1555":{"name":"Uppflyttning 6 mot 6 – ta emot bakom linjen","org":"Spelplan cirka 50 × 40 meter med en mittlinje och en zon på cirka fem meter bakom varje mållinje. Två lag om sex. Bollar, koner och västar.","rules":"Fritt spel 6 mot 6. Laget som anfaller försöker spela en passning till en medspelare som tar emot i zonen bakom mållinjen. Poängen räknas bara om alla i laget har flyttat upp förbi mittlinjen.","points":["Flytta upp tillsammans","Spelbar på djupet","Passa i tid","Hela laget med"],"min":12,"max":14,"fmt":"6 mot 6","kit":{"a":6,"b":6,"j":0,"gk":0,"goals":0,"cones":10,"balls":6,"players":12}},"svb1556":{"name":"Uppflyttning – mittmålet ger två poäng","org":"Spelplan cirka 50 × 40 meter med tre små mål på varje kortsida. Två lag om sex. Bollar, koner och västar.","rules":"Spel 6 mot 6 där varje lag försvarar tre små mål. Ett mål räknas bara om hela laget har flyttat upp till offensiv planhalva. Mål i mittmålet ger två poäng.","points":["Flytta upp tillsammans","Hitta mittmålet","Byt sida om mitten är stängd","Försvara mitten först"],"min":12,"max":14,"fmt":"6 mot 6","kit":{"a":6,"b":6,"j":0,"gk":0,"goals":0,"cones":12,"balls":6,"players":12}},"svb1557":{"name":"Spelvändning – driv genom konporten","org":"Yta cirka 50 × 40 meter med en konport framför X4. Sex spelare, bollar och koner.","rules":"X1 passar till X2 som spelar tillbaka. X1 passar till X3 och X2 ger understöd. X3 spelar tillbaka till X2 som vänder spelet till X4. X4 tar med sig bollen genom konporten och passar till X5. Övningen fortsätter med passning från X5 till X6.","points":["Understöd snett bakom","Öppna kroppen","Första touch framåt","Tempo i vändningen"],"min":6,"max":8,"fmt":"6 spelare","kit":{"a":6,"b":0,"j":0,"gk":0,"goals":0,"cones":10,"balls":4,"players":6}},"svb1558":{"name":"Spelvändning 6 mot 6 – dubbla mål via båda korridorerna","org":"Spelplan cirka 50 × 60 meter med två korridorer längs sidorna och två mål. Två lag om sex, varav två fasta korridorspelare per lag, och två målvakter. Bollar, koner och västar.","rules":"Spel 6 mot 6 med målvakter. Korridorspelarna får inte pressas. Laget som gör mål efter en spelvändning där båda korridorspelarna haft bollen får två mål. Stegring: spela utan fasta korridorspelare men med samma regel.","points":["Byt sida","Använd båda korridorerna","Spelbar inne i planen","Avsluta efter vändningen"],"min":14,"max":16,"fmt":"6 + MV mot 6 + MV","kit":{"a":6,"b":6,"j":0,"gk":2,"goals":2,"cones":10,"balls":6,"players":14}},"svb163":{"name":"Distansskott – låga skott och korgen","org":"Fyra barn och två mål 20–25 meter isär. Bollar.","rules":"Målvakt A rullar ut bollen till B, som vänder och skjuter längs marken mot målvakt C. Målvakt C rullar ut till D, som skjuter mot målvakt A. Byt uppgifter efter tio skott.","points":["Gå ner bakom bollen","Händerna som en korg","Benen nära varandra","Rulla ut lätt och rakt"],"min":4,"max":4,"fmt":"2 MV + 2 skyttar","kit":{"a":2,"b":0,"j":0,"gk":2,"goals":2,"cones":0,"balls":10,"players":4}},"svb164":{"name":"Distansskott – direktskott","org":"Åtta barn och två mål 20–25 meter isär. Spelarna står i köer enligt bilden. Bollar.","rules":"Spelare A passar till B som skjuter direkt mot målvakt 1. B ställer sig sist i kön bakom E. D passar till A som skjuter direkt mot målvakt 2, och A ställer sig bakom F. Byt så att alla får vara målvakt.","points":["Grundposition före skottet","Fånga eller styr ut till sidan","Skytt: träffa bollen rent","Snabbt tillbaka i kön"],"min":8,"max":8,"fmt":"2 MV + 6 skyttar","kit":{"a":6,"b":0,"j":0,"gk":2,"goals":2,"cones":4,"balls":10,"players":8}},"svb164596":{"name":"Futsal: passa och ta emot – 30-sekundersutmaning","org":"Spelare tre och tre med 5–6 meter mellan varandra, en boll per grupp.","rules":"Tränaren ropar varianten: ett tillslag, två tillslag med valfri fot, flytta och passa med andra foten, passa tillbaka utan att sätta ner foten, kort skoppass eller utsida. Trion räknar passningar i 30 sekunder. Mottagning utan sulan nollar räkningen.","points":["Alla mottagningar med sulan","Sikta med stödjebenet","Passa direkt efter mottagningen","Kommunicera – räkna högt"],"min":3,"max":18,"fmt":"Futsal: passning tre och tre","kit":{"a":3,"b":0,"j":0,"gk":0,"goals":0,"cones":3,"balls":1,"players":3}},"svb164598":{"name":"Futsal: spelvändning efter försvararens position","org":"Grupper om tre spelare plus en passiv försvarare. Yta cirka 5 × 20 m per grupp.","rules":"Två spelare står på ena långsidan, en med boll på den andra. Första spelaren i paret springer in i mitten och får passning. Står försvararen nära kliver spelaren över bollen, står hen på avstånd tar spelaren med bollen framåt, står hen i passningslinjen spelas bollen i luften. Rotera efter varje vändning.","points":["Foten längst bort från försvararen","Läs försvararen innan mottagningen","Kliva över: sälj finten","Luftboll: lätt, över försvararen"],"min":4,"max":16,"fmt":"Futsal: spelvändning, 3 + försvarare","kit":{"a":3,"b":1,"j":0,"gk":0,"goals":0,"cones":2,"balls":1,"players":4}},"svb164599":{"name":"Futsal: rotation på tre spelare – attackera ytan","org":"Spelare tre och tre med en boll: en libero och två vingar. Yta cirka 5 × 20 m per grupp med en konport framför varje vinge.","rules":"Vinge 1 passar snett bakåt till liberon och rör sig in mot mitten. Liberon passar vinge 2 och backar ut mot motsatt sida. Vinge 2 passar liberon och rör sig mot liberons plats – och så vidare. Efter tre varv attackerar vingen som får bollen genom konporten.","points":["Rätt fot beroende på position","Skydda bollen med foten längst bort","Bli spelbar för både liberon och vingen","Attackera ytan med första tillslaget"],"min":3,"max":18,"fmt":"Futsal: rotation, tre och tre","kit":{"a":3,"b":0,"j":0,"gk":0,"goals":0,"cones":2,"balls":1,"players":3}},"svb164600":{"name":"Futsal: avslut efter rotation i 3-1 – markerad pivot","org":"Två målvakter, fyra spelare i 3-1 – libero, två vingar och pivot – och en försvarare på pivoten. Yta cirka 25 × 20 m med två mål.","rules":"Målvakten rullar ut till liberon. Laget roterar och använder väggspel, parallell löpning eller understödspassning med den mötande vingen. Försvararen markerar pivoten – först passivt, sedan aktivt. Mål via pivoten ger 2 poäng.","points":["Rätt fot efter position och situation","Alla mottagningar med sulan","Tajma löpningen in i ytan","Pivoten: frigör dig från markeringen"],"min":7,"max":9,"fmt":"Futsal: 3-1 + MV mot försvarare + MV","kit":{"a":4,"b":1,"j":0,"gk":2,"goals":2,"cones":4,"balls":5,"players":7}},"svb164601":{"name":"Futsal: rotationer i 4-0 mot två passiva försvarare","org":"En målvakt, fyra spelare i 4-0 och två passiva försvarare. Yta cirka 30 × 20 m med en konport i bortre änden.","rules":"De fyra roterar efter ett mönster: två och två på samma sida, alla fyra diagonalt, med parallell löpning eller väggspel. Försvararna förflyttar sig mot bollen. När rotationen vänder tillbaka spelar laget in genom konporten till en löpande spelare för 1 poäng.","points":["Tajming i rörelse och passning","Var redo att attackera när rotationen vänder","Rätt fot i rätt position","Spela in i ytan som försvararna lämnar"],"min":7,"max":9,"fmt":"Futsal: 4 + MV mot 2 passiva","kit":{"a":4,"b":2,"j":0,"gk":1,"goals":0,"cones":6,"balls":6,"players":7}},"svb164602":{"name":"Futsal: förhindra uppbyggnad i 1-1-1-2 – stäng pivoten","org":"En målvakt och tre anfallare i 3-1 mot tre försvarare i 1-1-1-2. På andra planhalvan står en pivot och en libero. Plan cirka 30 × 20 m med ett mål.","rules":"Målvakten rullar ut till en anfallare. En av de två främre försvararna pressar medan den andra stänger passningen till pivoten. Passning till pivoten ger anfallarna 1 poäng. Bollvinst ger försvaret 1 poäng, och mål efter bollvinsten 2 poäng.","points":["Främre: en pressar, en stänger","Stäng passningen till pivoten","Liberon läser och kliver in","Ställ om direkt vid bollvinst"],"min":8,"max":11,"fmt":"Futsal: 1-1-1-2-press, 3 + MV mot 3","kit":{"a":4,"b":4,"j":0,"gk":1,"goals":1,"cones":4,"balls":8,"players":9}},"svb164603":{"name":"Futsal: förhindra uppbyggnad i 1-1-3 – bollvinst högt ger 2","org":"En målvakt och tre anfallare i 3-1 mot tre försvarare i 1-1-3. På andra planhalvan står en pivot och en libero. Plan cirka 30 × 20 m med ett mål.","rules":"Målvakten rullar ut till en anfallare. Försvararna pressar, täcker och kommunicerar för att hindra att laget tar sig över mittlinjen med kontroll (det ger anfallarna 1 poäng). Bollvinst på motståndarnas planhalva och mål inom fem sekunder ger försvaret 2 poäng.","points":["En pressar – de andra täcker","Bortre spelaren flyttar in i mitten","Kommunicera vem som går","Avsluta direkt efter bollvinst"],"min":9,"max":11,"fmt":"Futsal: 1-1-3-press, 3 + MV mot 3","kit":{"a":4,"b":4,"j":0,"gk":1,"goals":1,"cones":4,"balls":8,"players":9}},"svb164604":{"name":"Futsal: uppbyggnad i 3-1 från MV – avläggning på tid","org":"Två målvakter, fyra anfallare i 3-1 och fyra försvarare i 1-3. Plan cirka 40 × 20 m med två mål.","rules":"Målvakten sätter igång – utkast på löpande vinge eller på pivoten som gör dummy run, möter och går. Laget använder väggspel eller parallell löpning. Avslut via pivoten inom sex sekunder ger 2 poäng, annat mål 1 poäng. Vinner försvaret bollen kontrar de mot det andra målet.","points":["Pivoten utgår från vingens kant","Tajma löpningen – inte för tidigt","Dummy run, möt och gå","Avsluta snabbt efter avläggningen"],"min":10,"max":12,"fmt":"Futsal: 4 + MV mot 4 + MV","kit":{"a":4,"b":4,"j":0,"gk":2,"goals":2,"cones":4,"balls":8,"players":10}},"svb164605":{"name":"Futsal: uppbyggnad i 4-0 mot hög press – rotationspoäng","org":"En målvakt och fyra anfallare i 4-0 mot fyra pressande försvarare. Plan cirka 40 × 20 m med ett mål.","rules":"Målvakten sätter igång till valfri anfallare. Anfallarna roterar två och två på samma sida eller diagonalt alla fyra och använder anfallsvapen för att spela sig ur pressen. Över mittlinjen med kontroll ger 1 poäng, efter diagonal rotation 2 poäng. Vinner försvaret bollen avslutar de mot målet.","points":["Var ständigt i rörelse","Ta emot med rätt fot i rätt situation","Rotera – fyll den yta som lämnas","Diagonal rotation drar isär pressen"],"min":9,"max":11,"fmt":"Futsal: 4 + MV mot 4","kit":{"a":4,"b":4,"j":0,"gk":1,"goals":1,"cones":4,"balls":8,"players":9}},"svb164607":{"name":"Futsal: 1 mot 1 mot två mål – passning från olika håll","org":"Två led i var sitt hörn och en tränare med bollar. Yta cirka 15 × 10 m med ett mål i hörnet av kortsidan och ett mitt på långsidan.","rules":"Tränaren passar till anfallaren och försvararen får lämna sitt hörn. Tränaren byter position mellan passningarna. Anfallaren attackerar och gör mål i valfritt mål – mål efter mottagning snett bakifrån ger 2 poäng. Bryter försvararen driver hen över motsatt kortsida. Byt uppgift efter varje anfall.","points":["Attackera bollen med sulan","Öppna kroppen mot planen i mottagningen","Ta fart redan i första tillslaget","Försvararen: få ner farten, bryt vid rätt tillfälle"],"min":4,"max":12,"fmt":"Futsal: 1 mot 1 mot två mål","kit":{"a":4,"b":4,"j":0,"gk":0,"goals":2,"cones":6,"balls":8,"players":8}},"svb164611":{"name":"Futsal: 1 mot 1 på kanten med väggspelare","org":"Två led, en väggspelare och en målvakt. Yta cirka 20 × 10 m på kanten med ett mål.","rules":"Bollen passas till anfallaren vid sidlinjen och försvararen kommer upp i press från straffområdeslinjen. Anfallaren utmanar och avslutar: förbi försvararen på dribbling 2 poäng, efter väggspel med väggspelaren 1 poäng. Försvararen styr ut mot sidlinjen. Byt led efter varje försök.","points":["Attackera bollen med sulan och ta fart","Finta försvararen ur balans","Använd väggen när försvararen stänger","Försvararen: styr ut mot sidlinjen"],"min":6,"max":12,"fmt":"Futsal: 1 mot 1 + vägg, 1 MV","kit":{"a":4,"b":4,"j":1,"gk":1,"goals":1,"cones":6,"balls":8,"players":10}},"svb164612":{"name":"Futsal: 1 mot 1 centralt på tid","org":"En målvakt, ett anfallsled vid mittlinjen och ett försvarsled vid kortlinjen. Yta cirka 20 × 10 m centralt med ett mål.","rules":"Målvakten kastar eller rullar till anfallaren. Samtidigt springer en försvarare ut. Anfallaren ska göra mål – inom fem sekunder 2 poäng, senare 1 poäng. Vinner försvararen eller målvakten bollen driver de upp den över mittlinjen. Byt led efter varje anfall.","points":["Driv med bollen nära foten","Utmana direkt – tiden går","Tempoväxling och riktningsförändring","Försvararen: fördröj – tiden är din vän"],"min":5,"max":12,"fmt":"Futsal: 1 mot 1 + MV","kit":{"a":4,"b":4,"j":0,"gk":1,"goals":1,"cones":4,"balls":8,"players":9}},"svb164619":{"name":"Futsal: felvänd pivot – vända eller lägga tillbaka","org":"En målvakt, en pivot och en försvarare strax utanför straffområdet och ett led vid halva planen. Yta cirka 20 × 10 m med ett mål.","rules":"Första spelaren i ledet passar till pivoten och löper på. Pivoten tar emot med sulan, halvt felvänd, och väljer att vända och avsluta eller lägga tillbaka till den inlöpande passaren. Försvararen börjar passiv och blir mer aktiv. Spelarna byter uppgift efter varje avslut.","points":["Ta emot med sulan, halvt felvänd","Täck bollen med kroppen","Känn var försvararen är – vänd bort från hen","Passaren: löp på direkt efter passningen"],"min":6,"max":12,"fmt":"Futsal: pivot + försvarare, 1 MV","kit":{"a":5,"b":1,"j":0,"gk":1,"goals":1,"cones":4,"balls":6,"players":7}},"svb164621":{"name":"Futsal: 1 mot 1 skydda slottet – kontra till småmål","org":"Två led vid sidlinjen, en målvakt och ett mål. Yta cirka 20 × 12 m med ett \"slott\" av koner i mitten och ett småmål vid mittlinjen.","rules":"Försvararen passar till anfallaren och går upp i press. Hen styr anfallaren utåt. Tar sig anfallaren in i slottet mellan konerna får försvararen inte fortsätta. Kommer anfallaren förbi på kanten får försvararen följa med. Vinner försvararen bollen kontrar hen mot småmålet vid mittlinjen. Byt led efter varje anfall.","points":["Försvararen: in i press medan passningen går","Snedställd, böjda ben – styr utåt","Anfallaren: sök vägen in i slottet","Kontringen: blicken upp, avsluta snabbt"],"min":5,"max":12,"fmt":"Futsal: 1 mot 1, 1 MV","kit":{"a":4,"b":4,"j":0,"gk":1,"goals":1,"cones":6,"balls":8,"players":9}},"svb164622":{"name":"Futsal: skott från fyra hörn förbi passiv försvarare","org":"En målvakt, fyra led – två vid mittlinjen och två vid kortlinjen – och en passiv försvarare. Yta cirka 20 × 20 m med ett mål.","rules":"Spelarna på kortlinjen spelar en diagonal boll till leden vid mittlinjen. Skytten väljer: attackera med sulan och skjut, direktskott eller sula fram en gång till förbi försvararen. Mål i bortre hörnet ger 2 poäng, annat mål 1 poäng. Spelarna byter led. Progression: skop-pass och volley.","points":["Attackera bollen med foten längst bort","Höger fot från vänster, vänster fot från höger","Sula fram för att komma ifrån försvararen","Sikta på bortre hörnet"],"min":8,"max":14,"fmt":"Futsal: avslut, 1 MV + försvarare","kit":{"a":8,"b":1,"j":0,"gk":1,"goals":1,"cones":4,"balls":9,"players":10}},"svb164623":{"name":"Futsal: markering med väggpoäng","org":"Tolv spelare i tre lag om fyra: två lag spelar inne i ytan, ett lag är väggar runt om. Yta cirka 20 × 15 m.","rules":"Det ena laget markerar och får bara ta bollen från sin egen motspelare eller bryta passningar till hen. Laget med bollen spelar med väggarna – från vägg till motsatt vägg via en spelare inne ger 1 poäng. Väggarna får hålla bollen högst fem sekunder. Vid bolltapp byter lagen roller.","points":["Markera: se både boll och motspelare","Läs spelet – kliv in och bryt","Bollhållande lag: frigör dig från din markering","Väggarna: spela snabbt vidare"],"min":9,"max":12,"fmt":"Futsal: 4 mot 4 + 4 väggar","kit":{"a":4,"b":4,"j":4,"gk":0,"goals":0,"cones":4,"balls":4,"players":12}},"svb164624":{"name":"Futsal: 3-1 mot hög press – vägg via pivoten","org":"Fyra anfallare med målvakt mot tre försvarare. Plan cirka 25 × 20 m med en målzon för pivoten.","rules":"Målvakten rullar ut till valfri spelare. Passning till pivoten ger 1 poäng. Lägger pivoten tillbaka direkt till en medspelare som driver in i målzonen ger det 2 poäng. Försvararna täcker passningen till pivoten och avslutar inom fem sekunder vid brytning. Byt uppgift efter en stund.","points":["Rotera och gör er spelbara","Dummy runs och screen öppnar passningen till pivoten","Pivoten: visa dig och lägg tillbaka direkt","Löp på tillbakaläggningen"],"min":8,"max":10,"fmt":"Futsal: 4 + MV mot 3","kit":{"a":4,"b":3,"j":0,"gk":1,"goals":1,"cones":8,"balls":7,"players":8}},"svb164659":{"name":"Futsal: tåpaj före försvararen","org":"En målvakt, två led och en försvarare vid mållinjen. Yta cirka 20 × 20 m med ett mål.","rules":"Spelaren i mittledet passar ut till spelaren vid sidlinjen. Samtidigt startar försvararen. Mottagaren tar med bollen mot mål med sulan och avslutar snabbt med tåpaj innan försvararen hinner fram. Spelarna byter position, försvararen byts efter fem försök. Byt sida efter en stund.","points":["Ta emot med sulan, närmaste fot","Ta med bollen framåt i mottagningen","Tåpaj: kort tillslag, ingen lång pendel","Avsluta innan försvararen är där"],"min":6,"max":12,"fmt":"Futsal: avslut, 1 MV + försvarare","kit":{"a":4,"b":1,"j":0,"gk":1,"goals":1,"cones":4,"balls":5,"players":6}},"svb164660":{"name":"Futsal: driva med översikt – färger och byt boll","org":"Alla spelare med var sin boll. Plan cirka 20 × 20 m med västar och koner i olika färger utspridda.","rules":"Spelarna driver fritt utan att krocka. Tränaren ropar en följd av färger – spelarna driver till ett föremål i varje färg i rätt ordning. På \"Byt!\" lämnar alla bollen och tar närmaste medspelares boll. Svårighetsgraden höjs med fler färger.","points":["Bollen nära fötterna","Titta upp – undvik krockar","Använd sulan för riktningsförändring","Reagera direkt på ropet"],"min":6,"max":16,"fmt":"Futsal: drivning, alla spelare","kit":{"a":8,"b":0,"j":0,"gk":0,"goals":0,"cones":8,"balls":8,"players":8}},"svb164669":{"name":"Futsal: 3 mot 3 med byte efter avslut – övertalsmål ger 2","org":"Två lag med tre spelare och målvakt på planen och två till tre avbytare i ett hörn. Plan cirka 20 × 20 m med två mål.","rules":"Lagen spelar 3 mot 3. Den som avslutar springer direkt ut och byter med en avbytare i hörnet på motståndarnas förlängda mållinje – så uppstår 3 mot 2 eller 2 mot 1. Mål i övertal ger 2 poäng, annat mål 1 poäng. Går bollen ut bakom mål startar målvakten på den sidan nytt anfall.","points":["Utnyttja övertalet direkt","Skapa yta för dig och medspelaren","Avsluta – och byt snabbt","Försvaret: fördröj tills bytet är klart"],"min":10,"max":14,"fmt":"Futsal: 3 mot 3 + byten, 2 MV","kit":{"a":5,"b":5,"j":0,"gk":2,"goals":2,"cones":4,"balls":10,"players":12}},"svb164670":{"name":"Futsal: övertalsvågor som slutar 4 mot 3","org":"En målvakt och minst sju spelare i tre led vid mittlinjen. Plan cirka 20 × 20 m med ett mål.","rules":"Våg 1: målvakten rullar till spelare 1 som avslutar ensam. Våg 2: två anfaller mot spelare 1. Våg 3: tre anfaller mot två. Våg 4: tre från leden plus nästa i mittledet anfaller mot tre. Försvararna går av efter sin våg. Variant: max två tillslag per spelare.","points":["Attackera bollen med sulan och full fart","2 mot 1: spelbredd och fart","3 mot 2: in centralt, ut på kanten","4 mot 3: fyll alla fyra hörn i anfallet"],"min":8,"max":14,"fmt":"Futsal: övertalsvågor, 1 MV","kit":{"a":7,"b":0,"j":0,"gk":1,"goals":1,"cones":4,"balls":7,"players":8}},"svb164671":{"name":"Futsal: possession med småmål – byt mål","org":"Åtta spelare i två lag. Plan cirka 20 × 20 m med fyra konmål utspridda.","rules":"Laget håller bollen och gör poäng genom att passa genom ett småmål till en lagkamrat. Nästa poäng måste komma i ett annat småmål. Variant: två tillslag och en joker med laget som har bollen.","points":["Rör dig och gör dig spelbar","Driv bollen till fri yta","Överblick – vilket mål är öppet?","Kommunicera"],"min":8,"max":10,"fmt":"Futsal: 4 mot 4, fyra småmål","kit":{"a":4,"b":4,"j":0,"gk":0,"goals":0,"cones":8,"balls":4,"players":8}},"svb164672":{"name":"Futsal: possession med jokrar på sidorna","org":"Tio spelare: två lag om fyra och två jokrar. Plan cirka 20 × 20 m.","rules":"Laget med bollen spelar med båda jokrarna. Jokrarna rör sig längs sin sidlinje och spelar bara direkt. Bollen från joker till joker via minst en spelare ger 1 poäng. Byt jokrar efter en stund. Variant: begränsat antal tillslag.","points":["Hitta lediga ytor – bli spelbar","Byt positioner för att öppna yta","Spelvänd via jokern","Ta emot rättvänd mot motsatt sida"],"min":10,"max":12,"fmt":"Futsal: 4 mot 4 + 2 jokrar","kit":{"a":4,"b":4,"j":2,"gk":0,"goals":0,"cones":4,"balls":4,"players":10}},"svb164673":{"name":"Futsal: 4 mot 3 med återerövringspoäng","org":"Sju spelare: fyra mot tre. Plan cirka 15 × 12 m.","rules":"Laget med fyra startar med bollen och håller den. Vid bolltapp har de fem sekunder att ta tillbaka den – lyckas det ger det 1 poäng. Laget som bryter försöker hålla bollen – fyra passningar i rad ger 1 poäng. Byt uppgifter efter en stund.","points":["Ställ om direkt vid bolltapp","Krymp ytorna – utnyttja övertalet","Bryt mellan tillslagen","Spela loss bollen till fri yta efter återerövring"],"min":7,"max":9,"fmt":"Futsal: 4 mot 3","kit":{"a":4,"b":3,"j":0,"gk":0,"goals":0,"cones":4,"balls":4,"players":7}},"svb164674":{"name":"Futsal: possession med styrda tillslag och poängkedja","org":"Åtta spelare i två lag. Plan cirka 20 × 13 m.","rules":"Varannan spelare i laget har ett tillslag och varannan två. Laget håller bollen och räknar passningarna. Sex passningar i rad med rätt antal tillslag ger 1 poäng. Fel antal tillslag nollar räkningen. Variant: varannan spelare fritt antal tillslag.","points":["Var i rörelse – öppna ytor","Vet hur många tillslag medspelaren har","Spela till tvåan när trycket är högt","Rättvänd mottagning"],"min":8,"max":10,"fmt":"Futsal: 4 mot 4","kit":{"a":4,"b":4,"j":0,"gk":0,"goals":0,"cones":4,"balls":4,"players":8}},"svb164675":{"name":"Futsal: 2 mot 1 som blir 2 mot 2","org":"En målvakt och spelare i tre led vid mittlinjen. Plan cirka 20 × 20 m med ett mål.","rules":"Målvakten rullar ut till valfri spelare. Hen passar till någon av de andra och blir försvarare. Passningsmottagaren och tredje ledets första spelare anfaller 2 mot 1. Efter fyra sekunder startar nästa spelare från mittlinjen som andra försvarare. Mål innan dess ger 2 poäng, efter 1 poäng.","points":["Utmana försvararen direkt","Använd farten – avsluta tidigt","Öppna yta för medspelaren","Försvararen: fördröj tills hjälpen kommer"],"min":7,"max":13,"fmt":"Futsal: 2 mot 1 + återhämtare, 1 MV","kit":{"a":6,"b":0,"j":0,"gk":1,"goals":1,"cones":4,"balls":6,"players":7}},"svb164677":{"name":"Futsal: 2 mot 2 – ropa anfallsvapnet","org":"Två lag med två spelare och en målvakt. Plan cirka 20 × 20 m med två mål.","rules":"Lagen spelar 2 mot 2. Icke bollhållaren startar brett och trycker ner sin motspelare för att sedan möta bollen i mitten. Bollhållaren ropar anfallsvapnet. Mål efter det vapnet ger 2 poäng, annat mål 1 poäng.","points":["Starta brett – tryck ner motspelaren","Möt bollen i mitten","Tajma screen, parallell och vägg","Kommunicera tydligt – ropa tidigt"],"min":6,"max":8,"fmt":"Futsal: 2 mot 2 + 2 MV","kit":{"a":2,"b":2,"j":0,"gk":2,"goals":2,"cones":4,"balls":4,"players":6}},"svb164711":{"name":"Futsal: pivotspel 2 mot 2 – avläggning ger 2","org":"Två lag med två utespelare och en målvakt. Plan cirka 20 × 20 m med två mål, en spelare per lag på varje planhalva.","rules":"Bollen spelas upp till pivoten direkt från målvakten eller via medspelaren. Pivoten kontrollerar och väljer: vända upp och avsluta (1 poäng) eller lägga av till medspelaren som fintar sin försvarare och löper in (2 poäng). Försvararna stannar på sin planhalva så länge deras motståndare är där.","points":["Pivoten: ta emot med sulan, kroppen mellan boll och motspelare","Medspelaren: finta och löp in i rätt ögonblick","Avläggningen: kort och i löpriktningen","Försvararen: följ med när motståndaren går över"],"min":6,"max":8,"fmt":"Futsal: 2 mot 2 + 2 MV","kit":{"a":2,"b":2,"j":0,"gk":2,"goals":2,"cones":4,"balls":4,"players":6}},"svb164712":{"name":"Futsal: 3 mot 3 + väggar i 4-0 – anfallsvapen ger 2","org":"Två lag med tre spelare och målvakt inne på planen och två väggar var på sidlinjerna. Plan cirka 28 × 20 m med två mål.","rules":"Lagen spelar 3 mot 3 i formationen 4-0 med mycket rörelse. Väggarna spelar med sitt lag, max två tillslag. Mål efter väggspel eller parallell ger 2 poäng, annat mål 1 poäng. Målskytten byter plats med sin vägg.","points":["Alla rör sig – var alltid spelbar","Skapa yta med dummy runs och screens","Använd väggen för väggspel och parallell","Ta yta i djupled efter passningen"],"min":12,"max":14,"fmt":"Futsal: 3 mot 3 + 4 väggar, 2 MV","kit":{"a":5,"b":5,"j":0,"gk":2,"goals":2,"cones":4,"balls":10,"players":12}},"svb164713":{"name":"Futsal: fasta situationer – poängjakt","org":"Två lag om två spelare och en målvakt inne på planen, fyra igångsättare utanför. Yta cirka 20 × 20 m med två mål.","rules":"Ordningen är hörna, inspark, inspark och hörna från andra kanten. Anfallarna ska göra mål: hörna 2 poäng, inspark 1 poäng. Vid räddning eller brytning kontrar försvaret direkt för 1 poäng. Efter de fyra situationerna byter lagen uppgift.","points":["Skapa yta för dig själv och medspelaren","Tajma löpningen med igångsättningen","Igångsättaren: läs vem som är fri","Ställ om direkt vid bollvinst"],"min":8,"max":10,"fmt":"Futsal: 2 mot 2 + 4 igångsättare, 2 MV","kit":{"a":2,"b":2,"j":4,"gk":2,"goals":2,"cones":4,"balls":4,"players":10}},"svb164714":{"name":"Futsal: hörnor med screen-variant","org":"Två målvakter, ett anfallande lag med två hörnläggare och tre spelare inne, ett försvarande lag med fyra spelare. Yta cirka 20 × 20 m med två mål.","rules":"Hörnläggaren slår hörnan. En anfallare screenar en försvarare så att en medspelare blir fri. Mål efter screen ger 2 poäng, annat mål 1 poäng. Erövrar försvaret bollen kontrar de mot det andra målet. Några hörnor från ena sidan, sedan andra sidan.","points":["Tajma screen och löpning","Hörnläggaren läser vem som blir fri","Screenen: stå still och bred","Försvaret: kommunicera och ställ om"],"min":11,"max":13,"fmt":"Futsal: hörnor, 5 mot 4 + 2 MV","kit":{"a":5,"b":4,"j":0,"gk":2,"goals":2,"cones":4,"balls":9,"players":11}},"svb164715":{"name":"Futsal: offensiva insparkar – direktmål ger 2","org":"Två målvakter och två lag om fyra: tre spelare inne på planen och en insparkare vid sidlinjen per lag. Yta cirka 20 × 20 m med två mål.","rules":"Övningen startar med inspark från ena sidan. Anfallarna tajmar löpningar och screens. Mål direkt efter insparken ger 2 poäng, annars 1. Erövrar försvaret bollen kontrar de – mål inom fem sekunder ger 2 poäng. Efter några insparkar byter lagen uppgift.","points":["Tajma löpning, screen och passning","Insparkaren läser vilken spelare som är fri","Avsluta direkt – ge inte försvaret tid","Ställ om direkt vid bollvinst"],"min":10,"max":12,"fmt":"Futsal: 3 mot 3 + insparkare, 2 MV","kit":{"a":4,"b":4,"j":0,"gk":2,"goals":2,"cones":4,"balls":8,"players":10}},"svb164716":{"name":"Futsal MV: split och palmning – sida på signal","org":"Tre målvakter (eller målvakt och två spelare). Yta cirka 8 × 10 m med ett mål och två koner.","rules":"Mv1 och Mv2 passar med insidan eller sulan. Mv2 ropar en sida – Mv1 förflyttar sig till konen och viker av mot närmaste stolpen. Mv3 avslutar: längs golvet split, i luften palmning. Byt efter fyra repetitioner.","points":["Passa med insidan eller sulan","Reagera direkt på ropet","Split: tårna pekar upp, armen över benet","Palmning: styr bollen bort med båda händerna"],"min":3,"max":6,"fmt":"Futsal MV: 3 målvakter","kit":{"a":0,"b":0,"j":0,"gk":3,"goals":1,"cones":2,"balls":6,"players":3}},"svb164717":{"name":"Futsal MV: block och utkast till målzon","org":"Tre målvakter (eller målvakt och två spelare). Yta cirka 20 × 20 m med ett mål och en markerad målzon på andra planhalvan.","rules":"Mv1 rullar ut till Mv2 som driver mot mål och avslutar. Mv1 går snabbt ut och gör blockräddning. Mv2 tar ny position i målzonen. Mv3 skjuter, Mv1 fångar och gör utkast till Mv2 – kontroll i zonen ger 1 poäng. Byt efter två till tre repetitioner.","points":["Utrullning: bollen mot underarmen, böj främre knät","Block: låg kroppsställning, nära bollhållaren","Fånga med kroppen bakom bollen","Utkast: handbollspassning som avslutas med en stöt"],"min":3,"max":6,"fmt":"Futsal MV: 3 målvakter","kit":{"a":0,"b":0,"j":0,"gk":3,"goals":1,"cones":4,"balls":6,"players":3}},"svb164719":{"name":"Futsal MV: fånga och kontra – poäng för räddningen","org":"Tre målvakter (eller målvakt och två spelare). Yta cirka 20 × 12 m med ett mål, slalomkoner och en skottzon.","rules":"Mv2 driver slalom mellan konerna, passar Mv3 som spelar tillbaka direkt, och Mv2 avslutar från skottzonen. Mv1 räddar: fånga 2 poäng, palmning eller split 1 poäng. Fångar Mv1 bollen kontrar hen till mittlinjen medan Mv2 pressar bakifrån – hinner hen fram ger det 1 poäng till. Byt efter 3–4 repetitioner.","points":["Fånga när det går – det ger kontring","Palmning: sträckta fingrar, båda händerna","Split: benet parallellt med mållinjen","Kontringen: hög fart, blicken uppe"],"min":3,"max":6,"fmt":"Futsal MV: 3 målvakter","kit":{"a":0,"b":0,"j":0,"gk":3,"goals":1,"cones":6,"balls":6,"players":3}},"svb164720":{"name":"Futsal MV: palmning och split + avslutande blockräddning","org":"Två målvakter (eller målvakt och tränare). Yta cirka 8 × 8 m med ett mål och tre koner.","rules":"Mv1 rör första konen – Mv2 skjuter i luften, palmning. Till andra konen – palmning. Till tredje konen – skott längs golvet, spliträddning. Sedan upp direkt: Mv2 sular fram och skjuter, Mv1 blockerar. Turas om, byt sida efter en stund.","points":["Små korta steg i sidled","Palmning: styr bollen bort med båda händerna","Split: sträck ut benet längs golvet","Upp direkt efter splitten"],"min":2,"max":6,"fmt":"Futsal MV: 2 målvakter","kit":{"a":0,"b":0,"j":0,"gk":2,"goals":1,"cones":3,"balls":6,"players":2}},"svb164721":{"name":"Futsal MV: palmning, block och split – okänd ordning","org":"Tre målvakter (eller målvakt och tränare). Yta cirka 8 × 8 m med ett mål.","rules":"Mv1 gör snabba sidledsförflyttningar och rör båda stolparna. Sedan avslutar antingen Mv3 från kanten (palmning) eller Mv2 nära stolpen (blockräddning) – ordningen varierar. Efter andra avslutet reser sig Mv1 och räddar ett skott längs golvet med split. Turas om.","points":["Små korta steg i sidled","Palmning: sträckta fingrar, båda händerna","Block: låg kroppsställning","Läs vem som skjuter – förflytta tidigt"],"min":3,"max":6,"fmt":"Futsal MV: 3 målvakter","kit":{"a":0,"b":0,"j":0,"gk":3,"goals":1,"cones":2,"balls":6,"players":3}},"svb164722":{"name":"Futsal MV: utkast, räddning och avslut – poängtävling","org":"Tre målvakter (eller målvakt och tränare). Yta cirka 25 × 20 m med ett mål och en kastzon med en kon på motståndarnas planhalva.","rules":"Mv1 gör utkast mot konen i kastzonen. Sedan utrullning till Mv2 vid sidlinjen, som driver, passar Mv3, får tillbaka och avslutar. Mv1 räddar. Poäng: kastzonen 1, räddning 1, mål 1. Byt uppgifter efter 3–4 omgångar och variera avsluten.","points":["Utkastet: handbollspassning som avslutas med en stöt","Varierade höga och låga utkast","Skytten: blicken uppe, bra passning","Välj räddning efter avslutet"],"min":3,"max":6,"fmt":"Futsal MV: 3 målvakter","kit":{"a":0,"b":0,"j":0,"gk":3,"goals":1,"cones":5,"balls":6,"players":3}},"svb164723":{"name":"Futsal MV: block, knäslide och snabb utrullning","org":"Tre målvakter (eller målvakt och tränare). Yta cirka 25 × 20 m med ett mål och två konportar vid sidlinjerna.","rules":"Mv1 och Mv3 passar några gånger. Mv1 går framåt och blockerar Mv3:s avslut, tillbaka till utgångsläget och ut mot Mv2 som skjuter längs golvet – Mv1 räddar med knäslide. Sedan upp och utrullning genom en konport. Byt efter två repetitioner.","points":["Block: låg kroppsställning, nära bollhållaren","Knäslide: ner på knät i skottriktningen","Upp snabbt efter räddningen","Utrullningen: låg och exakt"],"min":3,"max":6,"fmt":"Futsal MV: 3 målvakter","kit":{"a":0,"b":0,"j":0,"gk":3,"goals":1,"cones":6,"balls":6,"players":3}},"svb164725":{"name":"Futsal MV: grundräddningar – tre avslutsalternativ","org":"Tre målvakter (eller målvakt och två skyttar). Yta cirka 12 × 8 m med ett mål.","rules":"Mv2 står strax utanför straffområdet som pivot och Mv3 fyra meter längre ut. De passar några gånger. Sedan: Mv2 vänder upp och skjuter, Mv3 sular fram och skjuter utifrån, eller Mv2 lägger av till direktskott från Mv3. Mv1 läser och räddar. Byt efter några avslut.","points":["Läs spelet – var beredd på olika avslut","Pivoten vänder: ut snabbt och blockera","Skott utifrån: välj räddning","Avläggning: förflytta innan skottet"],"min":3,"max":6,"fmt":"Futsal MV: 3 målvakter","kit":{"a":0,"b":0,"j":0,"gk":3,"goals":1,"cones":2,"balls":8,"players":3}},"svb164772":{"name":"Futsal MV: snabb igångsättning efter räddning","org":"Två lag med en målvakt och en utespelare vardera. Yta cirka 18 × 14 m med två mål.","rules":"Målvakten sätter igång till sin utespelare som ska avsluta. Försvararen täcker passivt de centrala ytorna och stannar på offensiv planhalva. Räddar den andra målvakten sätter hen direkt igång till sin medspelare – inom tre sekunder ger mål 2 poäng, annars 1 poäng.","points":["Tajma igångsättningen med anfallarens rörelse","Snabbt i position – täck så mycket av målet som möjligt","Fånga och sätt igång direkt","Välj utrullning eller utkast efter avståndet"],"min":4,"max":6,"fmt":"Futsal MV: 2 MV + 2 utespelare","kit":{"a":1,"b":1,"j":0,"gk":2,"goals":2,"cones":6,"balls":4,"players":4}},"svb164776":{"name":"Par-jage med frizoner","org":"Alla spelare. Yta cirka 20 × 20 m beroende på antal, med två markerade frizoner (ringar).","rules":"Två jägare håller varandra i händerna och försöker ta de andra. Den som blir tagen, eller springer utanför ytan, tar jägarna i handen och jagar med. När jägarna är fyra delar de sig i två par. I frizonerna kan man inte bli tagen, men man får bara stå där i tre sekunder. Den som är kvar sist vinner.","points":["Rör dig mot fria ytor","Snabba riktningsförändringar","Jägarna samarbetar och pratar","Använd frizonen smart – max 3 sekunder"],"min":8,"max":20,"fmt":"Par-jage med frizoner","kit":{"a":6,"b":6,"j":0,"gk":0,"goals":0,"cones":12,"balls":9,"players":12}},"svb164777":{"name":"Futsal MV: konflytt, block med fotpass och spliträddning","org":"Två målvakter (eller målvakt och tränare). Yta cirka 8 × 6 m med ett mål och koner på båda sidor.","rules":"Mv1 tar upp en kon, flyttar den i sidled till den ensamma konen och går tillbaka in i mitten. Mv2 skjuter längs golvet – Mv1 gör blockräddning och passar tillbaka med fötterna. Upprepa med alla koner. Efter sista blocket rundar Mv1 konerna och avslutar med en spliträddning. Byt efter varje omgång.","points":["Små korta steg i sidled","Block: tryck ner bollen med handflatorna","Fotpassen: träff mitt på bollen, rakt till Mv2","Split: sträck ut benet längs golvet"],"min":2,"max":6,"fmt":"Futsal MV: 2 målvakter","kit":{"a":0,"b":0,"j":0,"gk":2,"goals":1,"cones":4,"balls":6,"players":2}},"svb164778":{"name":"Futsal MV: fotarbete och blockräddning på rop","org":"Två målvakter (eller målvakt och tränare). Yta cirka 8 × 6 m med ett mål och två koner.","rules":"Mv2 ropar \"Vänster!\" eller \"Höger!\". Mv1 tar upp konan, förflyttar sig i sidled och sätter ner den med andra handen. Tillbaka in i mitten för blockräddning när Mv2 skjuter längs marken. Två till tre repetitioner, sedan byte.","points":["Små korta steg i sidled","Reagera direkt på ropet","Blockposition när skottet kommer rakt","Tryck ner bollen mot golvet med handflatorna"],"min":2,"max":6,"fmt":"Futsal MV: 2 målvakter","kit":{"a":0,"b":0,"j":0,"gk":2,"goals":1,"cones":2,"balls":6,"players":2}},"svb164779":{"name":"Futsal MV: blockräddning och slängning – läs avslutet","org":"Tre målvakter (eller målvakt och tränare). Yta cirka 8 × 8 m med ett mål.","rules":"Mv1 startar mitt i målet, går ut mot Mv2 och gör en blockräddning. Sedan tillbaka mot andra stolpen: Mv3 skjuter direkt eller passar tvärs till Mv2 som avslutar. Mv1 läser, förflyttar och räddar. Målvakterna turas om, byt sida efter en stund.","points":["Blockräddning: låg kroppsställning, nära bollhållaren","Knäet mot hälen – stäng i avslutsögonblicket","Upp snabbt efter blocket","Läs passningen och förflytta i sidled"],"min":3,"max":6,"fmt":"Futsal MV: 3 målvakter","kit":{"a":0,"b":0,"j":0,"gk":3,"goals":1,"cones":2,"balls":8,"players":3}},"svb165":{"name":"Vinkelskott – flytta till rätt vinkel","org":"Ett mål, två målvakter och sex utespelare. Koner och bollar. Skyttarna står snett framför målet på båda sidor.","rules":"A passar till B som vänder och skjuter mot målvakt 1. B ställer sig bakom F och A tar B:s plats. C passar till D på andra sidan, som vänder och skjuter. Byt målvakt efter sex skott.","points":["Flytta med bollen","Stå mitt mellan bollen och målet","Stilla när skottet går","Fånga eller styr ut"],"min":8,"max":8,"fmt":"2 MV + 6 utespelare","kit":{"a":6,"b":0,"j":0,"gk":2,"goals":1,"cones":6,"balls":10,"players":8}},"svb166":{"name":"Skott från olika avstånd – långskott ger dubbelt","org":"Spelplan cirka 25 × 20 meter med ett mål i varje ände och en mittlinje. Åtta barn, koner och västar.","rules":"Spel 2 mot 1 på varje planhalva. Målvakt 1 spelar ut till A eller B, som avslutar mot målvakt 2. C tar returer på andra planhalvan. Bryter D spelas bollen till E eller F, som avslutar mot målvakt 1. Variant: A eller B passar till C som avslutar med närskott.","points":["Målvakt: grundposition","Långskott: fånga","Returer: snabbt upp","Skytt: våga skjuta"],"min":8,"max":8,"fmt":"2 mot 1 på varje planhalva + 2 MV","kit":{"a":3,"b":3,"j":0,"gk":2,"goals":2,"cones":6,"balls":6,"players":8}},"svb167":{"name":"Målvakt – närskott, rulla eller kasta ut","org":"Spelplan cirka 35 × 25 meter i två zoner med ett mål i varje ände. Två målvakter och åtta utespelare.","rules":"Spel 2 mot 2 i varje zon. Målvakten spelar till en medspelare i försvarszonen, som spelar in bollen i anfallszonen. En spelare följer med in och det blir 3 mot 2. Efter räddning rullar eller kastar målvakten ut.","points":["Gör dig stor i närskott","Var stilla när skottet går","Rulla eller kasta direkt","Hitta den fria medspelaren"],"min":10,"max":10,"fmt":"2 mot 2 i zoner + 2 MV","kit":{"a":4,"b":4,"j":0,"gk":2,"goals":2,"cones":6,"balls":6,"players":10}},"svb168":{"name":"Friläge – avslut inom fem sekunder","org":"Sex utespelare, två målvakter och två mål 20–25 meter isär. Bollar.","rules":"Målvakt 1 spelar bollen framför spelare A. B startar bredvid A som försvarare när A har rört bollen. A avslutar mot målvakt 2 i friläge. Målvakt 2 spelar sedan bollen framför C, och D försvarar. Byt så att alla får vara målvakt.","points":["Målvakt: gå ut och minska vinkeln","Gör dig stor","Vänta ut anfallaren","Anfallare: avsluta i tid"],"min":8,"max":8,"fmt":"1 mot 1 + 2 MV","kit":{"a":3,"b":3,"j":0,"gk":2,"goals":2,"cones":0,"balls":6,"players":8}},"svb189":{"name":"Friläge – målvakten spelar med ute","org":"Spelplan cirka 25 × 18 meter med ett mål i varje ände. Två målvakter, sex utespelare, koner och västar.","rules":"Målvakt 1 rullar ut till A eller B, som anfaller mot D och målvakt 2. Målvakt 2 rullar sedan ut till D eller E, som anfaller mot A och målvakt 1. B backar ur och vilar.","points":["Läs passningen","Gå ut i rätt läge","Gör dig stor","Prata med försvararen"],"min":8,"max":8,"fmt":"2 mot 1 + 2 MV","kit":{"a":3,"b":3,"j":0,"gk":2,"goals":2,"cones":6,"balls":6,"players":8}},"svb190":{"name":"Friläge 4 mot 2 – avslut inom tio sekunder","org":"Spelplan cirka 30 × 18 meter med ett mål i varje ände. Två målvakter, sex utespelare, bollar, koner och västar.","rules":"Spel 2 mot 2 plus två jokrar som alltid är med det anfallande laget – alltså 4 mot 2. Laget spelar sig fram till frilägen och avslutar inom tio sekunder. När anfallet bryts ställer jokrarna om och anfaller mot andra målet.","points":["Spela dig till friläge","Avsluta i tid","Målvakt: gå ut och minska vinkeln","Jokrar: ställ om snabbt"],"min":8,"max":8,"fmt":"2 mot 2 + 2 jokrar + 2 MV","kit":{"a":2,"b":2,"j":2,"gk":2,"goals":2,"cones":6,"balls":6,"players":8}},"svb191":{"name":"Inlägg från två sidor med försvarare i straffområdet","org":"Två målvakter (en vilar), åtta utespelare och ett mål. Två led på var sida med passare, inläggsspelare och avslutare. En försvarare i straffområdet.","rules":"A passar till B som slår inlägg. A och C försöker avsluta, försvararen försöker bryta och målvakten hindrar avslutet. Sedan går anfallet från andra sidan: D passar till E som slår inlägg, och D och F avslutar. Mål på första tillslaget ger 2 poäng, annars 1. Byt målvakt och försvarare efter några inlägg.","points":["Målvakten: kom ut på inlägg du når, annars stanna och täck","Kommunicera med försvararen – vem tar bollen?","Avslutare: angrip främre och bortre stolpen","Inläggsspelare: slå bollen bort från målvakten"],"min":8,"max":12,"fmt":"2 målvakter, 8 utespelare, inlägg","kit":{"a":7,"b":1,"j":0,"gk":1,"goals":1,"cones":6,"balls":7,"players":9}},"svb192":{"name":"Speldjup bakåt – målvakten två tillslag","org":"Spelplan cirka 45 × 35 meter med ett mål och straffområde i varje ände. Två målvakter, tio utespelare, bollar, koner och västar.","rules":"Spel 5 mot 5 plus målvakter utan avslut. Utespelarna får inte gå in i motståndarnas straffområde förrän bollen spelats dit. Passning till målvakten följt av ett lyckat uppspel ger en poäng. Därefter måste bollen spelas över mittlinjen innan laget kan få poäng igen.","points":["Målvakt: ta emot bort från pressen","Två tillslag – tänk före","Gör planen stor","Över mittlinjen igen"],"min":12,"max":12,"fmt":"5 mot 5 + 2 MV","kit":{"a":5,"b":5,"j":0,"gk":2,"goals":2,"cones":8,"balls":6,"players":12}},"svb1925":{"name":"Kontring via mittzonen – snabbt mål räknas dubbelt","org":"Spelplan cirka 70 × 30 meter med en mittzon på cirka 10 meter och två mål. Två lag om sex och två målvakter. Bollar, koner och västar.","rules":"Lag X anfaller mot lag O:s mål. När lag O bryter ställer laget om och spelar sig snabbt in i den fria mittzonen och vidare mot mål. Mål inom åtta sekunder räknas dubbelt. Gör det anfallande laget mål får det fortsätta mot andra målet.","points":["Ställ om direkt","Första passningen framåt","Spela in i mittzonen","Avsluta snabbt"],"min":14,"max":16,"fmt":"6 + MV mot 6 + MV","kit":{"a":6,"b":6,"j":0,"gk":2,"goals":2,"cones":10,"balls":6,"players":14}},"svb193":{"name":"Igångsättning – utkast inom tre sekunder","org":"Spelplan cirka 45 × 35 meter med ett mål i varje ände. Sex spelare, bollar och koner.","rules":"A skjuter rakt på målvakt 1. Målvakten kastar ut till B inom tre sekunder. B passar till C som avslutar mot målvakt 2. Målvakt 2 kastar ut till D inom tre sekunder, och D passar till A som avslutar mot målvakt 1. Byt så att alla får vara målvakt.","points":["Fånga säkert","Titta upp direkt","Kasta snabbt och rakt","Mottagare: spelbar i tid"],"min":6,"max":6,"fmt":"2 MV + 4 utespelare","kit":{"a":4,"b":0,"j":0,"gk":2,"goals":2,"cones":4,"balls":4,"players":6}},"svb195":{"name":"Igångsättning – utkast och spel framåt","org":"Spelplan cirka 50 × 60 meter med ett mål i varje ände. Två målvakter, tolv utespelare, bollar, koner och västar.","rules":"Fritt spel 6 mot 6 med målvakter. När bollen går ut sätter målvakten igång spelet med utkast. Mål ger en poäng. Ett utkast som når en medspelare, som sedan spelar framåt till en annan medspelare, ger också en poäng.","points":["Målvakt: hitta den fria","Kasta lätt och rakt","Mottagare: vänd och spela framåt","Gör planen stor"],"min":14,"max":14,"fmt":"6 mot 6 + 2 MV","kit":{"a":6,"b":6,"j":0,"gk":2,"goals":2,"cones":8,"balls":6,"players":14}},"svb196":{"name":"Spel 3 mot 3 – alla ska ha rört bollen","org":"Spelplan cirka 25 × 20 meter med ett mål i varje ände. Åtta barn, bollar, koner och västar.","rules":"Spel 3 mot 3 med målvakter. Är ni fler, gör fler planer så att alla är aktiva. Byt målvakt efter några minuter.","points":["Hitta den som inte rört bollen","Gör planen stor","Målvakt: grundposition","Byt målvakt ofta"],"min":8,"max":8,"fmt":"3 mot 3 + 2 MV","kit":{"a":3,"b":3,"j":0,"gk":2,"goals":2,"cones":4,"balls":6,"players":8}},"svb1983":{"name":"Bilda ringar – bollen runt ringen","org":"Yta cirka 20 × 20 meter med koner i hörnen. Några bollar på marken.","rules":"Alla springer fritt i ytan. Tränaren ropar en siffra, till exempel \"tre\", eller visar fingrar. Barnen bildar snabbt ringar med så många i varje, tar en boll och skickar den ett varv runt ringen. Första ringen som sitter med bollen i händerna vinner.","points":["Lyssna och titta på tränaren","Hitta kompisar snabbt","Ge bollen med två händer","Sitt ner när ringen är klar"],"min":8,"max":16,"fmt":"Lek: hela gruppen","kit":{"a":12,"b":0,"j":0,"gk":0,"goals":0,"cones":4,"balls":4,"players":12}},"svb1984":{"name":"Stopp – med boll i händerna","org":"Yta cirka 20 × 20 meter med koner i hörnen. En boll per barn.","rules":"Alla springer inom ytan med en boll. Tränaren ropar en siffra: 1 – stanna på ett ben med bollen över huvudet, 2 – spring vidare, 3 – hoppa jämfota med bollen mot bröstet, 4 – lägg dig på rygg med bollen på magen. Variant: tränaren visar färger i stället.","points":["Lyssna noga","Håll bollen med båda händer","Balans på ett ben","Snabbt upp igen"],"min":8,"max":16,"fmt":"Lek: hela gruppen","kit":{"a":10,"b":0,"j":0,"gk":0,"goals":0,"cones":4,"balls":10,"players":10}},"svb1985":{"name":"Färgkull – kulla med bollen","org":"Yta cirka 20 × 20 meter med koner i hörnen. Tre grupper i olika färger på västarna och en boll.","rules":"Tränaren ropar en färg, till exempel \"röd\". Alla röda jagar och försöker kulla de övriga genom att kasta bollen till en lagkamrat som nuddar. Den som blir kullad sätter sig. Tränaren ropar en ny färg – nya jägare får bollen och alla kullade är med igen.","points":["Kasta till den som är nära","Fånga med båda händer","Titta upp","Rör dig utan boll"],"min":9,"max":18,"fmt":"Lek: tre färger","kit":{"a":12,"b":0,"j":0,"gk":0,"goals":0,"cones":4,"balls":1,"players":12}},"svb1986":{"name":"Bollstafett för målvakter – fånga i W-grepp","org":"Lag med fyra till sex spelare. Varje lag har en boll.","rules":"Spelare A står framför laget och kastar till lagkamraterna i tur och ordning, som kastar tillbaka. Den sista tar bollen och springer fram till A:s plats, A ställer sig först i ledet och alla flyttar ett steg bakåt. Stafetten är klar när alla står på sina ursprungliga platser. Variant: volley eller passning längs marken.","points":["Kasta från bröstet med två händer","Fånga i W-grepp","Titta på bollen hela vägen","Snabbt men säkert"],"min":8,"max":12,"fmt":"Lek: lag om 4–6","kit":{"a":10,"b":0,"j":0,"gk":0,"goals":0,"cones":4,"balls":2,"players":10}},"svb1987":{"name":"Tågstafett – fånga för att koppla på","org":"Lag med fyra till sex spelare i led. En kon framför varje lag. En boll per lag.","rules":"Första spelaren springer runt konen och tillbaka till laget, kastar bollen till nästa, som fångar, kastar tillbaka och tar handen. Tåget rundar konen och hämtar nästa på samma sätt. När alla är kopplade släpper den första och stannar, nästa varv släpper den andra och så vidare. Laget som blir klart först vinner.","points":["Kasta från bröstet","Fånga med båda händer","Titta på bollen","Håll ihop tåget"],"min":8,"max":12,"fmt":"Lek: lag om 4–6","kit":{"a":10,"b":0,"j":0,"gk":0,"goals":0,"cones":2,"balls":2,"players":10}},"svb1988":{"name":"Bilda kedja – bollen gör dig fri","org":"Yta cirka 20 × 20 meter med koner i hörnen. Två bollar.","rules":"En jägare kullar de andra. Den som blir kullad tar jägaren i handen och de jagar vidare tillsammans. När kedjan är fyra delar den sig i två par. De jagade räddar varandra genom att kasta en boll till den som är hotad. Leken slutar när alla utom en är med i ett par.","points":["Kasta till den som är hotad","Fånga med båda händer","Titta upp","Kedjan: samarbeta"],"min":8,"max":16,"fmt":"Lek: hela gruppen","kit":{"a":10,"b":0,"j":0,"gk":0,"goals":0,"cones":4,"balls":2,"players":10}},"svb1989":{"name":"Killerball – fånga och rädda en kompis","org":"Yta cirka 20 × 20 meter med koner i hörnen. Tre mjuka bollar.","rules":"Alla får kulla vem som helst genom att kasta en boll som träffar under knähöjd. Den som blir kullad sätter sig och får resa sig när den som kullade själv blir kullad. Fångas bollen blir kastaren kullad – och den som fångade räddar en sittande.","points":["Kasta lågt och hårt","Fånga – gå ner med kroppen","Ha bollen i blicken","Rör dig hela tiden"],"min":8,"max":16,"fmt":"Lek: hela gruppen","kit":{"a":10,"b":0,"j":0,"gk":0,"goals":0,"cones":4,"balls":3,"players":10}},"svb199":{"name":"Greppteknik midjehöjd – varannan med studs","org":"Två barn och två mål, eller konmål, 5–8 meter isär. Bollar.","rules":"A kastar eller skjuter bollen i midjehöjd till B, som fångar. B kastar tillbaka till A. Varannan boll studsar framför mottagaren först.","points":["Gå ner mot bollen","Händerna som en korg","Bollen in mot magen","Följ bollen efter studsen"],"min":2,"max":2,"fmt":"2 barn","kit":{"a":0,"b":0,"j":0,"gk":2,"goals":2,"cones":4,"balls":4,"players":2}},"svb1990":{"name":"Kängurustafett – kasta och fånga vid konen","org":"Lag med fyra spelare. Två bollar och en kon per lag.","rules":"Den första har en boll mellan knäna och en i händerna och hoppar som en känguru till konen. Där kastar hon eller han bollen rakt upp, fångar och hoppar tillbaka. Tappas en boll tar spelaren upp den och fortsätter. Gör hellre många lag med få spelare.","points":["Kasta rakt upp","Fånga högt med båda händer","Små snabba hopp","Ta upp och fortsätt"],"min":8,"max":12,"fmt":"Lek: lag om 4","kit":{"a":8,"b":0,"j":0,"gk":0,"goals":0,"cones":2,"balls":4,"players":8}},"svb1991":{"name":"Ambulansleken – bara ett sjukhus öppet","org":"Tre sjukhus, ytor på cirka 3 × 3 meter markerade med koner. Två skumgummibollar.","rules":"Ett eller två barn är \"olyckor\" med skumgummibollar och kullar de andra. Den som blir kullad lägger sig på rygg. Fyra kompisar bär den skadade i armar och ben till det sjukhus som är öppet. Sedan är den skadade med igen. Olyckorna får inte kulla bärarna under transporten.","points":["Titta på tränaren","Samarbeta när ni bär","Lyft försiktigt","Snabbt tillbaka i leken"],"min":10,"max":16,"fmt":"Lek: hela gruppen","kit":{"a":12,"b":2,"j":0,"gk":0,"goals":0,"cones":12,"balls":2,"players":14}},"svb200":{"name":"Fallteknik från knä – först med förvarning","org":"Två barn och två mål, eller konmål, 5–8 meter isär. Bollar.","rules":"A står på knä med rak rygg och 90 graders vinkel i knäleden. B pekar och skjuter bollen vid sidan om A, som viker överkroppen åt sidan och fångar. Efter fem lyckade: ingen förvarning. Byt efter 4–6 upprepningar. Stegring: kasta sig från stående.","points":["Rak rygg","Fall åt sidan – inte bakåt","Fånga med båda händer","Titta på bollen"],"min":2,"max":2,"fmt":"2 barn","kit":{"a":0,"b":0,"j":0,"gk":2,"goals":2,"cones":4,"balls":4,"players":2}},"svb205":{"name":"Djupledsspel – ta emot i zonen","org":"Yta cirka 30 × 25 meter med en markerad mottagningszon på varje sida. Åtta spelare i två grupper. Bollar och koner.","rules":"X1 passar till X2 som möter och spelar tillbaka. X1 passar framför X2 som löper i djupled och tar emot i zonen. X2 passar till X3. X1 tar X2:s plats och X2 går bakom X3. Övningen körs parallellt på andra sidan. Stegring: X4 är passiv motspelare till X2.","points":["Möt bollen","Tillbakaspel med kvalitet","Passa in i zonen","Ta emot i fart"],"min":8,"max":10,"fmt":"4 + 4 spelare","kit":{"a":8,"b":0,"j":0,"gk":0,"goals":0,"cones":12,"balls":4,"players":8}},"svb206":{"name":"Djupledsspel 4 mot 4 – tre passningar först","org":"Spelplan cirka 50 × 30 meter med en försvarszon i varje ände. Två lag om fyra. Bollar, koner och västar.","rules":"Spel 4 mot 4. Laget får poäng genom att spela bollen till en medspelare som löper in i motståndarnas försvarszon, men först efter minst tre passningar. Inga försvarare i egen försvarszon.","points":["Tålamod i uppbyggnaden","Löp när passaren är redo","Passa framför löparen","Försvarare: följ löparen"],"min":8,"max":10,"fmt":"4 mot 4","kit":{"a":4,"b":4,"j":0,"gk":0,"goals":0,"cones":8,"balls":4,"players":8}},"svb207":{"name":"Djupledsspel i tre zoner – två löpare in","org":"Spelplan cirka 70 × 40 meter delad i tre zoner, med två mål. Två lag om fyra och två målvakter. Bollar, koner och västar.","rules":"Spel 4 mot 4 i mittzonen. Laget skapar målchans genom att spela in bollen i anfallszonen till en djupledslöpande medspelare. En andra spelare får följa med in. Inga försvarare i egen försvarszon. Stegring: en försvarare får följa med in i zonen när bollen spelats dit.","points":["Löp på djupet i tid","Passa framför löparen","Följ med som andra löpare","Spela till den som är friast"],"min":10,"max":12,"fmt":"4 + MV mot 4 + MV","kit":{"a":4,"b":4,"j":0,"gk":2,"goals":2,"cones":8,"balls":6,"players":10}},"svb208":{"name":"Spel 4 mot 4 – djupledsmål räknas dubbelt","org":"Spelplan cirka 40 × 25 meter med två mål. Två lag om fyra och två målvakter. Bollar, koner och västar.","rules":"Fritt spel 4 mot 4 med målvakter. Lagen försöker skapa mycket djupledsspel. Mål efter en djupledspassning ger två mål, övriga mål ger ett.","points":["Löp bakom försvararna","Passa i rätt ögonblick","Ta emot i fart","Avsluta snabbt"],"min":10,"max":12,"fmt":"4 + MV mot 4 + MV","kit":{"a":4,"b":4,"j":0,"gk":2,"goals":2,"cones":6,"balls":6,"players":10}},"svb224":{"name":"Smålagsspel 3 mot 3 – driv över linjen efter passning","org":"Spelplan 20 × 15 meter. Spel 3 mot 3. Lagen försvarar var sin mållinje.","rules":"Lagen gör mål genom att driva bollen över motståndarnas mållinje. Har laget passat innan: två poäng. Utan passning: en poäng.","points":["Driv in i fri yta","Passa när det stängs","Driv med fart över linjen","Försvara linjen tillsammans"],"min":6,"max":8,"fmt":"3 mot 3","kit":{"a":3,"b":3,"j":0,"gk":0,"goals":0,"cones":4,"balls":6,"players":6}},"svb225":{"name":"Driva och byta ruta genom porten","org":"Yta 20 × 20 meter delad i två rektanglar. En konport i mittlinjen. Sex barn med boll i varje rektangel.","rules":"Barnen driver sina bollar i sin rektangel. Vid signal byter alla rektangel genom konporten och fortsätter driva. Stegring: fyra kvadrater med tre i varje.","points":["Titta upp – var är porten?","Små touch i trängseln","Vänta in din tur","Fart ut ur porten"],"min":8,"max":16,"fmt":"Färdighet: 12 barn","kit":{"a":12,"b":0,"j":0,"gk":0,"goals":0,"cones":8,"balls":12,"players":12}},"svb227":{"name":"Smålagsspel 3 mot 3 – driv in i målet","org":"Spelplan 25 × 20 meter med fyra små mål, två på varje kortsida. Spel 3 mot 3.","rules":"Varje lag försvarar två mål och anfaller mot två mål. Mål görs genom att driva in bollen i målet.","points":["Driv in i fri yta","Bollen nära foten när det är trångt","Långa touch när det är fritt","Byt mål om det är stängt"],"min":6,"max":8,"fmt":"3 mot 3, fyra små mål","kit":{"a":3,"b":3,"j":0,"gk":0,"goals":4,"cones":4,"balls":6,"players":6}},"svb228":{"name":"Lek: kullek med boll – befria med en passning","org":"Alla barn med var sin boll i en yta med koner i hörnen. En eller flera jägare utan boll i västar.","rules":"Jägarna kullar de som driver boll. Den kullade ställer sig bredbent. En kamrat befriar genom att passa sin boll mellan benen på den kullade och hämta den igen. Byt jägare efter en stund.","points":["Bollen nära foten","Titta upp – var är jägaren?","Passa lågt mellan benen","Hjälp kamraterna"],"min":6,"max":30,"fmt":"Lek: alla barn","kit":{"a":6,"b":1,"j":0,"gk":0,"goals":0,"cones":4,"balls":6,"players":7}},"svb22863":{"name":"Inte passa framåt – bonus för dribbling","org":"Yta cirka 15 × 12 meter med en mållinje i varje ände. Två lag med lika många spelare. Bollar, koner och västar.","rules":"Lagen gör poäng genom att driva bollen över motståndarnas linje. Det är inte tillåtet att passa framåt eller i sidled, men bakåt går bra. Dribblar spelaren förbi en motståndare på vägen ger det en extra poäng.","points":["Våga utmana","Finta","Spela bakåt om det är stängt","Fart förbi"],"min":6,"max":10,"fmt":"Två lag","kit":{"a":3,"b":3,"j":0,"gk":0,"goals":0,"cones":4,"balls":2,"players":6}},"svb229":{"name":"Lek: björnstafett med boll","org":"Lag om tre i led. En kon och en tränare med boll åtta meter framför varje lag.","rules":"Stå på alla fyra med raka armar och knäna böjda cirka 90 grader. Gå björngång till konen, höger hand och vänster fot. Vid konen får du bollen, driver tillbaka och passar till nästa i laget.","points":["Raka armar – rumpan upp","Höger hand och vänster fot","Bollen nära foten tillbaka","Passa med insidan"],"min":6,"max":30,"fmt":"Lek: lag om tre","kit":{"a":3,"b":3,"j":0,"gk":0,"goals":0,"cones":2,"balls":2,"players":6}},"svb22904":{"name":"Knock out – poäng med egen boll kvar","org":"Yta cirka 15 × 12 meter. Alla har var sin boll. Koner och västar.","rules":"Spelarna försöker sparka ut de andras bollar och samtidigt behålla sin egen. Lyckas det med egen boll kvar ger det en poäng. Den som blir av med bollen hoppar på ett ben och hämtar den och byter ben på vägen tillbaka.","points":["Skydda din boll","Titta upp","Boll nära foten","Välj rätt tillfälle"],"min":6,"max":12,"fmt":"Alla med boll","kit":{"a":8,"b":0,"j":0,"gk":0,"goals":0,"cones":4,"balls":8,"players":8}},"svb22908":{"name":"Rädd om fötterna – rädda med en passning","org":"Yta cirka 15 × 12 meter. Två lag med lika många spelare, var sin boll. Västar och koner.","rules":"Spelarna försöker pricka en motståndare från knät och nedåt med sin boll. Den som blir träffad ställer sig bredbent. En lagkamrat räddar genom att passa en boll mellan benen. Laget som först har tagit alla motståndare samtidigt vinner.","points":["Sikta lågt","Passa med insidan","Titta upp","Rädda din kompis"],"min":8,"max":12,"fmt":"Två lag","kit":{"a":4,"b":4,"j":0,"gk":0,"goals":0,"cones":4,"balls":8,"players":8}},"svb22963":{"name":"Prickboll – två stora bollar i mitten","org":"Yta cirka 15 × 12 meter. Två lag på varsin sida med bollar. Två stora bollar i mitten.","rules":"Lagen skjuter sina bollar på de stora bollarna i mitten så att de rullar över motståndarnas linje. När båda är över startar en ny omgång. Stegring: spelarna rullar bollarna med händerna.","points":["Sikta noga","Träffa mitt på","Hämta din boll snabbt","Samarbeta"],"min":6,"max":12,"fmt":"Två lag","kit":{"a":4,"b":4,"j":0,"gk":0,"goals":0,"cones":4,"balls":10,"players":8}},"svb22966":{"name":"Pendelspel – högst tre passningar","org":"Yta cirka 15 × 12 meter. En målvakt på varje kortsida och två lag med lika många i varje. Två bollar och västar.","rules":"Varje lag har en boll och spelar den från kortsida till kortsida. Målvakterna spelar med båda lagen och passar tillbaka till den färg bollen kom ifrån. Högst tre passningar mellan målvakterna ger en poäng. Stegring: målvakterna tar bollen med händerna och rullar ut den. Stegring 2: en boll och fritt spel; poäng när laget når andra målvakten utan att motståndarna bryter.","points":["Titta upp","Spela framåt","Spelbar för målvakten","Räkna passningarna"],"min":8,"max":12,"fmt":"Två lag + 2 MV","kit":{"a":3,"b":3,"j":0,"gk":2,"goals":0,"cones":4,"balls":2,"players":8}},"svb22967":{"name":"Pendelspel grund – via båda mittspelarna","org":"Yta cirka 15 × 12 meter. En spelare på varje kortsida och två i mitten. Bollar.","rules":"Bollen spelas från kortsida till kortsida via de två mittspelarna. Stegring: den som har passat till kortsidan byter plats med kortsidesspelaren.","points":["Spelbar i vinkel","Öppna kroppen","Passa med insidan","Byt plats snabbt"],"min":4,"max":8,"fmt":"2 + 2","kit":{"a":4,"b":0,"j":0,"gk":0,"goals":0,"cones":4,"balls":1,"players":4}},"svb22973":{"name":"Passningsspel – high five med andra laget","org":"Yta cirka 15 × 12 meter. Två lag med en boll per lag.","rules":"Lagen passar sin boll inom laget. Efter varje passning springer passaren till en spelare i det andra laget och gör high five, innan den gör sig spelbar igen. Stegring: kullerbytta i stället för high five.","points":["Passa och spring","Titta upp","Spelbar igen","Ha roligt"],"min":6,"max":12,"fmt":"Två lag","kit":{"a":4,"b":4,"j":0,"gk":0,"goals":0,"cones":4,"balls":2,"players":8}},"svb22979":{"name":"Nummerboll målvakt – två bollar samtidigt","org":"Yta cirka 15 × 12 meter. Spelarna har varsitt nummer. Två bollar.","rules":"Nummer 1 rullar till nummer 2 som tar bollen med händerna och rullar till nummer 3, och så vidare. Samtidigt startar nummer 4 med en andra boll. Variationer: kasta så att bollen studsar snett framför, kasta på olika höjder, volleyspark eller passning längs marken följt av kullerbytta.","points":["Titta på bollen","Händerna fram","Vet vem du ska rulla till","Två bollar – var redo"],"min":4,"max":10,"fmt":"6 spelare","kit":{"a":6,"b":0,"j":0,"gk":0,"goals":0,"cones":4,"balls":2,"players":6}},"svb22981":{"name":"Nummerboll – passaren pressar direkt","org":"Yta cirka 15 × 12 meter. Spelarna har varsitt nummer. En eller två bollar.","rules":"Nummer 1 passar till nummer 2, som passar till nummer 3, och så vidare. Efter passningen springer passaren mot mottagaren och försöker ta tillbaka bollen innan den spelas vidare. Mottagaren har två tillslag.","points":["Vet vem du ska passa","Titta före","Två tillslag","Pressa direkt"],"min":4,"max":10,"fmt":"5 spelare","kit":{"a":5,"b":0,"j":0,"gk":0,"goals":0,"cones":4,"balls":1,"players":5}},"svb22984":{"name":"Fyra sidor – två sidor i rad","org":"Yta cirka 15 × 12 meter. Sidorna får namn eller nummer. En boll per spelare och koner.","rules":"Spelarna driver mot den sida ledaren ropar. Med två sidor i ropet ska de nudda den första sidan och sedan driva till den andra. Stegring: ledaren ropar en ny sida innan spelarna hunnit fram. Stegring 2: en spelare utan boll försöker ta bollen från de andra.","points":["Lyssna","Titta upp","Vänd snabbt","Boll nära foten"],"min":4,"max":12,"fmt":"Alla med boll","kit":{"a":6,"b":0,"j":0,"gk":0,"goals":0,"cones":4,"balls":6,"players":6}},"svb230":{"name":"Lek: krabbfotboll","org":"Yta cirka 15 × 15 meter med en linje på var sida. Två lag och en boll.","rules":"Stå på alla fyra med magen uppåt, raka armar och lätt böjda knän. Förflytta dig i krabbgång och sparka bollen mot motståndarnas linje. Bollen över linjen: en poäng. Händerna får inte röra bollen.","points":["Lyft bröstet – blicken uppåt","Höger hand och vänster fot","Sparka med foten – inte handen","Vila när du behöver"],"min":6,"max":20,"fmt":"Lek: två lag","kit":{"a":4,"b":4,"j":0,"gk":0,"goals":0,"cones":4,"balls":1,"players":8}},"svb231":{"name":"Lek: sidleds hoppande apa – boll mellan fötterna","org":"Obegränsat antal barn. En boll per barn och två koner per rad.","rules":"Sitt på huk med händerna i marken och bollen klämd mellan fötterna. Sätt båda händerna vid sidan om ena benet, lyft benen med bollen och hoppa i sidled. Fyra hopp åt ena hållet, fyra tillbaka. Tappar du bollen börjar du om från konen.","points":["Händerna i marken först","Kläm bollen med fötterna","Små hopp – kontroll före fart","Andas och ta det lugnt"],"min":1,"max":30,"fmt":"Lek: alla barn","kit":{"a":4,"b":0,"j":0,"gk":0,"goals":0,"cones":4,"balls":4,"players":4}},"svb23196":{"name":"Spel 3 mot 3 – driv genom konmålen","org":"Liten plan med två konmål på varje kortlinje. Två lag om tre. Bollar, västar och koner.","rules":"Spel 3 mot 3 i aktuell ålders spelform eller mindre. Laget gör mål genom att driva bollen genom ett av motståndarnas två konmål. Är det ena konmålet stängt, byt till det andra.","points":["Våga driva","Titta efter det öppna målet","Hjälp till i försvaret","Ha roligt"],"min":6,"max":8,"fmt":"3 mot 3","kit":{"a":3,"b":3,"j":0,"gk":0,"goals":0,"cones":8,"balls":4,"players":6}},"svb23200":{"name":"Spel 5 mot 5 – skjut ner bollarna","org":"Plan för spelformen 5 mot 5 eller mindre. Tre koner med en boll på varje kortlinje. Bollar, västar och koner.","rules":"Spel 5 mot 5. Mål görs genom att skjuta ner bollarna från konerna på motståndarnas kortlinje. Varje nedskjuten boll ger en poäng. När alla tre är nere börjar en ny match.","points":["Sikta noga","Spela fram till ett bra läge","Försvara konerna","Byt sida"],"min":10,"max":10,"fmt":"5 mot 5","kit":{"a":5,"b":5,"j":0,"gk":0,"goals":0,"cones":6,"balls":6,"players":10}},"svb23201":{"name":"Spel 7 mot 7 – mål efter inlägg räknas dubbelt","org":"Plan för spelformen 7 mot 7 med två mål och målvakter. Bollar, västar och koner.","rules":"Vanligt spel 7 mot 7 med målvakter. Lagen försöker spela ut bollen till kanten och slå in den mot mål. Mål efter inlägg från kanten ger två mål.","points":["Spela ut till kanten","Fyll straffområdet","Inlägg i fart","Avsluta direkt"],"min":14,"max":14,"fmt":"7 mot 7","kit":{"a":6,"b":6,"j":0,"gk":2,"goals":2,"cones":8,"balls":6,"players":14}},"svb23484":{"name":"Barnen väljer lek – tre stationer","org":"Tre stationer med koner, till exempel kull med boll, bollstafett och skjuta på konmål. Bollar och koner.","rules":"Tränaren visar de tre lekarna. Barnen driver sin boll till den station de väljer och leker där. Vid signal byter alla till nästa station, så att alla får prova allt. Låt barnen föreslå regler.","points":["Välj själv","Ha roligt","Boll vid foten","Byt vid signal"],"min":6,"max":18,"fmt":"Lekstationer","kit":{"a":6,"b":0,"j":0,"gk":0,"goals":0,"cones":12,"balls":6,"players":6}},"svb240":{"name":"Skott mot varandra – tillbaka på tre sekunder","org":"Två barn och två mål, eller konmål, mitt emot varandra 14–18 meter isär. Bollar.","rules":"A spelar fram bollen och skjuter mot B. B räddar, spelar fram bollen och skjuter mot A, som hunnit tillbaka till sitt mål. Variant: A rullar bollen mot B som skjuter mot A.","points":["Snabbt tillbaka i målet","Grundposition innan skottet","Fånga eller styr ut","Skjut med vristen"],"min":2,"max":2,"fmt":"1 mot 1 med två mål","kit":{"a":2,"b":0,"j":0,"gk":0,"goals":2,"cones":4,"balls":4,"players":2}},"svb241":{"name":"Tunnelkull – jägarna dribblar också","org":"Yta cirka 20 × 15 meter med koner i hörnen. En boll per barn och västar till jägarna.","rules":"Alla driver runt sina bollar. Ett till tre barn är jägare och dribblar också. Den som blir kullad ställer sig bredbent och kastar och fångar sin egen boll. Kompisarna befriar den kullade genom att spela bollen mellan benen – en tunnel. Byt jägare efter en stund.","points":["Titta upp när du dribblar","Små touchar nära foten","Kasta och fånga högt","Befria kompisen snabbt"],"min":8,"max":16,"fmt":"Lek: alla med boll","kit":{"a":10,"b":2,"j":0,"gk":0,"goals":0,"cones":4,"balls":12,"players":12}},"svb243":{"name":"Lek: tusenfotingen med boll","org":"Grupper om fem barn med var sin boll. Ett barn i varje grupp är ledare.","rules":"Gruppen driver runt på ett led efter ledaren och härmar det ledaren gör med bollen. På tränarens signal ställer sig ledaren sist, och den nya ledaren hittar på en annan rörelse.","points":["Bollen nära foten","Lagom avstånd till den framför","Titta upp – följ ledaren","Ledaren: hitta på nytt"],"min":5,"max":30,"fmt":"Lek: grupper om fem","kit":{"a":5,"b":0,"j":0,"gk":0,"goals":0,"cones":4,"balls":5,"players":5}},"svb244":{"name":"Smålagsspel 3 mot 3 – dribbla på motståndarnas halva","org":"Spelplan 20 × 25 meter med fyra små mål, två på varje kortsida, och en markerad mittlinje. Spel 3 mot 3.","rules":"Lagen anfaller mot två mål och försvarar två mål. Någon måste först dribbla förbi en motspelare på motståndarnas planhalva innan laget får göra mål.","points":["Utmana på motståndarnas halva","Finta åt ena hållet – gå åt andra","Använd båda målen","Avsluta snabbt efter dribblingen"],"min":6,"max":8,"fmt":"3 mot 3, fyra små mål","kit":{"a":3,"b":3,"j":0,"gk":0,"goals":4,"cones":4,"balls":6,"players":6}},"svb245":{"name":"Dribbla och avsluta – försvararen får hjälp vid bollvinst","org":"Yta 20 × 10 meter med två mål och målvakter. Två led, ett vid varje mål.","rules":"A dribblar förbi B och avslutar mot målvakt 1. Vinner B bollen anfaller B mot målvakt 2 tillsammans med nästa i ledet, mot A. Byt sida efter avslutat anfall. Sedan dribblar C förbi D.","points":["Fart mot försvararen","Finta – sedan förbi","Avsluta direkt efter dribblingen","Försvararen: vinn bollen – spela med kamraten"],"min":6,"max":8,"fmt":"Avslut: 4 + 2 MV","kit":{"a":2,"b":2,"j":0,"gk":2,"goals":2,"cones":4,"balls":6,"players":6}},"svb246":{"name":"Smålagsspel 3 mot 3 – poäng för dribbling","org":"Spelplan 25 × 20 meter med två mål och målvakter. Spel 3 mot 3.","rules":"Spel 3 mot 3. Någon i laget måste dribbla förbi en motspelare innan laget får göra mål. Dribbling förbi: en poäng. Mål efter dribbling: tre poäng.","points":["Utmana – fart mot motspelaren","Finta – få motspelaren att flytta vikten","Förbi – öka farten","Avsluta efter dribblingen"],"min":8,"max":10,"fmt":"3 mot 3 + 2 MV","kit":{"a":3,"b":3,"j":0,"gk":2,"goals":2,"cones":4,"balls":6,"players":8}},"svb249":{"name":"Vända vid konerna – passiva försvarare","org":"Yta 25 × 20 meter med utspridda koner. Åtta barn med var sin boll och två passiva försvarare.","rules":"Barnen driver bollen mot olika koner och vänder. Kommer en försvarare emot dig vänder du bort från försvararen. Byt försvarare efter en minut.","points":["Bromsa före vändningen","Vänd med insida, utsida eller sula","Fart ut ur vändningen","Titta upp – var är det ledigt?"],"min":8,"max":12,"fmt":"Färdighet: 8 + 2","kit":{"a":8,"b":2,"j":0,"gk":0,"goals":0,"cones":8,"balls":8,"players":10}},"svb251":{"name":"Smålagsspel 3 mot 3 – driv in i ett nytt mål","org":"Spelplan 20 × 20 meter med fyra konmål, ett på varje sida. Spel 3 mot 3.","rules":"Lagen gör mål genom att driva in bollen i valfritt konmål. Laget som gjorde mål behåller bollen och ska nu göra mål i ett annat konmål.","points":["Vänd bort från pressen","Titta upp – vilket mål är öppet?","Driv med fart genom målet","Byt mål snabbt"],"min":6,"max":8,"fmt":"3 mot 3, fyra konmål","kit":{"a":3,"b":3,"j":0,"gk":0,"goals":0,"cones":8,"balls":6,"players":6}},"svb252":{"name":"Vända vid mittkonen – passa sista biten","org":"Yta 15 × 15 meter. Fyra par vid kvadratens hörn med en boll per par och fyra koner nära mitten.","rules":"A driver bollen till konen, vänder 180 grader och driver tillbaka halvvägs. Sedan passar A till B, som tar emot och upprepar. Vänd åt både höger och vänster.","points":["Bromsa före konen","Vänd med insida eller utsida","Fart ut ur vändningen","Passa på kamratens fot"],"min":8,"max":12,"fmt":"Färdighet: 4 par","kit":{"a":8,"b":0,"j":0,"gk":0,"goals":0,"cones":8,"balls":4,"players":8}},"svb256":{"name":"Smålagsspel 3 mot 3 – vänd och byt anfallsmål","org":"Spelplan 25 × 20 meter med fyra små mål, två på varje kortsida. Spel 3 mot 3.","rules":"Lagen anfaller mot två mål och försvarar två mål. Mål: en poäng. Mål efter att laget först gått mot ena målet och sedan vänt till det andra: två poäng.","points":["Vänd när det är stängt","Titta upp innan du vänder","Snabb vändning – fart ut","Försvara båda målen"],"min":6,"max":8,"fmt":"3 mot 3, fyra små mål","kit":{"a":3,"b":3,"j":0,"gk":0,"goals":4,"cones":4,"balls":6,"players":6}},"svb257":{"name":"Lek: rävarna i hönsgården – tåtouch för att komma tillbaka","org":"Yta 25 × 20 meter (hönsgården). Åtta rävar med var sin boll och två bönder utan boll.","rules":"Rävarna driver runt i hönsgården. Bönderna jagar bort rävarna genom att sparka ut bollarna. Bortjagad räv hämtar bollen, gör tio tåtouchar utanför och kommer tillbaka in. Byt bönder efter två minuter.","points":["Skydda bollen med kroppen","Titta upp – var är bönderna?","Vänd bort från bonden","Snabba tåtouchar"],"min":8,"max":20,"fmt":"Lek: 8 rävar + 2 bönder","kit":{"a":8,"b":2,"j":0,"gk":0,"goals":0,"cones":4,"balls":8,"players":10}},"svb258":{"name":"Lek: rätt antal kroppsdelar – med boll","org":"Alla barn med var sin boll i ett begränsat område med koner i hörnen.","rules":"Barnen driver runt i området. När tränaren ropar en siffra mellan ett och fem stannar barnen med sulan på bollen och har så många kroppsdelar i marken som siffran säger. Sulan på bollen räknas.","points":["Bollen nära foten","Titta upp – lyssna på siffran","Stanna snabbt med sulan","Hitta på egna lösningar"],"min":4,"max":30,"fmt":"Lek: alla barn","kit":{"a":6,"b":0,"j":0,"gk":0,"goals":0,"cones":4,"balls":6,"players":6}},"svb259":{"name":"Snabbt avslut 3 mot 2 – sex sekunder","org":"Spelplan 20 × 20 meter med ett mål och målvakt på ena sidan och två konmål på den andra. Spel 3 mot 2.","rules":"Det anfallande laget ska komma till avslut inom sex sekunder. Vinner försvararna bollen ställer de om och gör snabbt mål i konmålen. Byt uppgifter.","points":["Fart framåt direkt","Utnyttja den fria spelaren","Avsluta när du ser målet","Försvararna: ställ om direkt"],"min":6,"max":8,"fmt":"3 mot 2 + MV","kit":{"a":3,"b":2,"j":0,"gk":1,"goals":1,"cones":4,"balls":6,"players":6}},"svb260":{"name":"Skjuta efter snettpassning förbi passiv försvarare","org":"Två mål på 20 meters avstånd med målvakter. Två led med bollar, ett vid varje mål, och en passiv försvarare framför varje led.","rules":"A utmanar försvararen, spelar bollen snett framåt förbi och avslutar. Sedan gör B samma sak mot andra målet. Efter avslutet ställer sig anfallaren sist i det motsatta ledet. Byt försvarare och målvakt efter några minuter.","points":["Utmana – fart mot försvararen","Spela bollen snett förbi","Titta upp – var står målvakten?","Avsluta tidigt"],"min":8,"max":12,"fmt":"Avslut: 8 barn + 2 MV","kit":{"a":6,"b":2,"j":0,"gk":2,"goals":2,"cones":4,"balls":8,"players":10}},"svb262":{"name":"Smålagsspel 3 mot 3 – poäng för skott på mål","org":"Spelplan 25 × 20 meter med två mål och målvakter. Spel 3 mot 3.","rules":"Spel 3 mot 3. Lagen strävar efter att skjuta ofta. Skott på mål: en poäng. Mål: tre poäng. Byt målvakter efter några minuter.","points":["Skjut när du ser målet","Stödfoten bredvid bollen","Följ upp returen","Träffa målet – låga skott"],"min":8,"max":10,"fmt":"3 mot 3 + 2 MV","kit":{"a":3,"b":3,"j":0,"gk":2,"goals":2,"cones":4,"balls":6,"players":8}},"svb265":{"name":"Ta emot genom konporten","org":"Yta 10 × 6 meter per par. En konport, en meter bred, en bit framför mottagaren.","rules":"A passar bollen till B. B tar emot genom konporten med första touchen och passar tillbaka till A. Byt uppgift efter sex upprepningar.","points":["Möt bollen","Första touchen genom porten","Ta emot med insidan – mjukt","Passa tillbaka med andra touchen"],"min":2,"max":12,"fmt":"Färdighet: par","kit":{"a":6,"b":0,"j":0,"gk":0,"goals":0,"cones":12,"balls":3,"players":6}},"svb266":{"name":"Ta emot 3 mot 3 + 2 – jokrarna ett tillslag","org":"Spelplan 25 × 20 meter. Spel 3 mot 3 och två jokrar som alltid tillhör det bollhållande laget.","rules":"Laget med bollen håller bollen inom laget. Spelarna har minst två tillslag: ta emot och spela. Jokrarna spelar med ett tillslag. Byt uppgifter.","points":["Ta emot ut från kroppen","Första touchen mot fri yta","Jokrarna: tänk före","Gör dig spelbar igen"],"min":8,"max":12,"fmt":"3 mot 3 + 2 jokrar","kit":{"a":3,"b":3,"j":2,"gk":0,"goals":0,"cones":4,"balls":6,"players":8}},"svb276":{"name":"Ta bollen – tre bollar till fyra","org":"Yta 15 × 15 meter. Två lag om fyra. Lag A har tre bollar.","rules":"Lag B ska erövra bollarna och lag A ska återerövra dem, och så vidare. Räkna hur många bollar varje lag har efter en minut. Byt uppgifter.","points":["Skydda bollen med kroppen","Erövra – titta efter fri yta","Tappad boll: återerövra direkt","Rätt avstånd innan du går in"],"min":8,"max":12,"fmt":"Duell: 2 lag om 4","kit":{"a":4,"b":4,"j":0,"gk":0,"goals":0,"cones":4,"balls":3,"players":8}},"svb277":{"name":"Smålagsspel 1 mot 1 – snabb bollvinst ger dubbelt","org":"Spelplan 20 × 15 meter med två mål, målvakter och en markerad mittlinje. Spel 1 mot 1.","rules":"Målvakten i lag A rullar ut bollen till sin medspelare. Därefter spel 1 mot 1. Mål: en poäng. Mål direkt efter bollvinst: två poäng. Byt utespelare och målvakter efter mål eller viss tid.","points":["Rätt avstånd – sedan in","Vinn bollen framåt","Avsluta snabbt efter bollvinst","Anfallaren: skydda bollen"],"min":6,"max":8,"fmt":"1 mot 1 + 2 MV","kit":{"a":2,"b":2,"j":0,"gk":2,"goals":2,"cones":4,"balls":6,"players":6}},"svb278":{"name":"Ta bollen – löpduell från sidan","org":"Yta 20 × 10 meter. A och D på var sin kortsida, C i ytan och försvararen B vid en kon på långsidan.","rules":"A passar till C som driver mot motsatt mållinje. B springer in från sidan och försöker hindra C att passera linjen med bollen under kontroll. Vinner B bollen passar B till D, och sedan är det A som ska erövra. Byt uppgifter.","points":["Kom in snett – mellan bollen och linjen","Bromsa innan du tacklar","Bollhållaren: skydda med kroppen","Efter bollvinst – passa direkt"],"min":4,"max":8,"fmt":"Duell: 4 barn","kit":{"a":2,"b":2,"j":0,"gk":0,"goals":0,"cones":6,"balls":2,"players":4}},"svb279":{"name":"Smålagsspel 4 mot 4 – ta bollen och driv över mitten","org":"Spelplan 25 × 20 meter med två mål, målvakter och en markerad mittlinje. Spel 4 mot 4.","rules":"Spel 4 mot 4. Det försvarande laget ska hindra motståndarna från att komma till avslut. Bollvinst och drivning över mittlinjen: en poäng. Mål: två poäng.","points":["Pressa bollhållaren – stäng skottet","Täck bakom pressen","Vinn bollen – titta framåt","Driv direkt mot mittlinjen"],"min":10,"max":12,"fmt":"4 mot 4 + 2 MV","kit":{"a":4,"b":4,"j":0,"gk":2,"goals":2,"cones":4,"balls":6,"players":10}},"svb280":{"name":"Ta bollen – två erövrare och poäng för genombrott","org":"Yta 15 × 15 meter i tre zoner: A, B och C. Blått lag med bollar i zon A, två röda i zon B och två i zon C.","rules":"Blått driver in bollarna i zon B. De två röda erövrar och driver bollarna in i zon C. Blå som tar sig igenom till zon C får en poäng. Passningar är inte tillåtna. Byt erövrare efter varje runda och byt sedan uppgifter.","points":["Erövraren: rätt avstånd – sedan in","Blått: fart och fint","Skydda bollen med kroppen","Ingen passning – driv"],"min":8,"max":12,"fmt":"Duell: 4 mot 2","kit":{"a":4,"b":4,"j":0,"gk":0,"goals":0,"cones":8,"balls":8,"players":8}},"svb285":{"name":"Ta emot och passa – två bollar per lag","org":"Yta 20 × 15 meter. Två lag om fyra, numrerade 1–4, med två bollar per lag.","rules":"Lagen rör sig fritt i ytan och spelar bollarna i turordning 1–2–3–4 med två tillslag: ta emot och passa. Stegring: passa till en spelare i andra laget.","points":["Titta upp – var är nästa?","Ta emot ut från kroppen","Två tillslag","Gör dig spelbar igen direkt"],"min":8,"max":12,"fmt":"Färdighet: 2 lag om 4","kit":{"a":4,"b":4,"j":0,"gk":0,"goals":0,"cones":4,"balls":4,"players":8}},"svb286":{"name":"Smålagsspel 4 mot 4 + joker – vänd med första touchen","org":"Spelplan 30 × 20 meter med två mål och målvakter. Spel 4 mot 4 och en joker.","rules":"Spel 4 mot 4 plus joker. Mål: en poäng. Mål efter att målskytten tog emot och vände framåt med första touchen: två poäng.","points":["Kolla över axeln före mottagningen","Halvt rättvänd","Första touchen framåt","Avsluta snabbt"],"min":11,"max":12,"fmt":"4 mot 4 + joker + 2 MV","kit":{"a":4,"b":4,"j":1,"gk":2,"goals":2,"cones":4,"balls":6,"players":11}},"svb287":{"name":"Innelag passar – utelag driver i par","org":"Yta 20 × 20 meter. Två lag om fyra, numrerade 1–4. Innelaget i ytan med en boll, utelaget utanför med bollar.","rules":"Innelaget passar i nummerordning med två tillslag och räknar högt. Utelaget driver två åt gången en boll var runt ytan. När alla i utelaget är klara räknas innelagets passningar. Byt uppgifter.","points":["Två tillslag: ta emot – passa","Rör dig till fri yta innan bollen kommer","Driv med fart runt hörnen","Titta upp"],"min":8,"max":12,"fmt":"Färdighet: 2 lag om 4","kit":{"a":4,"b":4,"j":0,"gk":0,"goals":0,"cones":4,"balls":4,"players":8}},"svb290":{"name":"Markera – stoppa passningen till D","org":"Yta 15 × 10 meter. A och D på var sin kortsida, B och C i ytan.","rules":"A passar till B. C markerar B och ska hindra passningen till D, som rör sig längs linjen. Sedan omvänt: D passar till C och B markerar. Byt uppgifter.","points":["Nära när B får bollen","Mellan B och D","Låg och på tå","B: vänd bort från markeringen"],"min":4,"max":8,"fmt":"Duell: 4 barn","kit":{"a":3,"b":1,"j":0,"gk":0,"goals":0,"cones":4,"balls":2,"players":4}},"svb291":{"name":"Markera 1 mot 1 med vägg på långsidan","org":"Spelplan 25 × 15 meter med två mål och målvakter. Anfallare A, försvarare B och en väggspelare utanför långsidan.","rules":"Målvakt 1 rullar ut bollen till A, som markeras av B. A får spela vägg med väggspelaren. B försöker erövra bollen och göra mål. Bollvinst efter väggpassning: en extra poäng. Två nya kommer in och övningen vänder med utkast från målvakt 2.","points":["Mellan anfallaren och målet","Se både bollen och väggen","Kliv in när väggen passar tillbaka","Efter bollvinst – snabbt mot mål"],"min":7,"max":10,"fmt":"1 mot 1 + vägg + 2 MV","kit":{"a":2,"b":2,"j":1,"gk":2,"goals":2,"cones":4,"balls":6,"players":7}},"svb292":{"name":"Passa och följ – sex barn i femhörning","org":"Yta 15 × 15 meter med fem koner i en femhörning. Ett barn vid varje kon och två vid startkonen.","rules":"A passar till B och springer efter bollen till B:s kon. B tar emot, passar till C och följer efter, och så vidare runt femhörningen. Byt passningsriktning efter några minuter.","points":["Ta emot med foten längst bort","Följ bollen direkt efter passningen","Passa på rätt fot","Ropa när du är redo"],"min":6,"max":8,"fmt":"Färdighet: 6 barn","kit":{"a":6,"b":0,"j":0,"gk":0,"goals":0,"cones":5,"balls":2,"players":6}},"svb293":{"name":"Markera 2 + 1 mot 2 – uppgivaren går in","org":"Spelplan 25 × 20 meter med ett mål och målvakt. Uppgivaren A och anfallarna B och C mot försvararna D och E.","rules":"A passar till B eller C och går in i spelet. D och E markerar var sin anfallare och måste lösa den tredje tillsammans. Vinner försvararna bollen passar de till A. Byt uppgifter.","points":["Markera mellan motspelaren och målet","Prata – vem tar den fria?","Se både bollen och spelaren","Anfallarna: hitta den fria"],"min":6,"max":8,"fmt":"Duell: 3 mot 2 + MV","kit":{"a":3,"b":2,"j":0,"gk":1,"goals":1,"cones":4,"balls":6,"players":6}},"svb294":{"name":"Smålagsspel 3 mot 3 + 2 – inspel från kortsidan","org":"Spelplan 30 × 20 meter med två mål och målvakter. Spel 3 mot 3 och två jokrar vid kortsidorna som alltid spelar med bollhållande lag.","rules":"Spel 3 mot 3. Jokern vid kortsidan spelar med laget som har bollen, med ett tillslag. Mål efter inspel från jokern: två poäng. Annat mål: en poäng. Byt uppgifter och målvakter.","points":["Passa till fri spelare","Spring in mot mål när jokern får bollen","Jokern: ett tillslag","Avsluta direkt"],"min":10,"max":12,"fmt":"3 mot 3 + 2 jokrar + 2 MV","kit":{"a":3,"b":3,"j":2,"gk":2,"goals":2,"cones":4,"balls":6,"players":10}},"svb295":{"name":"Smålagsspel 4 mot 4 – markera och vinn poäng","org":"Spelplan 30 × 20 meter med två mål och målvakter. Spel 4 mot 4 där varje spelare markerar var sin motspelare.","rules":"Spel 4 mot 4. Varje spelare markerar sin motspelare när motståndarna har bollen. Vinner du bollen från din egen motspelare: en poäng till laget. Mål: två poäng.","points":["Mellan motspelaren och eget mål","Se både bollen och din spelare","Nära när han eller hon får bollen","Ställ om direkt efter bollvinst"],"min":10,"max":12,"fmt":"4 mot 4 + 2 MV","kit":{"a":4,"b":4,"j":0,"gk":2,"goals":2,"cones":4,"balls":6,"players":10}},"svb296":{"name":"Träffa bollen – skottlinje och egen bollhämtning","org":"Yta 20 × 20 meter med en skottlinje på varje sida, åtta meter från mitten. Två lag där alla har var sin boll. En avvikande boll i mitten.","rules":"Barnen passar sina bollar mot den avvikande bollen så att den rullar över motståndarnas mållinje: en poäng. Skjut bara bakom din skottlinje. Hämta din boll och driv tillbaka.","points":["Sikta med insidan","Stödfoten bredvid bollen","Titta upp innan du passar","Snabbt tillbaka till linjen"],"min":8,"max":16,"fmt":"Färdighet: 2 lag","kit":{"a":4,"b":4,"j":0,"gk":0,"goals":0,"cones":8,"balls":9,"players":8}},"svb297":{"name":"Spelbarhet och spelavstånd – försvarare som får bryta","org":"Yta 20 × 15 meter. Sex anfallare med tre bollar och två försvarare.","rules":"Anfallarna passar de tre bollarna mellan sig och gör sig spelbara för en bollhållare. Försvararna täcker bort anfallare utan boll och får bryta passningar. Bruten passning: passaren och försvararen byter uppgift.","points":["Titta upp innan du tar emot","Gör dig fri från försvararen","Lagom spelavstånd","Passa till den som är fri"],"min":8,"max":12,"fmt":"Färdighet: 6 + 2","kit":{"a":6,"b":2,"j":0,"gk":0,"goals":0,"cones":4,"balls":3,"players":8}},"svb304":{"name":"Spelbarhet 3 mot 3 + 2 – joker till joker","org":"Spelplan 25 × 20 meter. Spel 3 mot 3 och två jokrar, en på varje kortsida, som alltid spelar med bollhållande lag.","rules":"Laget med bollen försöker spela från ena jokern till den andra via minst två lagkamrater: en poäng. Sedan spelar laget mot andra hållet. Bollvinst: andra laget börjar räkna. Byt jokrar efter några minuter.","points":["Gör dig spelbar – fri yta","Lagom spelavstånd","Vänd spelet framåt när det går","Jokern: ett eller två tillslag"],"min":8,"max":12,"fmt":"3 mot 3 + 2 jokrar","kit":{"a":3,"b":3,"j":2,"gk":0,"goals":0,"cones":4,"balls":6,"players":8}},"svb305":{"name":"Spelbarhet 3 mot 1 – fem passningar i vinkel","org":"Fyra barn i en yta 12 × 8 meter. Tre anfallare och en försvarare.","rules":"Spel 3 mot 1. Anfallarna passar och gör sig spelbara i vinkel – inte rakt fram. Fem passningar i rad: en poäng. Bryter försvararen blir den som slog passningen ny försvarare.","points":["Spela i vinkel – inte i linje","Spelavstånd: inte för nära","Rör dig efter passningen","Försvararen: styr åt ett håll"],"min":4,"max":12,"fmt":"Färdighet: 3 mot 1","kit":{"a":3,"b":1,"j":0,"gk":0,"goals":0,"cones":4,"balls":3,"players":4}},"svb306":{"name":"Smålagsspel 3 mot 3 + 2 väggar – tre passningar","org":"Spelplan 30 × 20 meter med två mål och målvakter. Spel 3 mot 3 och två väggspelare utanför långsidorna som alltid spelar med bollhållande lag.","rules":"Spel 3 mot 3. Väggspelarna rör sig längs sin långsida och spelar med laget som har bollen. Mål efter minst tre passningar: två poäng. Byt väggar efter några minuter.","points":["Spelavstånd – inte för nära","Gör dig spelbar för bollhållaren","Använd väggen","Räkna passningarna högt"],"min":10,"max":12,"fmt":"3 mot 3 + 2 väggar + 2 MV","kit":{"a":3,"b":3,"j":2,"gk":2,"goals":2,"cones":4,"balls":6,"players":10}},"svb307":{"name":"Lek: tafatt – fri med bollen vid foten","org":"Obegränsat antal barn. Två jägare och två eller tre fotbollar. Yta cirka 20 × 20 m markerad med koner.","rules":"Två jägare försöker kulla de övriga genom att nudda dem. De övriga passar två eller tre fotbollar mellan sig längs marken. Den som har sulan på en fotboll kan inte bli kullad. Den som blir kullad blir ny jägare, och jägaren blir vanlig spelare. Avsluta med blandade rörelser: rulla bakåt, kullerbytta och twisthopp.","points":["Passa till den som är jagad","Ropa på bollen","Sulan på bollen – fri","Titta upp hela tiden"],"min":6,"max":30,"fmt":"Lek: alla barn","kit":{"a":6,"b":2,"j":0,"gk":0,"goals":0,"cones":4,"balls":2,"players":8}},"svb314":{"name":"Målvakt: fånga avslut – fem i rad","org":"Två barn och två mål på 5–8 meters avstånd. Bollar.","rules":"A skjuter till B, som fångar bollen. B skjuter tillbaka till A, som fångar, och så vidare. Varannan boll längs marken, varannan i midjehöjd. Fem i rad utan retur ger 1 poäng.","points":["Längs marken: händerna bakom bollen, fingrarna mot marken","Midjehöjd: korgen mot magen","Kroppen bakom bollen","Ingen retur – håll fast"],"min":2,"max":12,"fmt":"Duell: målvakt två och två","kit":{"a":2,"b":0,"j":0,"gk":0,"goals":2,"cones":2,"balls":4,"players":2}},"svb315":{"name":"Målvakt: kasta sig från knä – höger eller vänster","org":"Två barn och två mål på 5–8 meters avstånd. Bollar.","rules":"A står på knä med 90 grader i knäleden och rak rygg. B skjuter bollen vid sidan om A, till höger eller vänster i slumpvis ordning. A böjer överkroppen åt sidan och fångar bollen. A räknar fångster av sex, sedan byter de uppgift. Progression: kasta sig från stående.","points":["Rak rygg – titta på bollen","Fall åt sidan – inte bakåt","Båda händerna på bollen","Upp snabbt igen"],"min":2,"max":12,"fmt":"Duell: målvakt två och två","kit":{"a":2,"b":0,"j":0,"gk":0,"goals":2,"cones":2,"balls":4,"players":2}},"svb316":{"name":"Spel 3 mot 3 med målvakter – räddningar ger poäng","org":"Åtta barn. Spelplan 25 × 20 m med två mål. Gör flera planer om ni är många.","rules":"Spel 3 mot 3 med målvakter. Mål ger laget 1 poäng och en räddning ger målvakten 1 poäng. Målvakten sätter igång spelet med ett utkast till en medspelare. Byt målvakt efter några minuter.","points":["Målvakten: grundposition – stå på tå","Kroppen bakom bollen","Kasta ut snabbt till fri medspelare","Utespelare: skjut när du har läge"],"min":8,"max":8,"fmt":"Smålagsspel: 3 + MV mot 3 + MV","kit":{"a":3,"b":3,"j":0,"gk":2,"goals":2,"cones":4,"balls":8,"players":8}},"svb317":{"name":"Målvakt: skott och räddning – två tillslag","org":"Två barn och två mål mitt emot varandra på 14–18 meters avstånd. Bollar.","rules":"A spelar fram bollen och skjuter mot B, med högst två tillslag. B räddar och spelar sedan fram bollen och skjuter mot A. Räddning ger målvakten 1 poäng och mål ger skytten 1 poäng. Alternativ: A rullar bollen mot B, som skjuter direkt.","points":["Skytten: spela fram – titta – skjut","Målvakten: kliv fram och gör dig stor","Kroppen bakom bollen","Snabbt upp och till nästa"],"min":2,"max":12,"fmt":"Duell: målvakt två och två","kit":{"a":2,"b":0,"j":0,"gk":0,"goals":2,"cones":2,"balls":4,"players":2}},"svb318":{"name":"Målvakt: fånga djupledspassningen i farten","org":"Lika många bollar som halva antalet barn. Yta 15–20 × 25–30 meter markerad med koner.","rules":"Hälften av barnen driver runt med var sin boll. Plötsligt ropar de namnet på en spelare utan boll och passar en djupledspassning framför hen. Spelaren springer ikapp, fångar bollen med målvaktsgrepp, lägger ner den och driver vidare. Den som passade blir spelare utan boll.","points":["Ropa namnet först","Passa framför – i farten","Fånga med båda händerna","Lägg ner och driv vidare"],"min":6,"max":20,"fmt":"Lek: alla barn","kit":{"a":6,"b":0,"j":0,"gk":0,"goals":0,"cones":4,"balls":3,"players":6}},"svb319":{"name":"2 mot 1 med målvakt – väggpass ger dubbelt","org":"Fyra barn. Spelplan cirka 20 × 15 meter med två mål (eller konmål).","rules":"A och B anfaller mot C, och D är målvakt. A och B spelar sig fram till friläge för att avsluta. Mål efter väggpassning ger 2 poäng. Efter avslutat anfall eller brytning vänder övningen: C och D anfaller mot B, och A är målvakt.","points":["Väggpassning förbi försvararen","Spring direkt efter passningen","Avsluta tidigt i friläget","Målvakten: gå ut och möt"],"min":4,"max":8,"fmt":"Smålagsspel: 2 mot 1 + MV","kit":{"a":2,"b":2,"j":0,"gk":0,"goals":2,"cones":4,"balls":6,"players":4}},"svb320":{"name":"Målvakt: avstyr dribblingen – ta bollen med händerna","org":"Fyra barn och två mål på 10–15 meters avstånd. Bollar.","rules":"A försöker dribbla förbi B och göra mål. B möter A och försöker ta bollen med händerna. Tar B bollen får hen 1 poäng, och dribbling förbi med mål ger A 2 poäng. A backar tillbaka till sitt mål och B utmanar C, och så vidare.","points":["Gå ut i rätt ögonblick","Låg position – händerna nära marken","Kasta dig mot bollen, inte mot benen","Anfallaren: finta och ändra riktning"],"min":4,"max":8,"fmt":"Duell: målvakt mot anfallare","kit":{"a":2,"b":2,"j":0,"gk":0,"goals":2,"cones":4,"balls":6,"players":4}},"svb321":{"name":"Djupledsspel – målvakten först till bollen","org":"Tio barn. Spelplan 35 × 25 m med två mål, delad i försvarszon, mittzon och anfallszon.","rules":"Spel 4 mot 4 i mittzonen. Mål görs genom att bollhållaren driver in i anfallszonen och avslutar i friläge. Motståndarna får inte följa med in i försvarszonen. Kommer målvakten först till bollen får hen 1 poäng. Byt målvakt efter några minuter. Alternativ: bollen passas in i zonen till en löpande spelare, och en försvarare får följa med.","points":["Målvakten: läs när bollen släpps för långt","Gå ut snabbt och bestämt","Ta bollen med händerna","Anfallaren: bollen nära foten"],"min":10,"max":10,"fmt":"Smålagsspel: 4 + MV mot 4 + MV","kit":{"a":4,"b":4,"j":0,"gk":2,"goals":2,"cones":8,"balls":8,"players":10}},"svb322":{"name":"Målvaktsmatch: friläge – gå ut och möt","org":"Fyra barn, två mål (eller konmål) på 15–20 meters avstånd. Bollar och koner.","rules":"Målvaktsmatch mellan A–B och C–D. A spelar bollen mot C. B följer bollen och måste avsluta innan bollen passerar mittlinjen. C går ut och möter, och en räddning utanför målområdet ger 1 poäng. Sedan spelar D bollen mot A och C avslutar. Variant: det är tillåtet att dribbla av målvakten före avslutet.","points":["Målvakten: gå ut i rätt ögonblick","Gör dig stor – stå på tå","Anfallaren: titta upp innan avslutet","Placera bollen"],"min":4,"max":8,"fmt":"Duell: målvaktsmatch två och två","kit":{"a":2,"b":2,"j":0,"gk":0,"goals":2,"cones":4,"balls":6,"players":4}},"svb323":{"name":"Spelbredd och speldjup – halvt rättvänd mottagning","org":"Fem barn. Yta 30 × 20 meter, bollar och koner.","rules":"A passar B, som tar emot och passar C. C passar A, som passar D, och D passar E. Sedan vänder övningen med start från E. Alla mottagningar halvt rättvända med första touchen framåt. Räkna hela kedjor på två minuter. Stegring: A–B–A–D–A, eller C möter men A passar E och C ger understöd.","points":["Halvt rättvänd – se både bollen och nästa","Första touchen framåt","Passa på rätt fot","Spelbredd och speldjup"],"min":5,"max":10,"fmt":"Passningsövning: 5 barn","kit":{"a":5,"b":0,"j":0,"gk":0,"goals":0,"cones":6,"balls":2,"players":5}},"svb324":{"name":"Smålagsspel 4 mot 4 + joker – passa genom målen","org":"Spelplan 30 × 30 meter med fyra konmål. Varje lag försvarar två mål och anfaller två. En joker spelar med bollhållande lag.","rules":"Spel 4 mot 4 plus joker. Passa genom ett av motståndarnas mål till en lagkamrat för en poäng. Byt sida i anfallet via en passning bakåt och gör mål i andra målet: två poäng.","points":["Spelbredd – använd hela planen","Speldjup – någon bakom bollen","Byt anfallsmål när ett stängs","Passa genom målet på fötterna"],"min":9,"max":12,"fmt":"4 mot 4 + joker","kit":{"a":4,"b":4,"j":1,"gk":0,"goals":0,"cones":8,"balls":6,"players":9}},"svb325":{"name":"Spelbarhet och speldjup: 3 mot 3 + 3 – tio passningar","org":"Yta 25 × 20 meter. Spel 3 mot 3 plus tre jokrar som alltid spelar med bollhållande lag: två längs sidorna och en fri inne i ytan.","rules":"Laget med bollen försöker göra tio passningar i rad. Jokrarna spelar med bollhållarna, högst två tillslag. Bollvinst: nu räknar andra laget från noll. Byt uppgifter efter några minuter.","points":["Gör dig spelbar – fri yta","Ge speldjup – inte i linje","Sidojokern: flytta med bollen","Två tillslag – tänk före"],"min":9,"max":12,"fmt":"3 mot 3 + 3 jokrar","kit":{"a":3,"b":3,"j":3,"gk":0,"goals":0,"cones":4,"balls":6,"players":9}},"svb327":{"name":"Lek: spegeln med frys","org":"Sex barn i tre par. Två kvadrater 5 × 5 meter med en gemensam sida. Ett par åt gången är aktivt, övriga väntar bakom.","rules":"Barnen står mitt emot varandra. Ledaren driver snabbt mellan konerna på sin halva och kamraten följer som en spegelbild. Sulan på bollen betyder frys. Byt par efter 10 sekunder. Nästa gång byter barnen uppgift.","points":["Titta på kamraten – inte bollen","Små touch – snabba riktningsbyten","Frys direkt","Ledaren: byt tempo"],"min":6,"max":12,"fmt":"Lek: tre par","kit":{"a":3,"b":3,"j":0,"gk":0,"goals":0,"cones":7,"balls":6,"players":6}},"svb329":{"name":"Lek: framåthoppande apa – hämta bollen","org":"Par med en boll. Startkon och kamraten med bollen åtta meter bort.","rules":"Sitt på huk med fötterna nära varandra. Flytta fram händerna med axelbredds avstånd och hoppa jämfota framåt. Framme hos kamraten: res dig, ta emot bollen och driv tillbaka till konen. Byt uppgift.","points":["Händerna först – sedan fötterna","Jämfota hopp","Bollen nära foten tillbaka","Heja på kamraten"],"min":4,"max":30,"fmt":"Lek: par","kit":{"a":3,"b":3,"j":0,"gk":0,"goals":0,"cones":6,"balls":3,"players":6}},"svb330":{"name":"Lek: bakåthoppande apa i par","org":"Par med en boll. En kon fem meter bakom den som hoppar. Kamraten står med bollen tio meter bort.","rules":"Sitt på huk med händerna snett framför kroppen. Håll kvar händerna i marken och hoppa bakåt med fötterna, sätt händerna närmare fötterna och upprepa. Vid konen: res dig, ta emot passningen och passa tillbaka. Byt uppgift.","points":["Händerna kvar i marken","Små hopp bakåt","Res dig snabbt – redo för bollen","Passa med insidan"],"min":4,"max":30,"fmt":"Lek: par","kit":{"a":3,"b":3,"j":0,"gk":0,"goals":0,"cones":6,"balls":3,"players":6}},"svb331":{"name":"Lek: skorpionvändning med boll","org":"Alla barn med var sin boll i en yta med utspridda koner.","rules":"Stå på alla fyra bredvid bollen. Lyft ena benet och sträck det uppåt-bakåt, lyft motsvarande arm och rotera så att magen vänds uppåt. Tillbaka och upprepa åt andra hållet. Driv sedan bollen till en ny kon och gör om vändningen där.","points":["Lugn rörelse – kontroll","Båda sidor","Bollen nära foten mellan konerna","Titta upp – var finns en ledig kon?"],"min":4,"max":30,"fmt":"Lek: alla barn","kit":{"a":6,"b":0,"j":0,"gk":0,"goals":0,"cones":8,"balls":6,"players":6}},"svb332":{"name":"Lek: grodhoppsstafett","org":"Lag om tre barn i led. En kon tio meter framför varje lag och en tränare med boll vid konerna.","rules":"Sitt på huk med händerna i marken. Flytta fram händerna och hoppa fram med fötterna. Vid konen får barnet en boll, driver tillbaka och passar till nästa, som lämnar bollen till tränaren och hoppar iväg. Laget är klart när alla har hoppat.","points":["Händerna först – sedan fötterna","Korta, snabba hopp","Bollen nära foten tillbaka","Passa med insidan"],"min":6,"max":30,"fmt":"Lek: lag om tre","kit":{"a":3,"b":3,"j":0,"gk":0,"goals":0,"cones":2,"balls":2,"players":6}},"svb333":{"name":"Smålagsspel 4 mot 4 + joker – tre mål att anfalla","org":"Spelplan 40 × 30 meter med sex konmål: ett på varje kortsida och två på varje långsida på offensiv planhalva.","rules":"Lagen gör mål genom att driva bollen genom ett av de tre målen på offensiv planhalva. Kortsidans mål: två poäng. Långsidornas mål: en poäng. Jokern spelar alltid med laget som har bollen.","points":["Ge speldjup framåt när bollhållaren är rättvänd","Ge speldjup bakåt från sidan","Trångt? Rör dig mot fri yta","Byt anfallsmål när det stängs"],"min":9,"max":12,"fmt":"4 mot 4 + joker","kit":{"a":4,"b":4,"j":1,"gk":0,"goals":0,"cones":14,"balls":6,"players":9}},"svb334":{"name":"Parfotboll – båda i paret rör bollen","org":"Tolv barn i par. Spelplan cirka 25 × 20 m med två små mål.","rules":"Spel 3 par mot 3 par där varje par håller varandra i händerna. Släpper paret händerna går bollen över till motståndarna. Mål där båda i paret rört bollen ger 2 poäng.","points":["Prata med din partner","Spring i samma takt","Passa till partnern","Titta upp – var är målet?"],"min":12,"max":12,"fmt":"Smålagsspel: 3 par mot 3 par","kit":{"a":6,"b":6,"j":0,"gk":0,"goals":2,"cones":4,"balls":6,"players":12}},"svb335":{"name":"Väggspel förbi passiv försvarare – genom konport","org":"Yta 30 × 20 meter med två banor. I varje bana: en bollhållare, en passiv försvarare, en väggspelare vid sidan, en konport och en mottagare i bortre änden.","rules":"A driver mot försvararen och passar till väggen C, som spelar direkt tillbaka framför A. A driver genom konporten och passar till E. E vänder och gör samma sak åt andra hållet. Byt uppgifter efter några minuter.","points":["Utmana försvararen","Väggen: ett tillslag","Driv genom porten med fart","Passa på rätt fot"],"min":8,"max":12,"fmt":"Färdighet: 8 barn","kit":{"a":6,"b":2,"j":0,"gk":0,"goals":0,"cones":8,"balls":2,"players":8}},"svb336":{"name":"Smålagsspel 2 mot 2 + joker – väggspel med jokern","org":"Spelplan 25 × 20 meter med två mål och målvakter. Spel 2 mot 2 och en joker som alltid tillhör det bollhållande laget.","rules":"Spel 2 mot 2 plus joker. För att mål ska räknas måste laget först göra ett väggspel. Väggspel med jokern ger dubbla poäng. Byt joker och målvakt efter varje period.","points":["Utmana motspelaren först","Jokern: gör dig spelbar","Passa vid rätt tillfälle","Avsluta direkt"],"min":7,"max":9,"fmt":"2 mot 2 + joker + 2 MV","kit":{"a":2,"b":2,"j":1,"gk":2,"goals":2,"cones":4,"balls":6,"players":7}},"svb337":{"name":"Väggspel genom två zoner","org":"Yta 30 × 20 meter delad i två zoner. Fyra anfallare med två bollar och två försvarare, en i varje zon. Väggspelarna står vid sidan av zonerna.","rules":"Bollhållaren utmanar försvararen i första zonen och spelar vägg med en medspelare vid sidan. Samma sak i andra zonen. Driv över slutlinjen för en poäng. Byt försvarare efter två minuter.","points":["Utmana – lura försvararen","Passa inte för tidigt, inte för sent","Väggen spelar framför bollhållaren","Fart efter väggen"],"min":6,"max":12,"fmt":"Färdighet: 4 + 2 försvarare","kit":{"a":4,"b":2,"j":0,"gk":0,"goals":0,"cones":8,"balls":2,"players":6}},"svb338":{"name":"Smålagsspel: väggspel med ett tillslag","org":"Åtta barn. Spelplan 30 × 20 meter med två mål.","rules":"Spel 3 mot 3 med målvakter. Mål ger 1 poäng och väggspel med ett tillslag ger 1 poäng. Mål direkt efter ett väggspel med ett tillslag ger 3 poäng.","points":["Passa och spring direkt","Väggen: ett tillslag i farten","Avsluta direkt efter väggen","Prata – ropa på bollen"],"min":8,"max":8,"fmt":"Smålagsspel: 3 + MV mot 3 + MV","kit":{"a":3,"b":3,"j":0,"gk":2,"goals":2,"cones":4,"balls":8,"players":8}},"svb339":{"name":"Väggspel 1 mot 1 med vägg – målvakt i målen","org":"Två lag om fyra och två målvakter. Två mål på 30 meters avstånd. Lagen står i led vid var sin sida av mittlinjen.","rules":"Bollhållaren i lag A utmanar en försvarare från lag B och får hjälp av en väggspelare. Efter avslutat anfall startar lag B. Bollhållaren blir försvarare, väggen ställer sig sist i ledet och försvararen blir vägg. Flest poäng under viss tid vinner.","points":["Utmana försvararen först","Väggen: halvt rättvänd","Passa vid rätt tillfälle","Avsluta direkt efter väggen"],"min":8,"max":12,"fmt":"Färdighet: 8 barn + 2 MV","kit":{"a":4,"b":4,"j":0,"gk":2,"goals":2,"cones":4,"balls":6,"players":10}},"svb341":{"name":"Lek: vem är rädd för...? – kullade på mittlinjen","org":"Alla barn med var sin boll vid ena kortsidan av en rektangel. En jagare i mitten. Mittlinje markerad med koner.","rules":"Jagaren i mitten ropar \"Vem är rädd för mig?\" och gruppen svarar \"Inte jag!\". Barnen driver bollen över till andra kortsidan och jagaren kullar så många som möjligt. De kullade ställer sig på mittlinjen och kullar i sidled. Sist kullad vinner.","points":["Bollen nära foten","Titta upp – var finns luckan?","Ändra fart och riktning","Jagarna: samarbeta"],"min":6,"max":30,"fmt":"Lek: alla barn","kit":{"a":6,"b":1,"j":0,"gk":0,"goals":0,"cones":4,"balls":6,"players":7}},"svb342":{"name":"Lek: stafett zick-zack – alla med boll","org":"Lag om sex barn med en boll var. Barnen står på armlängds avstånd i kö.","rules":"Det sista barnet driver sin boll zick-zack mellan kamraterna och ställer sig först i kön. Då startar nästa, och så vidare. De som står i kön har sulan på sin boll. Laget är klart när alla har sina ursprungliga positioner.","points":["Små touch runt kamraterna","Titta upp","Sulan på bollen i kön","Heja på varandra"],"min":12,"max":24,"fmt":"Lek: lag om sex","kit":{"a":6,"b":6,"j":0,"gk":0,"goals":0,"cones":4,"balls":12,"players":12}},"svb34246":{"name":"Futsal: hög press 4 mot 4 med joker bakåt","org":"Två målvakter, två lag om fyra och en joker. Plan cirka 40 × 20 m med två mål.","rules":"Målvakten rullar ut till en medspelare på egen planhalva. Tre försvarare pressar högt och den fjärde markerar pivoten. Anfallarna får spela via jokern och ska nå pivoten. Bollvinst och mål inom fem sekunder ger 2 poäng, annars 1 poäng.","points":["Utgångspositioner: stäng passningen till pivoten","Kort avstånd mellan försvararna","Pressa med kroppen snett – styr åt ett håll","Avsluta snabbt efter bollvinst"],"min":9,"max":13,"fmt":"Futsal: 4 mot 4 + joker, 2 MV","kit":{"a":4,"b":4,"j":1,"gk":2,"goals":2,"cones":6,"balls":8,"players":11}},"svb343":{"name":"Lek: kompis kom och hjälp – med boll","org":"Två till tre jägare utan boll. Övriga dribblar en boll var. Yta cirka 20 × 20 m.","rules":"Jägarna försöker kulla de andra. Man klarar sig genom att ta en kamrat i handen och bilda par, med bollarna kvar vid fötterna. Jägarna kan räkna ut ett par genom att slå fem slag på deras ryggar, och då måste paret skiljas. Den som blir kullad lämnar sin boll och blir ny jägare.","points":["Bollen nära foten","Titta upp – var är jägarna?","Ropa på en kompis","Snabba riktningsändringar"],"min":8,"max":20,"fmt":"Lek: alla spelare","kit":{"a":8,"b":2,"j":0,"gk":0,"goals":0,"cones":4,"balls":8,"players":10}},"svb344":{"name":"Lek: förstenad på tid – med boll","org":"Två lag. Det ena laget dribblar varsin boll. Yta cirka 20 × 20 m.","rules":"Det ena laget kullar – förstenar – det andra. Den som blir kullad står still med sulan på bollen. En kamrat väcker hen genom att dribbla ett varv runt hen. När alla är förstenade byter lagen uppgift. Vilket lag förstenade alla på kortast tid?","points":["Bollen nära foten","Titta upp","Hjälp en förstenad kamrat","Jägarna: samarbeta"],"min":8,"max":20,"fmt":"Lek: två lag","kit":{"a":6,"b":4,"j":0,"gk":0,"goals":0,"cones":4,"balls":6,"players":10}},"svb345":{"name":"Lek: bollstafett i sicksack – passa längs marken","org":"Lag om fyra till sex spelare med en boll per lag. Spelarna står i sicksack med två till tre meters mellanrum. Koner markerar första och sista plats.","rules":"Nummer ett passar med insidan till nummer två, som passar till nummer tre, och så vidare i sicksack. Den sista spelaren driver bollen fram längs utsidan och ställer sig först. Resten tar ett steg bakåt. Laget är klart när alla har varit först och står på sina ursprungliga platser.","points":["Insidan – stödjebenet mot målet","Ta emot och passa vidare snabbt","Små touch när du driver","Ropa när bollen kommer"],"min":8,"max":12,"fmt":"Lek: lag om 4–6","kit":{"a":5,"b":5,"j":0,"gk":0,"goals":0,"cones":4,"balls":2,"players":10}},"svb348":{"name":"Lek: stafettormen – slalom runt tre koner","org":"Lag om fyra barn. Tre bollar per lag och tre koner i rad framför varje lag.","rules":"Barnen står på led och håller tre bollar mellan sig genom att trycka dem mot sin egen mage och den framförvarandes rygg. Händerna får inte användas. Ormen går slalom runt de tre konerna och tillbaka. Tappar laget en boll stannar det, sätter fast bollen igen och börjar om från senaste konen.","points":["Gå i samma takt","Prata med varandra","Korta steg i svängarna","Tryck lagom – inte för hårt"],"min":8,"max":16,"fmt":"Lek: lag om fyra","kit":{"a":4,"b":4,"j":0,"gk":0,"goals":0,"cones":6,"balls":6,"players":8}},"svb349":{"name":"Lek: stafett över–under – med bollhämtning","org":"Lag om fem barn på cirka två meters avstånd i led. Vartannat står bredbent, vartannat som bock. En kon och en tränare med boll fem meter framför ledet.","rules":"Den sista i ledet kryper under de bredbenta och hoppar över bockarna. Vid konen får barnet bollen av tränaren, driver runt konen och passar tillbaka. Sedan ställer det sig först i ledet och nästa startar. Laget är klart när alla har sina ursprungliga platser.","points":["Smidig under – spänst över","Bollen nära foten runt konen","Passa med insidan tillbaka","Heja på varandra"],"min":10,"max":25,"fmt":"Lek: lag om fem","kit":{"a":5,"b":0,"j":0,"gk":0,"goals":0,"cones":2,"balls":1,"players":5}},"svb350":{"name":"Lek: stafett-tafatt – kulla med passning","org":"Två lag om fem. Röda laget står på led, blåa laget rör sig fritt i en yta bredvid. En fotboll.","rules":"Det första barnet i röda laget dribblar ut och kullar någon i blåa laget genom att träffa fötterna med en passning. Hen hämtar bollen, dribblar tillbaka och lämnar över till nästa. Tränaren tar tiden tills alla i röda laget har kullat. Sedan byter lagen uppgift. Snabbast vinner.","points":["Passa med insidan – sikta på fötterna","Bollen nära foten tillbaka","Blått: titta upp och flytta dig","Heja på laget"],"min":10,"max":10,"fmt":"Lek: två lag om fem","kit":{"a":5,"b":5,"j":0,"gk":0,"goals":0,"cones":4,"balls":2,"players":10}},"svb351":{"name":"Lek: röd och blå – dribbla hem","org":"Två lag om fyra som står på två linjer med ansiktena mot varandra. Varje lag har ett bo bakom sig. Det flyende laget har en boll var.","rules":"Ropar tränaren röd dribblar det blåa laget hem till sitt bo, och det röda laget kullar så många som möjligt. Varje kullad eller tappad boll ger 1 poäng. Ny uppställning och nytt rop. Efter lika många löpningar för båda lagen summeras poängen.","points":["Reagera direkt på ropet","Bollen nära foten i full fart","Titta upp – var är jägarna?","Jägarna: välj en och följ hen"],"min":8,"max":16,"fmt":"Lek: två lag om fyra","kit":{"a":4,"b":4,"j":0,"gk":0,"goals":0,"cones":8,"balls":4,"players":8}},"svb352":{"name":"Lek: alla bär alla – med bollen på magen","org":"Lag om minst fem barn och en kon framför varje lag. En boll per lag.","rules":"Fyra barn bär det femte, rundar konen och tar sig tillbaka. Den som bärs ligger horisontellt med magen uppåt, är spänd och håller bollen på magen. Tappas bollen stannar laget och lägger tillbaka den. När alla har blivit burna är stafetten slut.","points":["Lyft tillsammans – räkna till tre","Gå i samma takt","Den som bärs: spänd kropp","Säkerhet före fart"],"min":10,"max":20,"fmt":"Lek: lag om minst fem","kit":{"a":5,"b":5,"j":0,"gk":0,"goals":0,"cones":2,"balls":2,"players":10}},"svb353":{"name":"Lek: jägarboll på två fält – passa längs marken","org":"Två lag. Spelplan delad med en mittlinje och ett fängelse bakom varje fält.","rules":"Lagen står på varsitt fält och passar bollen längs marken med insidan för att träffa motståndarnas fötter. Den som blir träffad går till fängelset bakom motståndarnas fält och kan träffa därifrån. Laget som först får alla motståndare i fängelset vinner.","points":["Insidan – sikta på fötterna","Titta upp innan passningen","Hoppa undan i tid","Samarbeta – passa till en lagkamrat"],"min":8,"max":20,"fmt":"Lek: två lag","kit":{"a":5,"b":5,"j":0,"gk":0,"goals":0,"cones":6,"balls":2,"players":10}},"svb35673":{"name":"Futsal MV: tillbakaspel, förflyttning och dubbelräddning","org":"Två målvakter och en målvaktstränare. Yta cirka 7 × 7 m med ett mål och bollar hos tränaren.","rules":"Mv1 startar mitt i målet och flyttar till ena stolpen. Mv2 passar, Mv1 spelar tillbaka med ett tillslag och förflyttar sig till andra halvan. Tränaren skjuter – Mv1 räddar och tar direkt ett andra skott mot motsatt halva. Byt efter tre repetitioner.","points":["Passa med träff mitt på bollen","Tyngden på främre delen av fötterna","Snabba sidledssteg – korsa inte benen","Upp i grundposition direkt efter första räddningen"],"min":2,"max":6,"fmt":"Futsal MV: 2 målvakter + tränare","kit":{"a":0,"b":0,"j":0,"gk":2,"goals":1,"cones":4,"balls":8,"players":2}},"svb35684":{"name":"Futsal: spliträddning med rörlig skymmare","org":"Två målvakter och målvaktstränaren. Yta cirka 7 × 7 m med ett mål och tre skottkoner.","rules":"Mv1 står något framför mållinjen. Mv2 skymmer sikten och rör sig i sidled, och kliver undan precis innan skottet. Tränaren skjuter låga skott från någon av de tre konerna, i mitten eller vid sidan av målvakten, och Mv1 räddar med benen i en split. Byt efter åtta skott. Variant: Mv1 kastar sig och stöter bort bollen med händerna.","points":["Låg tyngdpunkt och vikten på främre delen av foten","Spliträddning: fäll ut benet längs marken mot bollen","Håll händerna aktiva bredvid kroppen","Upp snabbt efter räddningen"],"min":2,"max":4,"fmt":"Futsal-målvakter, spliträddning","kit":{"a":1,"b":0,"j":0,"gk":1,"goals":1,"cones":6,"balls":6,"players":2}},"svb35687":{"name":"Futsal: dubbel räddning – palma och flytta","org":"Två målvakter och målvaktstränaren. Yta cirka 7 × 7 m med ett mål.","rules":"Mv1 står något framför mållinjen. Mv2 kastar eller skjuter mot ett förutbestämt hörn och Mv1 palmar bollen utåt. Direkt efter kastar tränaren en andra boll mot motsatt hörn, och Mv1 flyttar i sidled och fångar. Byt efter sex dubbla räddningar. Variant: djupare grundposition.","points":["Palma bollen utåt, bort från målet","Upp snabbt efter första räddningen","Sidledsförflyttning utan korsade ben","Fånga med händerna bakom bollen"],"min":2,"max":4,"fmt":"Futsal-målvakter, dubbel räddning","kit":{"a":1,"b":0,"j":0,"gk":1,"goals":1,"cones":4,"balls":6,"players":2}},"svb35701":{"name":"Futsal boxplay – snabbt mål i tomma målet","org":"Spelplan cirka 20 × 20 meter med ett mål med målvakt och ett tomt mål. Två lag, fem anfallare mot fyra försvarare och en målvakt. Bollar, koner och västar.","rules":"Det anfallande laget anfaller med fem utespelare. Kommer laget till avslut startar det ett nytt anfall. Vinner försvararna bollen och gör mål i det tomma målet byter lagen uppgift. Mål inom fem sekunder efter bollvinsten räknas dubbelt. Avsluta med kort återkoppling: vad, varför och hur.","points":["Försvarare: håll formen","Stäng mitten","Avsluta direkt efter bollvinst","Anfallare: flytta bollen snabbt"],"min":10,"max":12,"fmt":"5 mot 4 + MV","kit":{"a":5,"b":4,"j":0,"gk":1,"goals":2,"cones":6,"balls":6,"players":10}},"svb35703":{"name":"Futsal: 3 mot 3 med kontringsport","org":"Två målvakter (en vilar) och åtta utespelare i två lag. Futsalyta cirka 20 × 20 m med ett mål och två konportar vid mittlinjen.","rules":"Lagen spelar två anfall 3 mot 3 mot målet. Anfallande lag försöker göra mål. Vinner försvarande lag bollen kontrar de mot en av konportarna – genom porten ger 1 poäng. Spelet pågår tills det blir mål, poäng eller bollen går ut. Därefter byts utespelarna.","points":["Press: närmaste spelare går på bollhållaren","Täckning: andra spelaren stänger vägen bakom","Understöd: tredje spelaren hjälper till centralt","Vid bollvinst: titta direkt efter porten"],"min":8,"max":10,"fmt":"Futsal 3 mot 3 + MV","kit":{"a":4,"b":4,"j":0,"gk":1,"goals":1,"cones":8,"balls":7,"players":9}},"svb35707":{"name":"Futsal: 2 mot 1 som blir 2 mot 2","org":"Två målvakter (en vilar) och nio utespelare i tre led: ett försvarsled och två anfallsled. Futsalyta cirka 20 × 20 m med ett mål.","rules":"Målvakten rullar bollen till den orange försvararen, som passar till en av de gula anfallarna. De två gula anfaller mot den orange spelaren och målvakten. Två sekunder efter passningen startar en andra orange försvarare från bortre linjen. Spelarna ställer sig sist i sina led och övningen fortsätter med tre nya utespelare. Byt målvakt efter tre avslut.","points":["Målvakten: täck närmaste stolpen och läs passningen","Försvararen: fördröj och ta bort passningen","Anfallare: avgör snabbt innan hjälpen kommer","Kommunicera mellan målvakt och försvarare"],"min":8,"max":12,"fmt":"Futsal 2 mot 1 + MV, sen försvarare","kit":{"a":4,"b":4,"j":0,"gk":1,"goals":1,"cones":6,"balls":7,"players":9}},"svb35724":{"name":"Futsal: 4 mot 3 med väggar och poäng till kortsidan","org":"Tio spelare: gult lag om fyra med två väggar på kortsidorna, blått lag om fyra (tre inne och en utanför). Futsalyta cirka 15 × 10 m.","rules":"Gult spelar 4 mot 3 och håller bollen. Vinner blått bollen passar de till sin medspelare utanför, som driver in – nu är det 4 mot 4 och gult ska återerövra snabbt. Efter återerövring ska gult spela till en vägg på kortsidan för 1 poäng. Spelaren som kom in i blått lag går tillbaka ut. Byt uppgifter efter tre minuter.","points":["Ställ om direkt vid bollförlust","Pressa bollhållaren innan hen hinner driva in","Efter vinst: titta upp efter väggen","Väggarna: rör er längs kortsidan för att vara spelbara"],"min":10,"max":12,"fmt":"Futsal 4 mot 3 + väggar","kit":{"a":4,"b":4,"j":2,"gk":0,"goals":0,"cones":8,"balls":8,"players":10}},"svb35726":{"name":"Futsal: 4 mot 4 possession med hörnzoner","org":"Åtta spelare i två lag om fyra. Futsalyta cirka 20 × 20 m med en zon på cirka 3 × 3 m i varje hörn.","rules":"Blått lag håller bollen. När gult vinner bollen ska blått återerövra den innan gult hunnit slå fyra passningar – det ger blått 1 poäng. Gult får i stället 1 poäng om de dribblar in i en hörnzon eller hinner fyra passningar. Efter varje poäng tar spelarna en kort paus och lagen byter uppgift. Stegring: spela utan avbrott.","points":["Vid bollförlust: press inom en sekund","Stäng vägen mot hörnzonerna först","Kommunicera – vem pressar, vem täcker?","Gult: spela bort pressen eller dribbla in i zonen"],"min":8,"max":10,"fmt":"Futsal 4 mot 4","kit":{"a":4,"b":4,"j":0,"gk":0,"goals":0,"cones":12,"balls":6,"players":8}},"svb35728":{"name":"Futsal: 5 mot 4 med återerövringspoäng","org":"Nio spelare: ett gult lag om fem och ett blått lag om fyra. Futsalyta cirka 20 × 20 m.","rules":"Gult lag håller bollen och blått försöker vinna den. Fem passningar i rad ger gult 1 poäng. Förlorar gult bollen har de fem sekunder på sig att vinna tillbaka den – lyckas de ger det 1 poäng, och possessionspelet fortsätter. Byt lag efter tre minuter.","points":["Gör planen stor när ni har bollen","Vid bollförlust: närmaste pressar direkt","De andra stänger passningsvägarna","Vinn bollen framåt"],"min":8,"max":11,"fmt":"Futsal 5 mot 4","kit":{"a":5,"b":4,"j":0,"gk":0,"goals":0,"cones":8,"balls":7,"players":9}},"svb35730":{"name":"Futsal: 1 mot 1 till målzon med kontringsbonus","org":"Sex spelare i två lag om tre. Futsalyta cirka 20 × 10 m med en målzon på 3 × 10 m vid varje kortsida. Lagen står i led bakom varsin målzon.","rules":"Blå 1 driver mot gul 2 och ska ta sig in i guls målzon med bollen under kontroll (1 poäng). Vinner gul bollen och når blås målzon inom fem sekunder får gul 2 poäng. När duellen är avgjord ställer anfallaren om till försvar och nästa gul spelare utmanar. Spelarna ställer sig sist i sitt led.","points":["Driv med tempo mot försvararen","Utmana – fintera och accelerera","Vid bollförlust: ställ om direkt och stör","Försvarare: vinkla anfallaren mot sidlinjen"],"min":4,"max":10,"fmt":"Futsal 1 mot 1 i två led","kit":{"a":3,"b":3,"j":0,"gk":0,"goals":0,"cones":8,"balls":6,"players":6}},"svb35761":{"name":"Futsal: 4 mot 4 + väggar med byte efter mål","org":"Två målvakter, åtta utespelare i två lag och två väggar, en på varje långsida (12 spelare). Futsalyta cirka 30 × 15 m med två mål.","rules":"Spel 4 mot 4. Väggarna spelar med laget som har bollen och får bara spela direkt, men får avsluta. Mål ger 1 poäng, och mål direkt efter en väggpassning ger 2 poäng. Den som gör mål byter plats med väggen på sin sida.","points":["Sök avslut så ofta det går","Använd väggen för att spela er förbi en försvarare","Löp in i ytan efter väggpassningen","Vid byte: in i spelet direkt"],"min":10,"max":12,"fmt":"Futsal 4 mot 4 + 2 väggar + 2 MV","kit":{"a":4,"b":4,"j":2,"gk":2,"goals":2,"cones":8,"balls":9,"players":12}},"svb35764":{"name":"Futsal: skop-pass och avslut i hörnzon","org":"Två målvakter (en vilar) och sex utespelare i par. Yta cirka 20 × 20 m med ett mål. Koner vid stolparna markerar två hörnzoner.","rules":"Bollhållaren chippar bollen till sin medspelare utanför straffområdet, som fångar den med händerna. Medspelaren ropar och lämnar tillbaka: kastar upp bollen för volley eller rullar den för direktskott. Bollhållaren avslutar. Mål i en hörnzon ger 2 poäng, annars 1. Paren byter roller efter varje avslut.","points":["Chippa med tån under bollen","Volley: titta på bollen hela vägen, låst fotled","Direktskott: stödjebenet bredvid bollen","Sikta på hörnen"],"min":6,"max":10,"fmt":"Futsal: 2 MV, 6 utespelare, avslut","kit":{"a":6,"b":0,"j":0,"gk":1,"goals":1,"cones":6,"balls":6,"players":7}},"svb35765":{"name":"Felvänd pivot med väggjoker","org":"Två målvakter, åtta utespelare och en joker. Yta cirka 20 × 10 m med ett mål. Ett led i mitten, en ving på varje sida och en passiv försvarare bakom pivoten.","rules":"Vingen passar till första spelaren i ledet, som spelar in till pivoten. Pivoten tar emot halvt felvänd med försvararen i ryggen och väljer: vänd själv och avsluta, eller spela vägg med jokern och avsluta på returen. Pivoten ställer sig sist i ledet och passaren blir ny pivot. Vingarna turas om. Byt målvakt efter tre avslut.","points":["Ta emot med sulan och täck bollen","Läs försvararen – vänd eller vägg","Jokern spelar direkt tillbaka","Avsluta snabbt och lågt"],"min":9,"max":13,"fmt":"8 utespelare + väggjoker + 2 målvakter","kit":{"a":4,"b":4,"j":1,"gk":2,"goals":1,"cones":8,"balls":9,"players":11}},"svb35768":{"name":"Futsal tåpaj – vändning runt konen","org":"Yta cirka 20 × 20 meter med ett mål och två koner. Två målvakter och sex utespelare i två led. Bollar och koner.","rules":"X1 driver bollen med sulan fram till konen, vänder med sulan runt den och avslutar med tåpaj. X1 ställer sig bakom X5. Sedan startar X2 från andra ledet. Byt målvakt efter tre avslut. Avsluta med kort återkoppling: vad, varför och hur.","points":["Sulan på bollen","Vänd tätt runt konen","Tåpaj snabbt","Avsluta innan målvakten är klar"],"min":8,"max":10,"fmt":"1 mot MV","kit":{"a":6,"b":0,"j":0,"gk":2,"goals":1,"cones":6,"balls":6,"players":8}},"svb35779":{"name":"Futsal: kontringsvågor med nedräkning","org":"Två målvakter och sju utespelare: gult lag om fyra och blått lag om tre. Futsalyta cirka 40 × 20 m med två mål.","rules":"Gul spelare löper längs kanten och målvakten gör utkast framför hen, som avslutar mot blå målvakt. Direkt efter kontrar blått 2 mot 1, sedan gult 3 mot 2 och till sist blått 4 mot 3. Varje våg har sex sekunder på sig att avsluta – hinner den inte får försvarande lag 1 poäng. Därefter paus eller sju nya utespelare.","points":["Målvakten: utkast tidigt framför löparen","Kontra med fart – spring raka vägen mot mål","Bred och djup – skapa överläge","Försvarare: fördröj tills hjälpen kommer"],"min":9,"max":11,"fmt":"Futsal: kontringsvågor, 2 MV + 7 utespelare","kit":{"a":4,"b":3,"j":0,"gk":2,"goals":2,"cones":6,"balls":7,"players":9}},"svb35786":{"name":"Futsal: kontring 2 mot 0 med inspel","org":"Två målvakter och tio utespelare i led vid båda målen. Futsalyta cirka 28 × 20 m med två mål.","rules":"Två spelare löper längs kanterna. Mv1 gör utkast framför den ena, som tar emot och spelar in till medlöparen eller avslutar själv. Mål direkt på inspel ger 2 poäng, annars 1. Direkt efter avslutet gör Mv2 utkast åt andra hållet till nästa löparpar. Fångar Mv2 avslutet gör hen utkastet direkt.","points":["Målvakten: utkast i ytan framför löparen","Löpare: full fart längs kanten","Spela in snett bakåt till medlöparen","Avsluta på första tillslaget"],"min":8,"max":14,"fmt":"Futsal: 2 MV, 10 utespelare, kontringar","kit":{"a":10,"b":0,"j":0,"gk":2,"goals":2,"cones":6,"balls":9,"players":12}},"svb35787":{"name":"Futsal: uppbyggnad 4 + MV mot 3 med splitpassning","org":"En målvakt och sju utespelare. Futsalyta cirka 12 × 20 m med ett mål och en markerad målzon i andra änden.","rules":"Lagen spelar 4 + målvakt mot 3. Målvakten startar med utkast längs marken till valfri medspelare, även i målzonen. Fem passningar inom laget och sedan en passning till medspelaren i målzonen ger 1 poäng. En passning mellan två försvarare in i målzonen ger 2 poäng direkt. Vid brytning ska försvarande lag avsluta inom fem sekunder. Byt uppgift efter tio anfall.","points":["Skapa bredd och djup – ingen står på samma linje","Leta luckan mellan två försvarare","Passningar längs marken med rätt fart","Vid bollförlust: pressa direkt"],"min":8,"max":10,"fmt":"Futsal 4 + MV mot 3","kit":{"a":4,"b":3,"j":0,"gk":1,"goals":1,"cones":6,"balls":6,"players":8}},"svb35791":{"name":"Futsal: 3 mot 3 + jokrar på kortsidorna","org":"Åtta spelare: två lag om tre och två jokrar. Plan cirka 14 × 20 m med koner.","rules":"Lagen spelar 3 mot 3. Båda jokrarna spelar med laget som har bollen och rör sig längs sin kortsida. Efter fem passningar får laget göra poäng: driv över motståndarnas kortsida (1 poäng) eller passa jokern där (2 poäng). Jokern spelar direkt tillbaka in.","points":["Skapa 2 mot 1 med jokern bakom","Dummy runs öppnar ytan","Rotera – kantspelaren tar central position","Spelvänd via den bakre jokern"],"min":8,"max":12,"fmt":"Futsal: 3 mot 3 + 2 jokrar","kit":{"a":3,"b":3,"j":2,"gk":0,"goals":0,"cones":6,"balls":6,"players":8}},"svb35793":{"name":"Futsal: spelvändning via jokrar på tre passningar","org":"Tolv utespelare: två lag om fyra och fyra jokrar, en vid varje sida. Futsalyta cirka 20 × 20 m.","rules":"Lagen spelar 4 mot 4. En passning till en joker måste gå vidare till en annan spelare i samma lag, och jokern spelar direkt. Tar en spelare emot från en joker och passar till jokern på motsatt sida ger det 1 poäng – sker det inom tre passningar ger det 2 poäng.","points":["Titta upp innan du tar emot","Öppna kroppen mot motsatt sida","Snabba passningar längs marken","Jokrarna: rör er längs sidan för att vara spelbara"],"min":10,"max":12,"fmt":"Futsal 4 mot 4 + 4 jokrar","kit":{"a":4,"b":4,"j":4,"gk":0,"goals":0,"cones":8,"balls":9,"players":12}},"svb35798":{"name":"Futsal possession – fem passningar ger poäng","org":"Spelplan cirka 20 × 20 meter. Två lag om fem. Bollar, västar och koner.","rules":"Båda lagen försöker behålla bollen. Fem passningar i rad ger en poäng. Tappar laget bollen går alla direkt över till försvarsspel och försöker vinna tillbaka den. Stegring: efter en passning på första tillslaget får mottagaren använda valfritt antal tillslag, men efter flera tillslag ska nästa spelare spela direkt. Avsluta med kort återkoppling: vad, varför och hur.","points":["Spelbar i vinkel","Räkna högt","Press direkt vid tapp","Första tillslaget när det går"],"min":10,"max":10,"fmt":"5 mot 5","kit":{"a":5,"b":5,"j":0,"gk":0,"goals":0,"cones":6,"balls":4,"players":10}},"svb35799":{"name":"Futsal: screen och genombrott till port","org":"Åtta spelare: två anfallsled och två försvarare. Yta cirka 10 × 20 m med en konport i bortre änden.","rules":"Bollhållaren passar till en medspelare och följer passningen för att screena försvararen. Den nya bollhållaren tar emot, går runt screenen och driver mot konporten medan försvararen försöker stoppa. Genom porten ger 1 poäng. Anfallarna byter led, försvararna byter efter fem försök.","points":["Screenen: stå still, bred och stabil – inget fasthållande","Bollhållaren: gå tätt runt screenen","Tajma passningen med screenen","Accelerera efter screenen"],"min":6,"max":10,"fmt":"Futsal: screen, 8 spelare","kit":{"a":6,"b":2,"j":0,"gk":0,"goals":0,"cones":6,"balls":6,"players":8}},"svb35807":{"name":"Futsal: dummy runs mot passiv försvarare","org":"Sex spelare i två led och en försvarare. Yta cirka 5 × 20 m.","rules":"En spelare gör en dummy run och drar med sig försvararen. Bollhållaren passar till medspelaren bakom precis när dummy-löpningen är klar. Medspelaren tar emot och spelar vidare, och den tidigare bollhållaren ställer sig sist i ledet. Följer försvararen inte med får dummy-löparen själv bollen. Övningen fortsätter från andra sidan.","points":["Dummy run: sälj löpningen med fart","Bollhållaren: läs försvararen","Passa precis när ytan öppnas","Ta emot rättvänd och spela vidare"],"min":5,"max":9,"fmt":"Futsal: dummy runs, 6 spelare + försvarare","kit":{"a":6,"b":1,"j":0,"gk":0,"goals":0,"cones":6,"balls":6,"players":7}},"svb36":{"name":"Spel 4 mot 2 i nio rutor – byt ruta efter passningen","org":"Yta cirka 12 × 9 meter indelad i nio rutor om cirka 4 × 3 meter. Sex spelare, bollar, västar och koner.","rules":"Spel 4 mot 2. Efter varje passning flyttar passaren till en tom ruta. Byt uppgift efter brytning eller efter bestämd tid. Spela med fritt antal tillslag eller med tillslagsbegränsning.","points":["Passa och flytta","En per ruta","Spelbar i vinkel","Titta före du tar emot"],"min":6,"max":8,"fmt":"4 mot 2","kit":{"a":4,"b":2,"j":0,"gk":0,"goals":0,"cones":16,"balls":4,"players":6}},"svb360":{"name":"Spel 4 mot 4 – låga mål räknas dubbelt","org":"Spelplan cirka 25 × 20 meter med ett mål i varje ände. Tio barn, bollar, koner och västar.","rules":"Spel 4 mot 4 med målvakter. Lagen byter ofta målvakt så att alla får stå i mål.","points":["Skjut lågt","Målvakt: ner bakom bollen","Händerna som en korg","Byt målvakt ofta"],"min":10,"max":10,"fmt":"4 mot 4 + 2 MV","kit":{"a":4,"b":4,"j":0,"gk":2,"goals":2,"cones":4,"balls":6,"players":10}},"svb361":{"name":"Greppteknik längs marken – rulla tillbaka genom målet","org":"Tre barn och tre konmål på rad, 10–15 meter mellan de yttre målen. Bollar.","rules":"A skjuter längs marken till B, som fångar och rullar bollen genom A:s konmål. B skjuter till C, som fångar och rullar tillbaka genom B:s mål, och så vidare. Byt så att alla får stå i mitten.","points":["Gå ner bakom bollen","Händerna som en korg","Rulla ut lätt och rakt","Sikta på konmålet"],"min":3,"max":3,"fmt":"3 barn med konmål","kit":{"a":0,"b":0,"j":0,"gk":3,"goals":0,"cones":6,"balls":3,"players":3}},"svb362":{"name":"Greppteknik bröst- och ansiktshöjd – från kast till skott","org":"Tre barn och tre konmål på rad, 10–15 meter mellan de yttre målen. Bollar.","rules":"A kastar bollen i bröst- eller ansiktshöjd till B, som fångar. B kastar till C, som fångar, och C tillbaka till B. Efter fem lyckade fångster går ni över till skott. Byt så att alla får stå i mitten.","points":["Händerna i W-grepp","Armbågarna in mot kroppen","Bollen mot bröstet","Titta på bollen hela vägen"],"min":3,"max":3,"fmt":"3 barn med konmål","kit":{"a":0,"b":0,"j":0,"gk":3,"goals":0,"cones":6,"balls":3,"players":3}},"svb364":{"name":"Fallteknik – upp och vänd på två sekunder","org":"Tre barn och tre konmål på rad, cirka tio meter mellan de yttre målen. Bollar.","rules":"A skjuter bollen längs marken till höger om B, som kastar sig och fångar den. B reser sig, vänder och skjuter till vänster om C, som kastar sig och fångar. C skjuter tillbaka till B och så vidare. Byt målvakt i mitten efter några minuter.","points":["Fall på sidan – inte på magen","Fånga med båda händerna","Upp snabbt","Vänd mot nästa skytt"],"min":3,"max":3,"fmt":"3 barn med konmål","kit":{"a":0,"b":0,"j":0,"gk":3,"goals":0,"cones":6,"balls":4,"players":3}},"svb365":{"name":"Spel 4 mot 4 – målskytten går i mål","org":"Spelplan cirka 25 × 20 meter med ett mål i varje ände. Tio barn, bollar, koner och västar.","rules":"Spel 4 mot 4 med målvakter enligt vanliga regler. Efter varje mål går målskytten i mål och målvakten kommer ut som utespelare. På så sätt får alla prova att stå i mål.","points":["Målvakt: grundposition","Ropa och styr laget","Utespelare: våga skjuta","Byt snabbt efter mål"],"min":10,"max":10,"fmt":"4 mot 4 + 2 MV","kit":{"a":4,"b":4,"j":0,"gk":2,"goals":2,"cones":4,"balls":6,"players":10}},"svb366":{"name":"Fånga och bli fri – skicka vidare på tre sekunder","org":"Yta cirka 30 × 20 meter med koner i hörnen. Tre fotbollar och två skumgummibollar.","rules":"Två jägare har var sin skumgummiboll. Tre barn har var sin fotboll i händerna. Jägarna försöker kulla någon utan fotboll. Den hotade kan bli fri genom att fånga en fotboll som kastas av en bollhållare – men måste skicka den vidare inom tre sekunder. Den som blir kullad blir ny jägare.","points":["Kasta till den som är hotad","Fånga med båda händer","Titta upp","Snabbt vidare"],"min":12,"max":16,"fmt":"Lek: 12 barn","kit":{"a":10,"b":2,"j":0,"gk":0,"goals":0,"cones":4,"balls":5,"players":12}},"svb367":{"name":"Plocka bollen – gå ner bakom den","org":"Yta cirka 15–20 × 25–30 meter med koner. Lika många bollar som barn.","rules":"Bollarna ligger utspridda på planen. Barnen rör sig runt, går ner bakom en boll och plockar upp den med händerna. Sedan springer de till en annan plats, lägger bollen och plockar upp en annan.","points":["Ner på knä bakom bollen","Händerna som en korg","Upp snabbt","Titta efter nästa boll"],"min":8,"max":16,"fmt":"Lek: en boll per barn","kit":{"a":8,"b":0,"j":0,"gk":0,"goals":0,"cones":4,"balls":8,"players":8}},"svb368":{"name":"Ropa och rulla ut","org":"Yta cirka 15–20 × 25–30 meter med koner. Bollar till hälften av barnen.","rules":"Hälften av barnen driver en boll. Plötsligt stannar de och ropar namnet på någon utan boll. Den ropade springer dit, plockar upp bollen och rullar ut den till en tredje kompis, som tar emot och driver vidare.","points":["Ropa tydligt","Plocka upp med båda händer","Rulla ut lätt och rakt","Titta upp"],"min":8,"max":16,"fmt":"Lek: hälften med boll","kit":{"a":8,"b":0,"j":0,"gk":0,"goals":0,"cones":4,"balls":4,"players":8}},"svb369":{"name":"Passa framför – fånga innan den stannar","org":"Yta cirka 15–20 × 25–30 meter med koner. Bollar till hälften av barnen.","rules":"Hälften av barnen driver en boll. Den som har boll passar framför någon utan boll. Mottagaren springer på bollen, fångar den med händerna, lägger ner den och driver vidare.","points":["Passa i djupled","Spring på bollen","Fånga med båda händer","Lägg ner och driv vidare"],"min":8,"max":16,"fmt":"Lek: hälften med boll","kit":{"a":8,"b":0,"j":0,"gk":0,"goals":0,"cones":4,"balls":4,"players":8}},"svb37":{"name":"Possession 8 mot 4 – åtta passningar ger poäng","org":"Yta cirka 35 × 25 meter. Tre lag om fyra. Bollar, koner och västar.","rules":"Två lag spelar tillsammans mot det tredje, 8 mot 4. Åtta passningar i rad ger en poäng. Byt uppgift efter brytning eller efter bestämd tid. Spela med fritt antal tillslag eller med tillslagsbegränsning.","points":["Gör ytan stor","Spelbar i vinkel","Räkna högt","Försvarare: pressa tillsammans"],"min":12,"max":12,"fmt":"8 mot 4","kit":{"a":8,"b":4,"j":0,"gk":0,"goals":0,"cones":8,"balls":4,"players":12}},"svb370":{"name":"Friläge 2 mot 1 – avslut inne i zonen","org":"Spelplan cirka 20 × 15 meter med ett mål, eller konmål, i varje ände. En avslutszon markerad med koner framför varje mål. Fyra barn, bollar och västar.","rules":"A och B anfaller mot C, och D står i mål. Anfallarna spelar sig fram till ett friläge och avslutar inifrån zonen. Efter avslut eller brytning från C vänder övningen: C och D anfaller mot B, och A står i mål.","points":["Spela dig fri – passa i rätt läge","In i zonen med bollen","Målvakt: gå ut och minska vinkeln","Vänd snabbt"],"min":4,"max":4,"fmt":"2 mot 1 + MV","kit":{"a":2,"b":1,"j":0,"gk":1,"goals":2,"cones":8,"balls":4,"players":4}},"svb371":{"name":"Fånga djupledspassningen – rulla ut","org":"Fyra barn i två par med cirka 15–20 meter mellan paren. Ett konmål framför varje par. Koner och bollar.","rules":"A spelar bollen längs marken mot B. B springer fram och fångar bollen innan den passerar konmålet, vänder och rullar ut den till C, som fångar. B springer tillbaka. C spelar bollen längs marken mot A:s par och övningen upprepas åt andra hållet. Variant: helvolley som ska fångas innan den studsar.","points":["Spring fram mot bollen","Ner bakom bollen","Fånga – händerna som en korg","Rulla ut lätt och rakt"],"min":4,"max":4,"fmt":"4 barn i två par","kit":{"a":0,"b":0,"j":0,"gk":4,"goals":0,"cones":8,"balls":2,"players":4}},"svb372":{"name":"Avstyra dribbling – poäng till målvakten","org":"Fyra barn och två mål, eller konmål, 10–15 meter isär. Bollar.","rules":"A försöker dribbla förbi B för att göra mål. B möter A och försöker avstyra genom att gå ner och blocka vid bollen. A backar tillbaka till sitt mål, och B utmanar sedan C, och så vidare.","points":["Gå mot anfallaren","Vänta ut – gå ner i rätt läge","Blocka med kroppen på sidan","Händerna mot bollen"],"min":4,"max":4,"fmt":"1 mot 1 med två mål","kit":{"a":0,"b":0,"j":0,"gk":4,"goals":2,"cones":4,"balls":4,"players":4}},"svb373":{"name":"Friläge – högst två tillslag","org":"Fyra barn, två mål (eller konmål) 15–20 meter isär, bollar och koner för mittlinjen.","rules":"A spelar bollen mot C. B följer bollen och avslutar med högst två tillslag innan bollen passerar mittlinjen. Sedan spelar D bollen mot A och C avslutar. Variant: det är tillåtet att dribbla av målvakten före avslut.","points":["Målvakt: gå ut i rätt läge","Gör dig stor","Anfallare: två tillslag","Avsluta i tid"],"min":4,"max":4,"fmt":"2 MV + 2 anfallare","kit":{"a":2,"b":0,"j":0,"gk":2,"goals":2,"cones":4,"balls":6,"players":4}},"svb374":{"name":"Först till bollen – joker i mittzonen","org":"Spelplan cirka 25–35 × 15 meter i tre zoner med ett mål i varje ände. Elva barn, bollar, koner och västar.","rules":"Lagen spelar 4 mot 4 plus joker i mittzonen. Mål görs genom att bollhållaren driver in i anfallszonen och skapar ett friläge mot målvakten. Motståndarna får inte följa med in. Byt målvakt efter några minuter. Variant: passning in i anfallszonen till en spelare som löper efter bollen – då får en motståndare följa med.","points":["Spela via jokern","Driv in i zonen","Målvakt: gå ut och minska vinkeln","Vänta ut anfallaren"],"min":11,"max":11,"fmt":"4 mot 4 + joker + 2 MV","kit":{"a":4,"b":4,"j":1,"gk":2,"goals":2,"cones":8,"balls":6,"players":11}},"svb375":{"name":"Fånga volleyn – ovanför huvudet","org":"Två barn. Spelplan cirka 15 × 5 meter med mittlinje, markerad med koner. Bollar.","rules":"Barnen står på var sin baslinje. A spelar bollen på volley mot B:s planhalva. B springer fram och fångar bollen ovanför huvudet innan den studsar. Studsar bollen, tappas den eller fångas den för lågt får A poäng. Skjuter A utanför planen får B poäng. Byt efter varje skott.","points":["Bedöm bollbanan tidigt","Spring fram – möt bollen","Fånga högt i W-grepp","Titta på bollen hela vägen"],"min":2,"max":2,"fmt":"1 mot 1","kit":{"a":0,"b":0,"j":0,"gk":2,"goals":0,"cones":6,"balls":2,"players":2}},"svb377":{"name":"Fånga höga bollar – titta på tränaren","org":"Tre målvakter med var sin boll och en tränare med koner i olika färger.","rules":"Målvakterna springer med bollen i händerna. Tränaren lyfter en kon: gul – stanna och håll bollen så högt som möjligt; röd – jämfota upphopp med bollen högt; blå – upphopp på ett ben; grön – kasta upp bollen, hoppa och fånga den i högsta punkten.","points":["Titta upp – hela tiden","Bollen högt i W-grepp","Hoppa från ett eller två ben","Fånga i högsta punkten"],"min":3,"max":3,"fmt":"3 MV med boll","kit":{"a":0,"b":0,"j":0,"gk":3,"goals":0,"cones":4,"balls":3,"players":3}},"svb378":{"name":"Upphoppsteknik – ansatssteg och knät upp","org":"Tre målvakter, två mål 10–15 meter isär och två bollar.","rules":"A och C har var sin boll. A kastar bollen högt mot B, som tar ett steg fram, hoppar upp och fångar. B går till mål 1. C kastar bollen mot A, som hoppar upp och fångar, och A går till mål 2. Variant: vinkla målen mot varandra.","points":["Ansatssteg mot bollen","Hoppa från ett ben","Knät upp som skydd","Fånga i högsta punkten"],"min":3,"max":3,"fmt":"3 MV","kit":{"a":0,"b":0,"j":0,"gk":3,"goals":2,"cones":0,"balls":2,"players":3}},"svb379":{"name":"Boxteknik – boxa till zonen","org":"Tre målvakter, två mål 10–15 meter isär och bollar. En zon med koner runt varje mottagare.","rules":"A kastar upp bollen och boxar den med två händer till B, och följer bollen. B kastar upp bollen och boxar den till C, och följer bollen. Räkna träffar i zonen.","points":["Knytnävarna ihop","Boxa genom bollen","Armarna sträcks rakt fram","Följ bollen"],"min":3,"max":3,"fmt":"3 MV","kit":{"a":0,"b":0,"j":0,"gk":3,"goals":2,"cones":6,"balls":2,"players":3}},"svb38":{"name":"Nio små mål – två mål i rad ger bonus","org":"Spelplan cirka 50 × 40 meter med nio små konmål utspridda. Två lag om fem och två jokrar. Bollar, koner och västar.","rules":"Spel 5 mot 5 plus två jokrar som spelar med det bollhållande laget. Mål görs genom att passa genom ett konmål till en medspelare som tar emot. Samma mål får inte användas två gånger i rad. Två mål i rad utan bollförlust ger en bonuspoäng.","points":["Hitta det fria målet","Spelbar på andra sidan","Byt mål snabbt","Behåll bollen"],"min":12,"max":14,"fmt":"5 mot 5 + 2 J","kit":{"a":5,"b":5,"j":2,"gk":0,"goals":0,"cones":18,"balls":6,"players":12}},"svb380":{"name":"Inlägg – ropa \"Min!\" först","org":"Tre målvakter, två mål 10–15 meter isär och bollar.","rules":"A slår ett inlägg mot B, som är målvakt samtidigt som C är motståndare. A slår sedan ett inlägg mot C, som är målvakt medan B är motståndare. Byt uppgifter efter några inlägg. Inläggen kan kastas, spelas in från marken eller på volley.","points":["Ropa \"Min!\" tidigt","Gå ut i rätt tid","Fånga i högsta punkten","Knät upp som skydd"],"min":3,"max":3,"fmt":"3 MV","kit":{"a":0,"b":0,"j":0,"gk":3,"goals":2,"cones":0,"balls":6,"players":3}},"svb381":{"name":"Inlägg – fånga i luften ger poäng","org":"Spelplan cirka 30 × 60 meter med ett mål i varje ände. Tre målvakter, tio utespelare, västar och bollar. Kantzoner längs långsidorna.","rules":"Lagen spelar 3 mot 3 plus två kantspelare i varje lag. Målvakt 1 slår ett inlägg mot målvakt 2, som gör ett utkast till en kantspelare. Kantspelaren slår ett inlägg och bollen är i spel. Fångar målvakt 3 bollen startar hon eller han med ett nytt utkast, annars slår målvakt 1 ett inlägg mot målvakt 3. Variant: 5 mot 5 utan fasta kantspelare.","points":["Målvakt: ta bollen i högsta punkten","Ropa \"Målvakt!\"","Kantspelare: inlägg bakom backlinjen","Avslut direkt på inlägget"],"min":13,"max":13,"fmt":"3 mot 3 + kantspelare + 3 MV","kit":{"a":5,"b":5,"j":0,"gk":3,"goals":2,"cones":6,"balls":6,"players":13}},"svb383":{"name":"Speldjup bakåt – passa genom porten","org":"Två mål 20–25 meter isär med en konport mitt emellan. Tre målvakter och bollar.","rules":"A passar till B som tar emot och passar genom porten till C. A och B byter plats. C passar till B som tar emot och passar tillbaka till C. C passar till A, och B och C byter plats. Variant: passning med ett tillslag.","points":["Ta emot med fotens insida","Titta på porten","Stödfoten bredvid bollen","Byt plats snabbt"],"min":3,"max":3,"fmt":"3 MV","kit":{"a":0,"b":0,"j":0,"gk":3,"goals":2,"cones":4,"balls":6,"players":3}},"svb38351":{"name":"Pendelspel – alla ska ha rört bollen","org":"Yta cirka 25 × 15 meter i tre tredjedelar med en målvakt på varje kortsida. Målvakterna spelar med båda lagen.","rules":"Laget spelar bollen från målvakt till målvakt. Minst en spelare ska ha bollen under kontroll i varje tredjedel innan passningen till målvakten. Passning till målvakten: en poäng. Har alla i laget rört bollen: en extra poäng. Intervall: två minuter spel, en minut rörlighet.","points":["Gör dig spelbar","Kontroll i varje tredjedel","Hitta den som inte rört bollen","Prata med varandra"],"min":8,"max":12,"fmt":"Lag mot lag + 2 neutrala MV","kit":{"a":4,"b":4,"j":0,"gk":2,"goals":0,"cones":4,"balls":4,"players":10}},"svb38380":{"name":"Pendelspel i överläge – högst två tillslag","org":"Plan cirka 55 × 35 meter i tre tredjedelar med en målvakt i varje ände. Sex anfallare och fyra försvarare.","rules":"Anfallarna spelar bollen från målvakt till målvakt och passerar alla tredjedelar. De startar två i varje tredjedel men rör sig sedan fritt. Försvararna startar bakom retreatlinjen och får pressa i mittredjedelen. Två pressar när målvakten startar. Poäng om bollen går från målvakt till målvakt utan att försvararna rör den. Vinner försvararna bollen försöker de göra mål.","points":["Tänk före – två tillslag","Spelbar innan bollen kommer","Spela förbi pressen","Flytta bollen snabbt"],"min":12,"max":14,"fmt":"6 mot 4 + 2 MV","kit":{"a":6,"b":4,"j":0,"gk":2,"goals":2,"cones":6,"balls":4,"players":12}},"svb38382":{"name":"Spel 7 mot 7 – uppbyggnad längs marken ger dubbelt","org":"Plan cirka 55 × 35 meter med två mål och målvakter. Två lag i olika färger.","rules":"Fritt spel enligt 7 mot 7-regler. Mål: en poäng. Mål efter uppbyggnad längs marken från målvakten genom alla lagdelar: två poäng. Varva gärna med spel med färre spelare på mindre yta.","points":["Gör planen stor när MV har bollen","Spelbar mellan motståndarna","Spela framåt när det går","Tålamod"],"min":12,"max":16,"fmt":"7 mot 7","kit":{"a":6,"b":6,"j":0,"gk":2,"goals":2,"cones":4,"balls":6,"players":14}},"svb38383":{"name":"Tre zoners spel – joker i mitten","org":"Yta cirka 25 × 15 meter i tre tredjedelar med en målvakt på varje kortsida. Tre lag: anfallare i första och sista tredjedelen, försvarare och en joker i mitten.","rules":"Fyra anfallare och målvakt i första och sista tredjedelen. Bollen ska spelas från första till sista tredjedelen. Två försvarare pressar när målvakten startar, två försvarar mittredjedelen. Jokern spelar med anfallarna. Vid bollvinst ska försvararna nå en målvakt med passning och anfallarna återerövra. Byt uppgifter efter en stund.","points":["Gör planen stor","Spela via jokern","Passa förbi – inte till – försvararen","Återerövra direkt"],"min":13,"max":16,"fmt":"8 + joker mot 4 + 2 MV","kit":{"a":8,"b":4,"j":1,"gk":2,"goals":0,"cones":6,"balls":4,"players":15}},"svb38386":{"name":"Spel målvakt till målvakt – sex passningar ger dubbelt","org":"Plan cirka 55 × 35 meter i tre tredjedelar med en målvakt på varje kortsida.","rules":"Målvakten startar. Anfallande laget spelar bollen från egen målvakt till andra målvakten och passerar alla tredjedelar. Försvarande laget får pressa först i mittredjedelen. Vinner försvararna bollen försöker de göra mål, och laget som tappat bollen återerövrar. Byt försvarare efter en stund.","points":["Gör planen stor","Spela framåt när det går","Spelbar mellan motståndarna","Högst sex passningar"],"min":12,"max":14,"fmt":"6 mot 6 + 2 MV","kit":{"a":6,"b":6,"j":0,"gk":2,"goals":2,"cones":6,"balls":6,"players":14}},"svb38387":{"name":"Spel 7 mot 7 – bollvinst högt ger poäng","org":"Plan cirka 55 × 35 meter med två mål och målvakter. Två lag i olika färger.","rules":"Spel enligt 7 mot 7-regler. Mål: en poäng. Bollvinst på motståndarnas planhalva: en poäng. Varva gärna med spel med färre spelare på mindre yta.","points":["Pressa tillsammans","Stäng passningen till mitten","Styr mot kanten","Vinn bollen – avsluta snabbt"],"min":12,"max":16,"fmt":"7 mot 7","kit":{"a":6,"b":6,"j":0,"gk":2,"goals":2,"cones":4,"balls":6,"players":14}},"svb38392":{"name":"Possessionsspel – spelbarhet och speldjup mot en försvarare","org":"Yta cirka 25 × 15 meter med en målvakt på varje kortsida. Sex spelare med boll och en försvarare.","rules":"Laget håller bollen. Varje gång en spelare får bollen ska medspelarna bli spelbara både framåt och bakåt. Efter minst tre passningar: passning till en målvakt ger en poäng. Bryter försvararen passar den till valfri målvakt och den som tappade bollen blir försvarare. Intervall: två minuter spel, en minut rörlighet.","points":["Bli spelbar framåt och bakåt","Vinkla dig bort från försvararen","Speldjup – inte alla i samma linje","Spela till målvakten när det öppnas"],"min":7,"max":9,"fmt":"6 mot 1 + 2 MV","kit":{"a":6,"b":1,"j":0,"gk":2,"goals":0,"cones":4,"balls":4,"players":9}},"svb384":{"name":"Speldjup bakåt – vänd bort från pressen","org":"Tre målvakter vid ett mål. Målvakterna har sin utgångsposition nära målområdeslinjen. Bollar och en tränare.","rules":"A passar till B som tar emot och passar tillbaka till A medan tränaren pressar. B får sedan en ny passning från C och så vidare. Variant: B vänder spelet till C.","points":["Titta på pressen före mottagningen","Ta emot bort från pressen","Passa med fotens insida","Byt plats efter en stund"],"min":3,"max":3,"fmt":"3 MV + tränare","kit":{"a":0,"b":0,"j":0,"gk":3,"goals":1,"cones":4,"balls":10,"players":3}},"svb38403":{"name":"Spel i mittredjedelen med joker – kontra i undertal","org":"Plan cirka 55 × 35 meter i tre tredjedelar med två mål och målvakter. Två lag och en joker.","rules":"Laget med boll börjar från målvakten och håller bollen i mittredjedelen med jokerns hjälp. Målvakten är spelbar bakåt. Det andra laget erövrar bollen och kontrar genom att bli spelbara framåt och bakåt. De får lämna mittredjedelen för att pressa målvakten och efter bollvinst.","points":["Pressa tillsammans trots undertal","Styr spelet mot kanten","Efter bollvinst: spelbar framåt och bakåt","Kontra snabbt"],"min":13,"max":16,"fmt":"6 + joker mot 6 + 2 MV","kit":{"a":6,"b":6,"j":1,"gk":2,"goals":2,"cones":6,"balls":6,"players":15}},"svb38406":{"name":"Spel 7 mot 7 – kontring med högst tre passningar","org":"Plan cirka 55 × 35 meter med två mål och målvakter. Två lag i olika färger.","rules":"Spel enligt 7 mot 7-regler. Mål: en poäng. Vinner laget bollen och gör mål med högst tre passningar: två poäng. Varva gärna med spel med färre spelare på mindre yta.","points":["Första passningen framåt","Spring i djupled direkt","Få tillslag i kontringen","Avsluta snabbt"],"min":12,"max":16,"fmt":"7 mot 7","kit":{"a":6,"b":6,"j":0,"gk":2,"goals":2,"cones":4,"balls":6,"players":14}},"svb38475":{"name":"Trelagsspel – återerövra inom fem sekunder","org":"Yta cirka 14 × 12 meter. Tre lag med lika många i varje.","rules":"Två lag spelar ihop mot ett och håller bollen inom ytan. Vinner det undertaliga laget bollen ska de behålla den. Det övertaliga laget återerövrar inom fem sekunder. Byt försvarande lag efter en minut. Intervall: tre minuter spel, en minut rörlighet.","points":["Reagera direkt vid bollförlust","Närmaste spelare pressar","Stäng passningsvägarna","Fem sekunder – full fart"],"min":6,"max":10,"fmt":"3 + 3 mot 3","kit":{"a":6,"b":3,"j":0,"gk":0,"goals":0,"cones":4,"balls":3,"players":9}},"svb38480":{"name":"Spel 7 mot 7 – återerövring ger poäng","org":"Plan cirka 55 × 35 meter med två mål och målvakter. Två lag i olika färger.","rules":"Spel enligt 7 mot 7-regler. Mål: en poäng. Återerövring inom fem sekunder efter bollförlust: en poäng. Varva gärna med spel med färre spelare på mindre yta.","points":["Reagera direkt vid bollförlust","Närmaste spelare pressar","Stäng passningsvägarna","Vinn – och spela vidare"],"min":12,"max":16,"fmt":"7 mot 7","kit":{"a":6,"b":6,"j":0,"gk":2,"goals":2,"cones":4,"balls":6,"players":14}},"svb38491":{"name":"Fylla på framåt – genom tre zoner på tio sekunder","org":"Yta cirka 21 × 12 meter i tre zoner, 7 × 12 meter vardera. En anfallare i varje zon, två startspelare med boll och en försvarare i mittzonen.","rules":"De två startspelarna tar sig in i första zonen och spelar sig framåt genom zonerna tillsammans med anfallarna och fyller på med löpningar. Försvararen i mittzonen bryter och spelar då bollen tillbaka till start. Bollen hos sista anfallaren inom tio sekunder: en poäng.","points":["Spela och följ med","Fyll på i nästa zon","Gör dig spelbar bort från försvararen","Tempo – tio sekunder"],"min":6,"max":12,"fmt":"Anfall genom zoner + 1 försvarare","kit":{"a":5,"b":1,"j":0,"gk":0,"goals":0,"cones":8,"balls":4,"players":6}},"svb38498":{"name":"Tre zoners spel – fyll på mot en extra försvarare","org":"Plan cirka 55 × 35 meter i tre tredjedelar med två mål och målvakter. Lag 2 har två spelare i första och sista tredjedelen och tre i mittredjedelen.","rules":"Målvakten i lag 1 startar spelet. Lag 1 rör sig fritt och ska ta sig in i sista tredjedelen och göra mål. Lag 2 får inte lämna sin tredjedel eller pressa bollhållaren, men får bryta passningar och försöker då göra mål. Byt roller efter en stund.","points":["Fyll på framåt i mitten","Skapa överläge i varje tredjedel","Spela mellan försvararna","In i sista tredjedelen – avsluta"],"min":14,"max":16,"fmt":"6 + MV mot 7 + MV","kit":{"a":6,"b":7,"j":0,"gk":2,"goals":2,"cones":6,"balls":6,"players":15}},"svb385":{"name":"Speldjup bakåt – långa passningar mot målzon","org":"Två mål 40–60 meter isär, något snedställda mot varandra. En målzon med koner framför varje mål. Tre målvakter och bollar.","rules":"A passar till B som tar emot och slår en lång passning till C. C tar emot och passar till A. A passar till C som slår en lång passning till B. Räkna träffar i målzonen. Variant: direktpassning efter tillbakaspel eller skruvad passning.","points":["Stödfoten bredvid bollen","Träffa med vristen","Följ med i rörelsen","Sikta på zonen"],"min":3,"max":3,"fmt":"3 MV","kit":{"a":0,"b":0,"j":0,"gk":3,"goals":2,"cones":8,"balls":10,"players":3}},"svb38500":{"name":"Spel 7 mot 7 – direktavslut ger dubbelt","org":"Plan cirka 55 × 35 meter med två mål och målvakter. Två lag i olika färger.","rules":"Spel enligt 7 mot 7-regler. Mål: en poäng. Mål på direktavslut: två poäng. Varva gärna med spel med färre spelare på mindre yta.","points":["Rör dig in i skottläge","Kroppen över bollen","Träffa målet","Följ upp på retur"],"min":12,"max":16,"fmt":"7 mot 7","kit":{"a":6,"b":6,"j":0,"gk":2,"goals":2,"cones":4,"balls":6,"players":14}},"svb38501":{"name":"Komma på försvarssida om passerad – två poäng för brytning","org":"Yta cirka 21 × 12 meter i tre zoner, 7 × 12 meter vardera, med en försvarare och en anfallare i varje zon.","rules":"Två spelare med boll tar sig in i första zonen och anfaller 3 mot 1. När anfallarna tagit sig in i nästa zon får både anfallare och försvarare följa med. En passerad försvarare ska komma på försvarssida i nästa zon. Vinner försvararna bollen spelar de upp den till ytan bakom zonerna.","points":["Passerad? Spring hem direkt","Kortaste vägen – mellan bollen och mål","Hjälp kompisen i nästa zon","Bryt och spela upp"],"min":8,"max":12,"fmt":"Anfall genom zoner","kit":{"a":5,"b":3,"j":0,"gk":0,"goals":0,"cones":8,"balls":4,"players":8}},"svb38504":{"name":"Tre zoners spel – på försvarssida inom fem sekunder","org":"Plan cirka 55 × 35 meter i tre tredjedelar med två mål och målvakter. Försvarande laget har två spelare och målvakt i första tredjedelen och två spelare i mittredjedelen.","rules":"Spel 7 mot 5. Anfallande laget ska göra mål och försvarande laget förhindra det. När anfallarna tar sig till sista tredjedelen ska försvararna i mittredjedelen komma på försvarssida och skydda målet inom fem sekunder. Vid bollvinst kontrar försvararna och anfallarna återerövrar.","points":["Spring hem på kortaste vägen","Mellan bollen och målet","Prata – vem tar vem","Fem sekunder"],"min":14,"max":16,"fmt":"7 mot 5 + 2 MV","kit":{"a":7,"b":5,"j":0,"gk":2,"goals":2,"cones":6,"balls":6,"players":14}},"svb38510":{"name":"Spel 7 mot 7 – blockar och räddningar ger poäng","org":"Plan cirka 55 × 35 meter med två mål och målvakter. Två lag i olika färger.","rules":"Spel enligt 7 mot 7-regler. Mål: en poäng. Blockerat skott eller räddning: en poäng till det försvarande laget. Varva gärna med spel med färre spelare på mindre yta.","points":["Gå på skytten – täck skottet","Stå kvar på fötterna","Målvakt: rätt position före skottet","Rensa returen"],"min":12,"max":16,"fmt":"7 mot 7","kit":{"a":6,"b":6,"j":0,"gk":2,"goals":2,"cones":4,"balls":6,"players":14}},"svb38516":{"name":"Spel genom lagdelar – högst åtta passningar","org":"Yta cirka 50 × 24 meter mellan två straffområden med en målvakt i varje ände. Koner visar motståndare och spelytor. Två lag med var sin boll.","rules":"Laget spelar bollen från målvakten till målvakten i andra änden och passerar alla spelytor. Högst åtta passningar och två tillslag. När bollen når målvakten startar laget igen från samma målvakt. Variera hur bollen spelas till målvakten. Offside gäller. Intervall: två minuter spel, en minut rörlighet.","points":["Spelbar mellan konerna","Passa framåt när det går","Två tillslag – tänk före","Räkna passningarna"],"min":12,"max":18,"fmt":"Passningsspel: 2 lag + 2 MV","kit":{"a":6,"b":6,"j":0,"gk":2,"goals":0,"cones":12,"balls":4,"players":14}},"svb38518":{"name":"Uppspel från egen planhalva – byt kant först","org":"En planhalva med ett mål och en målvakt. Ett anfallande lag i numerärt överläge mot ett försvarande lag. Mittlinjen är offsidelinje.","rules":"Övningen startar hos det anfallande lagets målvakt. Laget tar sig över mittlinjen med bollen under kontroll, genom att driva eller passa till en djupledslöpare. Har bollen bytt kant först ger det 2 poäng. Det försvarande laget erövrar bollen, kontrar och gör mål. Progression: fler försvarare.","points":["Locka till ena sidan – spela till den andra","Målvakten som speldjup","Ta bollen framåt när det går","Försvar: flytta över tillsammans"],"min":12,"max":18,"fmt":"Smålagsspel: 6 + MV mot 4","kit":{"a":6,"b":4,"j":0,"gk":1,"goals":1,"cones":4,"balls":8,"players":11}},"svb38520":{"name":"Matchspel lag mot lag – speluppbyggnad ger poäng","org":"Plan cirka 70 × 55 meter med två mål och målvakter. Två lag i olika färger.","rules":"Spel med vanliga regler för spelformen. Mål: en poäng. Från målvakten till mittlinjen på högst fem passningar: en poäng. Varva gärna med spel med färre spelare på mindre yta.","points":["Gör planen stor när MV har bollen","Spelbar mellan motståndarna","Spela framåt när det går","Tålamod – men högst fem"],"min":16,"max":18,"fmt":"Matchspel, mellanstor plan","kit":{"a":8,"b":8,"j":0,"gk":2,"goals":2,"cones":4,"balls":6,"players":18}},"svb386":{"name":"Speldjup bakåt – C ska vara med","org":"Spelplan cirka 25 × 20 meter med ett mål i varje ände. Tre målvakter, A, B och C, samt tre utespelare. Koner och västar.","rules":"Målvakten C spelar som utespelare. A, B, C och X1 håller bollen inom laget. Fem passningar i rad som avslutas med en passning längs marken till A eller B ger en poäng, om C har varit med. Vinner lag O bollen gör de mål i valfritt mål. Målvakterna byter uppgift efter tre minuter.","points":["Gör planen stor","Spelbar för C","Passa längs marken till målvakten","Snabb omställning vid bollförlust"],"min":6,"max":6,"fmt":"4 mot 2 med 3 MV","kit":{"a":1,"b":2,"j":0,"gk":3,"goals":2,"cones":6,"balls":6,"players":6}},"svb387":{"name":"Speldjup bakåt – linjespelare med ett tillslag","org":"Spelplan cirka 30 × 20 meter med ett mål i varje ände. Tre målvakter (A, B och C), elva utespelare, koner och västar.","rules":"Lag X rör sig bara längs planens linjer och samspelar med A, B, C och D. Lag O pressar inne på planen. Erövrar lag O bollen blir det 4 mot 2 mot C och D, och lag O får göra mål i valfritt mål. Byt uppgifter efter en stund.","points":["Gör planen stor","Spelbar för linjespelarna","Ett tillslag: tänk före","Omställning vid bollförlust"],"min":14,"max":14,"fmt":"Possession med 3 MV + linjespelare","kit":{"a":6,"b":4,"j":0,"gk":3,"goals":2,"cones":8,"balls":6,"players":13}},"svb388":{"name":"Speldjup bakåt – första tillslaget åt sidan","org":"Tre lag med fyra spelare, varav en målvakt i varje lag. Varje lag har en egen yta markerad med koner. Bollar.","rules":"A passar till B som tar emot åt sidan och passar tillbaka. A passar till C som gör likadant. När D får passningen tar hon eller han emot och driver bollen till A:s utgångsposition. A flyttar till B:s plats, B till C:s och så vidare. D fortsätter med passningar till A, B och C.","points":["Första tillslaget åt sidan","Passa med fotens insida","Titta upp före passningen","Flytta snabbt till nästa plats"],"min":12,"max":12,"fmt":"Grupper om 4","kit":{"a":12,"b":0,"j":0,"gk":3,"goals":0,"cones":12,"balls":3,"players":15}},"svb38980":{"name":"Försvar i lagdelar + joker","org":"Yta 18 × 24 meter delad i två ytor. Två lag med lika många, två målvakter på kortsidorna som alltid spelar med anfallande lag och en joker hos försvararna.","rules":"Målvakten startar. Anfallarna ska spela från målvakt till målvakt, med minst tre passningar i varje yta. Försvararna har lika många i varje yta, och jokern hjälper till där bollen är. Försvararna vinner bollen och spelar till en målvakt. Byt uppgifter efter 1,5 minut.","points":["Försvara i lagdelar – håll din yta","Jokern: dubbla där bollen är","Stäng passningen framåt","Anfallarna: tre passningar – sedan vidare"],"min":11,"max":19,"fmt":"4 mot 4 + joker + 2 MV","kit":{"a":4,"b":4,"j":1,"gk":2,"goals":0,"cones":6,"balls":6,"players":11}},"svb39":{"name":"Spel 6 mot 6 – fem passningar ger dubbla mål","org":"Spelplan cirka 50 × 40 meter med två mål. Två lag om sex och två målvakter. Bollar, koner och västar.","rules":"Fritt spel 6 mot 6 med målvakter. Laget räknar passningarna högt. Gör laget mål efter fem eller fler passningar i rad räknas målet som två.","points":["Spelbar för bollhållaren","Lagom spelavstånd","Räkna högt","Ta chansen när den kommer"],"min":14,"max":16,"fmt":"6 + MV mot 6 + MV","kit":{"a":6,"b":6,"j":0,"gk":2,"goals":2,"cones":8,"balls":6,"players":14}},"svb40563":{"name":"Anfall mot försvar – tränaren ropar höjden","org":"Plan cirka 70 × 55 meter med ett mål och målvakt. Två lag med lika många i varje.","rules":"Målvakten börjar med bollen och anfallande laget försöker spela upp bollen på offensiv planhalva. Försvarande laget samlas i lagdelar och försvarar på den höjd tränaren ropar. Vinner de bollen kontrar de och avslutar.","points":["Samlas snabbt på rätt höjd","Kort avstånd mellan lagdelarna","Pressa när det finns ett läge","Kontra direkt efter bollvinst"],"min":14,"max":18,"fmt":"Lag mot lag + MV","kit":{"a":7,"b":7,"j":0,"gk":1,"goals":1,"cones":6,"balls":6,"players":15}},"svb40565":{"name":"Matchspel lag mot lag – bollvinst högt ger poäng","org":"Plan cirka 70 × 55 meter i tre tredjedelar med två mål och målvakter. Två lag i olika färger.","rules":"Spel med vanliga regler för spelformen. Mål: en poäng. Bollvinst i motståndarnas försvarstredjedel: en poäng. Varva gärna med spel med färre spelare på mindre yta.","points":["Pressa tillsammans","Stäng passningen till mitten","Styr mot kanten","Vinn bollen – avsluta snabbt"],"min":16,"max":18,"fmt":"Matchspel, mellanstor plan","kit":{"a":8,"b":8,"j":0,"gk":2,"goals":2,"cones":4,"balls":6,"players":18}},"svb40567":{"name":"Återerövring i överläge – åtta sekunder","org":"Yta cirka 36 × 15 meter i tre zoner. Ett lag i var sin ytterzon och en motståndare i mittzonen.","rules":"Laget med boll slår fem passningar och spelar sedan bollen till motståndaren i mittzonen. Laget vinner tillbaka bollen så snabbt som möjligt och passar till laget på andra sidan, inom åtta sekunder. Då vänder övningen. Intervall: tre minuter spel, en minut rörlighet.","points":["Pressa i överläge – två på bollen","Stäng vägen ut","Vinn bollen – passa över direkt","Åtta sekunder"],"min":9,"max":14,"fmt":"4 + 4 + mittspelare","kit":{"a":4,"b":5,"j":0,"gk":0,"goals":0,"cones":8,"balls":3,"players":9}},"svb40576":{"name":"Återerövring i sista tredjedelen – snabb vinst ger dubbelt","org":"Planhalva med ett mål och målvakt. Lag 1 anfaller och lag 2 försvarar. Alla spelare i sista tredjedelen.","rules":"Målvakten spelar till lag 1 som håller bollen. Vid brytning återerövrar lag 1 och har sedan sju sekunder på sig att avsluta. Återerövring inom tre sekunder och mål: två poäng. Lag 2 ska efter bollvinst slå fem passningar och sedan spela bollen ur tredjedelen.","points":["Reagera direkt vid bollförlust","Pressa tillsammans","Avsluta inom sju sekunder","Lag 2: lugnt – fem passningar"],"min":13,"max":18,"fmt":"6 mot 6 + MV","kit":{"a":6,"b":6,"j":0,"gk":1,"goals":1,"cones":6,"balls":6,"players":13}},"svb40600":{"name":"Matchspel lag mot lag – vinn tillbaka före mittlinjen","org":"Plan cirka 70 × 55 meter med två mål och målvakter. Två lag i olika färger.","rules":"Spel med vanliga regler för spelformen. Mål: en poäng. Återerövring på motståndarnas planhalva innan bollen passerat mittlinjen: en poäng. Varva gärna med spel med färre spelare på mindre yta.","points":["Reagera direkt vid bollförlust","Pressa framåt – inte bakåt","Stäng passningen framåt","Vinn och anfall igen"],"min":16,"max":18,"fmt":"Matchspel, mellanstor plan","kit":{"a":8,"b":8,"j":0,"gk":2,"goals":2,"cones":4,"balls":6,"players":18}},"svb40603":{"name":"Vinna yta efter bollvinst – sex sekunder","org":"Yta cirka 20 × 15 meter med ett konmål på varje kortsida. Två lag. Försvarande lag har en spelare bakom varje kortsida.","rules":"Anfallande lag håller bollen. Vinner försvarande lag bollen spelar de snabbt till en spelare bakom kortsidan, som spelar tillbaka till en medspelare som driver genom konmålet. Spelaren på kortsidan får inte göra mål själv. Anfallande lag försvarar bara innanför ytan efter bollförlust.","points":["Spela ut till kortsidan direkt","Löp i djupled efter passningen","Driv genom konmålet i fart","Sex sekunder"],"min":9,"max":12,"fmt":"Anfall mot försvar + 2 kortsidesspelare","kit":{"a":4,"b":4,"j":0,"gk":0,"goals":0,"cones":8,"balls":3,"players":8}},"svb40608":{"name":"Spelövning kontring – avslut inom tio sekunder","org":"Plan cirka 70 × 55 meter i tre tredjedelar med två mål och målvakter. Försvarande laget har en forward i mittredjedelen. Övriga spelare är i bollhållande lagets offensiva tredjedel.","rules":"Målvakten i anfallande laget startar. Anfallande laget får avsluta efter sju passningar. Försvarande laget bryter och kontrar genom att passa till forwarden och fylla på framåt. Forwarden måste passa minst en gång och hela laget måste flytta upp till mittredjedelen innan avslut. Mittlinjen är offsidelinje. Avslut inom tio sekunder efter bollvinst: dubbla poäng.","points":["Första passningen till forwarden","Fyll på med löpningar","Hela laget flyttar upp","Tio sekunder"],"min":12,"max":18,"fmt":"Lag mot lag + 2 MV","kit":{"a":7,"b":7,"j":0,"gk":2,"goals":2,"cones":6,"balls":6,"players":16}},"svb40611":{"name":"Matchspel lag mot lag – kontring på fyra passningar","org":"Plan cirka 70 × 55 meter med två mål och målvakter. Två lag i olika färger.","rules":"Spel med vanliga regler för spelformen. Mål: en poäng. Mål efter bollvinst med högst fyra passningar: två poäng. Varva gärna med spel med färre spelare på mindre yta.","points":["Första passningen framåt","Spring i djupled direkt","Få tillslag","Avsluta snabbt"],"min":16,"max":18,"fmt":"Matchspel, mellanstor plan","kit":{"a":8,"b":8,"j":0,"gk":2,"goals":2,"cones":4,"balls":6,"players":18}},"svb40663":{"name":"Pendelspel med instick – ett tillslag för mottagaren","org":"Yta cirka 50 × 24 meter med en målvakt på varje kortsida. Två lag med var sin boll, var sitt lag på en planhalva. Pinnar som fiktiv backlinje.","rules":"Målvakten startar bollen. Laget spelar över bollen till andra målvakten genom instick och djupledslöpning bakom pinnlinjen. Mottagaren spelar till målvakten med ett tillslag. Pinnarna är offsidelinje. Spela två minuter, en minut rörlighet.","points":["Löp när passaren är rättvänd","Vänta bakom pinnlinjen till rätt ögonblick","Instick framför löparen","Ett tillslag till målvakten"],"min":12,"max":18,"fmt":"2 lag + 2 MV","kit":{"a":6,"b":6,"j":0,"gk":2,"goals":0,"cones":8,"balls":4,"players":14}},"svb40666":{"name":"Anfall mot backlinje – två poäng för inspel bakom","org":"Planhalva med ett mål och målvakt. Anfallande lag i numerärt överläge mot en backlinje och en mittfältare. Tränare på mittlinjen.","rules":"Målvakten startar spelet till anfallande lag. Anfallarna ska göra mål. Försvararna skyddar ytan framför straffområdet och får gå ner först när bollen spelas in bakom straffområdeslinjen. Vinner försvararna bollen passar de till tränaren. Laget som tappat bollen kan återerövra tills bollen nått tränaren.","points":["Djupledslöpning bakom backlinjen","Inspel i rätt ögonblick","Backlinjen: håll höjden tillsammans","Återerövra direkt"],"min":9,"max":16,"fmt":"Anfall: 5 mot 4 + MV","kit":{"a":5,"b":4,"j":0,"gk":1,"goals":1,"cones":4,"balls":6,"players":10}},"svb408":{"name":"Press 1 mot 1 – styr mot ett av två konmål","org":"Yta cirka 20 × 10 meter med två konmål på varje kortsida. Två lag om två. Bollar, koner och västar.","rules":"X1 passar till X2 som driver framåt och försöker göra mål i något av konmålen. O1 pressar och styr. Vinner O1 bollen bryts övningen. Sedan passar O1 till O2 som anfaller åt andra hållet, och X1 pressar.","points":["Snabbt fram","Bromsa in","Styr åt ett håll","Vinn bollen när den släpps"],"min":4,"max":8,"fmt":"1 mot 1","kit":{"a":2,"b":2,"j":0,"gk":0,"goals":0,"cones":10,"balls":4,"players":4}},"svb409":{"name":"Press 3 mot 3 – bollvinst inom fem sekunder","org":"Spelplan cirka 25 × 20 meter. Två lag om fyra: tre spelar i ytan och en står bakom kortsidan. Bollar, koner och västar.","rules":"Spel 3 mot 3. Laget med boll försöker nå sin medspelare bakom kortsidan. Försvararna pressar intensivt och får en poäng om de vinner bollen inom fem sekunder. Efter bollvinst spelar de till sin egen medspelare bakom andra kortsidan.","points":["Pressa direkt","Närmaste pressar, de andra täcker","Stäng passningen framåt","Vinn bollen tillsammans"],"min":8,"max":10,"fmt":"3 + 1 mot 3 + 1","kit":{"a":4,"b":4,"j":0,"gk":0,"goals":0,"cones":8,"balls":4,"players":8}},"svb40930":{"name":"Matchspel 9 mot 9 – fem passningar ger dubbelt","org":"Matchplan för spel 9 mot 9 med två mål och målvakter. Två lag i olika färger.","rules":"Spel med vanliga matchregler. Mål: en poäng. Mål efter minst fem passningar i följd: två poäng. Varva gärna med spel med färre spelare på mindre yta.","points":["Gör planen stor med bollen","Räkna passningarna","Tålamod – vänta på läget","Kompakt utan boll"],"min":14,"max":18,"fmt":"9 mot 9","kit":{"a":8,"b":8,"j":0,"gk":2,"goals":2,"cones":4,"balls":6,"players":18}},"svb410":{"name":"Felvänd 1 mot 1 – tillbakaspel ger 2 mot 1","org":"Yta cirka 20 × 10 meter med ett konmål på varje kortsida. Två lag om två. Bollar, koner och västar.","rules":"X1 passar till X2 som står felvänd. O1 pressar X2. X2 får spela tillbaka till X1, som då driver in och anfaller tillsammans med X2. Övningen vänder när O1 vunnit bollen, när X-laget gjort mål eller när bollen gått utanför.","points":["Felvänd: skydda bollen","Spela tillbaka i tid","Vänd ut och bli spelbar","Pressaren: tätt bakom"],"min":4,"max":8,"fmt":"1 + 1 mot 1","kit":{"a":2,"b":2,"j":0,"gk":0,"goals":0,"cones":8,"balls":4,"players":4}},"svb41004":{"name":"Skydda bakom – joker i bakre ytan","org":"Yta 30 × 15 meter i tre ytor. Försvarare i den centrala ytan, anfallare i den främre och en forward plus en joker i den bakre.","rules":"Bollhållande lag försöker spela bollen förbi den centrala ytan till forwarden eller jokern. Alla stannar i sina ytor, men en försvarare åt gången får pressa i anfallarnas yta. Bryter försvararna spelas bollen tillbaka. Anfallarna har minst två tillslag. Byt uppgifter efter 1,5 minut.","points":["Försvararna: stäng passningsvägarna","Pressa en åt gången – täck bakom","Anfallarna: flytta bollen snabbt","Hitta luckan"],"min":8,"max":11,"fmt":"3 mot 3 + FW + joker","kit":{"a":4,"b":3,"j":1,"gk":0,"goals":0,"cones":8,"balls":6,"players":8}},"svb41006":{"name":"Försvara i straffområdet – en fri mittfältare","org":"Planhalva för spel 9 mot 9, delad på mitten, med två mål och målvakter. Två lag med lika många.","rules":"Backlinje och målvakt får bara vara på egen planhalva och forwards bara på offensiv planhalva. Mittfältaren får vara överallt. I övrigt fritt spel. Spela tre minuter, en minut vila.","points":["Backlinjen: kompakt framför målet","Markera i straffområdet","Mittfältaren: koppla ihop lagdelarna","Forwards: gör er spelbara"],"min":12,"max":18,"fmt":"Lag mot lag + 2 MV","kit":{"a":6,"b":6,"j":0,"gk":2,"goals":2,"cones":4,"balls":6,"players":14}},"svb41011":{"name":"Matchspel 9 mot 9 – kort utspel från målvakten","org":"Matchplan för spel 9 mot 9 med två mål och målvakter. Planen delad i tredjedelar med koner.","rules":"Spel med vanliga matchregler. Vid varje start står alla utespelare i centrala tredjedelen och bollen är hos målvakten. Målvakten spelar ut kort till en spelare som droppar ner.","points":["Droppa i rätt ögonblick","Vinkel till målvakten","Spelbredd direkt","Motståndarna: pressa tillsammans"],"min":14,"max":18,"fmt":"9 mot 9","kit":{"a":8,"b":8,"j":0,"gk":2,"goals":2,"cones":6,"balls":6,"players":18}},"svb411":{"name":"Press 4 mot 4 – dubbla bollhållaren","org":"Spelplan cirka 35 × 40 meter med två mål. Två lag om fyra och två målvakter. Bollar, koner och västar.","rules":"Fritt spel 4 mot 4 med målvakter. Spelet startar från målvakten. Laget som försvarar försöker dubbla bollhållaren när bollen går ut mot en sida. Efter bollvinst anfaller laget direkt mot mål.","points":["Använd sidlinjen","Två på bollen","Övriga täcker centralt","Anfall direkt efter bollvinst"],"min":10,"max":12,"fmt":"4 + MV mot 4 + MV","kit":{"a":4,"b":4,"j":0,"gk":2,"goals":2,"cones":6,"balls":6,"players":10}},"svb412":{"name":"Press och täckning 2 mot 2 – med joker på sidan","org":"Yta cirka 30 × 20 meter. Två lag om fyra som spelar två och två, plus en joker på sidlinjen. Bollar, koner och västar.","rules":"X1 passar till X2 och anfallarna försöker driva bollen över mållinjen. Anfallarna får använda jokern, som spelar bollen direkt tillbaka. O1 och O2 pressar och täcker. Övningen avbryts när försvararna vinner bollen eller när anfallarna driver över linjen. Sedan anfaller nästa par från andra hållet.","points":["Närmaste pressar","Den andra täcker bakom","Flytta med när bollen går till jokern","Vinn bollen tillsammans"],"min":9,"max":13,"fmt":"2 + J mot 2","kit":{"a":4,"b":4,"j":1,"gk":0,"goals":0,"cones":8,"balls":4,"players":9}},"svb413":{"name":"Spel 2 mot 2 – sex sekunder till avslut","org":"Spelplan cirka 35 × 20 meter med två mål. Två lag om fyra som spelar två och två, plus två målvakter. Bollar, koner och västar.","rules":"Målvakten kastar ut bollen till ett par som anfaller mot två försvarare och den andra målvakten. Nedräkningen startar när bollen tas emot. Vinner försvararna bollen anfaller de åt andra hållet. Därefter kastar den andra målvakten ut till nästa par.","points":["Anfall snabbt","Utnyttja två mot ett","Försvarare: närmaste pressar","Avsluta i tid"],"min":10,"max":12,"fmt":"2 + MV mot 2 + MV","kit":{"a":4,"b":4,"j":0,"gk":2,"goals":2,"cones":6,"balls":6,"players":10}},"svb414":{"name":"Press och styrning – sex sekunder på sig","org":"Yta cirka 25 × 15 meter. X4 står bakom ytans bortre kortlinje. Tre försvarare i ytan och en som vilar. Bollar, koner och västar.","rules":"X1, X2 och X3 passar mellan varandra och försöker nå X4 med en passning längs marken inom sex sekunder. Närmaste försvarare pressar och styr bollhållaren utan att ta bollen. De andra täcker bakom. Byt försvarare efter några försök.","points":["Pressa snabbt","Styr åt ett håll","Täck bakom den som pressar","Stäng passningen till X4"],"min":8,"max":12,"fmt":"4 mot 3","kit":{"a":4,"b":4,"j":0,"gk":0,"goals":0,"cones":8,"balls":4,"players":8}},"svb415":{"name":"Spel 4 mot 4 – dubbla mål efter hög bollvinst","org":"Spelplan cirka 35 × 40 meter med en mittlinje och två mål. Två lag om fyra och två målvakter. Bollar, koner och västar.","rules":"Fritt spel 4 mot 4 med målvakter. Laget som försvarar försöker vinna bollen högt upp. Vinner laget bollen på motståndarnas halva och gör mål räknas det som två mål. Spelet startar alltid från målvakten.","points":["Pressa tillsammans","Närmaste pressar, de andra täcker","Läs passningen","Avsluta snabbt efter bollvinst"],"min":10,"max":12,"fmt":"4 + MV mot 4 + MV","kit":{"a":4,"b":4,"j":0,"gk":2,"goals":2,"cones":6,"balls":6,"players":10}},"svb42":{"name":"Spelbredd och speldjup – djupledspassning genom port","org":"Yta cirka 45 × 30 meter med en konport i mitten på varje sida. Tolv spelare i två parallella grupper. Bollar och koner.","rules":"X1 erbjuder spelbredd. X2 passar till X1 som spelar tillbaka. X2 passar genom konporten till djupledslöpande X3 som passar till X4. Samtidigt körs övningen på andra sidan. Rotation: X2 till X1, X1 till X3 och X3 bakom X7. Byt riktning. Stegring: en passiv motståndare vid X3.","points":["Gör planen bred","Tillbakaspel med kvalitet","Passa genom porten","Löp i tid"],"min":10,"max":14,"fmt":"12 spelare","kit":{"a":12,"b":0,"j":0,"gk":0,"goals":0,"cones":10,"balls":4,"players":12}},"svb43":{"name":"Byt yta – fem sekunder till bortre väggen","org":"Spelyta cirka 40 × 30 meter delad i två ytor om 20 × 30 meter. Två lag om fyra och tre väggar. Bollar, koner och västar.","rules":"Spel 4 mot 4 i den ena ytan med tre väggar som spelar med det bollhållande laget. Efter fyra passningar söker laget väggen på motsatt kortsida inom fem sekunder och alla byter till den andra ytan. Väggarna på långsidorna följer med.","points":["Räkna passningarna","Titta upp efter bortre väggen","Byt yta snabbt","Försvarare: stäng den långa passningen"],"min":11,"max":12,"fmt":"4 mot 4 + 3 väggar","kit":{"a":4,"b":4,"j":3,"gk":0,"goals":0,"cones":10,"balls":4,"players":11}},"svb44":{"name":"Mellan målvakterna – via korridoren","org":"Spelplan cirka 50 × 60 meter med en korridor längs varje långsida. Två lag om sex och två målvakter som alltid spelar med det bollhållande laget. Bollar, koner och västar.","rules":"Possessionsspel 6 mot 6. Laget får poäng genom att först passa till den ena målvakten och sedan till den andra, och bollen ska ha gått via en korridorspelare däremellan. En spelare med boll i korridoren får inte pressas. Variant: minst fyra passningar innan bollen går till nästa målvakt.","points":["Använd bredden","Spelbar i korridoren","Spela framåt när det öppnar sig","Målvakterna med i spelet"],"min":14,"max":16,"fmt":"6 mot 6 + 2 MV","kit":{"a":6,"b":6,"j":0,"gk":2,"goals":0,"cones":8,"balls":6,"players":14}},"svb45164":{"name":"Skjuta, kasta och rulla genom en port","org":"Två spelare mitt emot varandra med en konport mellan sig. En boll.","rules":"Spelaren skjuter bollen genom porten till kompisen, som stoppar och skjuter tillbaka. Variera sedan med att rulla och kasta med höger och vänster hand. Räkna träffar genom porten.","points":["Sikta på porten","Stoppa bollen först","Höger och vänster","Räkna träffarna"],"min":2,"max":2,"fmt":"2 spelare","kit":{"a":2,"b":0,"j":0,"gk":0,"goals":0,"cones":2,"balls":1,"players":2}},"svb46":{"name":"Väggspel – X2 väljer vägg eller vändning","org":"Yta cirka 25 × 15 meter. Fem spelare i led och en försvarare i mitten. Bollar, koner och västar.","rules":"X1 utmanar O1 och X2 gör sig spelbar. X1 spelar vägg med X2. Följer försvararen X1 vänder X2 upp och passar till X3 själv. X1 ställer sig bakom X3 och X2 bakom X5. Sedan börjar X3 åt andra hållet. Byt försvarare.","points":["Utmana försvararen","Gör dig spelbar i vinkel","Läs försvararen","Passa med kvalitet"],"min":6,"max":8,"fmt":"1 mot 1 + vägg","kit":{"a":5,"b":1,"j":0,"gk":0,"goals":0,"cones":8,"balls":4,"players":6}},"svb47":{"name":"Spelbredd och speldjup – tre konmål att välja på","org":"Spelplan cirka 50 × 60 meter med två mål och tre konmål på varje planhalva. Två lag om sex och två målvakter. Bollar, koner och västar.","rules":"Spel 6 mot 6 med målvakter. Laget ska driva eller passa bollen genom ett av konmålen på motståndarnas halva innan det får avsluta. Variant: fritt spel och extra poäng efter drivning eller passning genom ett konmål.","points":["Gör planen bred","Byt sida om mitten är stängd","Löp på djupet","Avsluta efter konmålet"],"min":14,"max":16,"fmt":"6 + MV mot 6 + MV","kit":{"a":6,"b":6,"j":0,"gk":2,"goals":2,"cones":14,"balls":6,"players":14}},"svb48":{"name":"Väggspel och avslut – försvararen jagar","org":"Yta cirka 40 × 25 meter med två mål. Två målvakter och tolv utespelare i led, en försvarare och en väggspelare per sida. Bollar, koner och västar.","rules":"X1 utmanar O1, spelar vägg med X2 och avslutar mot målvakten. O1 vänder och jagar direkt efter väggen. Övningen körs mot båda målen samtidigt. Efter avslut går spelarna till motsatt led. Byt försvarare och vägg, och byt så att väggen sker åt andra hållet.","points":["Utmana i fart","Passa när försvararen kliver","Ta emot i löpriktningen","Avsluta snabbt"],"min":12,"max":16,"fmt":"1 mot 1 + vägg + MV","kit":{"a":6,"b":6,"j":0,"gk":2,"goals":2,"cones":8,"balls":8,"players":14}},"svb48347":{"name":"Målvakt till målvakt med mittjoker","org":"Två lag om sex utespelare, en målvakt på varje kortsida och en joker i en mittcirkel (15 spelare). Yta cirka 35 × 20 m.","rules":"Först har lagen varsin boll: spela från ena målvakten till den andra, och alla i laget ska ha haft bollen innan passningen till målvakten. Sedan spelar lagen mot varandra med en boll. Når bollen från ena målvakten till den andra utan att motståndarna rört den blir det 1 poäng. Har bollen dessutom gått via jokern blir det 2 poäng. Jokern spelar alltid med laget som har bollen.","points":["Spelbarhet – sök fri yta","Rätt fart och riktning på passningen","Använd jokern för att spela igenom","Försvararna styr mot en sida"],"min":12,"max":16,"fmt":"6 mot 6 + 1 mittjoker + 2 målvakter","kit":{"a":6,"b":6,"j":1,"gk":2,"goals":2,"cones":8,"balls":12,"players":15}},"svb48349":{"name":"Stort mål mot konmål – tränaren väljer konmål","org":"Spelyta cirka 35 × 30 meter med ett stort mål i ena änden och tre konmål i den andra. Två lag om sju; ena laget har sex utespelare och målvakt. Målvakten som inte spelar coachar.","rules":"Fritt spel. Ena laget gör mål i det stora målet, det andra i det konmål som tränaren ropat. Laget som försvarar kontrar när det erövrar bollen. Spelet startar om från målvakten när bollen lämnar ytan eller när en kontring är avslutad. Byt målvakt efter några anfall.","points":["Lyssna på tränaren","Spela mot rätt konmål","Kontra snabbt","Målvakt: starta spelet"],"min":13,"max":14,"fmt":"6 + MV mot 6","kit":{"a":6,"b":6,"j":0,"gk":1,"goals":1,"cones":10,"balls":6,"players":13}},"svb48350":{"name":"Spel 7 mot 7 – tränaren väljer återstart","org":"Plan cirka 50–55 × 30–35 meter, som spelformen 7 mot 7. Två mål, bollar, koner och västar.","rules":"Fritt spel. När bollen lämnar planen visar tränaren hur spelet ska startas om – med en passning till målvakten i det anfallande laget eller med ett inkast. Så får spelarna fler repetitioner av båda.","points":["Titta på tränaren","Snabb återstart","Gör planen stor","Spelbar för kastaren"],"min":14,"max":14,"fmt":"7 mot 7","kit":{"a":6,"b":6,"j":0,"gk":2,"goals":2,"cones":8,"balls":6,"players":14}},"svb48353":{"name":"Två lag mot ett – högst två tillslag","org":"Yta cirka 27 × 17 meter med en målvakt på varje kortsida. Tre lag i olika färger. Bollar, koner och västar.","rules":"Först spelar varje lag sin boll från målvakt till målvakt, och alla i laget ska ha bollen innan passningen till målvakten. Sedan blir det spel: två lag mot ett. De två lagen håller bollen med hjälp av målvakterna, med högst två tillslag. Laget som tappar bollen blir försvarare.","points":["Tänk före – två tillslag","Spelbar för bollhållaren","Använd målvakterna","Snabb omställning"],"min":11,"max":17,"fmt":"4 + 4 mot 4 + 2 MV","kit":{"a":8,"b":4,"j":0,"gk":2,"goals":0,"cones":4,"balls":4,"players":14}},"svb48371":{"name":"Tre zoner – passningen längs marken","org":"Yta cirka 35 × 12 meter: två ytterzoner på 15 × 12 meter och en mittzon på 5 × 12 meter. En målvakt på varje kortsida. Bollar, koner och västar.","rules":"Ett lag i varje zon. Lagen i ytterzonerna spelar bollen till varandra längs marken, och målvakterna deltar i uppbyggnaden. Laget i mittzonen försvarar och får gå in i en ytterzon med en spelare. Byt lag i mitten efter en stund.","points":["Passa längs marken","Hitta luckan mellan försvararna","Spelbar på andra sidan","Målvakten med i uppbyggnaden"],"min":11,"max":17,"fmt":"4 + 4 mot 3 + 2 MV","kit":{"a":8,"b":3,"j":0,"gk":2,"goals":2,"cones":8,"balls":4,"players":13}},"svb48372":{"name":"Speluppbyggnad 7 mot 7 – via målvakten","org":"Plan cirka 50–55 × 30–35 meter med retreatlinjer som delar in den i tredjedelar. Två mål, bollar, koner och västar. Uppställning i uppbyggnad: 2-1-3, mot 2-3-1.","rules":"Spelet startar alltid med en passning till målvakten i det anfallande laget. Det försvarande laget får bara försvara i den centrala tredjedelen. Det anfallande laget ska spela bollen förbi försvararna in i sista tredjedelen, efter minst en passning tillbaka till målvakten. Vinner försvararna bollen kontrar de. När bollen når sista tredjedelen eller försvararna vinner den blir det fritt spel.","points":["Gör planen stor","Spela tillbaka för att komma framåt","Spelbar mellan motståndarna","Kontra direkt vid bollvinst"],"min":14,"max":14,"fmt":"7 mot 7","kit":{"a":6,"b":6,"j":0,"gk":2,"goals":2,"cones":8,"balls":6,"players":14}},"svb48377":{"name":"Speluppbyggnad 1-3 – fyra passningar","org":"Yta cirka 27,5 × 17,5 meter med ett mål på varje kortsida. Tre lag och målvakter. Bollar, koner och västar. Uppställning 1-3 i uppbyggnad, 3-1 i försvarsspel.","rules":"Spelet startar alltid med en passning till målvakten i det ena laget. Det försvarande laget ställer upp på egen planhalva. När målvakten startar är det fritt spel över hela planen. Spela två minuter och byt vilande lag. Det vilande laget coachar.","points":["Hitta formationen","Spela framåt när det går","Fyra passningar räcker","Vilande lag: coacha"],"min":15,"max":15,"fmt":"4 mot 4 + 2 MV + vilande lag","kit":{"a":8,"b":4,"j":0,"gk":2,"goals":2,"cones":4,"balls":4,"players":14}},"svb48378":{"name":"Speluppbyggnad 7 mot 7 – snabb kontring dubbelt","org":"Plan cirka 50–55 × 30–35 meter med tredjedelar markerade. Två mål, bollar, koner och västar. Uppställning 2-1-3 i uppbyggnad, 2-3-1 i försvarsspel.","rules":"Spelet startar med en passning till målvakten eller ett inkast i första tredjedelen. Det försvarande laget får bara ha en spelare i motståndarnas första tredjedel; övriga samarbetar i den centrala tredjedelen. Erövrar de bollen blir det fritt spel. Mål inom tio sekunder efter bollvinst ger två poäng.","points":["Samarbeta i mitten","Bollvinst – spela framåt direkt","Avsluta snabbt","Anfallare: säkra uppbyggnaden"],"min":14,"max":14,"fmt":"7 mot 7","kit":{"a":6,"b":6,"j":0,"gk":2,"goals":2,"cones":8,"balls":6,"players":14}},"svb48738":{"name":"Ta bollen framåt – passa förbi pressaren","org":"Två lag och två målvakter. Yta cirka 36–41 × 19 m indelad i tredjedelar.","rules":"Ett lag spelar bollen från egen målvakt till motsatt målvakt. Det försvarande laget startar i den mellersta tredjedelen, men när målvakten startar spelet får en spelare springa in och pressa i sista tredjedelen. Når laget mittzonen förbi pressaren ger det 1 poäng. Försvarande lag tar bollen, kontrar och gör mål, och det anfallande laget får återerövra.","points":["Spela bort från pressaren","Bred uppställning – gör ytan stor","Målvakten väljer rätt sida","Ta emot halvt rättvänd"],"min":7,"max":12,"fmt":"Passningsövning: 5 + MV mot 5 + MV","kit":{"a":5,"b":5,"j":0,"gk":2,"goals":0,"cones":6,"balls":6,"players":12}},"svb48740":{"name":"Spel 5 mot 5 + MV med retreatlinje – snabbt till mitten","org":"Två lag om fem utespelare och en målvakt var. Yta cirka 36–41 × 19 m med två mål och retreatlinjer.","rules":"Spel 5 mot 5 med målvakter och retreatlinje. När målvakten har bollen backar motståndarna bakom retreatlinjen. Når laget mittlinjen inom fyra passningar efter målvaktens igångsättning ger det 1 poäng. Mål ger 1 poäng. Byt spelare varje minut om ni har avbytare.","points":["Gör dig spelbar när målvakten har bollen","Bred och djup uppställning","Spela framåt när det går","Retreatlinjen: backa snabbt"],"min":12,"max":14,"fmt":"Smålagsspel: 5 + MV mot 5 + MV","kit":{"a":5,"b":5,"j":0,"gk":2,"goals":2,"cones":4,"balls":8,"players":12}},"svb48743":{"name":"Spel 7 mot 7 med offside – timad djupledslöpning","org":"Två lag om sex utespelare och en målvakt var. Yta cirka 54 × 24 m med två mål.","rules":"Spel 7 mot 7 med offside. En timad djupledslöpning som ger mottagning bakom backlinjen utan offside ger 1 poäng extra. Mål ger 1 poäng. Byt spelare efter en minut om ni har avbytare.","points":["Löp på passningen – inte före","Böj löpningen längs backlinjen","Passa i ytan bakom","Backlinjen: håll linjen och kommunicera"],"min":14,"max":16,"fmt":"Smålagsspel: 6 + MV mot 6 + MV","kit":{"a":6,"b":6,"j":0,"gk":2,"goals":2,"cones":6,"balls":10,"players":14}},"svb49":{"name":"Väggspel i mittzonen – avslut inom fem sekunder","org":"Spelplan cirka 80 × 40 meter med en mittzon på 40 × 40 meter och två mål. Två lag om fem, två jokrar och två målvakter. Bollar, koner och västar.","rules":"Spel 5 mot 5 med målvakter och två jokrar som spelar med det bollhållande laget. Lyckat väggspel i mittzonen ger en poäng. Därefter spelar laget in i anfallszonen och ska avsluta inom fem sekunder. Ingen spelare får stå i egen försvarszon.","points":["Vägg i mittzonen","Spela framåt direkt","Löp in i anfallszonen","Avsluta i tid"],"min":14,"max":16,"fmt":"5 + MV mot 5 + MV + 2 J","kit":{"a":5,"b":5,"j":2,"gk":2,"goals":2,"cones":10,"balls":6,"players":14}},"svb50":{"name":"Väggspel ger poäng – med joker","org":"Spelplan cirka 50 × 40 meter med två mål. Två lag om sex, en joker och två målvakter. Bollar, koner och västar.","rules":"Spel 6 mot 6 med målvakter och en joker. Lyckat väggspel ger en poäng, mål ger en poäng och mål direkt efter väggspel ger tre poäng.","points":["Utmana och spela vägg","Jokern: spela direkt","Löp efter passningen","Avsluta direkt efter väggen"],"min":15,"max":17,"fmt":"6 + MV mot 6 + MV + J","kit":{"a":6,"b":6,"j":1,"gk":2,"goals":2,"cones":8,"balls":6,"players":15}},"svb50864":{"name":"Ta bollen framåt – djupledspassning över mittlinjen","org":"Två lag med varsin boll och två målvakter. Yta cirka 47–54 × 41–46 m. Mittlinjen är offsidelinje.","rules":"Lagen startar på varsin planhalva och spelar bollen från målvakt till målvakt. De måste först spela sig över mittlinjen med en djupledspassning utan offside, sedan spela till målvakten. Progression: tre försvarare försöker ta bollen, kontra och göra mål, och det anfallande laget får återerövra.","points":["Löp på passningen – inte före","Passa i ytan bakom mittlinjen","Ta bollen framåt när det går","Titta upp innan mottagningen"],"min":7,"max":12,"fmt":"Passningsövning: två lag + 2 MV","kit":{"a":5,"b":5,"j":0,"gk":2,"goals":0,"cones":4,"balls":4,"players":12}},"svb51":{"name":"Överlappning – avslut på konmål","org":"Yta cirka 45 × 30 meter med två konmål i bortre änden. Tolv spelare i led och två försvarare. Bollar och koner.","rules":"X1 passar till X2 som utmanar O1. X1 överlappar och får bollen av X2. X1 tar emot, driver och passar genom ett av konmålen. Sedan ställer sig X1 bakom X3. Byt försvarare efter en stund.","points":["Utmana försvararen","Överlappa i fart","Passa när försvararen kliver","Avsluta med kvalitet"],"min":12,"max":14,"fmt":"2 mot 1","kit":{"a":10,"b":2,"j":0,"gk":0,"goals":0,"cones":12,"balls":6,"players":12}},"svb52":{"name":"Överlappning med avslut – försvararen kontrar","org":"Yta cirka 45 × 40 meter med två mål och ett litet konmål vid mittlinjen på varje sida. Två målvakter och tolv utespelare i led. Bollar, koner och västar.","rules":"X1 passar till X2 som utmanar O1. X1 överlappar och får bollen av X2. X1 spelar tillbaka till X2 som avslutar. Sedan kastar målvakten ut en ny boll till O1 som kontrar mot konmålet. Övningen körs parallellt mot båda målen. Byt försvarare efter en stund.","points":["Utmana försvararen","Överlappa i fart","Passa i rätt ögonblick","Försvararen: ställ om direkt"],"min":12,"max":16,"fmt":"2 mot 1 + MV","kit":{"a":6,"b":6,"j":0,"gk":2,"goals":2,"cones":10,"balls":6,"players":14}},"svb53":{"name":"Överlappning med kantspelare – inlägg direkt","org":"Spelplan cirka 45 × 60 meter med ytterzoner längs sidorna och två mål. Två lag om sex, varav två kantspelare per lag i ytterzonerna, och två målvakter. Bollar, koner och västar.","rules":"Spel 4 mot 4 med målvakter i mitten. Innan laget får göra mål ska bollen ut till en kantspelare och en spelare ska överlappa. Mål direkt på inlägg efter överlappningen ger två mål.","points":["Spela ut till kanten","Överlappa utanför","Inlägg i fart","Fyll straffområdet"],"min":14,"max":16,"fmt":"4 + 2 + MV mot 4 + 2 + MV","kit":{"a":6,"b":6,"j":0,"gk":2,"goals":2,"cones":10,"balls":6,"players":14}},"svb53157":{"name":"Tre zoner – via jokern ger dubbelt","org":"Yta cirka 45 × 15 meter: två ytterzoner på 20 × 15 meter och en mittzon på 5 × 15 meter. En målvakt på varje kortsida. Bollar, koner och västar.","rules":"Ett lag i varje zon. Lagen i ytterzonerna spelar bollen till varandra, och målvakterna deltar i speluppbyggnaden. Laget i mittzonen försvarar och får gå in i en ytterzon med två spelare. Jokern stannar i mittzonen. Byt lag i mitten efter en stund.","points":["Gör ytan stor","Spela via jokern","Flytta bollen snabbt","Målvakten med i uppbyggnaden"],"min":12,"max":17,"fmt":"4 + 4 mot 3 + joker + 2 MV","kit":{"a":8,"b":3,"j":1,"gk":2,"goals":2,"cones":8,"balls":4,"players":14}},"svb54":{"name":"Spel 6 mot 6 – mål efter överlappning räknas dubbelt","org":"Spelplan cirka 50 × 60 meter med två mål. Två lag om sex och två målvakter. Bollar, koner och västar.","rules":"Fritt spel 6 mot 6 med målvakter. Lagen försöker skapa överlappningar på kanterna. Mål efter att en överlappande spelare haft bollen räknas som två.","points":["Utmana inåt","Överlappa i fart","Passa i rätt ögonblick","Avsluta efter inlägget"],"min":14,"max":16,"fmt":"6 + MV mot 6 + MV","kit":{"a":6,"b":6,"j":0,"gk":2,"goals":2,"cones":8,"balls":6,"players":14}},"svb55327":{"name":"Speluppbyggnad mot högt försvar – via kanten","org":"Yta cirka 27 × 17 meter med ett mål i varje ände och en kantzon längs varje långsida. Bollar, koner och västar.","rules":"Två lika stora lag. Målvakten börjar med bollen och det anfallande laget försöker spela upp den på offensiv planhalva. Det försvarande laget samlas minst nio meter från straffområdet och pressar högt när målvakten startar, för att vinna bollen, kontra och göra mål. Progression: pressen startar i den centrala tredjedelen.","points":["Gör planen stor – använd kanterna","Spelbar på rätt sida","Spela förbi pressen","Försvarare: pressa tillsammans"],"min":11,"max":17,"fmt":"Lag mot lag + 2 MV","kit":{"a":5,"b":5,"j":0,"gk":2,"goals":2,"cones":8,"balls":6,"players":12}},"svb55590":{"name":"Tre zoner – mittlaget räknar bollvinster","org":"Yta cirka 45 × 15 meter: ytterzoner på 20 × 15 meter och en mittzon på 5 × 15 meter. En målvakt på varje kortsida. Bollar, koner och västar.","rules":"Ett lag i varje zon. Lagen i ytterzonerna spelar bollen till varandra, och målvakterna deltar i uppbyggnaden. Laget i mittzonen försvarar och får gå in med två spelare i den zon där bollen är. Byt lag i mitten efter tre minuter.","points":["Pressa tillsammans","Stäng passningen genom mitten","Ytterlag: flytta bollen snabbt","Målvakten med i spelet"],"min":11,"max":17,"fmt":"4 + 4 mot 3 + 2 MV","kit":{"a":8,"b":3,"j":0,"gk":2,"goals":2,"cones":8,"balls":4,"players":13}},"svb55592":{"name":"Tre zoner – högst tre passningar","org":"Yta cirka 35 × 12 meter: ytterzoner på 15 × 12 meter och en mittzon på 5 × 12 meter. En målvakt på varje kortsida. Bollar, koner och västar.","rules":"Ett lag i varje zon. Lagen i ytterzonerna spelar bollen till varandra, och målvakterna deltar i uppbyggnaden. Laget i mittzonen försvarar och får gå in med en spelare. Byt lag i mitten efter en stund.","points":["Tänk före","Hitta luckan tidigt","Spelbar på andra sidan","Målvakten med i uppbyggnaden"],"min":11,"max":17,"fmt":"4 + 4 mot 3 + 2 MV","kit":{"a":8,"b":3,"j":0,"gk":2,"goals":2,"cones":8,"balls":4,"players":13}},"svb55596":{"name":"Speluppbyggnad 7 mot 7 – högst åtta passningar","org":"Plan cirka 50–55 × 30–35 meter med retreatlinjer som markerar tredjedelar. Två mål, bollar, koner och västar. Uppställning 2-1-3 i uppbyggnad, 2-3-1 i försvarsspel.","rules":"Starta alltid med en passning till målvakten i det anfallande laget. Det försvarande laget får bara försvara i den centrala tredjedelen. Det anfallande laget spelar bollen förbi försvararna till sista tredjedelen på högst åtta passningar. Vinner försvararna bollen kontrar de. Därefter fritt spel.","points":["Räkna passningarna","Spela framåt när det går","Spelbar mellan motståndarna","Kontra vid bollvinst"],"min":14,"max":14,"fmt":"7 mot 7","kit":{"a":6,"b":6,"j":0,"gk":2,"goals":2,"cones":8,"balls":6,"players":14}},"svb55597":{"name":"Speluppbyggnad 1-3 – kort start från målvakten","org":"Yta cirka 27,5 × 17,5 meter med ett mål på varje kortsida. Tre lag och målvakter. Bollar, koner och västar. Uppställning 1-3 i uppbyggnad, 3-1 i försvarsspel.","rules":"Spelet startar med en passning till målvakten i det ena laget. Det försvarande laget ställer upp på egen planhalva. När målvakten startar med en kort passning är det fritt spel över hela planen. Spela två minuter och byt vilande lag. Det vilande laget coachar.","points":["Målvakt: kort och säkert","Gör planen stor","Vänd upp och spela framåt","Vilande lag: coacha"],"min":15,"max":15,"fmt":"4 mot 4 + 2 MV + vilande lag","kit":{"a":8,"b":4,"j":0,"gk":2,"goals":2,"cones":4,"balls":4,"players":14}},"svb55598":{"name":"Speluppbyggnad 7 mot 7 – inkast och tillbaka","org":"Plan cirka 50–55 × 30–35 meter med tredjedelar markerade. Två mål, bollar, koner och västar. Uppställning 2-1-3 i uppbyggnad, 2-3-1 i försvarsspel.","rules":"Spelet startar med en passning till målvakten eller ett inkast i första tredjedelen. Det försvarande laget får bara ha en spelare i motståndarnas första tredjedel; övriga samarbetar i den centrala tredjedelen. Erövrar de bollen blir det fritt spel.","points":["Inkast: spela tillbaka direkt","Kastaren: gör dig spelbar","Använd målvakten","Spela framåt när det öppnar sig"],"min":14,"max":14,"fmt":"7 mot 7","kit":{"a":6,"b":6,"j":0,"gk":2,"goals":2,"cones":8,"balls":6,"players":14}},"svb58288":{"name":"Vem är rädd för? – med fristad","org":"Yta cirka 20 × 15 meter med en liten konruta i mitten. En boll per varannan spelare.","rules":"Anfallarna tar bollen från ena kortsidan till den andra. Försvararna bryter och driver bollen över andra kortsidan. Fristaden i mitten får användas i högst tre sekunder. Bollen är i spel tills den passerat en kortsida.","points":["Titta upp – var är försvararna?","Använd fristaden – men bara kort","Ändra fart ut ur fristaden","Försvarare: bryt och driv över"],"min":6,"max":11,"fmt":"Spelare med boll + försvarare","kit":{"a":6,"b":2,"j":0,"gk":0,"goals":0,"cones":8,"balls":4,"players":8}},"svb58299":{"name":"Spel – driv över linjen efter två passningar","org":"Yta cirka 20 × 15 meter. Två lag med två eller tre spelare.","rules":"Fritt spel. Mål görs genom att driva bollen över motståndarnas kortlinje. Mål efter minst två passningar: två poäng. Byt gärna spelriktning så att linjerna blir längre.","points":["Passa när du blir pressad","Driv in i ytan","Vänd bort från försvararen","Försvarare: stäng vägen till linjen"],"min":4,"max":7,"fmt":"2 mot 2 eller 3 mot 3","kit":{"a":3,"b":3,"j":0,"gk":0,"goals":0,"cones":4,"balls":2,"players":6}},"svb58308":{"name":"Fyra hörn – tränaren visar riktningen","org":"Yta cirka 30 × 20 meter. Spelarna startar på ytans fyra linjer med var sin boll. En försvarare bakom varje linje.","rules":"Spelarna driver bollen i den riktning tränaren visar: framåt, bakåt, höger eller vänster, sett från där de startade. Tränaren kan också visa \"pressa\", och då springer försvararna in och försöker ta bollarna.","points":["Titta upp – var är tränaren?","Byt riktning snabbt","Håll bollen nära","Skydda bollen vid press"],"min":8,"max":14,"fmt":"Spelare med boll + 4 försvarare","kit":{"a":8,"b":4,"j":0,"gk":0,"goals":0,"cones":4,"balls":8,"players":12}},"svb58330":{"name":"Stafett – driv och vänd med sulan","org":"Yta cirka 15 × 15 meter med en startlinje och en vändlinje. Lagen står i var sitt led.","rules":"Den första i ledet driver bollen till vändlinjen, stoppar med sulan, vänder och driver tillbaka. Där tar nästa över. När alla har kört är laget klart. Övningen körs på tid och laget försöker slå sin förra tid.","points":["Små tillslag i fart","Sulan på bollen vid linjen","Vänd snabbt – blicken framåt","Lämna över nära ledet"],"min":6,"max":16,"fmt":"Lek: lag i led","kit":{"a":8,"b":0,"j":0,"gk":0,"goals":0,"cones":4,"balls":2,"players":8}},"svb58342":{"name":"Rävar och bönder – ta tillbaka bollen","org":"Yta cirka 20 × 15 meter. Varje bonde har en boll. En eller två rävar utan boll.","rules":"Rävarna tar böndernas bollar och driver ut dem ur ytan under kontroll. Bonden som förlorat bollen får ta tillbaka den tills den är ute: en poäng. Bonde vars boll drivits ut blir räv.","points":["Skydda bollen med kroppen","Titta upp – var är räven?","Tappar du: jaga direkt","Räv: driv ut under kontroll"],"min":8,"max":12,"fmt":"Bönder med boll + 1–2 rävar","kit":{"a":8,"b":2,"j":0,"gk":0,"goals":0,"cones":4,"balls":8,"players":10}},"svb58343":{"name":"1 mot 1 mot tre mål – med joker","org":"Yta cirka 10 × 15 meter med tre små konmål på varje kortsida. Två spelare och en joker.","rules":"Spel 1 mot 1 med en joker som alltid spelar med bollhållaren. Mål görs i något av de tre konmålen på motståndarens linje. Jokern får inte göra mål.","points":["Använd jokern för att komma förbi","Utmana när försvararen är nära","Välj det öppna målet","Försvarare: styr mot ett mål"],"min":3,"max":6,"fmt":"1 mot 1 + joker","kit":{"a":1,"b":1,"j":1,"gk":0,"goals":0,"cones":12,"balls":4,"players":3}},"svb58382":{"name":"Behålla bollen – rör en kona efter passningen","org":"Yta cirka 20 × 15 meter med en kona mitt på varje sida. Två lag med var sin boll.","rules":"Lagen håller bollen inom laget samtidigt i samma yta. Efter passningen springer passaren och rör en kona på ytterlinjen och gör sig sedan spelbar igen. Räkna passningar i följd. Progression: två försvarare som försöker bryta, ungefär 8 mot 2 med en boll.","points":["Titta upp – två bollar i ytan","Passa och spring","Gör dig spelbar igen","Räkna högt"],"min":8,"max":12,"fmt":"2 lag med var sin boll","kit":{"a":5,"b":5,"j":0,"gk":0,"goals":0,"cones":4,"balls":2,"players":10}},"svb58384":{"name":"3 mot 3 med målvakter – spel via målvakten ger dubbelt","org":"Yta cirka 30 × 15 meter med ett mål i varje ände och en linje framför varje mål där bara målvakten får vara.","rules":"Spel 3 mot 3. Målvakterna får inte pressas och laget får passa till egen målvakt. Mål: en poäng. Mål efter att bollen gått via egen målvakt i anfallet: två poäng. Ha gärna en avbytare per lag och byt efter cirka 30 sekunder.","points":["Använd målvakten när det är trångt","Gör planen stor","Spela framåt direkt efter målvakten","Avsluta snabbt"],"min":8,"max":10,"fmt":"3 mot 3 + 2 MV","kit":{"a":3,"b":3,"j":0,"gk":2,"goals":2,"cones":0,"balls":4,"players":8}},"svb58388":{"name":"Pendelspel med joker mot två försvarare","org":"Yta cirka 30 × 20 meter med en målvakt på varje kortsida. Tre anfallare, en joker och två försvarare.","rules":"Anfallslaget spelar bollen från målvakt till målvakt med jokerns hjälp. Två försvarare försöker bryta och spela bollen till valfri målvakt, vilket ger dem två poäng. Når bollen andra målvakten utan att försvararna rört den: en poäng till anfallarna. Sedan vänder övningen.","points":["Gör ytan stor","Spela via jokern","Passa förbi försvararen – inte till","Försvarare: stäng tillsammans"],"min":8,"max":12,"fmt":"3 + joker mot 2 + 2 MV","kit":{"a":3,"b":2,"j":1,"gk":2,"goals":0,"cones":4,"balls":4,"players":8}},"svb58419":{"name":"Nummerboll för målvakter – två bollar","org":"Yta cirka 20 × 15 meter. Målvakter med varsitt nummer, två bollar.","rules":"Målvakterna rör sig i ytan och spelar bollen i nummerordning, ett till två, två till tre och så vidare. Två bollar är i gång samtidigt. Börja med att rulla, sedan kasta, sedan kasta strax framför så att mottagaren får kasta sig.","points":["Titta efter nästa nummer","Rulla och kasta så det går att fånga","Fånga med händerna framför","Kasta dig och res dig snabbt"],"min":4,"max":8,"fmt":"Målvaktsgrupp 4–6","kit":{"a":0,"b":0,"j":0,"gk":5,"goals":0,"cones":0,"balls":2,"players":5}},"svb58423":{"name":"Distansskott i överläge – direktskott ger dubbelt","org":"Yta cirka 20 × 15 meter med ett mål med målvakt i varje ände. Två lag: tre spelare och målvakt på egen planhalva och en spelare på motståndarnas.","rules":"Lagen spelar 3 + MV mot 1 på egen planhalva och skjuter därifrån. Spelaren på offensiv planhalva bryter och avslutar eller spelar tillbaka, och får göra mål på returer. Mål: en poäng. Mål på direktskott: två poäng.","points":["Flytta bollen tills skottläget öppnas","Skjut på första tillslaget","Träffa målet","Spelaren framme: följ upp på retur"],"min":10,"max":12,"fmt":"3 + MV mot 1 på varje planhalva","kit":{"a":4,"b":4,"j":0,"gk":2,"goals":2,"cones":0,"balls":6,"players":10}},"svb58429":{"name":"Isolerade skott – målvakten ropar foten","org":"Yta cirka 15 × 15 meter med ett mål med målvakt i varje ände och en kona i mitten. Ett led vid varje mål.","rules":"En spelare åt gången driver fram till konan, ändrar riktning och skjuter mot målet. Målvakten ropar vilken fot skottet ska tas med. Efter skottet ställer sig spelaren sist i ledet bakom målet den skjutit mot. Byt sida så att spelarna driver från andra stolpen.","points":["Driv med blicken uppe","Riktningsförändring nära konan","Lyssna på målvakten","Skjut med rätt fot"],"min":6,"max":12,"fmt":"Avslut: 2 led + 2 MV","kit":{"a":8,"b":0,"j":0,"gk":2,"goals":2,"cones":4,"balls":10,"players":10}},"svb58510":{"name":"Doppboll med joker","org":"Yta cirka 20 × 15 meter. Två lag och en joker.","rules":"Laget gör mål genom att fånga bollen och doppa den i marken bakom motståndarnas kortlinje. Spelarna får inte springa med bollen och måste doppa bollen i marken varje gång de fångat den innan de kastar vidare. Jokern spelar med laget som har bollen.","points":["Gör dig spelbar – röra dig utan boll","Doppa – titta upp – kasta","Använd jokern","Löp bakom linjen i rätt ögonblick"],"min":8,"max":12,"fmt":"Lek: 4 + joker mot 4","kit":{"a":4,"b":4,"j":1,"gk":0,"goals":0,"cones":4,"balls":1,"players":9}},"svb59877":{"name":"Spel i vinklar – högst två tillslag","org":"Yta cirka 25 × 15 meter indelad i små rutor 5 × 5 meter: tre korridorer i sidled. Fyra till sex spelare.","rules":"Laget behåller bollen genom passningar i vinkel. Passningar får inte gå i samma korridor utan snett framåt eller snett bakåt. Högst två tillslag. Räkna passningarna i följd.","points":["Byt korridor efter passningen","Ta emot halvt rättvänd","Spela snett – aldrig rakt","Tänk före – två tillslag"],"min":4,"max":6,"fmt":"Passning: 5 spelare","kit":{"a":5,"b":0,"j":0,"gk":0,"goals":0,"cones":12,"balls":3,"players":5}},"svb59883":{"name":"Spel i korridorer – två poäng efter överflyttning","org":"Yta cirka 70 × 65 meter med markerade korridorer och ett mål med målvakt. Anfallande lag i överläge.","rules":"Det övertaliga laget ska komma till avslut. Högst en passning i samma korridor. Försvararna rör sig fritt, bryter och kontrar. Vid bollförlust ställer anfallarna om till återerövring. Mål efter överflyttning mellan kantkorridorerna: två poäng.","points":["Flytta bollen mellan korridorerna","En passning per korridor","Bredd på båda kanterna","Återerövra direkt"],"min":11,"max":22,"fmt":"Anfall i överläge + MV","kit":{"a":6,"b":4,"j":0,"gk":1,"goals":1,"cones":8,"balls":6,"players":11}},"svb59884":{"name":"Matchspel på stor plan – spelvändning ger dubbelt","org":"Fullstor matchplan med två mål och målvakter. Två lag i olika färger.","rules":"Spel med vanliga matchregler. Mål: en poäng. Mål efter en spelvändning från ena kanten till den andra: två poäng. Varva gärna med spel med färre spelare på mindre yta.","points":["Bygg upp spelet bakifrån","Vänd spelet när en sida stängs","Bredd på båda kanterna","Tålamod i uppbyggnaden"],"min":18,"max":22,"fmt":"Matchspel, stor plan","kit":{"a":10,"b":10,"j":0,"gk":2,"goals":2,"cones":4,"balls":6,"players":22}},"svb60098":{"name":"Flytta över i korridorer – först till fem","org":"Yta 25 × 25 meter med fem korridorer, fem meter breda. Två anfallande lag i var sin ände och tre eller fyra försvarare i en lagdel i mitten.","rules":"Anfallande lag ska spela över bollen till det andra laget med en rak passning i samma korridor. Minst två tillslag. Försvararna flyttar över och bryter. Överspelning: poäng till anfallarna. Brytning: poäng till försvararna.","points":["Försvararna: flytta över tillsammans","Kort avstånd i lagdelen","Anfallarna: flytta bollen snabbt i sidled","Spela när korridoren öppnas"],"min":8,"max":12,"fmt":"4 + 4 mot 3","kit":{"a":8,"b":3,"j":0,"gk":0,"goals":0,"cones":12,"balls":4,"players":11}},"svb60101":{"name":"Korridorspel – en försvarare faller ner","org":"Planhalva indelad i korridorer i sidled och tre zoner i djupled. Anfallarna i överläge i de två första zonerna. I sista zonen bara målvakten.","rules":"Anfallande lag måste använda minst två tillslag och spela bollen genom mittzonen till sista zonen innan avslut. När bollen når sista zonen får en försvarare falla ner. Försvararna erövrar, kontrar och gör mål.","points":["Flytta bollen i sidled tills det öppnas","Spela genom mittzonen","Löp in i sista zonen i rätt ögonblick","Avsluta snabbt"],"min":11,"max":14,"fmt":"Anfall i zoner + MV","kit":{"a":6,"b":4,"j":0,"gk":1,"goals":1,"cones":8,"balls":6,"players":11}},"svb60132":{"name":"Matchspel på stor plan – högt bollvinst ger dubbelt","org":"Fullstor matchplan med två mål och målvakter. Två lag i olika färger.","rules":"Spel med vanliga matchregler. Mål: en poäng. Vinner laget bollen på motståndarnas planhalva och gör mål inom tre passningar: två poäng.","points":["Pressa tillsammans","Styr motståndarna mot kanten","Vinn bollen – spela framåt direkt","Avsluta snabbt"],"min":18,"max":22,"fmt":"Matchspel, stor plan","kit":{"a":10,"b":10,"j":0,"gk":2,"goals":2,"cones":4,"balls":6,"players":22}},"svb60488":{"name":"Kontring med uppflyttning – avslut inom sex sekunder","org":"Yta cirka 36 × 20 meter i tre zoner med en målvakt i varje ände. Två lag.","rules":"Laget håller bollen på sin planhalva. Efter tre passningar kontrar laget genom att spela upp bollen på en forward i mittzonen och ta sig över till nästa zon med fyra spelare. De två som inte kommer över flyttar upp till mittzonen. Avslut inom sex sekunder. Sedan spelas bollen ner till målvakten och övningen vänder.","points":["Tre passningar – sedan uppspel","Forwarden: vänd eller lägg av","Fyra spelare framåt i fart","Bakre: flytta upp"],"min":10,"max":14,"fmt":"Kontring: lag + 2 MV","kit":{"a":6,"b":4,"j":0,"gk":2,"goals":2,"cones":8,"balls":6,"players":12}},"svb60647":{"name":"Kontring från mittredjedelen – avslut inom åtta sekunder","org":"Yta cirka 65 × 65 meter i tre redjedelar med ett mål och målvakt. Lag 1 är övertaliga med mittfält och backar i mittredjedelen och forwards i sista tredjedelen. Lag 2 har målvakt, backlinje och mittfält.","rules":"Målvakten startar spelet med en passning till lag 2:s mittfält, som ska hålla bollen i mittredjedelen. Lag 1 erövrar bollen och kontrar mot sista tredjedelen. Avslut inom åtta sekunder efter bollvinst. Lag 2:s mittfält får bara vara i mittredjedelen. Vinner lag 2 bollen spelar de sig upp till mittredjedelen.","points":["Pressa tillsammans i mitten","Första passningen framåt","Forwards: rör er i djupled","Avsluta innan tiden är slut"],"min":15,"max":20,"fmt":"Kontring: 8 mot 6 + MV","kit":{"a":8,"b":6,"j":0,"gk":1,"goals":1,"cones":8,"balls":8,"players":15}},"svb60651":{"name":"Matchspel på stor plan – snabb kontring ger dubbelt","org":"Fullstor matchplan med två mål och målvakter. Två lag i olika färger.","rules":"Spel med vanliga matchregler. Mål: en poäng. Vinner laget bollen på egen planhalva och gör mål inom tio sekunder: två poäng. Varva gärna med spel med färre spelare på mindre yta.","points":["Första passningen framåt","Spring i djupled direkt","Få spelare – högt tempo","Avsluta snabbt"],"min":18,"max":22,"fmt":"Matchspel, stor plan","kit":{"a":10,"b":10,"j":0,"gk":2,"goals":2,"cones":4,"balls":6,"players":22}},"svb60660":{"name":"Återerövring och skydda bakåt – två i mitten","org":"Yta cirka 36 × 15 meter i tre zoner. Ett lag i var sin ytterzon och två motståndare i mittzonen.","rules":"Laget med boll slår fem passningar och spelar sedan till motståndarna i mittzonen. Laget vinner tillbaka bollen och passar till laget på andra sidan, samtidigt som en spelare stänger vägen tillbaka till egen zon. Lyckas mittspelarna spela in i den egna zonen och driva över kortlinjen får de en poäng. Intervall: tre minuter spel, en minut rörlighet.","points":["Pressa i överläge","En spelare skyddar bakåt","Vinn bollen – passa över","Stäng passningen tillbaka"],"min":10,"max":16,"fmt":"Lag mot lag + 2 i mittzonen","kit":{"a":4,"b":6,"j":0,"gk":0,"goals":0,"cones":8,"balls":3,"players":10}},"svb60661":{"name":"Återerövring med bevakning bakom – sex sekunder","org":"Yta cirka 70 × 65 meter med mittcirkel, en uppkonad spelyta 2 och spelyta 3 framför mål. Målvakt och två lag.","rules":"Målvakten spelar till lag 1 som passar till lag 2:s spelare i mittcirkeln. Lag 2 vill spela vidare till spelyta 2 och 3 och avsluta. Lag 1 pressar i mittcirkeln, vinner tillbaka bollen och stänger samtidigt passningarna framåt. Backlinjen i spelyta 2 bevakar bakom.","points":["Pressa direkt i mittcirkeln","Stäng passningen framåt","Backlinjen: bevaka bakom","Sex sekunder"],"min":15,"max":22,"fmt":"Lag mot lag + MV, zoner","kit":{"a":9,"b":9,"j":0,"gk":1,"goals":1,"cones":8,"balls":6,"players":19}},"svb60662":{"name":"Matchspel på stor plan – återerövring ger poäng","org":"Fullstor matchplan med två mål och målvakter. Två lag i olika färger.","rules":"Spel med vanliga matchregler. Mål: en poäng. Återerövring inom fem sekunder efter bollförlust: en poäng. Varva gärna med spel med färre spelare på mindre yta.","points":["Reagera direkt vid bollförlust","Närmaste spelare pressar","Stäng passningsvägarna","Vinn – och anfall igen"],"min":18,"max":22,"fmt":"Matchspel, stor plan","kit":{"a":10,"b":10,"j":0,"gk":2,"goals":2,"cones":4,"balls":6,"players":22}},"svb60753":{"name":"Pendelspel med löpningar – in i gyllene zonen på tre passningar","org":"Planhalva i straffområdets bredd, cirka 52 × 40 meter, med ett mål och en målvakt i varje ände och en gyllene zon framför varje mål.","rules":"Laget spelar bollen från målvakt till målvakt. Mittlinjen är offsidelinje. På offensiv planhalva fyller spelarna på med löpningar in i gyllene zonen, och passningen dit slås utifrån. Bollen spelas sedan till målvakten. Högst tre passningar efter mittlinjen. Övningen vänder och går åt andra hållet.","points":["Fyll på med löpningar i djupled","Passa in i zonen utifrån","Tajma löpningen – inte för tidigt","Tre passningar efter mittlinjen"],"min":8,"max":12,"fmt":"Lag + 2 MV","kit":{"a":8,"b":0,"j":0,"gk":2,"goals":2,"cones":8,"balls":4,"players":10}},"svb60757":{"name":"Inläggsspel – mål på inspel bakåt ger dubbelt","org":"Planhalva cirka 52 × 65 meter med två mål och målvakter och en ytterzon på varje kant. Båda lagen har en spelare i varje ytterzon.","rules":"Fritt spel i mitten. I ytterzonen får försvarare inte pressa. Bollen spelas ut i ytterzonen för överlapp och inlägg eller inspel bakåt. Spelaren som var i ytterzonen går in i spelytan och den som överlappat stannar kvar. Alla utespelare över mittlinjen när mål görs. Mål på inspel bakåt: två poäng.","points":["Överlappa i fart","Ända ner till kortlinjen","Inspel bakåt till straffpunkten","Skytten: kom sent"],"min":16,"max":22,"fmt":"Lag mot lag + 2 MV, ytterzoner","kit":{"a":9,"b":9,"j":0,"gk":2,"goals":2,"cones":8,"balls":6,"players":20}},"svb60761":{"name":"Matchspel på stor plan – mål på inlägg ger dubbelt","org":"Fullstor matchplan med två mål och målvakter. Två lag i olika färger.","rules":"Spel med vanliga matchregler. Mål: en poäng. Mål efter inlägg eller inspel från kanten: två poäng. Varva gärna med spel med färre spelare på mindre yta.","points":["Bredd – hitta kanten","Fyll straffområdet","Första stolpe, andra stolpe, bakåt","Avsluta på ett tillslag"],"min":18,"max":22,"fmt":"Matchspel, stor plan","kit":{"a":10,"b":10,"j":0,"gk":2,"goals":2,"cones":4,"balls":6,"players":22}},"svb60782":{"name":"Pendelspel – försvara straffområdet och flytta upp","org":"Planhalva i straffområdets bredd, cirka 52 × 65 meter, med ett mål i varje ände och en konlinje på varje planhalva. En backlinje på varje sida och två jokrar.","rules":"Bollen spelas in mot gyllene zonen. Försvararna kommer på plats, rensar eller vinner bollen och spelar upp till en joker. Sedan flyttar backlinjen upp över konlinjen. Jokern spelar vidare till andra planhalvan där inspelet sker mot andra backlinjen.","points":["Kom på plats före inspelet","Rensa eller vinn – spela till jokern","Flytta upp tillsammans","Kort avstånd i backlinjen"],"min":10,"max":18,"fmt":"Försvar mot inspel + jokrar","kit":{"a":8,"b":0,"j":2,"gk":2,"goals":2,"cones":8,"balls":8,"players":12}},"svb60789":{"name":"Spelövning – försvara straffområdet, inlägg ger dubbelt","org":"Planhalva cirka 52 × 65 meter med två mål och målvakter. Markerade ytterzoner och korridorer utanför straffområdeslinjen.","rules":"Båda lagen har fasta spelare i korridorerna. När bollen spelas ut i en ytterzon får en spelare från varje lag gå in. I mittzonen spelar backlinje mot forwards på varje planhalva, och mittfältarna rör sig fritt. Mål efter inlägg från ytterzonen: två poäng.","points":["Försvara straffområdet först","Följ med din spelare","Anfall: hitta ytterzonen","Fyll straffområdet vid inlägg"],"min":16,"max":22,"fmt":"Lag mot lag + 2 MV, korridorer","kit":{"a":9,"b":9,"j":0,"gk":2,"goals":2,"cones":8,"balls":6,"players":20}},"svb60790":{"name":"Matchspel på stor plan – räddningar och blockar ger poäng","org":"Fullstor matchplan med två mål och målvakter. Två lag i olika färger.","rules":"Spel med vanliga matchregler. Mål: en poäng. Blockerat skott eller räddning: en poäng till det försvarande laget. Varva gärna med spel med färre spelare på mindre yta.","points":["Gå på skytten – täck skottet","Stå kvar på fötterna","Målvakt: rätt position före skottet","Rensa returen"],"min":18,"max":22,"fmt":"Matchspel, stor plan","kit":{"a":10,"b":10,"j":0,"gk":2,"goals":2,"cones":4,"balls":6,"players":22}},"svb65518":{"name":"Målvakter: skott i rotation – tre höjder","org":"Yta cirka 20 × 20 meter med ett mål. Fyra målvakter. Bollar och koner.","rules":"MvA passar till MvB, som tar emot och skjuter mot MvC i mål. MvC fångar och rullar ut till MvD. Alla följer bollen vid passning, skott och utkast. MvD passar till MvA, som skjuter mot MvB, och så vidare. Skotten följer ordningen mark, midja, högt. Avsluta med kort återkoppling: vad, varför och hur.","points":["Grundposition före skottet","Fånga med händerna framför kroppen","Följ bollen","Rulla ut längs marken"],"min":4,"max":4,"fmt":"4 målvakter","kit":{"a":0,"b":0,"j":0,"gk":4,"goals":1,"cones":4,"balls":4,"players":4}},"svb65520":{"name":"Målvakter: skott – MvB har tre touch","org":"Yta cirka 35 × 40 meter med ett mål. Fyra målvakter. Bollar och koner.","rules":"MvA passar till MvB, som driver mot mål och passar till MvA eller MvC. MvD flyttar sig efter bollen. Mottagaren avslutar med ett tillslag. MvA, MvB och MvC följer upp en eventuell retur. Upprepa från andra sidan. Målvakterna roterar efter tre till fyra upprepningar. Avsluta med kort återkoppling: vad, varför och hur.","points":["Grundposition före skottet","Flytta med passningen","Fånga eller styr ut","Var redo för returen"],"min":4,"max":4,"fmt":"4 målvakter","kit":{"a":0,"b":0,"j":0,"gk":4,"goals":1,"cones":6,"balls":6,"players":4}},"svb65521":{"name":"Skott i smålagsspel – X4 skjuter direkt","org":"Yta cirka 30 × 40 meter med ett mål. Två målvakter och sju utespelare. Bollar, koner och västar.","rules":"Spel 4 mot 3. X4 får inte gå in i straffområdet. X1–X3 försöker komma till avslut i den markerade zonen framför mål. X4 avslutar direkt utanför straffområdet. Erövrar MvA eller en försvarare bollen spelas den till MvB. En minuts spel och en minuts vila. Byt målvakt efter varje match. Avsluta med kort återkoppling: vad, varför och hur.","points":["Grundposition före skottet","Flytta med bollen","Ta returerna","Starta snabbt till MvB"],"min":9,"max":9,"fmt":"MV + 4 mot 3 + MV","kit":{"a":4,"b":3,"j":0,"gk":2,"goals":1,"cones":8,"balls":6,"players":9}},"svb65525":{"name":"Målvakter: skydda konerna – högst tre passningar","org":"Yta cirka 16 × 20 meter. Fyra målvakter. Koner i en triangel i mitten. Bollar och koner.","rules":"MvA, MvB och MvC passar en boll mellan sig i hög fart utanför triangeln. MvD flyttar sig i sidled längs triangelns sidor. Efter högst tre passningar försöker någon skjuta ner en kon. MvD skyddar konerna och blockerar avslutet. Byt målvakt efter tre avslut. Avsluta med kort återkoppling: vad, varför och hur.","points":["Flytta med bollen","Stå på tårna","Gör dig stor","Blockera med kroppen"],"min":4,"max":4,"fmt":"4 målvakter","kit":{"a":0,"b":0,"j":0,"gk":4,"goals":0,"cones":6,"balls":3,"players":4}},"svb65527":{"name":"Djupledsspel och frilägen – högst fyra passningar","org":"Yta cirka 40 × 25 meter med ett mål. En linje cirka 20 meter framför målet. Två målvakter och fyra utespelare. Bollar, koner och västar.","rules":"Försvararna får inte passera linjen förrän bollen har passerat den. Anfallarna kombinerar och spelar bollen förbi linjen till en medspelare som löper i djupled. Sedan får alla följa med. Fångar MvA bollen eller bryter en försvarare spelas den till MvB. Byt målvakt efter fyra anfall. Avsluta med kort återkoppling: vad, varför och hur.","points":["Läs djupledspassningen","Gå ut i rätt läge","Gör dig stor i frilägen","Starta spelet till MvB"],"min":6,"max":6,"fmt":"MV + 2 mot 2 + MV","kit":{"a":2,"b":2,"j":0,"gk":2,"goals":1,"cones":8,"balls":6,"players":6}},"svb65529":{"name":"Målvakter: speldjup bakåt – passa och flytta","org":"Yta cirka 40 × 40 meter med två mål. Fyra målvakter. Bollar och koner.","rules":"MvA passar till MvB, som väljer att möta bollen eller skapa ett längre avstånd. MvB blir utespelare och passar till valfri spelare. Efter passningen flyttar passaren sig. Alla är i rörelse och skapar bra vinklar till den som har bollen. Byt uppgifter efter en stund. Avsluta med kort återkoppling: vad, varför och hur.","points":["Passa och flytta","Skapa en vinkel","Titta upp före passningen","Variera avståndet"],"min":4,"max":4,"fmt":"4 målvakter","kit":{"a":0,"b":0,"j":0,"gk":4,"goals":2,"cones":6,"balls":4,"players":4}},"svb65530":{"name":"Speldjup bakåt och inspark – Y har två touch","org":"Yta cirka 50 × 25 meter med två mål och tre zoner. Två målvakter och nio utespelare. Bollar, koner och västar.","rules":"MvA gör en inspark till X1 eller X2. O1 och O2 går in i straffområdet och det blir spel 3 mot 2. Laget försöker passa till Y i mittzonen. Y spelar in bollen i anfallszonen, där det blir 3 mot 3 mot mål. Vinner motståndarna bollen vänder spelet. Avsluta med kort återkoppling: vad, varför och hur.","points":["Gör planen stor","Hitta Y","Spela bakåt till målvakten","Snabbt framåt"],"min":11,"max":11,"fmt":"MV + 4 mot 4 + Y + MV","kit":{"a":4,"b":4,"j":1,"gk":2,"goals":2,"cones":8,"balls":6,"players":11}},"svb65532":{"name":"Målvakter: inlägg och duell – inlägg före konlinjen","org":"Yta cirka 30 × 65 meter med två mål. Fyra målvakter. En konlinje tio meter från kortlinjen i varje yttre korridor. Bollar, koner och västar.","rules":"MvA driver i den yttre korridoren och slår inlägget före konlinjen. MvB flyttar sig efter bollen och försöker ta inlägget eller rädda avslutet. MvC är motståndare i straffområdet. Upprepa med inlägg från MvD. Byt uppgifter efter fyra till sex inlägg. Avsluta med kort återkoppling: vad, varför och hur.","points":["Flytta dig med bollen","Läs inlägget tidigt","Ta bollen högst upp","Ropa tydligt"],"min":4,"max":4,"fmt":"4 målvakter","kit":{"a":0,"b":0,"j":0,"gk":4,"goals":2,"cones":10,"balls":6,"players":4}},"svb65533":{"name":"Inlägg i smålagsspel – snabb igångsättning","org":"Yta cirka 40 × 65 meter med två mål och korridorer. Två målvakter och sju utespelare. Bollar, koner och västar.","rules":"X1 driver i en yttre korridor och väljer tidigt inlägg, sent inlägg i luften eller inspel bakåt längs marken. Tar målvakten bollen startar den spelet snabbt till en medspelare i den centrala korridoren. Återerövrar lag X bollen spelas den ut till X2 och övningen upprepas. Byt målvakt och sida. Avsluta med kort återkoppling: vad, varför och hur.","points":["Positionera dig efter bollen","Ta bollen säkert","Titta upp direkt","Snabb igångsättning"],"min":9,"max":11,"fmt":"MV + 4 mot 3 + MV","kit":{"a":4,"b":3,"j":0,"gk":2,"goals":2,"cones":10,"balls":6,"players":9}},"svb65534":{"name":"Inlägg på mellanstor plan – målvakten ropar","org":"Yta cirka 30 × 65 meter med två mål, korridorer och konmål. Två målvakter och nio utespelare. Bollar, koner och västar.","rules":"X1 passar till X2 och bollen spelas ut till en kantspelare. Kantspelaren väljer tidigt inlägg, sent inlägg eller inspel bakåt. Målvakten ropar vid varje inlägg. Vinner lag O bollen spelar laget i de centrala korridorerna mot konmålen. Återerövrar lag X bollen spelas den ut till en yttre korridor. Byt målvakt. Avsluta med kort återkoppling: vad, varför och hur.","points":["Ropa tidigt och tydligt","Läs inlägget","Ta bollen högst upp","Starta spelet snabbt"],"min":11,"max":13,"fmt":"MV + 5 mot 3 + MV","kit":{"a":6,"b":3,"j":0,"gk":2,"goals":2,"cones":10,"balls":6,"players":11}},"svb67657":{"name":"Målvakt – distansskott, först till fem räddningar","org":"Två mål 20–25 meter från varandra. Två målvakter och två skyttar. Bollar.","rules":"Målvakt A rullar ut bollen till B, som vänder och skjuter mot målvakt C inom två tillslag. Målvakt C rullar sedan ut till D, som skjuter mot målvakt A. Räkna räddningar. Byt uppgifter efter tio skott.","points":["Grundposition före skottet","Fånga – eller styr ut till sidan","Rulla ut lätt och rakt","Skytt: vänd och skjut direkt"],"min":4,"max":4,"fmt":"2 MV + 2 skyttar","kit":{"a":2,"b":0,"j":0,"gk":2,"goals":2,"cones":0,"balls":10,"players":4}},"svb67868":{"name":"Vem är rädd för? – tagare hand i hand","org":"Yta cirka 15 × 12 meter. Alla spelare har en väst som svans på ena kortsidan. Två tagare i mitten.","rules":"Tagarna ropar \"Vem är rädd för …?\" och spelarna svarar \"Inte jag!\" och springer till andra kortsidan. Tagarna håller varandra i handen och försöker ta svansarna. Den som blir av med svansen blir tagare nästa omgång.","points":["Titta upp – var är tagarna?","Ändra fart och riktning","Tagare: prata med varandra","Stäng vägen tillsammans"],"min":6,"max":12,"fmt":"Lek: spelare + 2 tagare","kit":{"a":6,"b":2,"j":0,"gk":0,"goals":0,"cones":4,"balls":0,"players":8}},"svb69128":{"name":"Målvaktsträning – fånga och starta inom två sekunder","org":"Yta cirka 40 × 20 meter med ett mål. En målvakt, en bollhållare, en eller två utespelare och en tränare. Två konportar en bit ut på planen.","rules":"Bollhållaren passar till medspelaren som spelar tillbaka för avslut, eller vänder upp och skjuter själv. Målvakten fångar och rullar sedan bollen genom en konport inom två sekunder. Byt uppgifter efter tre skott.","points":["Rätt position före skottet","Fånga säkert","Titta upp direkt","Rulla lätt och rakt"],"min":3,"max":4,"fmt":"MV + 2 spelare + tränare","kit":{"a":2,"b":0,"j":0,"gk":1,"goals":1,"cones":4,"balls":8,"players":3}},"svb69132":{"name":"Målvaktsträning – fånga efter förflyttning, två skyttar","org":"Yta cirka 40 × 20 meter med ett mål. En målvakt, en bollhållare, en eller två utespelare och en tränare.","rules":"Bollhållaren passar till en av två skyttar som skjuter på ett tillslag. Målvakten följer bollen i sidled, sätter sig i position efter vinkeln, fångar och rullar bollen till tränaren. Byt uppgifter efter tre skott.","points":["Flytta med passningen","Stå still när skottet går","Fånga med händerna framför kroppen","Rulla snabbt till tränaren"],"min":4,"max":5,"fmt":"MV + 3 spelare + tränare","kit":{"a":3,"b":0,"j":0,"gk":1,"goals":1,"cones":2,"balls":8,"players":4}},"svb69135":{"name":"Målvaktsträning – bryta djupled eller rädda skott","org":"Yta cirka 40 × 20 meter med ett mål. En målvakt, en bollhållare, en eller två utespelare och en tränare.","rules":"Bollhållaren passar till medspelaren som antingen spelar bollen i ytan mellan målvakten och utespelaren eller skjuter direkt. Målvakten följer bollen i sidled, springer ut och fångar djupledsbollen eller räddar skottet, och kastar sedan bollen till tränaren. Byt uppgifter efter tre försök.","points":["Följ bollen i sidled","Läs kroppen hos passaren","Ut snabbt – fånga högt","Snabbt kast till tränaren"],"min":3,"max":4,"fmt":"MV + 2 utespelare + tränare","kit":{"a":2,"b":0,"j":0,"gk":1,"goals":1,"cones":2,"balls":8,"players":3}},"svb69165":{"name":"Målvaktsträning – djupledspassning, först till fem","org":"Förlängt straffområde, cirka 35 × 24 meter, med ett mål. En målvakt, två utespelare utanför straffområdet och en tränare med bollar.","rules":"Tränaren passar in i ytan mellan målvakten och en av utespelarna. Målvakten kommer ut och bryter om den hinner, annars räddar den avslutet. Spelaren som passningen går mot försöker göra mål, den andra löper in för retur. Tränaren varierar hårdheten i passningen.","points":["Läs passningens fart tidigt","Kom ut bestämt – eller stanna","Gör dig stor i frilägen","Snabbt upp efter räddning"],"min":3,"max":4,"fmt":"Målvakt + 2 anfallare","kit":{"a":2,"b":0,"j":0,"gk":1,"goals":1,"cones":4,"balls":8,"players":3}},"svb69457":{"name":"Målvaktsträning – igångsättning med markering","org":"Planhalva med ett mål och konportar en bit ut på planen. En målvakt, två medspelare, en markerare och en tränare med bollar.","rules":"Tränaren slår ett inlägg som målvakten fångar. Medspelarna gör sig spelbara mellan konportarna, markeraren går mot den ena. Målvakten kastar eller rullar till den fria inom tre sekunder. Byt uppgifter efter fyra igångsättningar.","points":["Titta upp direkt efter fångsten","Välj den fria medspelaren","Kasta eller rulla – lättmottagligt","Snabbt men rätt"],"min":4,"max":5,"fmt":"Målvakt + 2 + 1 markerare","kit":{"a":2,"b":1,"j":0,"gk":1,"goals":1,"cones":6,"balls":6,"players":4}},"svb69462":{"name":"Målvaktsträning – avslut efter förflyttning och retur","org":"Dubbla straffområden, cirka 18 × 24 meter, med ett mål. En målvakt, två anfallare och en tränare med bollar.","rules":"Tränaren passar snett framåt mot de två anfallarna, och en avslutar på ett tillslag. Målvakten justerar sin position efter vinkeln. Den andra anfallaren följer upp på retur. Tränaren kan också avsluta själv eller göra instick.","points":["Flytta med bollen – fötterna först","Var stilla när skottet går","Styr räddningen ut mot sidan","Upp snabbt till returen"],"min":3,"max":4,"fmt":"Målvakt + 2 anfallare","kit":{"a":2,"b":0,"j":0,"gk":1,"goals":1,"cones":2,"balls":8,"players":3}},"svb69473":{"name":"Målvaktsträning – inlägg mot två anfallare","org":"Planhalva med ett mål. En målvakt, en bollhållare, en kantspelare och två anfallare.","rules":"Bollhållaren passar till kantspelaren som driver i yttre korridoren och slår inlägg. Två anfallare möter inlägget. Målvakten fångar, boxar eller stannar kvar. Byt uppgifter efter fyra inlägg. Gör anfallarna aktiva när det fungerar.","points":["Positionera efter inläggsläget","Bestäm dig tidigt","Fånga högt – boxa om det är trångt","Ropa \"Målvakt!\""],"min":5,"max":6,"fmt":"Målvakt + 4 spelare","kit":{"a":4,"b":0,"j":0,"gk":1,"goals":1,"cones":2,"balls":8,"players":5}},"svb69504":{"name":"Spel 5 mot 5 – vändning ger dubbelt","org":"Yta cirka 30 × 20 meter med ett mål med målvakt i varje ände. Två lag i olika färger.","rules":"Spel enligt 5 mot 5-regler. Mål: en poäng. Mål efter en vändning med bollen och en dribbling framåt: två poäng. Försvararna pressar direkt för att stoppa vändningen.","points":["Kolla över axeln före mottagningen","Vänd bort från pressen","Driv in i ytan framför dig","Försvarare: pressa i ryggen"],"min":8,"max":12,"fmt":"5 mot 5 med MV","kit":{"a":4,"b":4,"j":0,"gk":2,"goals":2,"cones":4,"balls":4,"players":10}},"svb69594":{"name":"Spel 5 mot 5 – dribbling ger dubbelt","org":"Yta cirka 30 × 20 meter med ett mål med målvakt i varje ände. Två lag i olika färger.","rules":"Spel enligt 5 mot 5-regler. Mål: en poäng. Mål efter att en spelare har dribblat förbi en motståndare i anfallet: två poäng. Varva gärna med spel med färre spelare på mindre yta.","points":["Utmana när du har yta framför dig","Finta – ändra fart och riktning","Försvarare: stå på tå, styr åt sidan","Bryt och spela vidare"],"min":8,"max":12,"fmt":"5 mot 5 med MV","kit":{"a":4,"b":4,"j":0,"gk":2,"goals":2,"cones":4,"balls":4,"players":10}},"svb69614":{"name":"Spel 5 mot 5 – fyra passningar ger dubbelt","org":"Yta cirka 30 × 20 meter med ett mål med målvakt i varje ände. Två lag i olika färger.","rules":"Spel enligt 5 mot 5-regler. Mål: en poäng. Mål efter minst fyra passningar i följd: två poäng. Försvararna markerar varsin spelare. Varva gärna med spel med färre spelare på mindre yta.","points":["Gör dig spelbar bort från din markering","Ta emot åt rätt håll","Försvarare: tätt när bollen kommer","Räkna passningarna"],"min":8,"max":12,"fmt":"5 mot 5 med MV","kit":{"a":4,"b":4,"j":0,"gk":2,"goals":2,"cones":4,"balls":4,"players":10}},"svb69618":{"name":"Inte nudda boll – spring över med egen boll","org":"Yta cirka 15 × 12 meter. Alla spelare med var sin boll på ena kortsidan. Ledare med bollar längs långsidorna.","rules":"På signal dribblar spelarna över till andra kortsidan utan att bli träffade. Ledarna passar med bredsidan och försöker träffa under knät. Den som blir träffad eller tappar bollen är med ledarna nästa omgång. Fortsätt tills alla blivit träffade.","points":["Titta upp när du dribblar","Ändra fart och riktning","Håll bollen nära","Ledare: bredsidan, under knät"],"min":6,"max":20,"fmt":"Lek: spelare + ledare","kit":{"a":6,"b":0,"j":0,"gk":0,"goals":0,"cones":4,"balls":10,"players":6}},"svb69623":{"name":"Spel 5 mot 5 – långskott ger dubbelt","org":"Yta cirka 30 × 20 meter med markerade straffområden och ett mål med målvakt i varje ände. Två lag i olika färger.","rules":"Spel enligt 5 mot 5-regler. Mål: en poäng. Mål på skott utanför straffområdet: två poäng. Fångar målvakten bollen startar den spelet snabbt med kast eller rull.","points":["Skjut när du får läge","Målvakt: kasta dig och fånga","Starta snabbt efter räddning","Följ upp på retur"],"min":8,"max":12,"fmt":"5 mot 5 med MV","kit":{"a":4,"b":4,"j":0,"gk":2,"goals":2,"cones":8,"balls":6,"players":10}},"svb69778":{"name":"Målvaktsträning: inlägg med två anfallare","org":"Yta 50 × 60 meter med mål och målvakt. Tränare, en ytter och två anfallare.","rules":"Tränaren passar till yttern som driver i yttre korridoren och slår inlägg mot anfallarna. Målvakten försöker fånga eller boxa bollen. Fångar målvakten bollen görs en igångsättning med utkast eller sidvolley. Byt uppgifter efter fyra inlägg.","points":["Läs inläggets bana","Ta bollen på högsta punkt","Ropa \"Målvakt!\"","Snabb igångsättning efter fångst"],"min":4,"max":6,"fmt":"Målvakt: MV + 3","kit":{"a":3,"b":0,"j":0,"gk":1,"goals":1,"cones":2,"balls":6,"players":4}},"svb69779":{"name":"Målvaktsträning: djupledsboll – målvakten från linjen","org":"Yta 40 × 30 meter med mål. Två anfallare utanför straffområdet, målvakten på mållinjen och tränaren med bollar.","rules":"Tränaren passar in i ytan mellan målvakten och en anfallare. Målvakten kommer ut och bryter om det går, annars räddar målvakten avslutet. Anfallaren försöker komma före och avsluta eller dribbla förbi. Den andra anfallaren tar position för retur.","points":["Bestäm dig tidigt","Gå hela vägen – eller stanna","Låg position nära anfallaren","Ta bollen med händerna"],"min":4,"max":6,"fmt":"Målvakt: MV + 3","kit":{"a":3,"b":0,"j":0,"gk":1,"goals":1,"cones":2,"balls":6,"players":4}},"svb69807":{"name":"Målvaktsträning: igångsättning till den fria","org":"Yta 60 × 80 meter med mål och målvakt. Tränare, två medspelare och en passiv motståndare.","rules":"Tränaren slår ett inlägg eller inspel mot målvakten. Målvakten fångar, medspelarna gör sig spelbara och motståndaren markerar en av dem. Målvakten väljer den fria och rätt avleverering, utkast eller sidvolley. Byt uppgifter efter fyra avlevereringar.","points":["Titta upp direkt efter fångst","Välj den fria","Utkast kort – sidvolley långt","Snabbt men exakt"],"min":5,"max":6,"fmt":"Målvakt: MV + 3 + 1","kit":{"a":3,"b":1,"j":0,"gk":1,"goals":1,"cones":2,"balls":6,"players":5}},"svb69880":{"name":"Futsal: vågor 1–2–3 med kontring till konportar","org":"En målvakt och minst sex utespelare i tre led vid mittlinjen. Plan cirka 20 × 20 m med ett mål och två konportar vid mittlinjen.","rules":"Våg 1: målvakten rullar till spelare 1 som avslutar ensam. Våg 2: nästa boll till en kantspelare – två anfaller mot spelare 1 som nu försvarar. Våg 3: tre anfaller mot två. Bollvinst eller räddning: kontra genom en konport för 1 poäng.","points":["Attackera bollen med sulan och full fart","2 mot 1: använd bredden","3 mot 2: in centralt, sedan 2 mot 1 på kanten","Försvaret: styr ut mot kanten, stäng passningen i sidled"],"min":7,"max":14,"fmt":"Futsal: övertalsvågor, 1 MV","kit":{"a":6,"b":0,"j":0,"gk":1,"goals":1,"cones":4,"balls":6,"players":7}},"svb70635":{"name":"Målvaktsträning – skott, försvarare och två anfallare","org":"Yta cirka 25 × 60 meter med ett mål. En målvakt, en försvarare, två anfallare och en tränare med bollar.","rules":"Tränaren passar in i den gyllene zonen mellan anfallarna och försvararen. Anfallaren avslutar på så få tillslag som möjligt eller passar den andra anfallaren. Försvararen täcker en del av målet och försöker blocka, målvakten täcker den andra delen och styr försvararen med rösten.","points":["Målvakt: styr försvararen med rösten","Försvarare: täck en del av målet","Flytta med när bollen flyttas","Var stilla när skottet går"],"min":4,"max":5,"fmt":"MV + försvarare + 2 anfallare","kit":{"a":2,"b":1,"j":0,"gk":1,"goals":1,"cones":2,"balls":8,"players":4}},"svb70639":{"name":"Målvaktsträning – speldjup bakåt på tre sekunder","org":"Yta cirka 60 × 60 meter med ett stort mål, två mindre mål längre ut och halvhöga konor som mål på kanterna. En målvakt, två anfallare och en tränare med bollar.","rules":"Tränaren passar till målvakten. Två anfallare pressar, ibland tillsammans och ibland från olika håll. Målvakten passar till en fri kona eller slår en längre passning i luften mot något av de mindre målen, inom tre sekunder.","points":["Titta innan bollen kommer","Spela bort från pressen","Långt i luften när det är stängt","Snabbt men säkert"],"min":3,"max":4,"fmt":"MV + 2 anfallare","kit":{"a":0,"b":2,"j":0,"gk":1,"goals":3,"cones":4,"balls":8,"players":3}},"svb8153":{"name":"Driva boll – jägaren har också boll","org":"Yta cirka 15 × 15 meter med koner i hörnen. Sex barn med var sin boll.","rules":"Barnen driver var sin boll mellan kvadratens sidor. Stegring: alla driver runt i kvadraten och ett barn är jägare som också driver en boll. Den som blir kullad blir ny jägare.","points":["Titta upp","Små tillslag","Byt riktning snabbt","Boll nära foten"],"min":6,"max":8,"fmt":"6 barn","kit":{"a":6,"b":0,"j":0,"gk":0,"goals":0,"cones":8,"balls":6,"players":6}},"svb8157":{"name":"Bollstafett – sista barnet driver fram","org":"Lag om fyra till sex barn som står på led med någon meters mellanrum. En boll per lag och koner som markerar början och slutet.","rules":"Första barnet sträcker upp armarna och lämnar bollen till nummer två, som rullar den mellan benen till nummer tre, och så vidare. Sista barnet driver bollen runt konen och ställer sig först. Laget är klart när alla står på sina ursprungliga platser.","points":["Över huvudet, under benen","Snabbt men säkert","Driv nära foten","Heja på laget"],"min":8,"max":12,"fmt":"Lag om 4–6","kit":{"a":10,"b":0,"j":0,"gk":0,"goals":0,"cones":4,"balls":2,"players":10}},"svb8163":{"name":"Skjuta – slalom innan avslutet","org":"Två mål cirka 20 meter från varandra, två led och två koner framför varje led. Bollar och koner.","rules":"A och B driver i slalom runt konerna, spelar bollen snett framåt och avslutar. Sedan ställer de sig sist i motsatt led. Byt målvakt efter några minuter.","points":["Små tillslag i slalom","Spela snett framåt","Titta på målet","Träffa målet"],"min":8,"max":10,"fmt":"8 barn + 2 MV","kit":{"a":8,"b":0,"j":0,"gk":2,"goals":2,"cones":8,"balls":8,"players":10}},"svb89741":{"name":"Bryt djupledspassningen – tränaren ropar sida","org":"Fyra målvakter och tränaren. Yta cirka 20 × 20 m med ett mål och en konport på var sida utanför straffområdet.","rules":"Tränaren spelar bollen mot målet. Mv1 bryter djupledspassningen och fångar bollen. Når målvakten bollen utanför straffområdet ropar tränaren en sida och målvakten tar emot och passar genom den porten. Därefter är det Mv2:s tur. Svårare: tränaren spelar i vinkel så att målvakten måste kasta sig.","points":["Starta några meter framför mållinjen","Fånga bollen i steget","Ta emot med foten och vrid ut kroppen","Lyssna på ropet – passa med insidan"],"min":4,"max":6,"fmt":"Fyra målvakter, djupledsbollar och utspel","kit":{"a":3,"b":0,"j":0,"gk":1,"goals":1,"cones":8,"balls":6,"players":4}},"svb89742":{"name":"Blockera eller bryt dribblingen – två portar","org":"Fyra målvakter. Yta cirka 20 × 25 m med ett mål och två konportar snett framför målet, en på var sida.","rules":"Bollhållaren driver snabbt mot mål. Mv1 möter och blockerar avslutet, eller kastar sig och bryter om bollhållaren försöker dribbla förbi och ut genom en av portarna. Mål eller lyckad dribbling genom en port ger 1 poäng. Sedan driver nästa bollhållare mot Mv2.","points":["Starta några meter framför mållinjen","Blockteknik: nära, låg, benen ihop","Om motspelaren dribblar: följ med och kasta dig mot bollen","Res dig direkt – nästa boll kommer"],"min":4,"max":6,"fmt":"Fyra målvakter, driv mot mål","kit":{"a":3,"b":0,"j":0,"gk":1,"goals":1,"cones":8,"balls":6,"players":4}},"svb89743":{"name":"Blockera friläget med jagande försvarare","org":"Fyra målvakter och tränaren. Yta cirka 20 × 25 m med ett mål. Två startkoner tre meter isär.","rules":"Tränaren passar bollen i djupled mot mål. X1 löper efter och avslutar. X2 startar tre meter bakom och jagar X1. Målvakten kliver fram och blockerar. Sedan passar tränaren nästa boll och rollerna roterar: löpare blir jagare, jagare blir målvakt. Byt efter fyra upprepningar per målvakt.","points":["Starta några meter framför mållinjen","Kliv fram när löparen tittar ner på bollen","Blockteknik: nära, låg, benen ihop, armarna längs kroppen","Res dig snabbt efter blocket"],"min":4,"max":6,"fmt":"Fyra målvakter, löpare och jagare","kit":{"a":2,"b":1,"j":0,"gk":1,"goals":1,"cones":6,"balls":6,"players":4}},"svb89744":{"name":"Målvaktsmatch med tre passningar och nedräkning","org":"Fyra målvakter i två par. Yta cirka 20 × 20 m med ett mål i var ände.","rules":"Paret med boll passar till varandra på egen planhalva, högst tre passningar. Sedan slår en av dem en djupledspassning in på motståndarnas planhalva. Medspelaren har tre sekunder på sig att avsluta eller dribbla förbi målvakten. Målvakten försöker förhindra eller rädda avslutet. Därefter vänder övningen och det andra paret anfaller. Inom paret byter man uppgift efter varje anfall.","points":["Starta några meter framför mållinjen","Läs passningen – kliv ut i rätt ögonblick","Blockera: kom nära, böj knäna, benen ihop","Fånga bollen i steget med ena benet framför"],"min":4,"max":6,"fmt":"Fyra målvakter i två par","kit":{"a":2,"b":0,"j":0,"gk":2,"goals":2,"cones":6,"balls":6,"players":4}},"svb89745":{"name":"4 mot 4 med kantjokrar och löpning in i anfallszonen","org":"Två målvakter, åtta utespelare i två lag och två jokrar (12 spelare). Plan cirka 30 × 25 m med två mål, indelad i tre zoner.","rules":"Lagen spelar 4 mot 4 i mittzonen. Jokrarna rör sig längs varsin långsida och spelar med laget som har bollen. Bollhållaren passar till en medspelare som löper in i anfallszonen och avslutar. Ingen motspelare får följa med in i försvarszonen. Avslut på första tillslaget ger 2 poäng.\nSvårare: en motspelare får följa med in och försvara.","points":["Målvakten täcker ytan framför medspelarna","Fånga bollen i steget","Vid friläge: kom nära och blockera","Löparen: tajma löpningen med passningen"],"min":10,"max":14,"fmt":"4 mot 4 + 2 kantjokrar + 2 målvakter","kit":{"a":4,"b":4,"j":2,"gk":2,"goals":2,"cones":8,"balls":9,"players":12}},"svb90":{"name":"Målvakter: insidespassningar – första touchen åt sidan","org":"Två mål cirka 20–30 meter isär. Tre målvakter. Bollar och koner.","rules":"Mv1 passar till Mv2, som tar emot och passar till Mv3. Mv1 och Mv2 byter plats. Mv3 tar emot och passar till Mv2, som passar tillbaka. Mv3 passar till Mv1, som passar tillbaka till Mv3. Variant: alla passar med ett tillslag.","points":["Första touchen åt sidan","Passa med insidan","Öppen kropp","Titta upp"],"min":3,"max":3,"fmt":"3 målvakter","kit":{"a":0,"b":0,"j":0,"gk":3,"goals":2,"cones":4,"balls":3,"players":3}},"svb91":{"name":"Målvakter: passa till ytan framför","org":"Yta cirka 30 × 30 meter med två små mål och koner. Tre målvakter. Bollar och koner.","rules":"Mv1 passar till Mv2. Mv2 tar emot och passar till ytan framför Mv3, och flyttar sedan till konen. Mv3 tar emot i fart och driver till det första målet. Mv3 passar till Mv1, som passar tillbaka. Mv3 passar till ytan framför Mv2, som driver till det andra målet. Byt uppgifter.","points":["Passa med insidan","Till ytan framför","Ta emot i fart","Titta upp"],"min":3,"max":3,"fmt":"3 målvakter","kit":{"a":0,"b":0,"j":0,"gk":3,"goals":2,"cones":6,"balls":3,"players":3}},"svb92":{"name":"Speldjup bakåt – låret och vristen, två touch","org":"Spelplan cirka 60 × 60 meter med två mål. Tre målvakter och fyra utespelare. Bollar, koner och västar.","rules":"Mv1 spelar bollen i luften till Mv2. Mv2 tar emot med låret och passar till X1. X1 passar tillbaka till Mv2, som passar vidare till X2. X2 passar i luften till X3, som avslutar mot Mv3. Sedan spelar Mv1 bollen i luften till Mv3 och övningen upprepas åt andra hållet.","points":["Dämpa med låret","Passa med vristen","Titta upp före passningen","Avsluta tidigt"],"min":7,"max":7,"fmt":"3 MV + 4 utespelare","kit":{"a":4,"b":0,"j":0,"gk":3,"goals":2,"cones":8,"balls":6,"players":7}},"svb93":{"name":"Speldjup bakåt – poäng med ett tillslag","org":"Spelplan cirka 60 × 40 meter med två mål. Tre målvakter och tio utespelare. Bollar, västar och koner.","rules":"Spel 5 mot 5 med målvakter. Lag X håller bollen och försöker passa till valfri målvakt. Spelar målvakten tillbaka direkt ger det en poäng, och sedan försöker laget nå den andra målvakten. Erövrar lag O bollen gör det på samma sätt. Byt målvakter.","points":["Visa dig för målvakten","Målvakten spelar direkt","Byt sida snabbt","Gör planen stor"],"min":13,"max":13,"fmt":"MV + 5 mot 5 + MV","kit":{"a":5,"b":5,"j":0,"gk":3,"goals":2,"cones":8,"balls":6,"players":13}},"svb94":{"name":"Speluppbyggnad via målvakten – dubbla mål","org":"Spelplan cirka 60 × 40 meter med två mål. Tre målvakter och tio utespelare. Bollar, koner och västar.","rules":"Mv1 spelar med lag X och Mv2 med lag O. Mv1 kastar ut till en försvarare på kanten, som passar till en central försvarare. När den centrala försvararen får bollen får lag O pressa, och bollen spelas tillbaka till Mv1. Mv1 är med i uppbyggnaden och lag X försöker göra mål på Mv2. Erövrar lag O bollen anfaller det mot Mv1. Efter avslutat anfall börjar övningen om.","points":["Använd målvakten","Spela bort från pressen","Bredd i uppbyggnaden","Snabbt framåt efter vändningen"],"min":13,"max":13,"fmt":"MV + 5 mot 5 + MV","kit":{"a":5,"b":5,"j":0,"gk":3,"goals":2,"cones":10,"balls":6,"players":13}},"svb95":{"name":"Målvakter: skott, utrullning och driv – två höjder","org":"Ett mål och en startpunkt cirka 20 meter bort. Tre målvakter. Bollar och koner.","rules":"Mv1 skjuter mot Mv2, som fångar och rullar ut längs marken till Mv3. Mv1 och Mv2 följer bollens väg. Mv3 driver bollen till Mv1:s startplats och skjuter mot Mv1, som nu står i mål. Byt spelriktning efter en stund.","points":["Grundposition före skottet","Fånga framför kroppen","Rulla ut mjukt","Följ bollens väg"],"min":3,"max":3,"fmt":"3 målvakter","kit":{"a":0,"b":0,"j":0,"gk":3,"goals":1,"cones":4,"balls":4,"players":3}},"svb96":{"name":"Målvakter: inläggskast och utkast – högsta punkten","org":"Två mål cirka 30–40 meter isär. Tre målvakter. Bollar.","rules":"Mv1 kastar bollen som ett inlägg till Mv2. Mv2 fångar och kastar ut mot det tomma målet. Mv1 går in i målet. Mv3 kastar ett inlägg till Mv1, som fångar och kastar ut mot det andra tomma målet. Byt riktning.","points":["Ta bollen högst upp","Två händer","Kasta direkt","Sikta på målet"],"min":3,"max":3,"fmt":"3 målvakter","kit":{"a":0,"b":0,"j":0,"gk":3,"goals":2,"cones":4,"balls":4,"players":3}},"svb96606":{"name":"Fånga och passa med två bollar","org":"Fyra målvakter (fler går bra med en boll per par). Yta cirka 18 × 12 m med sex koner utspridda.","rules":"Målvakterna rör sig fritt i ytan. Två bollar är i spel. Bollhållaren spelar till en annan målvakt, som fångar, lägger ner bollen och passar vidare. Efter varje pass rundar man en kon som inte är den närmaste. Variera höjden: längs marken, låga bollar i luften och höga bollar mot kroppen.","points":["Titta upp – var är båda bollarna?","Låga bollar: händerna under bollen och in mot kroppen","Höga bollar: möt bollen framför kroppen","Bollar vid sidan: flytta i sidled och kom bakom bollen"],"min":4,"max":8,"fmt":"Fyra målvakter, två bollar","kit":{"a":3,"b":0,"j":0,"gk":1,"goals":0,"cones":6,"balls":6,"players":4}},"svb96607":{"name":"Sidledsräddning från tre vinklar med utkast","org":"Fyra målvakter och tränaren. Yta cirka 15 × 20 m med ett mål, tre skyttar i vänster, central och höger vinkel och två konportar vid sidlinjerna.","rules":"Tränaren passar till en av de tre skyttarna, som avslutar på första eller andra tillslaget. Målvakten förflyttar sig i sidled och räddar. Håller målvakten bollen kastar hen ut den genom en av konportarna – det ger 1 poäng. Byt efter fyra avslut per målvakt. Börja med skott nära målvakten, skjut sedan vid sidan så att hen måste kasta sig.","points":["Sidledsförflyttning efter bollens läge","I balans när skottet kommer","Kasta dig med frånskjut från foten närmast bollen","Kasta ut snabbt och exakt – ny attack direkt"],"min":4,"max":6,"fmt":"Fyra målvakter, tre skyttar och utkast","kit":{"a":3,"b":0,"j":0,"gk":1,"goals":1,"cones":8,"balls":6,"players":4}},"svb96608":{"name":"Skarv i djupled med returlöpare","org":"Fyra målvakter och tränaren. Yta cirka 15 × 15 m med ett mål. Två målvakter agerar avslutare och en väntar.","rules":"X1 passar tränaren, som skarvar bollen i djupled. X1 löper efter och avslutar mot målvakten. X2 startar samtidigt och följer med för att ta en eventuell retur. Målvakten får 1 poäng om hen fångar bollen utan retur. Efter fyra avslut per målvakt byter alla uppgifter.\nLättare: X2 väntar och spelar bara på returer från utsidan.","points":["Fånga låga bollar med händerna under bollen och ta in den mot kroppen","Möt höga bollar framför kroppen","Kan du inte hålla bollen – palma ut den mot långsidan, bort från returlöparen","Snabbt upp igen efter en räddning"],"min":4,"max":6,"fmt":"Fyra målvakter, skarv och retur","kit":{"a":3,"b":0,"j":0,"gk":1,"goals":1,"cones":4,"balls":6,"players":4}},"svb96609":{"name":"Målvaktsmatch med skottzon och blockpoäng","org":"Fyra målvakter i två par. Yta cirka 12 × 12 m med ett mål i var ände, indelad i tre zoner med fyra meters djup.","rules":"Mv1 rullar ut bollen till sin medspelare, som driver in i mittzonen och avslutar mot Mv2. Mv2:s medspelare står i egen zon och hjälper till att täcka en del av målet. Fångar Mv2 bollen får paret 2 poäng, blockerar medspelaren skottet får paret 1 poäng. Sedan rullar Mv2 ut och övningen vänder. Inom paret byter man uppgift efter varje avslut.","points":["Anpassa positionen efter medspelaren som täcker","Låga bollar: händerna under bollen","Höga bollar: möt bollen framför kroppen","Kommunicera – vem tar vilken del av målet?"],"min":4,"max":6,"fmt":"Fyra målvakter i två par","kit":{"a":1,"b":1,"j":0,"gk":2,"goals":2,"cones":8,"balls":6,"players":4}},"svb96611":{"name":"3 mot 1 på varje halva med returpoäng","org":"Två målvakter och åtta utespelare i två lag. Plan cirka 20 × 20 m med två mål och en mittlinje. Varje lag har tre spelare på egen planhalva och en anfallare på motståndarnas planhalva.","rules":"På varje planhalva spelar tre mot en. Laget med boll ska slå minst tre passningar och sedan skjuta från egen planhalva. Anfallaren på motståndarnas planhalva får avsluta om hen vinner bollen eller tar en retur från målvakten – mål på retur ger 2 poäng. Vanligt skottmål ger 1 poäng.\nSvårare: spelarna på egen planhalva får följa med in efter skottet.","points":["Målvakten anpassar positionen efter boll, medspelare och motspelare","Styr medspelarna så att de täcker skottet","Håll inte bollen? Palma bort den från returjägaren","Anfallaren: var först på returen"],"min":8,"max":12,"fmt":"3 mot 1 på varje halva + 2 målvakter","kit":{"a":4,"b":4,"j":0,"gk":2,"goals":2,"cones":8,"balls":8,"players":10}},"svb96613":{"name":"4 mot 4 + joker med långskottspoäng","org":"Två målvakter, åtta utespelare i två lag och en joker (11 spelare). Plan cirka 25 × 15 m med två mål och en mittlinje.","rules":"Lagen spelar 4 mot 4 och jokern spelar med laget som har bollen. Jokern får inte göra mål. Mål från egen planhalva ger 2 poäng, mål från motståndarnas planhalva 1 poäng. Avsluta så fort det finns ett läge.","points":["Målvakten: anpassa positionen efter boll och spelare","Styr medspelarna så att de blockerar skotten","Utespelare: skjut när det öppnar sig","Följ upp skottet för en eventuell retur"],"min":10,"max":13,"fmt":"4 mot 4 + 1 joker + 2 målvakter","kit":{"a":4,"b":4,"j":1,"gk":2,"goals":2,"cones":8,"balls":9,"players":11}},"svb96618":{"name":"Djupledsbollar med utspel genom port","org":"Tre målvakter och tränaren. Yta cirka 20 × 20 m med ett mål och två konportar utanför straffområdet.","rules":"Tränaren spelar bollen i djupled mot målet. Mv1 löper mot bollen. Inne i straffområdet fångar hen den. Når hen bollen utanför straffområdet tar hen emot med foten och passar genom den port där Mv3 står – det ger 1 poäng. Mv3 byter port mellan varje boll. Sedan är Mv2 målvakt. Byt uppgifter efter fyra bollar.","points":["Starta några meter framför mållinjen med ena benet framför","Bestäm tidigt: fånga eller spela med foten?","Fånga bollen i steget","Utanför straffområdet: ta emot, titta upp och passa med insidan"],"min":3,"max":5,"fmt":"Tre målvakter, djupledsbollar och utspel","kit":{"a":2,"b":0,"j":0,"gk":1,"goals":1,"cones":6,"balls":6,"players":3}},"svb96619":{"name":"Blockera friläget – dubbel duell","org":"Tre målvakter och tränaren. Yta cirka 10 × 10 m med ett konmål i varje ände.","rules":"Tränaren spelar in bollen mot Mv1, som har tre sekunder på sig att avsluta mot det övre konmålet. Mv2 kliver ut och blockerar. Lyckas blocket tar Mv2 bollen och anfaller direkt mot det nedre konmålet, där Mv1 har backat hem. Mv3 spelar in nästa boll. Byt efter sex dueller.\nSvårare: tränaren spelar bollen så att båda har lika långt till den.","points":["Starta några meter framför mållinjen","Kom nära, böj knäna och håll benen tätt ihop","Armarna nära kroppen vid block","Ställ om direkt – från målvakt till anfallare"],"min":3,"max":5,"fmt":"Tre målvakter, dubbel duell om bollen","kit":{"a":1,"b":1,"j":0,"gk":1,"goals":2,"cones":4,"balls":6,"players":3}},"svb96620":{"name":"Blockera skott efter dribbling genom port","org":"Tre målvakter. Yta cirka 15 × 10 m med ett konmål och två konportar en bit framför målet.","rules":"En målvakt står i målet, två är skyttar. Skytten driver bollen genom sin konport och avslutar. Målvakten kliver fram och försöker blockera skottet. Skyttarna turas om från vänster och höger port, så att målvakten måste flytta sig i sidled. Efter varje runda blir en skytt målvakt.","points":["Kliv fram och minska vinkeln","Låg tyngdpunkt, benen ihop","Armarna nära kroppen vid block","Snabb förflyttning i sidled"],"min":3,"max":6,"fmt":"Tre målvakter, skott genom port","kit":{"a":2,"b":0,"j":0,"gk":1,"goals":1,"cones":6,"balls":6,"players":3}},"svb96621":{"name":"Djupledsspel 4 mot 2 med djupjoker","org":"Tre målvakter, fyra anfallare, två försvarare och en joker (10 spelare). Plan cirka 30 × 20 m med två mål och en markerad försvarszon framför det mål som anfallarna attackerar.","rules":"Mv1 startar med en passning till anfallarna. Fyra anfallare mot två försvarare i mittzonen. Anfallarna ska spela in bollen i försvarszonen till en löpande medspelare och avsluta mot Mv2. Jokern står på försvarszonens linje och spelar alltid direkt med anfallarna – genombrott efter vägg med jokern ger 2 poäng. Försvararna får inte gå in i försvarszonen. Vinner försvararna bollen har de 6 sekunder på sig att göra mål mot Mv3. Målvakterna byter uppgift efter fem anfall.\nSvårare: en försvarare får följa med in i försvarszonen.","points":["Målvakten startar högt och täcker ytan bakom försvararna","Fånga bollen i steget med ena benet framför det andra","Vid friläge: kom nära, böj knäna och blockera","Anfallare: spela in bollen i rätt ögonblick – när löparen är i fart"],"min":9,"max":12,"fmt":"4 mot 2 + 1 joker + 3 målvakter","kit":{"a":4,"b":2,"j":1,"gk":3,"goals":2,"cones":8,"balls":8,"players":10}},"svb96622":{"name":"5 mot 5 i tre zoner med mittjoker","org":"Två målvakter, tio utespelare i två lag och en joker (13 spelare). Plan cirka 30 × 35 m med två mål, indelad i tre zoner.","rules":"Målvakten startar med en passning till en medspelare. Lagen spelar 5 mot 5 i mittzonen och jokern spelar med laget som har bollen. Anfallande lag ska med djupledsspel skapa genombrott in i anfallszonen och avsluta. Mål efter en direkt djupledspassning till en löpare ger 2 poäng. När laget försvarar får utespelarna inte gå in i egen försvarszon.\nSvårare: en till tre försvarare får följa med in när bollen spelats in i zonen.","points":["Målvakten täcker ytan bakom försvararna","Löp i djupled i rätt ögonblick","Sök direkt brytpassning när du vinner bollen","Jokern: spela på få tillslag"],"min":11,"max":16,"fmt":"5 mot 5 + 1 joker + 2 målvakter","kit":{"a":5,"b":5,"j":1,"gk":2,"goals":2,"cones":8,"balls":10,"players":13}},"svb96632":{"name":"Målvaktsuppbyggnad mot pressande tränare","org":"Tre målvakter och tränaren. Yta cirka 20 × 50 m med ett mål.","rules":"Mv1 ger speldjup bakåt och tar emot en passning från tränaren, driver och vänder spelet till Mv2. Mv2 spelar tillbaka och Mv1 slår en lång passning till Mv3. Nu pressar tränaren Mv3, som måste spela snabbt tillbaka till Mv1 eller driva förbi. Därefter en ny vända. Byt position efter varje runda.","points":["Speldjup bakåt – öppen kroppsställning","Vänd spelet med rätt tillslag","Lång passning med kvalitet","Snabbt beslut under press"],"min":3,"max":4,"fmt":"Tre målvakter mot pressande tränare","kit":{"a":2,"b":0,"j":0,"gk":1,"goals":1,"cones":6,"balls":6,"players":3}},"svb96633":{"name":"3 mot 3 + joker med tre målvakter","org":"Tre målvakter, sex utespelare i två lag och en joker. Plan cirka 30 × 20 m med två mål. Två målvakter står vid målen och en centralt.","rules":"Lag X och lag O spelar 3 mot 3. Jokern och de tre målvakterna spelar med laget som har bollen. Fem passningar i rad ger 1 poäng. Laget som vinner bollen får göra mål i valfritt mål. Tränaren spelar in en ny boll efter mål eller när bollen går ut.","points":["Spelbarhet och speldjup","Använd målvakterna bakåt","Vänd spelet när det är stängt","Snabbt mot mål efter bollvinst"],"min":9,"max":12,"fmt":"3 mot 3 + 1 joker + 3 målvakter","kit":{"a":3,"b":3,"j":1,"gk":3,"goals":3,"cones":8,"balls":8,"players":10}},"svb96635":{"name":"Uppbyggnad genom tre zoner med sidojoker","org":"Tre målvakter, åtta utespelare i två lag och en joker (12 spelare). Plan cirka 35 × 25 m med två mål, indelad i tre zoner. Jokern rör sig längs ena långsidan i mittzonen.","rules":"Tränaren spelar in bollen till X1 eller X2 i försvarszonen. O1 och O2 kommer från mittzonen och pressar. Mv1, X1 och X2 bygger upp och får använda sidojokern. Bollen ska spelas till Mv2 i mittzonen, som tar med sig bollen in i anfallszonen där det blir 3 mot 2 mot Mv3. Har bollen gått via jokern innan inspelet ger målet 2 poäng. Bryter lag O i sin försvarszon spelar de till Mv3 och övningen vänder. Vinner O:s forwards bollen i anfallszonen avslutar de direkt.","points":["Skapa passningsvinklar till bollhållaren","Använd jokern för att vända spelet när pressen kommer","Passningar med rätt fart – ett eller två tillslag","Mv2: ta emot rättvänd och driv in i zonen"],"min":10,"max":14,"fmt":"Tre zoner · 3 mot 2 + sidojoker + 3 målvakter","kit":{"a":4,"b":4,"j":1,"gk":3,"goals":2,"cones":8,"balls":9,"players":12}},"svb96636":{"name":"Kantjokrar i 6 mot 6","org":"Två lag med fem utespelare och en målvakt var, plus två jokrar på var sin långsida (14 spelare). Plan cirka 45 × 30 m med två mål och en mittlinje.","rules":"Spela 6 mot 6. Jokrarna rör sig längs sin långsida och spelar alltid med laget som har bollen. Vinner ni bollen på egen planhalva ska den först spelas via en kantjoker eller er egen målvakt innan ni får avsluta. Vinner ni den på motståndarnas halva får ni avsluta direkt. Tränaren startar med en passning till en målvakt efter mål och när bollen gått ut.","points":["Använd bredden – sök kantjokern","Spelbarhet och speldjup bakåt","Vänd spelet när det är stängt","Snabbt avslut efter högt bollvinst"],"min":12,"max":16,"fmt":"6 mot 6 + 2 jokrar på kanterna","kit":{"a":5,"b":5,"j":2,"gk":2,"goals":2,"cones":8,"balls":11,"players":14}},"svb96683":{"name":"Skott-triangel med riktningsbyte","org":"Tre målvakter i var sitt konmål som bildar en triangel, cirka 15 meter mellan målen.","rules":"Mv1 skjuter mot Mv2, som fångar, och skjuter vidare på volley mot Mv3. Bollen går runt i triangeln. När tränaren ropar \"Vänd!\" går bollen åt andra hållet. Varje fångad boll utan retur ger 1 poäng.\nVariation: växla mellan låga skott och halvhöga volleys.","points":["Låga bollar: händerna under bollen och in mot kroppen","Höga bollar: möt bollen framför kroppen","Bollar vid sidan: förflytta dig i sidled och kom bakom bollen","Vänd snabbt med blicken mot nästa mål"],"min":3,"max":4,"fmt":"Tre målvakter i triangel","kit":{"a":2,"b":0,"j":0,"gk":1,"goals":3,"cones":6,"balls":6,"players":3}},"svb96684":{"name":"Kontrollerad sidledsförflyttning från stolpen","org":"Tre målvakter och tränaren. Yta cirka 15 × 15 m med ett mål och en kon vid varje stolpe.","rules":"Målvakten rör konen vid ena stolpen. Tränaren passar till X1, och målvakten flyttar i sidled till rätt position. X1 avslutar på andra tillslaget i olika höjd men nära målvakten, så att hen kan fånga utan att kasta sig. Nästa gång startar målvakten vid andra stolpen. Byt målvakt efter sex avslut.","points":["Sidledsförflyttning utan korsade ben","Stå still och i balans när skottet kommer","Låga bollar: händerna under bollen","Höga bollar: möt bollen framför kroppen"],"min":3,"max":5,"fmt":"Tre målvakter, skott efter sidledsförflyttning","kit":{"a":2,"b":0,"j":0,"gk":1,"goals":1,"cones":6,"balls":6,"players":3}},"svb96685":{"name":"Långa eller korta hörnet – tränaren ropar","org":"Tre målvakter och tränaren. Yta cirka 15 × 15 m med ett mål och en kon vid varje stolpe.","rules":"Tränaren passar till X1 och målvakten flyttar i sidled. När X1 löper mot bollen ropar tränaren \"Långa!\" eller \"Korta!\" och X1 skjuter i det hörnet. Målvakten kastar sig och fångar. Därefter passar tränaren till X2 från andra sidan. Byt målvakt efter sex avslut.\nSvårare: skytten väljer hörn själv.","points":["Sidledsförflyttning så att du står bakom bollen","Kasta dig med frånskjut från foten närmast bollen","Landa på sidan med kroppen bakom bollen","Kan du inte fånga – palma ut mot långsidan"],"min":3,"max":5,"fmt":"Tre målvakter, skott på rop","kit":{"a":2,"b":0,"j":0,"gk":1,"goals":1,"cones":6,"balls":6,"players":3}},"svb96686":{"name":"Vägg och avslut med utkast till nästa led","org":"Tre målvakter och tio utespelare, varav två väggspelare. Yta cirka 25 × 20 m med ett mål i var ände och ett led med väggspelare på var sida.","rules":"Bollhållaren spelar vägg med väggspelaren och avslutar mot målet. Fångar målvakten bollen kastar hen ut den till ledet på andra sidan, som direkt anfaller mot andra målet. Efter avslut ställer sig skytten sist i ledet på motsatt sida. Byt målvakt, väggspelare och sida efter fem minuter.","points":["Låga bollar: händerna under bollen","Höga bollar: möt bollen framför kroppen","Kasta dig med frånskjut från foten närmast bollen","Kasta ut snabbt och exakt till nästa led"],"min":9,"max":14,"fmt":"Tre målvakter, två led och två väggspelare","kit":{"a":8,"b":0,"j":2,"gk":3,"goals":2,"cones":6,"balls":10,"players":13}},"svb96687":{"name":"3 mot 3 med mittjokrar och snabb omställning","org":"Tre målvakter och tio utespelare, varav två jokrar som startar i mittzonen. Plan cirka 25 × 20 m med två mål, indelad i tre zoner.","rules":"Mv1 spelar in bollen i mittzonen till en joker, som spelar in i anfallszonen där det blir 3 mot 3. Vinner lag O bollen har de fem sekunder på sig att spela till den andra jokern i mittzonen. Lyckas de vänder spelet mot lag O:s anfallszon och den jokern får delta. Lyckas de inte går bollen till Mv1 igen.","points":["Målvakten: anpassa positionen efter boll och spelare","Styr medspelarna så att skotten blockeras","Ställ om direkt vid bollvinst – hitta jokern","Jokern: spela på få tillslag"],"min":11,"max":15,"fmt":"3 mot 3 + 2 jokrar + 3 målvakter","kit":{"a":4,"b":4,"j":2,"gk":3,"goals":2,"cones":8,"balls":10,"players":13}},"svb96692":{"name":"Fånga eller boxa till sidozon","org":"Tre målvakter. Yta cirka 18 × 50 m med ett mål i var ände och en markerad sidozon på var sida om varje mål. En målvakt är inläggsspelare på kanten.","rules":"Mv1 kastar ut bollen till spelaren på kanten, som slår ett inlägg mot Mv2. Mv2 fångar (2 poäng) eller boxar bollen ut i en sidozon (1 poäng). Sedan kastar Mv2 ut till kanten och inlägget går mot Mv1. Byt uppgifter efter åtta inlägg. Svårare: ställ två käppar framför varje mål som motspelare.","points":["Ta tidigt beslut: fånga eller boxa","Fånga högt med fingrarna bakom bollen","Boxa med båda händerna högt och långt ut åt sidan","Avstamp på ett ben med knät uppåt"],"min":3,"max":5,"fmt":"Tre målvakter, inlägg från kanten","kit":{"a":1,"b":0,"j":0,"gk":2,"goals":2,"cones":4,"balls":6,"players":3}},"svb96693":{"name":"Inlägg med rop \"Min!\" och tränare vid främre stolpen","org":"Tre målvakter och tränaren. Yta cirka 15 × 55 m med ett mål. Tränaren står som försvarare vid främre stolpen.","rules":"Bollhållaren spelar ut till kantspelaren. Målvakten korrigerar sin position. Kantspelaren slår ett högt inlägg mot bortre stolpen eller ett inspel längs marken mot främre. Medspelaren försöker avsluta och målvakten ska förhindra eller rädda – och ropa \"Min!\" när hen tar bollen. Byt skytt och målvakt efter två inlägg och kantspelare efter åtta. Träna från båda sidor.","points":["Flytta med bollen – stå mellan bollen och målets mitt","Ropa tidigt och tydligt","Fånga i högsta punkten","Läs om inlägget går högt eller längs marken"],"min":3,"max":5,"fmt":"Tre målvakter och tränare, inlägg","kit":{"a":2,"b":0,"j":0,"gk":1,"goals":1,"cones":4,"balls":6,"players":3}},"svb96694":{"name":"Inlägg med tidig-zon och kontring","org":"Tre målvakter och åtta utespelare. Plan cirka 30 × 50 m med två mål. En markerad inläggszon längs kanten de sista 15 metrarna före mållinjen.","rules":"Mv1 passar till Mv2, som spelar ut till kantspelaren. Kantspelaren driver och väljer tidigt inlägg (innan zonen) eller sent inlägg (inne i zonen). I straffområdet försvarar Mv3 och en utespelare, och två anfallare försöker göra mål. Mål efter tidigt inlägg ger 2 poäng, efter sent inlägg 1 poäng. Fångar Mv3 bollen kastar hen den till Mv1, och bryter försvararen spelar hen till Mv1 – sedan startar nästa anfall.","points":["Målvakten: flytta med bollen och stå i balans när inlägget slås","Ta tidigt beslut – fånga, boxa eller stanna kvar","Anfallare: en mot främre och en mot bortre stolpen","Kantspelare: titta upp innan inlägget"],"min":9,"max":13,"fmt":"Inlägg · 3 målvakter + 8 utespelare","kit":{"a":5,"b":3,"j":0,"gk":3,"goals":2,"cones":8,"balls":9,"players":11}},"svb96695":{"name":"Inläggsmatch med snabbt utkast","org":"Tre målvakter och tolv utespelare i två lag med kantspelare, backar och forwards. Plan cirka 30 × 50 m med två mål.","rules":"Mv1 slår ett inlägg mot Mv2, som fångar och gör utkast till en kantspelare på motståndarnas planhalva. Kommer utkastet inom tre sekunder ger det 1 poäng. Kantspelaren slår ett inlägg mot Mv3, som försvarar med två backar, och forwards och bortre kantspelaren går på avslut. Spelet fortsätter tills det blir mål eller bollen går ut. Fångar Mv3 bollen gör hen själv ett snabbt utkast åt andra hållet.","points":["Fånga inlägget högt och i steget","Titta upp direkt – var är den fria kantspelaren?","Utkast: snabbt, längs marken eller i en båge","Backar: markera tätt när inlägget kommer"],"min":13,"max":17,"fmt":"Inläggsmatch · 3 målvakter + 12 utespelare","kit":{"a":6,"b":6,"j":0,"gk":3,"goals":2,"cones":8,"balls":12,"players":15}},"svb97":{"name":"Målvakter: djupledspass och utspark – utan studs","org":"Två tomma mål cirka 40–60 meter isär. Tre målvakter. Bollar.","rules":"Mv1 spelar en djupledspassning till Mv2, som sparkar ut bollen mot det tomma målet. Mv3 tar en ny boll vid målet och spelar en djupledspassning till Mv1, som sparkar ut mot det andra tomma målet. Byt riktning.","points":["Passa framför medspelaren","Ta emot i fart","Sikta på målet","Utan studs"],"min":3,"max":3,"fmt":"3 målvakter","kit":{"a":0,"b":0,"j":0,"gk":3,"goals":2,"cones":4,"balls":4,"players":3}},"svb98":{"name":"Utkast till ytterzonen – två touch efter utkastet","org":"Spelplan cirka 50 × 60 meter med två mål och ytterzoner. Två målvakter och tolv utespelare. Bollar, koner och västar.","rules":"Spel 6 mot 6 med målvakter. Spelet startar alltid med att målvakten kastar ut längs marken till en medspelare i ytterzonen närmast eget mål. Motståndarna får inte försvara i ytterzonen vid utkastet. Därefter fritt spel. Variant: kast i luften till ytterzonen längst bort, och motståndarna får försvara.","points":["Kasta längs marken","Visa dig i ytterzonen","Två touch","Spela framåt direkt"],"min":14,"max":14,"fmt":"MV + 6 mot 6 + MV","kit":{"a":6,"b":6,"j":0,"gk":2,"goals":2,"cones":10,"balls":6,"players":14}},"svb99":{"name":"Kontring från inlägg – avslut inom åtta sekunder","org":"Spelplan cirka 100 × 40 meter med två mål och en kontringszon. Tre målvakter och tolv utespelare. Bollar, koner och västar.","rules":"Mv3 slår ett inlägg mot Mv1. Mv1 fångar och spelar bollen på volley in i kontringszonen. X1–X4 löper för att avsluta mot O1, O2 och Mv2 inom åtta sekunder. Sedan vänder övningen: inlägg mot Mv2 och O3–O6 anfaller mot X5, X6 och Mv1. Byt in Mv3 efter några minuter.","points":["Ta inlägget högt","Volley in i ytan","Löp direkt","Avsluta snabbt"],"min":15,"max":15,"fmt":"3 MV + 4 mot 2 + MV","kit":{"a":6,"b":6,"j":0,"gk":3,"goals":2,"cones":10,"balls":8,"players":15}}};
@@ -18111,10 +24987,3 @@ const NYA_ORIG = [
   },
 ];
 NYA_ORIG.forEach(e => { if (!BANK.some(b => b.id === e.id)) BANK.push(e); });
-/* ===== Borttagna SvFF-övningar =====
- * Tar bort de 392 poster som kommer direkt från SvFF:s övningsbank (src 'svb', lästa in i 11-anteckningsblock-och-mer.js).
- * Poster med src 'of' (Övningsfabrikens version) ligger kvar.
- * Filmfilerna i app/assets ligger kvar och kan tas bort i ett eget steg. */
-for (let i = BANK.length - 1; i >= 0; i--) {
-  if (BANK[i].src === 'svb') BANK.splice(i, 1);
-}
