@@ -5,7 +5,8 @@ lägger till id i OF_EXERCISE_FILM_IDS och OF_FILM_POSTERS, en videorad i detalj
 och stänger av den ritade animationen för övningen."""
 import sys, json, html, shutil, subprocess, os, re
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-bank = {e['id']: e['name'] for e in json.load(open(f'{R}/verktyg/film/data/bank.json', encoding='utf-8'))}
+_namnfil = os.environ.get('OF_BANK_NAMN', f'{R}/verktyg/film/data/bank.json')  # JSON-lista med id och name (t.ex. exporterad från appens källa)
+bank = {e['id']: e['name'] for e in json.load(open(_namnfil, encoding='utf-8'))}
 M = dict(a.split('=', 1) for a in sys.argv[1:])
 FD = f'{R}/src/app/00-filmdata.js'; DV = f'{R}/src/app/05-struktur-och-detaljvy.js'
 fd = open(FD, encoding='utf-8').read(); dv = open(DV, encoding='utf-8').read()
