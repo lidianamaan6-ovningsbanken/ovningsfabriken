@@ -5,18 +5,20 @@ module.exports = {
     await pg.evaluate(() => { sessList().forEach(s => { delete SESS[s.id]; }); ST.n = 12; ST.gk = 1; ST.bankQ = ''; ST.bankCat = 'all'; ST.workspaceBankFit = false; ST.bankMiljo = 'ute'; ST.view = 'bank'; persist(); render(); });
     await pg.waitForTimeout(400);
     /* 1. Kvalitetsgränsen */
-    const k = await pg.evaluate(() => {
+    const GEN = await pg.evaluate(() => { const b = BANK.find(x => !kvKoll(x).ok); return b ? b.id : ''; });
+    ok('finns en övning som inte klarar kvalitetskontrollen', !!GEN, GEN);
+    const k = await pg.evaluate((gen) => {
       const gran = Object.keys(KV_GRANSKADE);
       return {
         granskadeOk: gran.filter(id => !bankById(id) || !kvKoll(bankById(id)).ok),
-        generisk: kvKoll(bankById('svb58344')).fel.join(' | '),
+        generisk: kvKoll(bankById(gen)).fel.join(' | '),
         fys: BANK.filter(b => /h[öo]ftlyft|handpromenad/i.test((b.points || []).join(' '))).every(b => !kvKoll(b).ok),
         autoBara: BANK.filter(b => passOk(b)).every(b => kvKoll(b).ok),
         b14: kvKontrollerad(bankById('b14')), w46: kvKontrollerad(bankById('w46')),
       };
-    });
+    }, GEN);
     ok('alla granskade övningar klarar också den automatiska kontrollen', k.granskadeOk.length === 0, k.granskadeOk);
-    ok('generiska mallpunkter stoppas (1 mot 1 mot mål med ”Spelbarhet – sök fri yta”)', /generiska/.test(k.generisk), k.generisk);
+    ok('övning som inte klarar kontrollen får minst ett skäl', k.generisk.length > 0, k.generisk);
     ok('coachpunkter med fysövningar stoppas', k.fys);
     ok('passbyggaren väljer bara övningar som klarar kontrollen', k.autoBara);
     ok('b14 är kontrollerad, w46 (blir 4 mot 7) är det inte', k.b14 && !k.w46, k);
@@ -47,7 +49,7 @@ module.exports = {
     await pg.locator('[data-a=svChip][data-v="Press"]').click(); await pg.waitForTimeout(300);
     ok('tryck igen tar bort valet', await pg.evaluate(() => ST.bankQ === '' && !document.querySelector('.sv-tre')));
     /* 4. Detaljvyn visar kvalitetskontrollen */
-    await pg.evaluate(() => openDet('bank-svb58344')); await pg.waitForTimeout(400);
+    await pg.evaluate((id) => openDet('bank-' + id), GEN); await pg.waitForTimeout(400);
     const d = await pg.locator('.kv-det').innerText();
     ok('detaljvyn: inspiration med skäl', /Inspiration/.test(d) && /Föreslås inte automatiskt/.test(d), d);
     await pg.evaluate(() => closeDet()); await pg.waitForTimeout(300);

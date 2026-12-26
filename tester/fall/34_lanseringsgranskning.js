@@ -18,11 +18,8 @@ module.exports = {
     ok('ingen flik Klubbens delade för egen licens', !r1.klubbFlik && r1.sub === 'fav', r1);
     await pg.evaluate(() => { const s = window.__llSpar; window.OF_ACCESS = s.acc; window.OF_PROFILE = s.prof; ST.team = s.team; render(); });
     /* 2. Anpassningar som tar bort övningens poäng */
-    const r2 = await pg.evaluate(() => { const a = passarIdag(bankById('sd32'), 12, 0); const d = passarIdag(bankById('svb29370'), 16, 0); const j = passarIdag(bankById('svb122274'), 12, 0); return { a: [a.status, a.why], d: [d.status, d.why], j: [j.status, j.why], namn: [bankById('svb29370').name, bankById('svb122274').name] }; });
+    const r2 = await pg.evaluate(() => { const a = passarIdag(bankById('sd32'), 12, 0); return { a: [a.status, a.why] }; });  // SvFF-poster (svb29370, svb122274) är borttagna
     ok('4 mot 2 som blir 4 mot 6 räknas inte som körbar', r2.a[0] === 'inte' && /överläget/.test(r2.a[1]), r2.a);
-    ok('3 mot 1-kvadraten som blir 4 mot 4 räknas inte som körbar', r2.d[0] === 'inte', r2.d);
-    ok('jokerövningen utan jokrar räknas inte som körbar', r2.j[0] === 'inte' && /jokrarna/.test(r2.j[1]), r2.j);
-    ok('de två Dubbelkvadrat har olika namn', r2.namn[0] !== r2.namn[1] && !r2.namn.includes('Dubbelkvadrat'), r2.namn);
     /* 3. Strikt filter: bara granskade som går att köra; ogranskade inte gröna */
     const r3 = await pg.evaluate(() => {
       ST.n = 12; ST.gk = 0; ST.bankQ = 'Dubbelkvadrat'; ST.workspaceBankFit = true; ST.bankInsp = false; ST.bankCat = 'all'; ST.view = 'bank'; persist(); render();
