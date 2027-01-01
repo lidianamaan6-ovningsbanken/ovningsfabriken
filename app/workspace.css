@@ -1099,3 +1099,11 @@ button.of-mobile-title { border:0; background:none; padding:0; font:inherit; col
 .mdet[data-phase="efter"] details.msec:not([data-sec="after"]),
 .mdet[data-phase="efter"] details.m-deep,
 .mdet[data-phase="efter"] .live-go { display: none !important; }
+
+/* Matchanalys: fördelning av observationer */
+.ma-summary{margin:0 0 14px;padding:12px 14px;border:1px solid rgba(210,231,173,.22);border-radius:14px}
+.ma-sum-title{margin:0 0 8px;font-size:.85rem;opacity:.85}
+.ma-sum-row{display:grid;grid-template-columns:7.5rem 1fr 2.2rem;gap:10px;align-items:center;margin:6px 0;font-size:.9rem}
+.ma-sum-row b{text-align:right;font-variant-numeric:tabular-nums}
+.ma-sum-bar{height:8px;border-radius:99px;background:rgba(255,255,255,.12);overflow:hidden}
+.ma-sum-bar i{display:block;height:100%;border-radius:99px;background:currentColor;opacity:.75}
