@@ -11025,14 +11025,15 @@ function maPlayStage(stage) {
   const v = $('#ma-player'); if (!v) { toast('Öppna en videofil först'); return; }
   const item = maRead().find(x => x.id === MA_VIDEO);
   const list = (item?.events || []).filter(e => maStageOf(e.kind) === stage).sort((a, b) => a.time - b.time)
-    .map(e => ({ start: Math.max(0, e.time - MA_PRE), end: e.time + MA_POST, note: e.note }));
+    .map(e => ({ start: Math.max(0, e.time - MA_PRE), end: e.time + MA_POST }));
   if (!list.length) { toast('Inga observationer i det här skedet'); return; }
-  MA_PLAY = { list, i: 0, stage };
+  MA_PLAY = { list, i: 0, stage, vid: MA_VIDEO };
   v.currentTime = list[0].start; v.play && v.play().catch(() => {});
   maPlayStatus();
 }
 function maPlayTick(v) {
   const p = MA_PLAY; if (!p) return;
+  if (p.vid !== MA_VIDEO) { maPlayStop(); return; } /* användaren bytte film: klippen hör till den förra */
   const c = p.list[p.i];
   if (v.currentTime >= c.end) {
     p.i++;
