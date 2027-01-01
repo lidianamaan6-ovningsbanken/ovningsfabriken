@@ -35,7 +35,7 @@ const NYA_ORIG4 = [
     points: ['Spela upp när ni har övertag', 'Gå framåt när bollen passerar mittlinjen'],
   },
   {
-    id: 'ny32', name: 'Rondo 6 mot 2 till kontring 4 mot 3', phase: 'Omställning', stage: 'Kontring', cat: 'pass', type: 'Rondo',
+    id: 'ny32', name: 'Rondo 6 mot 2 till kontring 4 mot 3', phase: 'Anfall', stage: 'Kontring', cat: 'pass', type: 'Rondo',
     ages: '12+', level: 'B', min: 8, max: 10, minutes: 15,
     orig: 'Rondo sex mot två i en ruta. Efter bollvinst går laget i kontring fyra mot tre mot mål.',
     org: 'Bollvinst – kontra. Mittfältarna och kantspelarna anfaller direkt.',

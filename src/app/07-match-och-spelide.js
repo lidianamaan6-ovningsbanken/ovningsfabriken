@@ -1,5 +1,6 @@
 /* ============ v11: match, matchdag, reflektion, spelidé, fasta situationer, belastning ============ */
 document.body.insertAdjacentHTML('beforeend', '<div id="match-root"></div><div id="live-root"></div><div id="refl-root"></div>');
+CATS.push(['fys', 'Fys och koordination', 'Styrka, kondition och koordination i träningen.']);
 CATS.push(['fast', 'Fasta situationer', 'Hörnor, frisparkar och inkast – anfall och försvar, ritade som animationer.'], ['prev', 'Skadeförebyggande', 'Knäkontroll: SvFF:s skadeförebyggande uppvärmning, 2–3 gånger per vecka.']);
 const __kitOf11 = kitOf;
 kitOf = function (ex) { const b = ex && ex.fromBank ? bankById(ex.basedOn) : null; if (b && catOf(b) === 'prev') return { a: 0, b: 0, j: 0, gk: 0, cones: 4, goals: 0, balls: 0, players: 0 }; return __kitOf11(ex); };

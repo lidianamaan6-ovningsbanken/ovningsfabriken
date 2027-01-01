@@ -6,7 +6,7 @@
  * – En liten märkning på bilden säger vad som finns: Film, Animation eller Textinstruktion.
  * – "Ej granskad" visas inte längre på korten. Granskade övningar har fortfarande sin gröna märkning.
  */
-const BD_CAT = { lek: 'Lek', pass: 'Passning', poss: 'Possession', duel: 'Duell', fin: 'Avslut', spel: 'Spel', press: 'Press', def: 'Försvar' };
+const BD_CAT = { lek: 'Lek', pass: 'Passning', poss: 'Possession', duel: 'Duell', fin: 'Avslut', spel: 'Spel', press: 'Press', def: 'Försvar', fast: 'Fasta situationer', prev: 'Skadeförebyggande', fys: 'Fys och koordination' };
 const BD_SVG = {
   film: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>',
   anim: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="17" r="2.4" fill="currentColor"/><circle cx="18" cy="7" r="2.4" fill="currentColor"/><path d="M8 15.5 16 8.5" stroke="currentColor" stroke-width="2" stroke-dasharray="2.5 2.5" fill="none"/></svg>',

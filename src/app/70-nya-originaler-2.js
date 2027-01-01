@@ -25,7 +25,7 @@ const NYA_ORIG2 = [
     harder: 'Lag får bara göra mål efter att båda bollarna har gått genom mittlinjen.',
   },
   {
-    id: 'ny13', name: 'Balansen efter bollförlust', phase: 'Försvar', stage: 'Omställning till försvar', cat: 'def', type: 'Smålagsspel',
+    id: 'ny13', name: 'Balansen efter bollförlust', phase: 'Omställning', stage: 'Omställning till försvar', cat: 'def', type: 'Smålagsspel',
     ages: '12+', level: 'B', min: 8, max: 14, minutes: 20,
     orig: 'Yta 40 x 30 m, delad i två halvor av en mittlinje. Två lag om sex spelare. Mål i båda ändar.',
     org: 'Syfte: När bollen tappas ska laget snabbt hitta sin form. En spelare närmast bollen trycker, två i närheten täcker passningsvägarna, och resten glider till rätt sida så att linjen inte delas upp.',

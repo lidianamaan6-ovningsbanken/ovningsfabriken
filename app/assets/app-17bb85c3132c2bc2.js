@@ -7108,6 +7108,7 @@ applySun();
 
 /* ============ v11: match, matchdag, reflektion, spelidé, fasta situationer, belastning ============ */
 document.body.insertAdjacentHTML('beforeend', '<div id="match-root"></div><div id="live-root"></div><div id="refl-root"></div>');
+CATS.push(['fys', 'Fys och koordination', 'Styrka, kondition och koordination i träningen.']);
 CATS.push(['fast', 'Fasta situationer', 'Hörnor, frisparkar och inkast – anfall och försvar, ritade som animationer.'], ['prev', 'Skadeförebyggande', 'Knäkontroll: SvFF:s skadeförebyggande uppvärmning, 2–3 gånger per vecka.']);
 const __kitOf11 = kitOf;
 kitOf = function (ex) { const b = ex && ex.fromBank ? bankById(ex.basedOn) : null; if (b && catOf(b) === 'prev') return { a: 0, b: 0, j: 0, gk: 0, cones: 4, goals: 0, balls: 0, players: 0 }; return __kitOf11(ex); };
@@ -17834,7 +17835,7 @@ render = function () {
  * – En liten märkning på bilden säger vad som finns: Film, Animation eller Textinstruktion.
  * – "Ej granskad" visas inte längre på korten. Granskade övningar har fortfarande sin gröna märkning.
  */
-const BD_CAT = { lek: 'Lek', pass: 'Passning', poss: 'Possession', duel: 'Duell', fin: 'Avslut', spel: 'Spel', press: 'Press', def: 'Försvar' };
+const BD_CAT = { lek: 'Lek', pass: 'Passning', poss: 'Possession', duel: 'Duell', fin: 'Avslut', spel: 'Spel', press: 'Press', def: 'Försvar', fast: 'Fasta situationer', prev: 'Skadeförebyggande', fys: 'Fys och koordination' };
 const BD_SVG = {
   film: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>',
   anim: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="17" r="2.4" fill="currentColor"/><circle cx="18" cy="7" r="2.4" fill="currentColor"/><path d="M8 15.5 16 8.5" stroke="currentColor" stroke-width="2" stroke-dasharray="2.5 2.5" fill="none"/></svg>',
@@ -25506,7 +25507,7 @@ const NYA_ORIG = [
     harder: 'Ta bort jokern.',
   },
   {
-    id: 'ny06', name: 'Kontring från tre mot två', phase: 'Omställning', stage: 'Kontring', cat: 'fast', type: 'Överlägsenhet (t.ex. 3 mot 2)',
+    id: 'ny06', name: 'Kontring från tre mot två', phase: 'Anfall', stage: 'Kontring', cat: 'fast', type: 'Överlägsenhet (t.ex. 3 mot 2)',
     ages: '11+', level: 'B', min: 6, max: 14, minutes: 15,
     orig: 'Yta 40 x 30 m. Tre anfallare i en halva, två försvarare i den andra. Mål i båda ändar. En boll vid mittlinjen.',
     org: 'Syfte: Att utnyttja övertalet direkt efter bollvinst. Tränaren eller en spelare i mitten slår bollen till ett av de tre anfallarna. Anfallarna ska komma fram till målet innan försvararna hinner tillbaka.',
@@ -25584,7 +25585,7 @@ const NYA_ORIG2 = [
     harder: 'Lag får bara göra mål efter att båda bollarna har gått genom mittlinjen.',
   },
   {
-    id: 'ny13', name: 'Balansen efter bollförlust', phase: 'Försvar', stage: 'Omställning till försvar', cat: 'def', type: 'Smålagsspel',
+    id: 'ny13', name: 'Balansen efter bollförlust', phase: 'Omställning', stage: 'Omställning till försvar', cat: 'def', type: 'Smålagsspel',
     ages: '12+', level: 'B', min: 8, max: 14, minutes: 20,
     orig: 'Yta 40 x 30 m, delad i två halvor av en mittlinje. Två lag om sex spelare. Mål i båda ändar.',
     org: 'Syfte: När bollen tappas ska laget snabbt hitta sin form. En spelare närmast bollen trycker, två i närheten täcker passningsvägarna, och resten glider till rätt sida så att linjen inte delas upp.',
@@ -25764,7 +25765,7 @@ const NYA_ORIG4 = [
     points: ['Spela upp när ni har övertag', 'Gå framåt när bollen passerar mittlinjen'],
   },
   {
-    id: 'ny32', name: 'Rondo 6 mot 2 till kontring 4 mot 3', phase: 'Omställning', stage: 'Kontring', cat: 'pass', type: 'Rondo',
+    id: 'ny32', name: 'Rondo 6 mot 2 till kontring 4 mot 3', phase: 'Anfall', stage: 'Kontring', cat: 'pass', type: 'Rondo',
     ages: '12+', level: 'B', min: 8, max: 10, minutes: 15,
     orig: 'Rondo sex mot två i en ruta. Efter bollvinst går laget i kontring fyra mot tre mot mål.',
     org: 'Bollvinst – kontra. Mittfältarna och kantspelarna anfaller direkt.',
@@ -25800,7 +25801,7 @@ const NYA_ORIG5 = [
     orig: 'Rondo i en central yta. Fem mot tre, bollen byter sida.',
     org: 'Återerövring → spelvändning. Pressa bollen, vinna och vänd direkt.',
     rules: 'Sidbyte ger poäng. Bollvinst byter roller.', points: ['Pressa bollen tillsammans', 'Vänd direkt efter bollvinst'] },
-  { id: 'ny37', name: '3v3+2 till 4v4', phase: 'Omställning', stage: 'Kontring', cat: 'spel', type: 'Överlägsenhet (t.ex. 3 mot 2)',
+  { id: 'ny37', name: '3v3+2 till 4v4', phase: 'Anfall', stage: 'Kontring', cat: 'spel', type: 'Överlägsenhet (t.ex. 3 mot 2)',
     ages: '12+', level: 'B', min: 8, max: 10, minutes: 15,
     orig: 'Tre mot tre med två jokrar som spelar för laget med bollen. Mål i båda ändar.',
     org: 'Bollvinst → kontring. Första passningen, löpning i djupled.',
@@ -25810,7 +25811,7 @@ const NYA_ORIG5 = [
     orig: 'Sex mot sex med mål i båda ändar.',
     org: 'Förlorad boll → återerövring. Motpress, närmaste spelare, kollektiv reaktion.',
     rules: 'Återerövring inom fem sekunder ger laget bollen. Misslyckas ni byter laget till försvar.', points: ['Närmaste spelare pressar direkt', 'Täck passningsvägarna'] },
-  { id: 'ny39', name: 'Inkast → kontring', phase: 'Omställning', stage: 'Kontring', cat: 'fast', type: 'Fast situation',
+  { id: 'ny39', name: 'Inkast → kontring', phase: 'Anfall', stage: 'Kontring', cat: 'fast', type: 'Fast situation',
     ages: '12+', level: 'B', min: 12, max: 16, minutes: 15,
     orig: 'Inkast på mittlinjen, sedan kontring mot tomt mål.',
     org: 'Inkast → kontring. Snabb igångsättning, rörelse, djup.',
@@ -25841,7 +25842,7 @@ const NYA_ORIG6 = [
     orig: 'Sju mot sju med två jokrar som alltid spelar för laget med bollen. Mål i båda ändar.',
     org: 'Spelskede: speluppbyggnad → överlägsenhet → avslut. Skapa övertag med jokrarna.',
     rules: 'Mål ger ett poäng. Jokrarna byter sida efter varje avslut.', points: ['Spela till jokern när det är trångt', 'Hitta den fria spelaren för avslutet'] },
-  { id: 'ny45', name: 'Frispark → kontring', phase: 'Omställning', stage: 'Kontring', cat: 'fast', type: 'Fast situation',
+  { id: 'ny45', name: 'Frispark → kontring', phase: 'Anfall', stage: 'Kontring', cat: 'fast', type: 'Fast situation',
     ages: '13+', level: 'B', min: 8, max: 10, minutes: 15,
     orig: 'Frispark mot målet. Vid bollförlust kontrar det försvarande laget direkt.',
     org: 'Spelskede: fast situation → omställning → kontring. Restförsvar, första passningen.',
@@ -25851,7 +25852,7 @@ const NYA_ORIG6 = [
     orig: 'Inkast i sista tredjedelen. Laget spelar in bollen till en spelare i boxen.',
     org: 'Spelskede: fast situation → spelövertag i box → avslut. Timing, yta, inspel.',
     rules: 'Mål efter inspel ger ett poäng. Tränaren kastar in.', points: ['Rörelse i inkastzonen', 'Inspel till ytan vid första stolpen'] },
-  { id: 'ny47', name: 'Rondo 4v4+3', phase: 'Omställning', stage: 'Återerövring', cat: 'press', type: 'Rondo',
+  { id: 'ny47', name: 'Rondo 4v4+3', phase: 'Försvar', stage: 'Återerövring', cat: 'press', type: 'Rondo',
     ages: '12+', level: 'B', min: 11, max: 11, minutes: 15,
     orig: 'Rondo i en central yta. Fyra mot fyra med tre jokrar som alltid spelar för laget med bollen.',
     org: 'Spelskede: återerövring → spelövertag. Pressa bollen, vinna och behålla.',
@@ -25896,7 +25897,7 @@ const NYA_ORIG7 = [
     ages: '13+', level: 'B', min: 14, max: 18, minutes: 15,
     orig: 'Restförsvar när vi anfaller – 8 mot 8.', org: 'Omställning: Omställning till försvar.',
     rules: 'Se filmen för upplägg och poäng.', points: ['Se filmen för coachpunkter'] },
-  { id: 'ny56', name: 'Kontring 3 mot 2 blir 5 mot 4', phase: 'Omställning', stage: 'Kontring', cat: 'spel', type: 'Överlägsenhet (t.ex. 3 mot 2)',
+  { id: 'ny56', name: 'Kontring 3 mot 2 blir 5 mot 4', phase: 'Anfall', stage: 'Kontring', cat: 'spel', type: 'Överlägsenhet (t.ex. 3 mot 2)',
     ages: '13+', level: 'B', min: 10, max: 12, minutes: 15,
     orig: 'Kontring 3 mot 2 blir 5 mot 4.', org: 'Omställning: Kontring.',
     rules: 'Se filmen för upplägg och poäng.', points: ['Se filmen för coachpunkter'] },
@@ -25904,7 +25905,7 @@ const NYA_ORIG7 = [
     ages: '13+', level: 'B', min: 14, max: 18, minutes: 15,
     orig: 'Anfall mot anfall – 8 mot 8.', org: 'Omställning: Omställning till anfall.',
     rules: 'Se filmen för upplägg och poäng.', points: ['Se filmen för coachpunkter'] },
-  { id: 'ny58', name: 'Återerövring → spelvändning – 8 mot 8', phase: 'Omställning', stage: 'Återerövring', cat: 'press', type: 'Spelövning med riktning',
+  { id: 'ny58', name: 'Återerövring → spelvändning – 8 mot 8', phase: 'Försvar', stage: 'Återerövring', cat: 'press', type: 'Spelövning med riktning',
     ages: '13+', level: 'B', min: 14, max: 18, minutes: 15,
     orig: 'Återerövring → spelvändning – 8 mot 8.', org: 'Omställning: Återerövring.',
     rules: 'Se filmen för upplägg och poäng.', points: ['Se filmen för coachpunkter'] },
@@ -25912,7 +25913,7 @@ const NYA_ORIG7 = [
     ages: '13+', level: 'B', min: 12, max: 14, minutes: 15,
     orig: 'Misslyckad kontring → defensiv omställning.', org: 'Omställning: Omställning till försvar.',
     rules: 'Se filmen för upplägg och poäng.', points: ['Se filmen för coachpunkter'] },
-  { id: 'ny60', name: 'Kontring eller etablerat anfall – 8 mot 8', phase: 'Omställning', stage: 'Kontring', cat: 'spel', type: 'Spelövning med riktning',
+  { id: 'ny60', name: 'Kontring eller etablerat anfall – 8 mot 8', phase: 'Anfall', stage: 'Kontring', cat: 'spel', type: 'Spelövning med riktning',
     ages: '13+', level: 'B', min: 14, max: 18, minutes: 15,
     orig: 'Kontring eller etablerat anfall – 8 mot 8.', org: 'Omställning: Kontring.',
     rules: 'Se filmen för upplägg och poäng.', points: ['Se filmen för coachpunkter'] },
@@ -25954,7 +25955,7 @@ const NYA_ORIG8 = [
     ages: '13+', level: 'B', min: 16, max: 18, minutes: 15,
     orig: 'Lågt block till utgång – 8 mot 8 + MV.', org: 'Försvar: Förhindra speluppbyggnad.',
     rules: 'Se filmen för upplägg och poäng.', points: ['Se filmen för coachpunkter'] },
-  { id: 'ny69', name: 'Mellanblock till kontring – 9 mot 9', phase: 'Försvar', stage: 'Omställning till anfall', cat: 'def', type: 'Smålagsspel',
+  { id: 'ny69', name: 'Mellanblock till kontring – 9 mot 9', phase: 'Omställning', stage: 'Omställning till anfall', cat: 'def', type: 'Smålagsspel',
     ages: '13+', level: 'B', min: 16, max: 20, minutes: 15,
     orig: 'Mellanblock till kontring – 9 mot 9.', org: 'Försvar: Omställning till anfall.',
     rules: 'Se filmen för upplägg och poäng.', points: ['Se filmen för coachpunkter'] },
@@ -25994,7 +25995,7 @@ const NYA_ORIG8 = [
     ages: '13+', level: 'B', min: 10, max: 12, minutes: 15,
     orig: 'Uppbyggnad MV + 4 + 3 mot 5 + 3.', org: 'Anfall: Speluppbyggnad.',
     rules: 'Se filmen för upplägg och poäng.', points: ['Se filmen för coachpunkter'] },
-  { id: 'ny79', name: 'Spelvändning för att skapa 2 mot 1 – 9 mot 9', phase: 'Anfall', stage: 'Spelvändning', cat: 'spel', type: 'Smålagsspel',
+  { id: 'ny79', name: 'Spelvändning för att skapa 2 mot 1 – 9 mot 9', phase: 'Anfall', stage: 'Speluppbyggnad', cat: 'spel', type: 'Smålagsspel',
     ages: '13+', level: 'B', min: 16, max: 20, minutes: 15,
     orig: 'Spelvändning för att skapa 2 mot 1 – 9 mot 9.', org: 'Anfall: Spelvändning.',
     rules: 'Se filmen för upplägg och poäng.', points: ['Se filmen för coachpunkter'] },
@@ -26026,7 +26027,7 @@ const NYA_ORIG8 = [
     ages: '13+', level: 'B', min: 12, max: 14, minutes: 15,
     orig: 'Central överbelastning – 6 mot 6 + 2.', org: 'Anfall: Speluppbyggnad.',
     rules: 'Se filmen för upplägg och poäng.', points: ['Se filmen för coachpunkter'] },
-  { id: 'ny89', name: 'Spelvändning direkt bakom backlinjen', phase: 'Anfall', stage: 'Spelvändning', cat: 'spel', type: 'Spelövning med riktning',
+  { id: 'ny89', name: 'Spelvändning direkt bakom backlinjen', phase: 'Anfall', stage: 'Speluppbyggnad', cat: 'spel', type: 'Spelövning med riktning',
     ages: '13+', level: 'B', min: 14, max: 16, minutes: 15,
     orig: 'Spelvändning direkt bakom backlinjen.', org: 'Anfall: Spelvändning.',
     rules: 'Se filmen för upplägg och poäng.', points: ['Se filmen för coachpunkter'] },
@@ -26058,7 +26059,7 @@ const NYA_ORIG8 = [
     ages: '13+', level: 'B', min: 13, max: 13, minutes: 15,
     orig: '6 mot 7 kompakt block – styr mot sidlinjen.', org: 'Försvar: Förhindra speluppbyggnad.',
     rules: 'Se filmen för upplägg och poäng.', points: ['Se filmen för coachpunkter'] },
-  { id: 'ny97', name: 'Mellanblock 4 mot 4 mot 4 + MV', phase: 'Försvar', stage: 'Omställning till anfall', cat: 'def', type: 'Smålagsspel',
+  { id: 'ny97', name: 'Mellanblock 4 mot 4 mot 4 + MV', phase: 'Omställning', stage: 'Omställning till anfall', cat: 'def', type: 'Smålagsspel',
     ages: '13+', level: 'B', min: 12, max: 14, minutes: 15,
     orig: 'Mellanblock 4 mot 4 mot 4 + MV.', org: 'Försvar: Omställning till anfall.',
     rules: 'Se filmen för upplägg och poäng.', points: ['Se filmen för coachpunkter'] },
@@ -26072,7 +26073,7 @@ const NYA_ORIG9 = [
     ages: '13+', level: 'B', min: 9, max: 9, minutes: 15,
     orig: '4 mot 5 – fördröj och återerövra.', org: 'Försvar: Återerövring.',
     rules: 'Se filmen för upplägg och poäng.', points: ['Se filmen för coachpunkter'] },
-  { id: 'ny101', name: '5 mot 6 spelunderläge – försvara och kontra', phase: 'Försvar', stage: 'Omställning till anfall', cat: 'def', type: 'Smålagsspel',
+  { id: 'ny101', name: '5 mot 6 spelunderläge – försvara och kontra', phase: 'Omställning', stage: 'Omställning till anfall', cat: 'def', type: 'Smålagsspel',
     ages: '13+', level: 'B', min: 11, max: 11, minutes: 15,
     orig: '5 mot 6 spelunderläge – försvara och kontra.', org: 'Försvar: Omställning till anfall.',
     rules: 'Se filmen för upplägg och poäng.', points: ['Se filmen för coachpunkter'] },
@@ -26092,11 +26093,11 @@ const NYA_ORIG9 = [
     ages: '13+', level: 'B', min: 10, max: 12, minutes: 15,
     orig: '5 mot 4 + MV – spelövertag i box.', org: 'Anfall: Komma till avslut och göra mål.',
     rules: 'Se filmen för upplägg och poäng.', points: ['Se filmen för coachpunkter'] },
-  { id: 'ny106', name: 'MV-utkast → 3 mot 2 kontring', phase: 'Omställning', stage: 'Kontring', cat: 'pass', type: 'Överlägsenhet (t.ex. 3 mot 2)',
+  { id: 'ny106', name: 'MV-utkast → 3 mot 2 kontring', phase: 'Anfall', stage: 'Kontring', cat: 'pass', type: 'Överlägsenhet (t.ex. 3 mot 2)',
     ages: '13+', level: 'B', min: 8, max: 8, minutes: 15,
     orig: 'MV-utkast → 3 mot 2 kontring.', org: 'Omställning: Kontring.',
     rules: 'Se filmen för upplägg och poäng.', points: ['Se filmen för coachpunkter'] },
-  { id: 'ny107', name: 'Defensiv frispark → kontring', phase: 'Omställning', stage: 'Kontring', cat: 'fast', type: 'Fast situation',
+  { id: 'ny107', name: 'Defensiv frispark → kontring', phase: 'Anfall', stage: 'Kontring', cat: 'fast', type: 'Fast situation',
     ages: '13+', level: 'B', min: 10, max: 12, minutes: 15,
     orig: 'Defensiv frispark → kontring.', org: 'Omställning: Kontring.',
     rules: 'Se filmen för upplägg och poäng.', points: ['Se filmen för coachpunkter'] },
@@ -26104,7 +26105,7 @@ const NYA_ORIG9 = [
     ages: '13+', level: 'B', min: 12, max: 14, minutes: 15,
     orig: 'Offensiv frispark → negativ omställning.', org: 'Omställning: Omställning till försvar.',
     rules: 'Se filmen för upplägg och poäng.', points: ['Se filmen för coachpunkter'] },
-  { id: 'ny109', name: 'Defensiv hörna → kontring', phase: 'Omställning', stage: 'Kontring', cat: 'fast', type: 'Fast situation',
+  { id: 'ny109', name: 'Defensiv hörna → kontring', phase: 'Anfall', stage: 'Kontring', cat: 'fast', type: 'Fast situation',
     ages: '13+', level: 'B', min: 12, max: 14, minutes: 15,
     orig: 'Defensiv hörna → kontring.', org: 'Omställning: Kontring.',
     rules: 'Se filmen för upplägg och poäng.', points: ['Se filmen för coachpunkter'] },
@@ -26112,7 +26113,7 @@ const NYA_ORIG9 = [
     ages: '13+', level: 'B', min: 12, max: 14, minutes: 15,
     orig: 'Offensiv hörna → restförsvar → återerövring.', org: 'Omställning: Omställning till försvar.',
     rules: 'Se filmen för upplägg och poäng.', points: ['Se filmen för coachpunkter'] },
-  { id: 'ny111', name: 'Inkast mittzon → spelvändning → kontring', phase: 'Omställning', stage: 'Kontring', cat: 'fast', type: 'Fast situation',
+  { id: 'ny111', name: 'Inkast mittzon → spelvändning → kontring', phase: 'Anfall', stage: 'Kontring', cat: 'fast', type: 'Fast situation',
     ages: '13+', level: 'B', min: 12, max: 14, minutes: 15,
     orig: 'Inkast mittzon → spelvändning → kontring.', org: 'Omställning: Kontring.',
     rules: 'Se filmen för upplägg och poäng.', points: ['Se filmen för coachpunkter'] },

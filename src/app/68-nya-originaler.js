@@ -54,7 +54,7 @@ const NYA_ORIG = [
     harder: 'Ta bort jokern.',
   },
   {
-    id: 'ny06', name: 'Kontring från tre mot två', phase: 'Omställning', stage: 'Kontring', cat: 'fast', type: 'Överlägsenhet (t.ex. 3 mot 2)',
+    id: 'ny06', name: 'Kontring från tre mot två', phase: 'Anfall', stage: 'Kontring', cat: 'fast', type: 'Överlägsenhet (t.ex. 3 mot 2)',
     ages: '11+', level: 'B', min: 6, max: 14, minutes: 15,
     orig: 'Yta 40 x 30 m. Tre anfallare i en halva, två försvarare i den andra. Mål i båda ändar. En boll vid mittlinjen.',
     org: 'Syfte: Att utnyttja övertalet direkt efter bollvinst. Tränaren eller en spelare i mitten slår bollen till ett av de tre anfallarna. Anfallarna ska komma fram till målet innan försvararna hinner tillbaka.',
